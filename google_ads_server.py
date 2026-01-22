@@ -1446,10 +1446,10 @@ async def list_resources(
 ) -> str:
     """
     List valid resources that can be used in GAQL FROM clauses.
-    
+
     Args:
         customer_id: The Google Ads customer ID as a string
-        
+
     Returns:
         Formatted list of valid resources
     """
@@ -1467,9 +1467,474 @@ async def list_resources(
         ORDER BY
             google_ads_field.name
     """
-    
+
     # Use your existing run_gaql function to execute this query
     return await run_gaql(customer_id, query)
+
+
+@mcp.tool()
+async def update_campaign_status(
+    customer_id: str = Field(description="Google Ads customer ID (10 digits, no dashes). Example: '9873186703'"),
+    campaign_id: str = Field(description="The campaign ID to update"),
+    status: str = Field(description="New status: 'PAUSED' or 'ENABLED'")
+) -> str:
+    """
+    Update a campaign's status (pause or enable).
+
+    This tool allows you to pause or enable a campaign. Use this when you need to
+    quickly stop or resume a campaign without logging into the Google Ads interface.
+
+    IMPORTANT: This is a write operation that modifies your campaign.
+
+    RECOMMENDED WORKFLOW:
+    1. First run list_accounts() to get available account IDs
+    2. Run get_campaign_performance() to see campaigns and their current status
+    3. Use this tool to pause or enable a specific campaign
+    4. Verify the change with get_campaign_performance()
+
+    Args:
+        customer_id: The Google Ads customer ID as a string (10 digits, no dashes)
+        campaign_id: The campaign ID to update
+        status: New status - must be 'PAUSED' or 'ENABLED'
+
+    Returns:
+        Confirmation message with before/after status
+
+    Example:
+        customer_id: "1234567890"
+        campaign_id: "12345678901"
+        status: "PAUSED"
+    """
+    # Validate status
+    status = status.upper()
+    if status not in ["PAUSED", "ENABLED"]:
+        return f"Error: Invalid status '{status}'. Must be 'PAUSED' or 'ENABLED'."
+
+    try:
+        creds = get_credentials()
+        headers = get_headers(creds)
+
+        formatted_customer_id = format_customer_id(customer_id)
+
+        # First, get the current campaign status
+        query = f"""
+            SELECT
+                campaign.id,
+                campaign.name,
+                campaign.status
+            FROM campaign
+            WHERE campaign.id = {campaign_id}
+            LIMIT 1
+        """
+
+        search_url = f"https://googleads.googleapis.com/{API_VERSION}/customers/{formatted_customer_id}/googleAds:search"
+        search_payload = {"query": query}
+        search_response = requests.post(search_url, headers=headers, json=search_payload)
+
+        if search_response.status_code != 200:
+            return f"Error retrieving campaign: {search_response.text}"
+
+        search_results = search_response.json()
+        if not search_results.get('results'):
+            return f"No campaign found with ID {campaign_id}"
+
+        campaign_data = search_results['results'][0].get('campaign', {})
+        campaign_name = campaign_data.get('name', 'Unknown')
+        current_status = campaign_data.get('status', 'Unknown')
+
+        if current_status == status:
+            return f"Campaign '{campaign_name}' (ID: {campaign_id}) is already {status}. No changes made."
+
+        # Perform the status update using the mutate endpoint
+        mutate_url = f"https://googleads.googleapis.com/{API_VERSION}/customers/{formatted_customer_id}/campaigns:mutate"
+
+        mutate_payload = {
+            "operations": [{
+                "update": {
+                    "resourceName": f"customers/{formatted_customer_id}/campaigns/{campaign_id}",
+                    "status": status
+                },
+                "updateMask": "status"
+            }]
+        }
+
+        mutate_response = requests.post(mutate_url, headers=headers, json=mutate_payload)
+
+        if mutate_response.status_code != 200:
+            error_text = mutate_response.text
+            logger.error(f"Error updating campaign status: {error_text}")
+            return f"Error updating campaign status: {error_text}"
+
+        mutate_results = mutate_response.json()
+
+        # Format success response
+        output_lines = [
+            "Campaign Status Updated Successfully",
+            "=" * 50,
+            f"Campaign: {campaign_name}",
+            f"Campaign ID: {campaign_id}",
+            f"Previous Status: {current_status}",
+            f"New Status: {status}",
+            "",
+            "The campaign status has been updated. Changes may take a few minutes to reflect in Google Ads UI."
+        ]
+
+        return "\n".join(output_lines)
+
+    except Exception as e:
+        logger.error(f"Error updating campaign status: {str(e)}")
+        return f"Error updating campaign status: {str(e)}"
+
+
+@mcp.tool()
+async def update_campaign_budget(
+    customer_id: str = Field(description="Google Ads customer ID (10 digits, no dashes). Example: '9873186703'"),
+    campaign_id: str = Field(description="The campaign ID whose budget to update"),
+    new_budget: float = Field(description="New daily budget in the account's currency (e.g., 50.00 for $50)")
+) -> str:
+    """
+    Update a campaign's daily budget.
+
+    This tool allows you to modify the daily budget for a campaign. The budget
+    is specified in the account's currency (e.g., USD, EUR) and will be converted
+    to micros internally.
+
+    IMPORTANT: This is a write operation that modifies your campaign budget.
+
+    RECOMMENDED WORKFLOW:
+    1. First run list_accounts() to get available account IDs
+    2. Run get_account_currency() to verify the account's currency
+    3. Run get_campaign_performance() to see campaigns and their current budgets
+    4. Use this tool to update the budget
+    5. Verify the change with get_campaign_performance()
+
+    Args:
+        customer_id: The Google Ads customer ID as a string (10 digits, no dashes)
+        campaign_id: The campaign ID whose budget to update
+        new_budget: New daily budget in account currency (converted to micros)
+
+    Returns:
+        Confirmation message with before/after budget
+
+    Example:
+        customer_id: "1234567890"
+        campaign_id: "12345678901"
+        new_budget: 75.50
+    """
+    # Validate budget
+    if new_budget <= 0:
+        return f"Error: Budget must be greater than 0. Received: {new_budget}"
+
+    # Convert to micros (multiply by 1,000,000)
+    new_budget_micros = int(new_budget * 1_000_000)
+
+    try:
+        creds = get_credentials()
+        headers = get_headers(creds)
+
+        formatted_customer_id = format_customer_id(customer_id)
+
+        # First, get the campaign's current budget resource name
+        query = f"""
+            SELECT
+                campaign.id,
+                campaign.name,
+                campaign.status,
+                campaign.campaign_budget,
+                campaign_budget.amount_micros,
+                campaign_budget.name
+            FROM campaign
+            WHERE campaign.id = {campaign_id}
+            LIMIT 1
+        """
+
+        search_url = f"https://googleads.googleapis.com/{API_VERSION}/customers/{formatted_customer_id}/googleAds:search"
+        search_payload = {"query": query}
+        search_response = requests.post(search_url, headers=headers, json=search_payload)
+
+        if search_response.status_code != 200:
+            return f"Error retrieving campaign budget: {search_response.text}"
+
+        search_results = search_response.json()
+        if not search_results.get('results'):
+            return f"No campaign found with ID {campaign_id}"
+
+        result = search_results['results'][0]
+        campaign_data = result.get('campaign', {})
+        budget_data = result.get('campaignBudget', {})
+
+        campaign_name = campaign_data.get('name', 'Unknown')
+        budget_resource_name = campaign_data.get('campaignBudget', '')
+        current_budget_micros = int(budget_data.get('amountMicros', 0))
+        current_budget = current_budget_micros / 1_000_000
+
+        if not budget_resource_name:
+            return f"Could not find budget resource for campaign '{campaign_name}' (ID: {campaign_id})"
+
+        # Extract budget ID from resource name (format: customers/{customer_id}/campaignBudgets/{budget_id})
+        budget_id = budget_resource_name.split('/')[-1]
+
+        # Perform the budget update using the campaignBudgets mutate endpoint
+        mutate_url = f"https://googleads.googleapis.com/{API_VERSION}/customers/{formatted_customer_id}/campaignBudgets:mutate"
+
+        mutate_payload = {
+            "operations": [{
+                "update": {
+                    "resourceName": budget_resource_name,
+                    "amountMicros": str(new_budget_micros)
+                },
+                "updateMask": "amountMicros"
+            }]
+        }
+
+        mutate_response = requests.post(mutate_url, headers=headers, json=mutate_payload)
+
+        if mutate_response.status_code != 200:
+            error_text = mutate_response.text
+            logger.error(f"Error updating campaign budget: {error_text}")
+            return f"Error updating campaign budget: {error_text}"
+
+        mutate_results = mutate_response.json()
+
+        # Format success response
+        output_lines = [
+            "Campaign Budget Updated Successfully",
+            "=" * 50,
+            f"Campaign: {campaign_name}",
+            f"Campaign ID: {campaign_id}",
+            f"Previous Daily Budget: {current_budget:,.2f}",
+            f"New Daily Budget: {new_budget:,.2f}",
+            f"Budget Change: {new_budget - current_budget:+,.2f}",
+            "",
+            "The budget has been updated. Changes may take a few minutes to reflect in Google Ads UI.",
+            "",
+            "Note: Values are in your account's currency. Use get_account_currency() to verify."
+        ]
+
+        return "\n".join(output_lines)
+
+    except Exception as e:
+        logger.error(f"Error updating campaign budget: {str(e)}")
+        return f"Error updating campaign budget: {str(e)}"
+
+
+@mcp.tool()
+async def list_ad_groups(
+    customer_id: str = Field(description="Google Ads customer ID (10 digits, no dashes). Example: '9873186703'"),
+    campaign_id: str = Field(description="The campaign ID to list ad groups for"),
+    status_filter: str = Field(default="ALL", description="Filter by status: 'ALL', 'ENABLED', 'PAUSED', or 'REMOVED'")
+) -> str:
+    """
+    List all ad groups in a specific campaign.
+
+    This tool helps you browse the ad groups within a campaign, showing their
+    names, status, type, and basic configuration.
+
+    RECOMMENDED WORKFLOW:
+    1. First run list_accounts() to get available account IDs
+    2. Run get_campaign_performance() to see campaigns
+    3. Use this tool to browse ad groups in a specific campaign
+    4. Use list_keywords() to see keywords in a specific ad group
+
+    Args:
+        customer_id: The Google Ads customer ID as a string (10 digits, no dashes)
+        campaign_id: The campaign ID to list ad groups for
+        status_filter: Filter by status - 'ALL', 'ENABLED', 'PAUSED', or 'REMOVED'
+
+    Returns:
+        Formatted list of ad groups in the campaign
+
+    Example:
+        customer_id: "1234567890"
+        campaign_id: "12345678901"
+        status_filter: "ENABLED"
+    """
+    try:
+        creds = get_credentials()
+        headers = get_headers(creds)
+
+        formatted_customer_id = format_customer_id(customer_id)
+
+        # Build the WHERE clause
+        where_clause = f"campaign.id = {campaign_id}"
+        status_filter = status_filter.upper()
+        if status_filter in ["ENABLED", "PAUSED", "REMOVED"]:
+            where_clause += f" AND ad_group.status = '{status_filter}'"
+
+        query = f"""
+            SELECT
+                ad_group.id,
+                ad_group.name,
+                ad_group.status,
+                ad_group.type,
+                ad_group.cpc_bid_micros,
+                campaign.name
+            FROM ad_group
+            WHERE {where_clause}
+            ORDER BY ad_group.name
+            LIMIT 100
+        """
+
+        search_url = f"https://googleads.googleapis.com/{API_VERSION}/customers/{formatted_customer_id}/googleAds:search"
+        search_payload = {"query": query}
+        search_response = requests.post(search_url, headers=headers, json=search_payload)
+
+        if search_response.status_code != 200:
+            return f"Error retrieving ad groups: {search_response.text}"
+
+        search_results = search_response.json()
+        if not search_results.get('results'):
+            filter_msg = f" with status '{status_filter}'" if status_filter != "ALL" else ""
+            return f"No ad groups found for campaign ID {campaign_id}{filter_msg}."
+
+        results = search_results['results']
+        campaign_name = results[0].get('campaign', {}).get('name', 'Unknown Campaign')
+
+        # Format the results
+        output_lines = [
+            f"Ad Groups in Campaign: {campaign_name}",
+            f"Campaign ID: {campaign_id}",
+            f"Filter: {status_filter}",
+            "=" * 80
+        ]
+
+        # Create table header
+        output_lines.append(f"{'ID':<15} | {'Name':<30} | {'Status':<10} | {'Type':<15} | {'CPC Bid':<12}")
+        output_lines.append("-" * 80)
+
+        for result in results:
+            ad_group = result.get('adGroup', {})
+            ad_group_id = ad_group.get('id', 'N/A')
+            name = ad_group.get('name', 'N/A')[:30]
+            status = ad_group.get('status', 'N/A')
+            ad_group_type = ad_group.get('type', 'N/A')
+            cpc_bid_micros = int(ad_group.get('cpcBidMicros', 0))
+            cpc_bid = f"{cpc_bid_micros / 1_000_000:.2f}" if cpc_bid_micros else "N/A"
+
+            output_lines.append(f"{ad_group_id:<15} | {name:<30} | {status:<10} | {ad_group_type:<15} | {cpc_bid:<12}")
+
+        output_lines.append("-" * 80)
+        output_lines.append(f"Total: {len(results)} ad group(s)")
+
+        return "\n".join(output_lines)
+
+    except Exception as e:
+        logger.error(f"Error listing ad groups: {str(e)}")
+        return f"Error listing ad groups: {str(e)}"
+
+
+@mcp.tool()
+async def list_keywords(
+    customer_id: str = Field(description="Google Ads customer ID (10 digits, no dashes). Example: '9873186703'"),
+    ad_group_id: str = Field(description="The ad group ID to list keywords for"),
+    status_filter: str = Field(default="ALL", description="Filter by status: 'ALL', 'ENABLED', 'PAUSED', or 'REMOVED'")
+) -> str:
+    """
+    List all keywords in a specific ad group.
+
+    This tool helps you browse the keywords within an ad group, showing their
+    text, match type, status, and bid information.
+
+    RECOMMENDED WORKFLOW:
+    1. First run list_accounts() to get available account IDs
+    2. Run get_campaign_performance() to see campaigns
+    3. Use list_ad_groups() to find ad groups in a campaign
+    4. Use this tool to browse keywords in a specific ad group
+
+    Args:
+        customer_id: The Google Ads customer ID as a string (10 digits, no dashes)
+        ad_group_id: The ad group ID to list keywords for
+        status_filter: Filter by status - 'ALL', 'ENABLED', 'PAUSED', or 'REMOVED'
+
+    Returns:
+        Formatted list of keywords in the ad group
+
+    Example:
+        customer_id: "1234567890"
+        ad_group_id: "123456789012"
+        status_filter: "ENABLED"
+    """
+    try:
+        creds = get_credentials()
+        headers = get_headers(creds)
+
+        formatted_customer_id = format_customer_id(customer_id)
+
+        # Build the WHERE clause
+        where_clause = f"ad_group.id = {ad_group_id} AND ad_group_criterion.type = 'KEYWORD'"
+        status_filter = status_filter.upper()
+        if status_filter in ["ENABLED", "PAUSED", "REMOVED"]:
+            where_clause += f" AND ad_group_criterion.status = '{status_filter}'"
+
+        query = f"""
+            SELECT
+                ad_group_criterion.criterion_id,
+                ad_group_criterion.keyword.text,
+                ad_group_criterion.keyword.match_type,
+                ad_group_criterion.status,
+                ad_group_criterion.cpc_bid_micros,
+                ad_group_criterion.final_urls,
+                ad_group.name,
+                campaign.name
+            FROM ad_group_criterion
+            WHERE {where_clause}
+            ORDER BY ad_group_criterion.keyword.text
+            LIMIT 200
+        """
+
+        search_url = f"https://googleads.googleapis.com/{API_VERSION}/customers/{formatted_customer_id}/googleAds:search"
+        search_payload = {"query": query}
+        search_response = requests.post(search_url, headers=headers, json=search_payload)
+
+        if search_response.status_code != 200:
+            return f"Error retrieving keywords: {search_response.text}"
+
+        search_results = search_response.json()
+        if not search_results.get('results'):
+            filter_msg = f" with status '{status_filter}'" if status_filter != "ALL" else ""
+            return f"No keywords found for ad group ID {ad_group_id}{filter_msg}."
+
+        results = search_results['results']
+        ad_group_name = results[0].get('adGroup', {}).get('name', 'Unknown Ad Group')
+        campaign_name = results[0].get('campaign', {}).get('name', 'Unknown Campaign')
+
+        # Format the results
+        output_lines = [
+            f"Keywords in Ad Group: {ad_group_name}",
+            f"Campaign: {campaign_name}",
+            f"Ad Group ID: {ad_group_id}",
+            f"Filter: {status_filter}",
+            "=" * 100
+        ]
+
+        # Create table header
+        output_lines.append(f"{'ID':<15} | {'Keyword':<35} | {'Match Type':<12} | {'Status':<10} | {'CPC Bid':<12}")
+        output_lines.append("-" * 100)
+
+        for result in results:
+            criterion = result.get('adGroupCriterion', {})
+            keyword = criterion.get('keyword', {})
+
+            criterion_id = criterion.get('criterionId', 'N/A')
+            keyword_text = keyword.get('text', 'N/A')[:35]
+            match_type = keyword.get('matchType', 'N/A')
+            status = criterion.get('status', 'N/A')
+            cpc_bid_micros = int(criterion.get('cpcBidMicros', 0))
+            cpc_bid = f"{cpc_bid_micros / 1_000_000:.2f}" if cpc_bid_micros else "N/A"
+
+            output_lines.append(f"{criterion_id:<15} | {keyword_text:<35} | {match_type:<12} | {status:<10} | {cpc_bid:<12}")
+
+        output_lines.append("-" * 100)
+        output_lines.append(f"Total: {len(results)} keyword(s)")
+        output_lines.append("")
+        output_lines.append("Match Types: EXACT, PHRASE, BROAD")
+
+        return "\n".join(output_lines)
+
+    except Exception as e:
+        logger.error(f"Error listing keywords: {str(e)}")
+        return f"Error listing keywords: {str(e)}"
+
 
 if __name__ == "__main__":
     # Start the MCP server on stdio transport
