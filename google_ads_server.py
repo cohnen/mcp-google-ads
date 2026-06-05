@@ -32,7 +32,7 @@ mcp = FastMCP(
 
 # Constants and configuration
 SCOPES = ['https://www.googleapis.com/auth/adwords']
-API_VERSION = "v19"  # Google Ads API version
+API_VERSION = "v24"  # Google Ads API version (updated 2026-06-04: v19 deprecated)
 
 # Load environment variables
 try:
