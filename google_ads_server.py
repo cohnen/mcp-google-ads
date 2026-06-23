@@ -1499,7 +1499,6 @@ async def keyword_ideas(
         
         # Prepare the request payload for the correct endpoint
         payload = {
-            "customerId": customer_id,
             "keywordSeed": {"keywords": q},
             "language": f"languageConstants/{lang}",
             "geoTargetConstants": [f"geoTargetConstants/{geo}"]
