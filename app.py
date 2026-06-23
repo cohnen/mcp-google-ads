@@ -526,20 +526,19 @@ async def get_keyword_ideas(
         
         # Build request payload
         payload = {
-            "customerId": formatted_customer_id,
-            "language": language,
             "keywordSeed": {
                 "keywords": keywords_list
             },
             "pageSize": limit
         }
-        
-        # Add geo targets if provided
+
+        if language:
+            payload["language"] = f"languageConstants/{language}"
+
         if geo_targets_list:
             payload["geoTargetConstants"] = [f"geoTargetConstants/{gt}" for gt in geo_targets_list]
-        
-        # Make API request
-        url = f"https://googleads.googleapis.com/{API_VERSION}/customers/{formatted_customer_id}/googleAds:searchStream"
+
+        url = f"https://googleads.googleapis.com/{API_VERSION}/customers/{formatted_customer_id}:generateKeywordIdeas"
         
         response = requests.post(url, headers=headers, json=payload)
         
@@ -561,17 +560,16 @@ async def get_keyword_ideas(
         
         # Extract keyword ideas
         keyword_ideas = []
-        if "results" in data:
-            for result in data["results"]:
-                if "keywordIdea" in result:
-                    idea = result["keywordIdea"]
-                    keyword_ideas.append({
-                        "text": idea.get("text", ""),
-                        "search_volume": idea.get("keywordIdeaMetrics", {}).get("avgMonthlySearches", 0),
-                        "competition": idea.get("keywordIdeaMetrics", {}).get("competition", "UNKNOWN"),
-                        "low_top_of_page_bid": idea.get("keywordIdeaMetrics", {}).get("lowTopOfPageBidMicros", 0) / 1000000,
-                        "high_top_of_page_bid": idea.get("keywordIdeaMetrics", {}).get("highTopOfPageBidMicros", 0) / 1000000
-                    })
+        for result in data.get("results", []):
+            text = result.get("text", "")
+            metrics = result.get("keywordIdeaMetrics", {})
+            keyword_ideas.append({
+                "text": text,
+                "search_volume": metrics.get("avgMonthlySearches", 0),
+                "competition": metrics.get("competition", "UNKNOWN"),
+                "low_top_of_page_bid": metrics.get("lowTopOfPageBidMicros", 0) / 1000000,
+                "high_top_of_page_bid": metrics.get("highTopOfPageBidMicros", 0) / 1000000
+            })
         
         # Log successful completion
         log_request_end(
