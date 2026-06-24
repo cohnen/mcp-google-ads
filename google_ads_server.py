@@ -1499,13 +1499,15 @@ async def keyword_ideas(
         
         # Prepare the request payload for the correct endpoint
         payload = {
+            "customerId": customer_id,
             "keywordSeed": {"keywords": q},
-            "language": f"languageConstants/{lang}",
-            "geoTargetConstants": [f"geoTargetConstants/{geo}"]
+            "languageCodes": f"["languageConstants/{l}"]",
+            "geoTargetConstants": [f"geoTargetConstants/{g}"]
         }
         
         if limit:
             payload["pageSize"] = limit
+        
         
         # Make the API call to the correct endpoint
         response = requests.post(
