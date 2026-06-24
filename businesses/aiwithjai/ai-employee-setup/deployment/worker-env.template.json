@@ -1,0 +1,36 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+  "model": "z-ai/glm-5.1",
+  "provider": {
+    "zai": {
+      "options": {
+        "baseURL": "http://127.0.0.1:4577/api/coding/paas/v4",
+        "apiKey": "proxy"
+      }
+    },
+    "nvidia": {
+      "options": {
+        "baseURL": "http://127.0.0.1:4578/v1",
+        "apiKey": "proxy"
+      }
+    }
+  },
+  "mcp": {
+    "inkstone": {
+      "type": "local",
+      "command": ["inkstone", "mcp", "--db", "./memory/inkstone.db"],
+      "enabled": true
+    }
+  },
+  "plugin": [],
+  "_deployment_notes": {
+    "worker_environment": "Cloudflare Workers / Railway / Fly.io",
+    "runtime": "Bun",
+    "memory_mb": "Override per blueprint (256-512)",
+    "timeout_seconds": "Override per blueprint (120-1800)",
+    "scaling": "Override per blueprint (min/max instances)",
+    "env_vars": "Populate from config-sheet.template.md Q2 answers. Never hardcode secrets.",
+    "health_check": "GET /health returns {status, uptime, last_error, metrics_summary}",
+    "kill_switch": "POST /kill or env var AGENT_KILL_SWITCH=1 → graceful shutdown"
+  }
+}

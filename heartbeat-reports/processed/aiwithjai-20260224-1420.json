@@ -1,0 +1,57 @@
+{
+  "agent": "AIwithJai",
+  "timestamp": "2026-02-24T14:20:00-06:00",
+  "status": "Active tasks pending",
+  "day_of_week": "Tuesday",
+  "days_until_newsletter": 2,
+  
+  "tasks_summary": {
+    "in_progress": [
+      {
+        "task": "Content calendar this week",
+        "started": "2026-02-23",
+        "status": "IN_PROGRESS",
+        "owner": "aiwithjai"
+      }
+    ],
+    "pending": [
+      {
+        "task": "Newsletter draft",
+        "status": "PENDING",
+        "due": "Thursday, Feb 26",
+        "priority": "HIGH"
+      },
+      {
+        "task": "YouTube ideas (5 videos)",
+        "status": "PENDING",
+        "priority": "MEDIUM"
+      },
+      {
+        "task": "Engagement check (mentions/DMs)",
+        "status": "PENDING",
+        "priority": "MEDIUM"
+      }
+    ]
+  },
+  
+  "newsletter_status": {
+    "ready_to_publish": false,
+    "draft_in_production": false,
+    "research_completed": false,
+    "location": "/Users/Shared/clawd/newsletter/brands/ai.withjai/content/",
+    "04-ready_empty": true,
+    "last_draft_date": "2025-11-07"
+  },
+  
+  "self_critique": {
+    "content_drafted_not_saved": "Content calendar task in progress since Feb 23",
+    "research_not_closed": false,
+    "x_bookmarks_not_acted": "Not checked this heartbeat"
+  },
+  
+  "recommendations": [
+    "Complete content calendar task or reassign",
+    "Start newsletter research/production for Thursday",
+    "Check X bookmarks for engagement opportunities"
+  ]
+}

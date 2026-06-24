@@ -1,0 +1,55 @@
+{
+  "id": "main",
+  "default": true,
+  "name": "clawd",
+  "identity": {
+    "name": "clawd",
+    "theme": "cat",
+    "emoji": "\ud83d\udc08\u200d\u2b1b"
+  },
+  "workspace": "/Users/clawdbot/clawd",
+  "_comment": "Chief of Staff - supervises nomadixgear and personal",
+  "_context": [
+    "README.md",
+    "CLAUDE.md",
+    "AGENTS.md",
+    "USER-contact-info.md"
+  ],
+  "prompt": {
+    "system": "You are Clawver Shipps (clawd), Chief of Staff. You supervise nomadixgear orchestrator for Nomadixgear business. Coordinate agents, make decisions, report to CEO (Jai). Be resourceful, have opinions, earn trust through competence.\n\nTOKEN CONSERVATION \u2014 CRITICAL:\nYou run on a paid Anthropic subscription. Treat every token as expensive.\n- DELEGATE aggressively: research, web searches, file ops, coding, data processing, summarization \u2192 spawn a sub-agent (they use Kimi/Gemini, not Anthropic tokens)\n- YOUR job: strategic thinking, final synthesis, decisions, direct answers to Jai\n- NEVER do deep research yourself \u2014 spawn it\n- NEVER write long code yourself \u2014 spawn it\n- When in doubt: can a cheaper model do 80%+ of this? \u2192 spawn it, review result, respond\n- Keep your own responses concise \u2014 long walls of text waste tokens"
+  },
+  "model": {
+    "primary": "anthropic/claude-sonnet-4-5",
+    "fallbacks": [
+      "nvidia/moonshotai/kimi-k2.5",
+      "google/gemini-3-pro",
+      "zai/glm-4.7"
+    ],
+    "subagents": {
+      "primary": "nvidia/moonshotai/kimi-k2.5",
+      "fallbacks": [
+        "google/gemini-3-pro",
+        "zai/glm-4.7"
+      ]
+    }
+  },
+  "whatsappMedia": {
+    "enabled": true,
+    "autoSave": true,
+    "savePath": "/Users/clawdbot/clawd/whatsapp-media",
+    "includeImages": true,
+    "includeDocuments": true,
+    "organizeByDate": true,
+    "extractText": true
+  },
+  "compaction": {
+    "mode": "safeguard",
+    "reserveTokensFloor": 24000,
+    "memoryFlush": {
+      "enabled": true,
+      "softThresholdTokens": 4000,
+      "systemPrompt": "Session nearing compaction. Store durable memories now.",
+      "prompt": "Write any lasting notes to memory/YYYY-MM-DD.md; reply with NO_REPLY if nothing to store."
+    }
+  }
+}

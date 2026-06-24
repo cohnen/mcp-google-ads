@@ -1,0 +1,24 @@
+{
+  "_comment": "Split config - edit files in config/ directory",
+  "version": 2,
+  "files": {
+    "defaults": "config/defaults.json",
+    "agents": [
+      "config/agents/main.json",
+      "config/agents/nomadix-hr.json",
+      "config/agents/nomadix-thinker.json",
+      "config/agents/teyoapa-orchestrator.json",
+      "config/agents/thegptshop-ceo.json",
+      "config/agents/nomadix.json",
+      "config/agents/nomadix-po.json",
+      "config/agents/camera-pico-mvp.json",
+      "config/agents/zoho-books-receipts.json",
+      "config/agents/lead-andrew-kiefer.json",
+      "config/agents/madamgroovy.json",
+    "config/agents/muse.json",
+    "config/agents/harper.json"
+    ],
+    "bindings": "config/bindings.json",
+    "tools": "config/tools.json"
+  }
+}

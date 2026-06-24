@@ -1,0 +1,64 @@
+{
+  "name": "ai-employee-setup",
+  "version": "1.0.0",
+  "positioning": "Pre-built AI employee blueprints + operational scaffolding for 48-hour delivery. Service-delivery system, not a prompt pack.",
+  "runtime": {
+    "orchestrator": "Kimaki",
+    "gateway": "Kimaki remote Discord gateway",
+    "memory": "Inkstone",
+    "interface": "Discord channels + slash commands"
+  },
+  "blueprints": [
+    {
+      "id": "support-agent",
+      "name": "Customer Support Agent",
+      "channel": "ai-support",
+      "default_model": "z-ai/glm-5.1",
+      "primary_job": "Resolve customer issues fast. Escalate what you can't fix.",
+      "deployment_type": "always-on"
+    },
+    {
+      "id": "lead-qualifier",
+      "name": "Lead Qualifier Agent",
+      "channel": "ai-leads",
+      "default_model": "z-ai/glm-5.1",
+      "primary_job": "Score, enrich, and route inbound leads to sales.",
+      "deployment_type": "scheduled"
+    },
+    {
+      "id": "research-analyst",
+      "name": "Research Analyst Agent",
+      "channel": "ai-research",
+      "default_model": "z-ai/glm-5.1",
+      "primary_job": "Produce sourced decision briefs with recommendations.",
+      "deployment_type": "on-demand"
+    },
+    {
+      "id": "data-entry",
+      "name": "Data Entry Agent",
+      "channel": "ai-data-entry",
+      "default_model": "z-ai/glm-5.1",
+      "primary_job": "Extract, transform, and load data accurately. Zero hallucinated fields.",
+      "deployment_type": "scheduled"
+    }
+  ],
+  "kickoff": {
+    "questions": 5,
+    "config_sheet": "kickoff/config-sheet.template.md",
+    "questions_doc": "kickoff/5-questions.md"
+  },
+  "crash_protection": {
+    "fallback_responses": "crash-protection/fallback-responses.json",
+    "kill_switch": "crash-protection/kill-switch.md",
+    "daily_summary": "crash-protection/daily-summary.template.md"
+  },
+  "monitoring": {
+    "test_period_days": 14,
+    "checklist": "monitoring/14-day-checklist.md",
+    "health_check": "monitoring/health-check.sh"
+  },
+  "deployment": {
+    "worker_env_template": "deployment/worker-env.template.json",
+    "deploy_script": "deployment/deploy.sh"
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "agent": "AIwithJai",
+  "timestamp": "2026-02-23T14:20:00-06:00",
+  "status": "No urgent items",
+  "day": "Monday",
+  "isNewsletterDay": false,
+  "selfCritique": {
+    "contentDraftsPending": false,
+    "researchUnclosed": false,
+    "xBookmarksPending": false,
+    "museActivity": "Not checked - no urgent need"
+  },
+  "activeTasks": [
+    {
+      "task": "Content calendar this week",
+      "status": "IN_PROGRESS",
+      "started": "2026-02-23",
+      "note": "Weekly planning task - not blocking"
+    },
+    {
+      "task": "Newsletter draft",
+      "status": "PENDING",
+      "note": "Thursday deliverable - not due yet"
+    },
+    {
+      "task": "YouTube ideas (5 videos)",
+      "status": "PENDING",
+      "note": "Backlog item - not urgent"
+    },
+    {
+      "task": "Engagement check (mentions/DMs)",
+      "status": "PENDING",
+      "note": "Can be done anytime"
+    }
+  ],
+  "heartbeatState": {
+    "lastNewsletterReady": null,
+    "lastTwitterPost": null,
+    "lastAnalyticsReview": null,
+    "lastMemoryCleanup": null
+  },
+  "nextUrgent": "Thursday newsletter (4 days away)",
+  "recommendation": "HEARTBEAT_OK - Standard Monday. Tasks are normal weekly planning, no blockers."
+}

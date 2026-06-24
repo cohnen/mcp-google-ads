@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "zoho-estimate": {
+      "baseUrl": "https://clawver-nomadixgear-agent-897673316.zohomcp.com/mcp/7bc95b27f1e75a3fff7b6df3dbd8ddf2/message"
+    },
+    "zoho-bigin-srv": {
+      "baseUrl": "https://ClaudeCodeNomadixgear-897673316.zohomcp.com/mcp/message?key=d92ef20b1697a5b1b5c367bb6d011de8"
+    }
+  }
+}

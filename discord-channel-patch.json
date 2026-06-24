@@ -1,0 +1,28 @@
+{
+  "channels": {
+    "discord": {
+      "guilds": {
+        "1109630805409529916": {
+          "requireMention": false,
+          "channels": {
+            "1468996419380838451": {
+              "agent": "nomadix-thinker",
+              "allow": true,
+              "requireMention": false
+            },
+            "1468810228324892824": {
+              "agent": "teyoapa-orchestrator",
+              "allow": true,
+              "requireMention": false
+            },
+            "1469003295736594582": {
+              "agent": "nomadix-hr",
+              "allow": true,
+              "requireMention": false
+            }
+          }
+        }
+      }
+    }
+  }
+}

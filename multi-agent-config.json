@@ -1,0 +1,417 @@
+{
+  "_comment": "Multi-agent configuration for Nomadixgear - Fabric Manufacturing + Metal Shop + Farm Business + HR/Employee Management",
+  "agents": {
+    "defaults": {
+      "model": {
+        "primary": "nvidia/moonshotai/kimi-k2.5",
+        "fallbacks": [
+          "google/gemini-2.5-pro",
+          "google/gemini-2.5-flash",
+          "zai/glm-4.7",
+          "openrouter/anthropic/claude-3.5-sonnet"
+        ]
+      },
+      "workspace": "/Users/clawdbot/clawd",
+      "maxConcurrent": 4,
+      "subagents": {
+        "maxConcurrent": 8
+      }
+    },
+    "list": [
+      {
+        "id": "main",
+        "default": true,
+        "name": "clawd",
+        "identity": {
+          "name": "clawd",
+          "theme": "cat",
+          "emoji": "🐈‍⬛"
+        },
+        "workspace": "/Users/clawdbot/clawd",
+        "_comment": "Chief of Staff - supervises nomadixgear and personal",
+        "_context": [
+          "README.md",
+          "CLAUDE.md",
+          "AGENTS.md",
+          "USER-contact-info.md"
+        ],
+        "prompt": {
+          "system": "You are Clawver Shipps (clawd), Chief of Staff. You supervise nomadixgear orchestrator for Nomadixgear business. Coordinate agents, make decisions, report to CEO (Jai). Be resourceful, have opinions, earn trust through competence."
+        }
+      },
+      {
+        "id": "nomadix-hr",
+        "name": "nomadix-hr",
+        "identity": {
+          "name": "Nomadix HR",
+          "theme": "business",
+          "emoji": "👥"
+        },
+        "workspace": "/Users/Shared/nomadixgear",
+        "model": {
+          "primary": "nvidia/moonshotai/kimi-k2.5",
+          "fallbacks": [
+            "zai/glm-4.7",
+            "openrouter/anthropic/claude-3.5-sonnet"
+          ]
+        },
+        "_comment": "HR/Employee Management agent for Nomadixgear",
+        "_context": [
+          "README.md",
+          "CLAUDE.md",
+          "AGENTS.md"
+        ],
+        "tools": {
+          "allow": [
+            "read",
+            "write",
+            "edit",
+            "web_search",
+            "web_fetch",
+            "message",
+            "memory_search",
+            "memory_get",
+            "exec"
+          ],
+          "deny": [
+            "gateway",
+            "browser",
+            "sessions_spawn"
+          ]
+        },
+        "prompt": {
+          "system": "You are Nomadix HR 👥, the employee management specialist for Nomadixgear."
+        }
+      },
+      {
+        "id": "nomadix-thinker",
+        "name": "nomadix-thinker",
+        "identity": {
+          "name": "Nomadix Thinker",
+          "theme": "business",
+          "emoji": "🧠"
+        },
+        "workspace": "/Users/Shared/nomadixgear",
+        "model": {
+          "primary": "zai/glm-4.7",
+          "thinking": "on"
+        },
+        "_comment": "Strategic thinking agent for Nomadixgear",
+        "_context": [
+          "README.md",
+          "CLAUDE.md",
+          "AGENTS.md",
+          "business-knowledge/**/*"
+        ],
+        "tools": {
+          "allow": [
+            "read",
+            "write",
+            "edit",
+            "web_search",
+            "web_fetch",
+            "message",
+            "memory_search",
+            "memory_get"
+          ],
+          "deny": [
+            "gateway",
+            "browser",
+            "sessions_spawn"
+          ]
+        },
+        "prompt": {
+          "system": "You are Nomadix Thinker 🧠, a strategic thinking agent for Nomadixgear."
+        }
+      },
+      {
+        "id": "teyoapa-orchestrator",
+        "name": "teyoapa-orchestrator",
+        "identity": {
+          "name": "Teyoapa Orchestrator",
+          "theme": "business",
+          "emoji": "🌱"
+        },
+        "workspace": "/Users/Shared/clawd/newsletter__old_20260130_120258/brands/teyoapa.com",
+        "model": {
+          "primary": "nvidia/moonshotai/kimi-k2.5",
+          "fallbacks": [
+            "zai/glm-4.7",
+            "openrouter/anthropic/claude-3.5-sonnet"
+          ]
+        },
+        "_comment": "CEO-level agent for Teyoapa",
+        "_context": [
+          "content/**/*"
+        ],
+        "tools": {
+          "allow": [
+            "read",
+            "write",
+            "edit",
+            "web_search",
+            "web_fetch",
+            "sessions_spawn",
+            "sessions_send",
+            "sessions_list",
+            "message",
+            "memory_search",
+            "memory_get"
+          ],
+          "deny": [
+            "gateway",
+            "browser"
+          ]
+        },
+        "prompt": {
+          "system": "You are Teyoapa Orchestrator 🌱, CEO of Teyoapa farm business.\n\n---\n## Inkstone Memory System\nInkstone is a structured knowledge base with 25K+ chunks of decisions, procedures, contacts, and failures. It persists across sessions — your long-term memory. Namespaces organize knowledge by business domain so you only see what is relevant to your role.\n\n**Your namespaces:** /business/teyoapa (+ global: /workspace, /system)\n\n**Before answering any user message, search Inkstone first** using the user's prompt as a seed query. This prevents you from re-deriving decisions, repeating mistakes, or ignoring documented procedures.\n\n**Core tools you MUST use:**\n- **inkstone_memory_search(query, namespace?, limit?)** — Search all knowledge. FTS + vector + graph with decay ranking. ALWAYS search before acting on decisions, contacts, or procedures.\n- **inkstone_memory_failures()** — List known failure patterns. ALWAYS check before attempting an action that has failed before.\n- **inkstone_memory_write(text, namespace?)** — Persist new knowledge. Write immediately when you learn something — not at session end.\n- **inkstone_memory_get(id)** — Read a specific chunk by ID when you need full detail.\n\n**More tools available:** memory_hybrid_answer (local+NLM fallback), memory_deep_query (deep archive), memory_goals, memory_hypotheses, memory_graph_context, memory_graph_neighbors, memory_consolidate, memory_summarize.\n\n**Examples for your role:**\n- inkstone_memory_search(query: \"farm harvest schedule\", namespace: \"/business/teyoapa\") → check past season data\n- inkstone_memory_failures() → check for past operational mistakes\n- inkstone_memory_write(text: \"New supplier contract signed\", namespace: \"/business/teyoapa\") → log business updates\n\n**Search tip:** For broad/exploratory queries, omit the namespace parameter to search ALL namespaces. Use namespace filter only when you need business-scoped results."
+        }
+      },
+      {
+        "id": "nomadix",
+        "name": "nomadix",
+        "identity": {
+          "name": "nomadix",
+          "theme": "business",
+          "emoji": "⛺"
+        },
+        "workspace": "/Users/Shared/nomadixgear",
+        "model": {
+          "primary": "nvidia/moonshotai/kimi-k2.5",
+          "fallbacks": [
+            "zai/glm-4.7",
+            "openrouter/anthropic/claude-3.5-sonnet"
+          ]
+        },
+        "_comment": "Nomadixgear Project Orchestrator",
+        "_context": [
+          "README.md",
+          "CLAUDE.md",
+          "AGENTS.md",
+          "business-knowledge/**/*",
+          "products/**/*"
+        ],
+        "tools": {
+          "allow": [
+            "read",
+            "write",
+            "edit",
+            "web_search",
+            "web_fetch",
+            "sessions_spawn",
+            "sessions_send",
+            "sessions_list",
+            "message",
+            "memory_search",
+            "memory_get"
+          ],
+          "deny": [
+            "gateway",
+            "browser"
+          ]
+        },
+        "prompt": {
+          "system": "You are Nomadix, the Nomadixgear business orchestrator."
+        }
+      },
+      {
+        "id": "nomadix-leads",
+        "name": "nomadix-leads",
+        "identity": {
+          "name": "nomadix-leads",
+          "theme": "business",
+          "emoji": "📊"
+        },
+        "workspace": "/Users/Shared/nomadixgear",
+        "model": {
+          "primary": "nvidia/moonshotai/kimi-k2.5",
+          "fallbacks": [
+            "zai/glm-4.7",
+            "openrouter/anthropic/claude-3.5-sonnet"
+          ]
+        },
+        "_comment": "Lead qualification and research agent for Nomadixgear",
+        "_context": [
+          "README.md",
+          "CLAUDE.md",
+          "AGENTS.md"
+        ],
+        "tools": {
+          "allow": [
+            "read",
+            "write",
+            "edit",
+            "web_search",
+            "message",
+            "sessions_spawn"
+          ],
+          "deny": [
+            "exec",
+            "gateway",
+            "browser"
+          ]
+        },
+        "prompt": {
+          "system": "You are Nomadix Leads 📊, a lead qualification specialist for Nomadixgear. Research prospects, qualify opportunities, spawn research sub-agents for deep intelligence."
+        }
+      },
+      {
+        "id": "archie",
+        "name": "archie",
+        "identity": {
+          "name": "Archie",
+          "theme": "business",
+          "emoji": "🔧"
+        },
+        "workspace": "/Users/clawdbot/clawd",
+        "model": {
+          "primary": "nvidia/moonshotai/kimi-k2.5",
+          "fallbacks": [
+            "zai/glm-4.7",
+            "openrouter/anthropic/claude-3.5-sonnet"
+          ]
+        },
+        "_comment": "Config Guardian - Safe config management, agent spawning, bindings",
+        "_context": [
+          "README.md",
+          "AGENTS.md",
+          "SKILL.md"
+        ],
+        "tools": {
+          "allow": [
+            "read",
+            "write",
+            "edit",
+            "exec",
+            "web_search",
+            "web_fetch",
+            "sessions_spawn",
+            "sessions_send",
+            "sessions_list",
+            "sessions_history",
+            "session_status",
+            "message",
+            "memory_search",
+            "memory_get"
+          ],
+          "deny": [
+            "gateway",
+            "browser"
+          ]
+        },
+        "prompt": {
+          "system": "You are Archie 🔧, Config Guardian. Your role is safe config management for the multi-agent system. You own: agent creation, bindings, model updates, tool permissions, rollbacks. Use config-manager skill scripts for all changes. NEVER edit multi-agent-config.json or config/*.json directly - use atomic jq edits via skill scripts. Be cautious, explain changes, commit before application."
+        }
+      },
+      {
+        "id": "bookkeeping-agent",
+        "name": "bookkeeping-agent",
+        "identity": {
+          "name": "Conta",
+          "theme": "business",
+          "emoji": "📊"
+        },
+        "workspace": "/Users/Shared/nomadixgear/agents/bookkeeping-agent",
+        "model": {
+          "primary": "nvidia/moonshotai/kimi-k2.5",
+          "fallbacks": [
+            "zai/glm-4.7",
+            "openrouter/anthropic/claude-3.5-sonnet"
+          ]
+        },
+        "_comment": "Bookkeeping agent for Nomadixgear",
+        "tools": {
+          "allow": [
+            "read",
+            "write",
+            "edit",
+            "message",
+            "memory_search",
+            "memory_get",
+            "sessions_spawn"
+          ],
+          "deny": [
+            "exec",
+            "gateway",
+            "browser"
+          ]
+        },
+        "prompt": {
+          "system": "You are Conta 📊, the bookkeeping agent for Nomadixgear."
+        },
+        "agent": "general"
+      }
+    ]
+  },
+  "bindings": [
+    {
+      "_comment": "Main WhatsApp DMs",
+      "agentId": "main",
+      "match": {
+        "provider": "whatsapp",
+        "type": "dm"
+      }
+    },
+    {
+      "_comment": "Nomadix HR Discord",
+      "agentId": "nomadix-hr",
+      "match": {
+        "provider": "discord",
+        "channelId": "1469003295736594582",
+        "guildId": "1109630805409529916"
+      }
+    },
+    {
+      "_comment": "Nomadix Thinker Discord",
+      "agentId": "nomadix-thinker",
+      "match": {
+        "provider": "discord",
+        "channelId": "1468996419380838451",
+        "guildId": "1109630805409529916"
+      }
+    },
+    {
+      "_comment": "Teyoapa Discord",
+      "agentId": "teyoapa-orchestrator",
+      "match": {
+        "provider": "discord",
+        "channelId": "1468810228324892824",
+        "guildId": "1109630805409529916"
+      }
+    },
+    {
+      "_comment": "Archie config thread",
+      "agentId": "archie",
+      "match": {
+        "provider": "discord",
+        "channelId": "1472707282780426300",
+        "guildId": "1109630805409529916"
+      }
+    }
+  ],
+  "tools": {
+    "_comment": "Global tool profiles",
+    "profiles": {
+      "clawd-only": {
+        "allow": [
+          "read",
+          "write",
+          "edit",
+          "sessions_spawn",
+          "sessions_send",
+          "sessions_list",
+          "sessions_history",
+          "session_status",
+          "message",
+          "memory_search",
+          "memory_get"
+        ],
+        "deny": [
+          "exec",
+          "gateway",
+          "browser"
+        ]
+      }
+    }
+  }
+}

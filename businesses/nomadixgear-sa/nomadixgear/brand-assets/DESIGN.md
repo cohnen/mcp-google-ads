@@ -1,0 +1,1 @@
+/Users/clawdbot/clawd/businesses/nomadixgear-sa/nomadixgear/DESIGN.md

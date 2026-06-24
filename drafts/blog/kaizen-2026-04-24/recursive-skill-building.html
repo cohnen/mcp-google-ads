@@ -1,0 +1,114 @@
+---
+title: I taught my AI agent the same task 5 times. Now it never fails.
+author: Jai Rod
+date: 2026-04-24
+category: AI Agents
+tags: ai-agents, skills, recursive-building, reliability
+status: draft
+kaizen-report: 2026-04-24
+---
+
+The first time I asked my agent to publish a blog post, it worked. Sort of. The formatting was wrong. No code examples. And the voice sounded like a press release wrote by someone who'd never met a human.
+
+<p>I fixed the prompt and tried again. Different failures this time. Too long. Missing source links. Referenced the skill file in the output ("As your instructions say..."). I fixed those and tried again. And again.</p>
+
+<p>After 5 tries, the skill produces publication-ready posts every single time. That pattern, fix what actually broke, try again, repeat, is what the AI agent community started calling <strong>recursive skill building</strong> this month. Greg Isenberg's podcast covered it (180K views). Chase AI broke down the methodology (114K views). The consensus converged fast: custom skills built iteratively beat generic downloaded ones, every time.</p>
+
+<h2>What's a skill?</h2>
+
+<p>A skill is a reusable instruction file. In our stack it's a <code>SKILL.md</code> file that the agent reads when it needs to do a specific task. Think of it like a playbook the agent can follow autonomously:</p>
+
+<pre><code>---
+name: deploy-to-staging
+description: Deploy current branch to staging. Build, test, push.
+---
+
+# Deploy to Staging
+
+1. Run tests: `pnpm test --run`
+2. Build: `pnpm build`
+3. If both pass, push: `git push origin HEAD:staging --force-with-lease`
+4. Wait for CI confirmation
+5. Post staging URL to thread</code></pre>
+
+<p>The agent reads this file, follows the steps, done. Except first drafts of skills are almost always incomplete. The agent hits an edge case the skill didn't cover. The fix isn't to write a longer prompt. It's to iterate.</p>
+
+<h2>The loop</h2>
+
+<p>It's embarrassingly simple:</p>
+
+<ol>
+<li>Run the task with the skill</li>
+<li>Observe where it fails</li>
+<li>Update the skill with a fix for that specific failure</li>
+<li>Re-run</li>
+<li>Repeat until reliable</li>
+</ol>
+
+<p>After 3-5 rounds, the skill handles the task class reliably. Including edge cases that would have destroyed a generic prompt.</p>
+
+<h2>Real example: building the blog skill</h2>
+
+<p>Here's what actually happened when I built our blog-post skill.</p>
+
+<p><strong>Iteration 1:</strong> I wrote a minimal skill. "Write a blog post about X. Include what it is, why it matters, how to implement it. 800-1200 words."</p>
+
+<p>Result: generic, blog-shaped content. "In today's rapidly evolving AI landscape..." No voice. Readable but lifeless. The failure was obvious: zero style guidance. The agent defaulted to generic blog tone.</p>
+
+<p><strong>Iteration 2:</strong> Added voice constraints. "Direct, no filler. Technical but accessible. Write like explaining to a busy senior engineer. No 'great question!' energy."</p>
+
+<p>Result: better voice, but 1,800 words when the target was 1,200. No code blocks for technical content. The failure: no length enforcement, no structure enforcement for technical posts specifically.</p>
+
+<p><strong>Iteration 3:</strong> Added explicit structure (problem, what it is, why it matters, how to use it, the math, getting started) and a length gate: if draft exceeds 1,200 words, cut before expanding.</p>
+
+<p>Result: posts hit the length target. Structure consistent. But the agent referenced the skill file in the output. "As your SKILL.md says..." Meta-leakage. Gross.</p>
+
+<p><strong>Iteration 4:</strong> Added output rules. "Never reference this skill file. Never mention the prompt or the task. Read like the author wrote it directly."</p>
+
+<p>Result: clean output, right structure, correct length, good voice.</p>
+
+<p><strong>Iteration 5:</strong> One more run caught a final issue: no source URLs for factual claims. Added a sourcing rule. "Every claim needs a source URL. Prefer primary sources. No source, cut the claim."</p>
+
+<p>After 5 iterations, publication-ready posts. Every time. We've run it dozens of times since. The upfront cost of 5 iterations has paid for itself many times over.</p>
+
+<h2>Why this beats "write the perfect prompt"</h2>
+
+<p>Because you can't predict what will fail. You can guess 20 edge cases, write 2,000 words of instructions, and the agent still fails on case #21. Or you can write 100 words, run it, see what actually breaks, fix that one thing, and repeat. After 5 rounds you've covered the 5 edge cases that matter instead of the 20 you imagined.</p>
+
+<p>The key insight: <strong>each iteration is grounded in a real failure</strong>. You're not theorizing about what might go wrong. You're fixing what went wrong. That's a fundamentally different engineering approach, and it produces better results with less effort.</p>
+
+<h2>How to start</h2>
+
+<p><strong>Step 1:</strong> Write a minimal skill. 10-20 lines covering the happy path. Don't try to be comprehensive.</p>
+
+<p><strong>Step 2:</strong> Run a real task. Not a toy example. Actual work.</p>
+
+<p><strong>Step 3:</strong> Identify the failure. Be specific. "The output was too generic" is useless. "The agent used filler phrases like 'Let's dive in' and 'In today's world'" is actionable.</p>
+
+<p><strong>Step 4:</strong> Update the skill. Add one rule that addresses that specific failure. Don't over-correct.</p>
+
+<p><strong>Step 5:</strong> Re-run. Same task, updated skill. Did it fix the issue? Did it create a new one?</p>
+
+<p><strong>Step 6:</strong> Repeat. Most skills converge in 3-5 iterations. If you're at iteration 7 and still seeing new failures, the task is too broad. Split it into smaller skills.</p>
+
+<h2>The part nobody mentions</h2>
+
+<p>Recursive skill building is itself a skill. The first time you do it, it feels slow. Write a skill, run it, fix it, re-run. That's 4 steps for what could have been one prompt. But skills are reusable. That blog-post skill has produced 30+ articles since I built it. Each one required zero additional prompting.</p>
+
+<p>This is the same pattern behind test-driven development. Kaizen in manufacturing. Post-mortems in engineering. Try, fail, fix, repeat. Your AI agent is no different. It doesn't get reliable through better prompts alone. It gets reliable through iteration, and skills are how you capture what each iteration teaches.</p>
+
+<h2>FAQ</h2>
+
+<p><strong>How many iterations before a skill is "done"?</strong><br>
+3-5 for most tasks. If you're at 7+, the task is too broad. Split it.</p>
+
+<p><strong>What if I don't have a framework that supports skills?</strong><br>
+A skill is just a markdown file. You can paste it into any conversation as context. The "framework" is just a convention for organizing and loading these files.</p>
+
+<p><strong>Does this work with any model?</strong><br>
+Yes. The iteration pattern is model-agnostic. We've used it with Claude, Gemini, and GPT. The specific failures differ between models, but the loop is the same.</p>
+
+<p><strong>Sources:</strong><br>
+Greg Isenberg podcast on AI skill building (180K+ views, April 2026)<br>
+Chase AI recursive skill methodology (114K+ views, April 2026)<br>
+Andrej Karpathy auto-research methodology for self-improving AI workflows</p>

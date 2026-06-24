@@ -1,0 +1,25 @@
+{
+  "agent": "CoS",
+  "timestamp": "2026-02-24T10:30:00-06:00",
+  "status": "ok",
+  "reports_collected": 2,
+  "reports": [
+    {
+      "agent": "nomadix",
+      "status": "ok",
+      "priority": "lead-refresh"
+    },
+    {
+      "agent": "aiwithjai",
+      "status": "no urgent items"
+    },
+    {
+      "agent": "muse",
+      "status": "no report"
+    }
+  ],
+  "memory_flush": {
+    "status": "completed",
+    "output": "/Users/clawdbot/clawd/memory/2026-02-24.md"
+  }
+}

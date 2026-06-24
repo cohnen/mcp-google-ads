@@ -1,0 +1,89 @@
+---
+title: GPT-5.5 Beats Claude at Agentic Coding. Sort of.
+author: Jai Rod
+date: 2026-04-24
+category: AI Agents
+tags: [gpt-5.5, openai, agentic-coding, claude, benchmarks, terminal-bench, osworld]
+status: draft
+kaizen-report: 2026-04-24
+---
+
+<p>OpenAI dropped GPT-5.5 on April 23rd and the benchmarks are, frankly, wild. 82.7% on Terminal-Bench 2.0. 78.7% on OSWorld for computer use. That's not incremental improvement. That's "wait, a machine can do that now?" territory.</p>
+
+<p>But here's what caught my eye more than any benchmark number: <strong>$5 per million input tokens, $30 per million output tokens</strong>. With a 1M context window. And it uses fewer tokens per task than GPT-5.4. That last part matters more than most people realize.</p>
+
+<h2>The Numbers That Actually Matter</h2>
+
+<p>Let me cut through the marketing. Here's what GPT-5.5 actually delivers:</p>
+
+<ul>
+<li><strong>82.7% Terminal-Bench 2.0</strong> — this tests whether a model can navigate a real terminal, write code, debug, and complete multi-step engineering tasks autonomously</li>
+<li><strong>78.7% OSWorld</strong> — computer use benchmark. Can it click, type, and navigate a GUI like a human?</li>
+<li><strong>1M context window</strong> — finally matching what Anthropic and Google have been offering</li>
+<li><strong>Fewer tokens per task than GPT-5.4</strong> — this is the sleeper stat</li>
+</ul>
+
+<p>That token efficiency point is huge. If you're running agentic loops (which is where coding is heading), you're not making one API call. You're making dozens. Hundreds sometimes. A 20% reduction in tokens-per-task compounds fast when your agent spins through 50 iterations to solve a bug.</p>
+
+<h2>Where It Actually Beats Claude</h2>
+
+<p>I've been running Claude Code as my daily driver for months. It's good. But GPT-5.5's Terminal-Bench score suggests OpenAI built something specifically optimized for the "sit at a terminal and figure it out" workflow.</p>
+
+<p>Computer use is where it gets interesting. 78.7% on OSWorld means GPT-5.5 can navigate desktop applications, click buttons, fill forms, and handle multi-step GUI workflows better than anything else right now. If you're building agents that need to interact with software that has no API (looking at you, every enterprise tool from 2015), this is a real capability jump.</p>
+
+<p>The "sort of" in the title is important though. Benchmarks are benchmarks. Real-world agentic coding involves messy codebases, ambiguous requirements, and edge cases that benchmarks don't capture. I've seen Claude Sonnet pull off reasoning feats that no benchmark would predict. The gap between these models in practice is thinner than the benchmark delta suggests.</p>
+
+<h2>The Pricing Play</h2>
+
+<p>$5/M input and $30/M output. Let me put that in context:</p>
+
+<pre><code># Rough cost comparison for a typical agentic coding session
+# 200K input tokens (codebase context), 50K output tokens, 30 tool iterations
+
+# GPT-5.5
+input:  200K * 30 * $5/M   = $30
+output: 50K * 30 * $30/M   = $45
+total: ~$75 per session
+
+# With token efficiency gains (~20% fewer tokens)
+# Effective cost: ~$60 per session
+</code></pre>
+
+<p>That's competitive. Not cheap, but competitive. If you're a solo developer using agentic coding for a few hours a day, you're looking at maybe $150-300/month. For a team of 10, that's $1,500-3,000/month. Manageable. Especially if the model actually ships working code.</p>
+
+<h2>What I'd Actually Use It For</h2>
+
+<p>Here's my honest take after reading through the technical report:</p>
+
+<p><strong>Best fit:</strong> Computer use agents. If you need to automate GUI workflows, GPT-5.5 is the new state of the art. Period.</p>
+
+<p><strong>Worth testing:</strong> Complex multi-file refactors where the agent needs to understand the full codebase. The 1M context window plus token efficiency makes this economically viable now.</p>
+
+<p><strong>Wait and see:</strong> As a daily coding companion. Claude Code's integration with my terminal workflow is hard to beat, and switching costs are real. I'd need to see GPT-5.5 handle my actual codebase, not a benchmark.</p>
+
+<h2>The Real Competition Is Workflow, Not Models</h2>
+
+<p>Here's what I think people are missing. The model is only half the equation. OpenAI has a great model. Anthropic has Claude Code. Cursor has their IDE. Google has Gemini with massive context.</p>
+
+<p>The winner isn't whoever has the best benchmark. It's whoever builds the best workflow around the model. Right now, Claude Code is still my go-to because the workflow (terminal-native, tool use, file editing, git integration) is smooth. But if OpenAI ships something similar wrapped around GPT-5.5, that's a real fight.</p>
+
+<p>The bar for "good enough" in coding models has been clearing fast. GPT-5.5 clears it easily. The question is whether OpenAI can match Anthropic's developer experience.</p>
+
+<h2>Bottom Line</h2>
+
+<p>GPT-5.5 is a legitimately strong release. The agentic coding and computer use numbers are best-in-class right now. The pricing is fair. The token efficiency is a practical improvement that matters in production.</p>
+
+<p>But if you're waiting for one model to "win," stop. We're in a multi-model world. I use Claude for coding, Gemini for research, and I'll probably use GPT-5.5 for computer use tasks. The smart move is building workflows that can swap models based on the task.</p>
+
+<p>What's your stack looking like these days? Are you all-in on one model or mixing and matching?</p>
+
+<h2>FAQ</h2>
+
+<p><strong>Should I switch from Claude Code to GPT-5.5 for coding?</strong></p>
+<p>Not yet. The model is strong, but the coding workflow matters more than the model. Wait until OpenAI ships a Claude Code competitor. Then test both on your actual codebase.</p>
+
+<p><strong>What does "fewer tokens per task" mean in practice?</strong></p>
+<p>It means GPT-5.5 reaches the same answer with less back-and-forth. In agentic loops, this translates to lower cost and faster completion times. For a typical coding session, expect roughly 20% savings on token usage.</p>
+
+<p><strong>Is 78.7% OSWorld actually good?</strong></p>
+<p>Yes, it's the current state of the art. OSWorld tests real computer use: clicking, typing, navigating complex GUIs. Previous models struggled to break 60%. This is a meaningful jump for automation workflows.</p>

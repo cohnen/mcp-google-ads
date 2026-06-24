@@ -1,0 +1,36 @@
+{
+  "agent": "Nomadix",
+  "timestamp": "2026-02-18T19:07:00Z",
+  "leads": {
+    "new": 0,
+    "dormant": 57,
+    "note": "57 client folders with no activity in past 21+ days. Last client update: 2026-01-28 (Steve Conley, LJS Chichikan). Leads-master-list.json last updated: 2025-10-27"
+  },
+  "bookkeeping": {
+    "transactions_today": 0,
+    "last_transaction": "2026-02-17 - 5,776 MXN payment to Distribuidora ACEROS COATEPEC for steel materials (30 pieces)",
+    "note": "No new bookkeeping transactions today"
+  },
+  "stalled_tasks": {
+    "pending_ocr": 1,
+    "items": [
+      {
+        "id": "REC-20260215-001",
+        "timestamp": "2026-02-15T21:11:00-06:00",
+        "description": "Gastos transporte Instalacion Dakini estacas",
+        "status": "pending_ocr",
+        "age": "3 days"
+      }
+    ]
+  },
+  "priority": "Process pending OCR receipt REC-20260215-001 (Dakini transportation expense) and verify leads-master-list.json currency with Zoho Bigin",
+  "system_health": {
+    "zoho_big_integration": "No direct integration available - leads-master-list.json is outdated (2025-10-27)",
+    "kanban_board": "Not found at /Users/Shared/nomadixgear/kanban/board.md",
+    "recommendations": [
+      "Set up Zoho Bigin API integration for real-time lead tracking",
+      "Create kanban board for task management",
+      "Re-qualify 44 leads in master list - most are from October 2025 and likely stale"
+    ]
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "agent": "AIwithJai",
+  "timestamp": "2026-02-21T01:51:00-06:00",
+  "status": "ACTIONABLE_ITEMS_FOUND",
+  "summary": "Newsletter draft ready in content queue; Muse has pending content awaiting approval; @LinkedGraphix dormant status requires attention",
+  "checks": {
+    "content_drafts": {
+      "found": true,
+      "items": [
+        {
+          "path": "/Users/clawdbot/aiwithjai/content/04-ready/2026-02-20-rise-of-orchestrator.md",
+          "title": "The AI Framework War Nobody Is Talking About",
+          "word_count": 780,
+          "pillar": "AI Workflows for Creators",
+          "ready_for_publish": true,
+          "note": "Newsletter from Feb 20 — verify if published or needs scheduling"
+        }
+      ]
+    },
+    "twitter_trends": {
+      "checked": false,
+      "opportunity": "OpenClaw 100k stars + Sam Altman hiring creator — referenced in newsletter draft",
+      "recommendation": "Thread opportunity: Local-first AI architecture trend"
+    },
+    "bookmarks": {
+      "found": false,
+      "count": 0
+    },
+    "muse_status": {
+      "high_priority": [
+        "v3_aiwithjai.md, v3_linkedgraphix.md, v3_newsletter.md — drafted but pending Jai approval",
+        "@LinkedGraphix reactivation needed — account dormant"
+      ],
+      "weekly_analytics": "Due Monday Feb 23"
+    }
+  },
+  "urgency": "medium",
+  "recommended_actions": [
+    "Confirm newsletter publication status (was Thursday Feb 20)",
+    "Review and approve Muse v3 content drafts",
+    "Execute @LinkedGraphix reactivation plan",
+    "Schedule OpenClaw trend thread for @AIwithJai"
+  ],
+  "next_heartbeat": "2026-02-21T06:00:00-06:00"
+}

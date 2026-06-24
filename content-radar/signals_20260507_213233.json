@@ -1,0 +1,277 @@
+{
+  "signals": [
+    {
+      "source": "x",
+      "id": "2041865199485936018",
+      "title": "THE CLEAREST PATH TO A $10M+ SOFTWARE EXIT in 2 YEARS (with AI and agents)\n\nbuilding an agency right now is one of the most interesting business moves \n\nthe productized agency had its moment in 2022. ",
+      "url": "https://x.com/gregisenberg/status/2041865199485936018",
+      "author": "gregisenberg",
+      "author_name": "GREG ISENBERG",
+      "likes": 3128,
+      "retweets": 213,
+      "replies": 271,
+      "created_at": "Wed Apr 08 13:06:14 +0000 2026",
+      "text_full": "THE CLEAREST PATH TO A $10M+ SOFTWARE EXIT in 2 YEARS (with AI and agents)\n\nbuilding an agency right now is one of the most interesting business moves \n\nthe productized agency had its moment in 2022. it collapsed because scaling humans is a nightmare. inconsistent output, people quitting, margins getting crushed. most of the founders (and creators) who tried it got burned and moved on\n\nbut the thesis was right. the labor problem is just solved now with AI, claude code, openclaw etc.\n\nhere's the actual playbook i'd run today:\n\npick one painful deliverable for one specific buyer. like SEO content for e-commerce brands doing $1M+ but not \"marketing.\"\n\nor like ad creatives for DTC brands spending $50k/month on meta. one thing. one customer. that's it\n\nthen you build the AI workflow behind it. \n\n you're selling an outcome on a monthly retainer. $3-5k/month. 80%+ margins because your cost is compute and a few hours of QA\n\n\"BuT tHaT'S nOt a BiG bUsInnesS\"\n\nokay but you're still swinging for the fences\n\nbecause the agency IS the research and development for your agent SaaS\n\nevery client is paying you to figure out what to automate. you're learning what breaks, what scales, what customers actually want. \n\nby month 4 you know exactly what to productize. you build the software on top of the workflow you've already proven works and already have customers paying for\n\nagency funds the agent SaaS. SaaS scales without the agency overhead. the clients become your first software customers\n\nnow let's talk about what this actually looks like financially\n\nyear 1: 10 clients at $4k/month. $480k revenue. 2 people. maybe $80k in costs including compute, tools, one part time VA. you're taking home $400k between two people while building the software in the background\n\nyear 2: you launch the software. your 10 agency clients are the first to convert. they already trust you. they've seen the output. you charge $800/month for the software version. now you have recurring software revenue AND the agency still running\n\nyear 3: agency is winding down or running on autopilot. software has 200 customers at $800/month. that's $1.9M ARR. 2-3 person team. 85% margins. you are now a very attractive acquisition target\n\nthe exit math is interesting. SaaS at $1.9M ARR with strong retention trades at 5-8x revenue. that's a $10-15M exit for something two people built in 3 years starting with zero VC\n\nCAVEAT:\n\nStartups are hard. A lot needs to go right. \n\nBut from a framework perspective, I think this probably the lowest risk, highest reward option for lots of of folks\n\nand most of the businesses cost $0 to start\n\nbasically\n\nthis is the most capital efficient path to a software exit that exists right now \n\nhappy building",
+      "has_media": false,
+      "quoted_tweet": "",
+      "score": 90
+    },
+    {
+      "source": "x",
+      "id": "2051312719823810744",
+      "title": "I don't know why more people aren't buying dead SaaS companies and turning them into AI agent companies.\n\n1. Use OpenClaw, Hermes, Perplexity Computer etc to build an automation that scans Product Hun",
+      "url": "https://x.com/gregisenberg/status/2051312719823810744",
+      "author": "gregisenberg",
+      "author_name": "GREG ISENBERG",
+      "likes": 1323,
+      "retweets": 104,
+      "replies": 138,
+      "created_at": "Mon May 04 14:47:18 +0000 2026",
+      "text_full": "I don't know why more people aren't buying dead SaaS companies and turning them into AI agent companies.\n\n1. Use OpenClaw, Hermes, Perplexity Computer etc to build an automation that scans Product Hunt, Acquire, and app stores for dead SaaS products. Filter for ones that launched 2019-2024, had real customers, and went quiet.\n\n2. Reach out to the founder on X. Most of them will respond within a day because they've been wanting to sell for a year and nobody asked.\n\n3. Buy it. $5-30k. Sometimes less.\n\n4. Export the database. Feed it to Claude or GPT. Map every workflow their customers were trying to do.\n\n5. Read the support tickets. This is the goldmine. 200 strangers already told the last founder exactly what they needed and he couldn't deliver it.\n\n6. Build an agent-native version that actually does those workflows instead of giving people a dashboard to do them manually.\n\n7. Upload the old email list to Meta. Build a lookalike audience. Those old customers have moved on. You're not selling to them (realistically). You're using their data to find the next them.\n\n8. Run $20/day ads targeting people who look exactly like the customers who already validated this market for you.\n\n9. Build content around the exact pain points you found in the support tickets. Post on X. Post on YT. You already know what to say.\n\n10. You now have the customer profile, the pain points, the pricing sensitivity, the churn reasons, and a lookalike audience. Your competitor who's starting from scratch has a landing page and a guess.\n\nThe dead SaaS acquisition playbook is going to be one of the biggest quiet wealth builders of the next 5 years.\n\nMost SaaS products are a collection of workflows that can be rewritten as agent skills. Many will die. The top ones will pivot to agent companies.\n\nBuild agent companies.",
+      "has_media": false,
+      "quoted_tweet": "",
+      "score": 84
+    },
+    {
+      "source": "x",
+      "id": "2044868944830644317",
+      "title": "10 repos blowing up on GitHub this week that replace $1,500/month in AI tools\n\n1. andrej-karpathy-skills → replaces paid Claude Code courses\n   one CLAUDE.md file from Karpathy's LLM coding observatio",
+      "url": "https://x.com/seelffff/status/2044868944830644317",
+      "author": "seelffff",
+      "author_name": "self.dll",
+      "likes": 3921,
+      "retweets": 446,
+      "replies": 74,
+      "created_at": "Thu Apr 16 20:02:02 +0000 2026",
+      "text_full": "10 repos blowing up on GitHub this week that replace $1,500/month in AI tools\n\n1. andrej-karpathy-skills → replaces paid Claude Code courses\n   one CLAUDE.md file from Karpathy's LLM coding observations\n   48,965 stars. 7,939 stars TODAY\n https://t.co/xjnhzKjQAo\n\n2. claude-mem → replaces paid context/memory tools\n   auto-captures everything Claude does across sessions\n   compresses with AI and injects into future sessions\n   59,373 stars. 1,907 stars today\n https://t.co/dZPWBSfRz0\n\n3. voicebox → replaces ElevenLabs ($22/mo)\n   open-source voice synthesis studio\n   18,963 stars. 887 stars today\n https://t.co/TEOE9CNU3l\n\n4. open-agents → replaces paid agent platforms ($200/mo)\n   open-source template for building cloud agents. by Vercel\n   3,105 stars. 735 stars today\n https://t.co/2jj3Tzami0\n\n5. cognee → replaces paid knowledge bases ($50/mo)\n   AI agent memory engine in 6 lines of code\n   15,733 stars\n https://t.co/FHetFdNKfw\n\n6. magika → replaces paid file detection tools\n   AI file content type detection. by Google\n   14,603 stars\n https://t.co/9Bse8nSiLu\n\n7. GenericAgent → replaces paid agent infra ($100/mo)\n   self-evolving agent. grows skill tree from 3.3K-line seed\n   6x less token consumption than standard agents\n   2,661 stars. 883 stars today\n https://t.co/3KnpT3mqAg\n\n8. omi → replaces Rewind AI ($25/mo)\n   AI that sees your screen + listens to conversations\n   tells you what to do next\n   8,952 stars. 488 stars today\n https://t.co/EBzpS20o0i\n\n9. evolver → replaces manual agent optimization\n   self-evolution engine for AI agents\n   genome evolution protocol\n   3,074 stars. 866 stars today\n https://t.co/v1JhJT0r44\n\n10. wallet tracking + copy trading → Kreo\n    tracks top Polymarket wallets. auto copies trades\n    the only tool on this list i actually pay for\n    because it makes more than it costs\n    → https://t.co/rVKQ1081rt\n\ntotal before: ~$1,500/month in AI subscriptions\ntotal now: $0 + Kreo\n\nlike + bookmark  you'll need this",
+      "has_media": true,
+      "quoted_tweet": "",
+      "score": 83
+    },
+    {
+      "source": "x",
+      "id": "2046310954351358378",
+      "title": "how to set up hermes agent step by step. built-in memory, 40+ tools, works on your phone, and what to think of hermes vs openclaw:\n\n1. hermes is a personal AI agent that runs in your terminal. think o",
+      "url": "https://x.com/gregisenberg/status/2046310954351358378",
+      "author": "gregisenberg",
+      "author_name": "GREG ISENBERG",
+      "likes": 2992,
+      "retweets": 282,
+      "replies": 158,
+      "created_at": "Mon Apr 20 19:32:04 +0000 2026",
+      "text_full": "how to set up hermes agent step by step. built-in memory, 40+ tools, works on your phone, and what to think of hermes vs openclaw:\n\n1. hermes is a personal AI agent that runs in your terminal. think of it like open claw but with built-in memory, 40+ tools out of the box, and 90% cheaper token costs. you install it with one command.\n\n2. the 3 problems with open claw that hermes solves: no memory (you keep repeating yourself), constant gateway restarts, and zero visibility into what you're spending on tokens.\n\n3. hermes remembers everything. every completed task gets saved to memory. it searches through past logs to find solutions. over time it literally gets smarter at your specific workflows.\n\n4. connect it to open router. you see exact costs per model per task. free models rotate weekly. one founder went from $130 every five days on open claw to $10 on hermes. same output.\n\n5. it comes preloaded with skills. apple notes, imessage, find my, browser, web search, image generation, cron jobs. no hunting for plugins.\n\n6. connect it to obsidian so it reads your entire vault. connect it to gstack for your dev environment. create custom skills for your specific workflows.\n\n7. the biggest money saver: have it write code once for recurring tasks. then it runs without burning tokens every time. stop paying an LLM to do the same scrape or report daily.\n\n8. run it on android via telegram. name your agents. talk to them like coworkers. in this episode imran shows you how to set this up.\n\n9. you can run it bare metal, in docker, or serverless on modal. pick your risk level.\n\ni begged @imranye to come on @startupideaspod and walk through the full installation live. he made it impossibly clear.\n\nif you've heard of Hermes Agent and want the clearest explanation of how to get set up like a pro \n\nlet me know what you want me to cover on the next ep\n\nthis is the best personal agent setup video on the internet right now.\n\nwatch",
+      "has_media": true,
+      "quoted_tweet": "",
+      "score": 82
+    },
+    {
+      "source": "x",
+      "id": "2044857106235331044",
+      "title": "My predictions for AI in 2026:\n\n1. Second brain as a service becomes hugely profitable. Companies will pay to build internal knowledge bases trained on their data.\n\n2. Owned audiences (email, SMS, dir",
+      "url": "https://x.com/coreyganim/status/2044857106235331044",
+      "author": "coreyganim",
+      "author_name": "Corey Ganim",
+      "likes": 957,
+      "retweets": 100,
+      "replies": 75,
+      "created_at": "Thu Apr 16 19:15:00 +0000 2026",
+      "text_full": "My predictions for AI in 2026:\n\n1. Second brain as a service becomes hugely profitable. Companies will pay to build internal knowledge bases trained on their data.\n\n2. Owned audiences (email, SMS, direct mail, SEO rankings) become 100x more valuable as AI spam explodes.\n\n3. Building audience on social → converting to owned channels is the most valuable marketing skill you can learn in 2026.\n\n4. AI content will hit 8/10 quality on basic input. Only 10/10 stands out. Taste and context are your moat.\n\n5. Relationships become even more valuable, especially with people who have large owned audiences. Borrow their trust. 10x overnight.\n\n6. Companies hire employees whose entire job is staying on top of AI trends to help CEOs pivot daily. Eventually these become AI agents.\n\n7. Most powerful AI models reserved for big corporations and governments. Average users never get access.\n\n8. Cost of AI inference scaling rapidly. My system went from $20/month to $500-1K/month in 6 months. Will 10X next year.\n\n9. Niche communities become massive business ecosystems. 80% fail. 20% become multi-unit powerhouses.\n\n10. Proprietary data is the single most valuable moat: customer contact data, search trends, pain points. License it. Sell it. Build competitive advantage.\n\n11. OpenAI building accessible agent layer. When it ships, agentic era begins for everyday people.\n\n12. Claude Code continues to be the highest-leverage skill, period.\n\n13. AGI is closer than we think (if not already here). ASI will be 1000x more earth-shattering then even the most bullish expectations.",
+      "has_media": false,
+      "quoted_tweet": "",
+      "score": 80
+    },
+    {
+      "source": "x",
+      "id": "2046294804213145931",
+      "title": "📂 AI Stack (2026 Edition)\n┃\n┣ 📂 AI Models\n┃ ┣ 📂 OpenAI\n┃ ┣ 📂 Anthropic\n┃ ┣ 📂 Google DeepMind\n┃ ┣ 📂 Meta AI\n┃ ┗ 📂 Mistral AI\n┃\n┣ 📂 LLM APIs\n┃ ┣ 📂 GPT-4o\n┃ ┣ 📂 Claude 3\n┃ ┣ 📂 Gemini 1.5\n┃ ┣ 📂 LLaMA 3\n┃ ",
+      "url": "https://x.com/InduTripat82427/status/2046294804213145931",
+      "author": "InduTripat82427",
+      "author_name": "Indu Tripathi",
+      "likes": 594,
+      "retweets": 180,
+      "replies": 23,
+      "created_at": "Mon Apr 20 18:27:54 +0000 2026",
+      "text_full": "📂 AI Stack (2026 Edition)\n┃\n┣ 📂 AI Models\n┃ ┣ 📂 OpenAI\n┃ ┣ 📂 Anthropic\n┃ ┣ 📂 Google DeepMind\n┃ ┣ 📂 Meta AI\n┃ ┗ 📂 Mistral AI\n┃\n┣ 📂 LLM APIs\n┃ ┣ 📂 GPT-4o\n┃ ┣ 📂 Claude 3\n┃ ┣ 📂 Gemini 1.5\n┃ ┣ 📂 LLaMA 3\n┃ ┗ 📂 Mixtral\n┃\n┣ 📂 AI Agents\n┃ ┣ 📂 LangChain\n┃ ┣ 📂 LlamaIndex\n┃ ┣ 📂 AutoGen\n┃ ┣ 📂 CrewAI\n┃ ┗ 📂 Haystack\n┃\n┣ 📂 Vector Databases\n┃ ┣ 📂 Pinecone\n┃ ┣ 📂 Weaviate\n┃ ┣ 📂 Qdrant\n┃ ┣ 📂 Milvus\n┃ ┗ 📂 Chroma\n┃\n┣ 📂 RAG (Retrieval-Augmented Generation)\n┃ ┣ 📂 LangChain RAG\n┃ ┣ 📂 LlamaIndex RAG\n┃ ┣ 📂 Haystack RAG\n┃ ┣ 📂 Vectara\n┃ ┗ 📂 Elastic RAG\n┃\n┣ 📂 AI Deployment\n┃ ┣ 📂 Replicate\n┃ ┣ 📂 Modal\n┃ ┣ 📂 RunPod\n┃ ┣ 📂 Hugging Face\n┃ ┗ 📂 AWS SageMaker\n┃\n┣ 📂 Fine-Tuning\n┃ ┣ 📂 LoRA\n┃ ┣ 📂 QLoRA\n┃ ┣ 📂 PEFT\n┃ ┣ 📂 OpenAI Fine-tuning\n┃ ┗ 📂 Axolotl\n┃\n┣ 📂 AI Observability\n┃ ┣ 📂 LangSmith\n┃ ┣ 📂 Helicone\n┃ ┣ 📂 PromptLayer\n┃ ┣ 📂 Weights & Biases\n┃ ┗ 📂 Arize AI\n┃\n┣ 📂 AI UI / Frontend\n┃ ┣ 📂 Vercel AI SDK\n┃ ┣ 📂 Streamlit\n┃ ┣ 📂 Gradio\n┃ ┣ 📂 React\n┃ ┗ 📂 Next.js\n┃\n┣ 📂 Multimodal AI\n┃ ┣ 📂 DALL·E\n┃ ┣ 📂 Stable Diffusion\n┃ ┣ 📂 Whisper\n┃ ┣ 📂 ElevenLabs\n┃ ┗ 📂 Sora\n┃\n┣ 📂 Automation / Workflows\n┃ ┣ 📂 Zapier\n┃ ┣ 📂 Make\n┃ ┣ 📂 n8n\n┃ ┣ 📂 Pabbly\n┃ ┗ 📂 Temporal\n┃\n┣ 📂 AI Security\n┃ ┣ 📂 Guardrails AI\n┃ ┣ 📂 Rebuff\n┃ ┣ 📂 Lakera AI\n┃ ┣ 📂 Microsoft Presidio\n┃ ┗ 📂 Cloudflare\n┃\n┣ 📂 AI Use Cases\n┃ ┣ 📂 Chatbots\n┃ ┣ 📂 AI Agents\n┃ ┣ 📂 Code Generation\n┃ ┣ 📂 Content Creation\n┃ ┣ 📂 Video Generation\n┃ ┗ 📂 Voice Assistants\n┃\n┗ 📂 Future Trends\n┣ 📂 Autonomous Agents\n┣ 📂 AI Operating Systems\n┣ 📂 Real-time AI\n┣ 📂 Personal AI Assistants\n┗ 📂 AI-native SaaS",
+      "has_media": true,
+      "quoted_tweet": "",
+      "score": 79
+    },
+    {
+      "source": "x",
+      "id": "2051790965640515920",
+      "title": "Every AI tool you need to escape the permanent underclass:\n\n• Codex app (5.5 medium on fast mode)\n• Hermes Agent (powered by local model)\n• OpenClaw (ChatGPT 5.5 oauth)\n• Gemma 4 running on a Mac Mini",
+      "url": "https://x.com/AlexFinn/status/2051790965640515920",
+      "author": "AlexFinn",
+      "author_name": "Alex Finn",
+      "likes": 1138,
+      "retweets": 84,
+      "replies": 113,
+      "created_at": "Tue May 05 22:27:41 +0000 2026",
+      "text_full": "Every AI tool you need to escape the permanent underclass:\n\n• Codex app (5.5 medium on fast mode)\n• Hermes Agent (powered by local model)\n• OpenClaw (ChatGPT 5.5 oauth)\n• Gemma 4 running on a Mac Mini\n• ChatGPT 5.5 Pro for planning\n• Claude Design for front end design\n• Claude Code for front end development\n• ChatGPT Image gen 2 for more than you can imagine\n• Spotify playing lofi bangers\n• 2nd monitor that has these agents up 24/7\n\nDo work on 1st monitor. Constantly prompt 2nd monitor",
+      "has_media": false,
+      "quoted_tweet": "",
+      "score": 79
+    },
+    {
+      "source": "x",
+      "id": "2052393128225919051",
+      "title": "Higgsfield releases Ad Reference.\n\nFeed it your own top-performing videos and it recreates the format automatically, on the platform and via MCP.\n\nWorks on Claude, Hermes, OpenClaw, and other AI agent",
+      "url": "https://x.com/higgsfield/status/2052393128225919051",
+      "author": "higgsfield",
+      "author_name": "Higgsfield AI 🧩",
+      "likes": 946,
+      "retweets": 107,
+      "replies": 107,
+      "created_at": "Thu May 07 14:20:28 +0000 2026",
+      "text_full": "Higgsfield releases Ad Reference.\n\nFeed it your own top-performing videos and it recreates the format automatically, on the platform and via MCP.\n\nWorks on Claude, Hermes, OpenClaw, and other AI agents.\n\nBuilt for content pipelines and marketing teams running creatives at scale. https://t.co/k7Hbja25Jm",
+      "has_media": true,
+      "quoted_tweet": "",
+      "score": 78
+    },
+    {
+      "source": "x",
+      "id": "2044322535110783224",
+      "title": "120 AI Tools powering the next generation of work. 🤯 📈\n\n1. Ideas\n\n- YOU\n- Claude\n- ChatGPT\n- Perplexity\n- Bing Chat\n\n2. Presentation\n\n- Prezi\n- Pitch\n- PopAi\n- Slides AI\n- Slidebean\n\n3. Website\n\n- Dor",
+      "url": "https://x.com/Onil_coder/status/2044322535110783224",
+      "author": "Onil_coder",
+      "author_name": "Onil Coder",
+      "likes": 2031,
+      "retweets": 640,
+      "replies": 42,
+      "created_at": "Wed Apr 15 07:50:48 +0000 2026",
+      "text_full": "120 AI Tools powering the next generation of work. 🤯 📈\n\n1. Ideas\n\n- YOU\n- Claude\n- ChatGPT\n- Perplexity\n- Bing Chat\n\n2. Presentation\n\n- Prezi\n- Pitch\n- PopAi\n- Slides AI\n- Slidebean\n\n3. Website\n\n- Dora\n- Wegic\n- 10Web\n- Framer\n- Durable\n\n4. Writing\n\n- Rytr\n- Jasper\n- Copy AI\n- Textblaze\n- Writesonic\n\n5. AI Models\n\n- RenderNet\n- Glambase App\n- Luma AI\n- Sora (OpenAI)\n- Leonardo AI\n\n6. Meeting\n\n- Tldv\n- Krisp\n- Otter\n- Avoma\n- Fireflies\n\n7. Chatbots\n\n- Poe\n- Claude\n- Gemini\n- ChatGPT\n- HuggingChat\n\n7. Automation\n\n- ClickUp\n- Drift\n- Outreach\n- Emplifi\n- Phrasee\n\n8. UI/UX\n\n- Uizard\n- Visily\n- Khroma\n- Galileo AI\n- VisualEyes\n\n9. Image\n\n- Stylar\n- Freepik\n- Phygital+\n- StockIMG\n- Bing Create\n\n10. Video\n\n- Pictory\n- HeyGen\n- Nullface\n- Decohere\n- Synthesia\n\n11. Design\n\n- Looka\n- Clipdrop\n- Autodraw\n- Vance AI\n- Designs AI\n\n12. Marketing\n\n- AdCopy\n- Predis AI\n- Howler AI\n- Bardeen AI\n- AdCreative\n\n13. Twitter\n\n- Typefully\n- Postwise\n- Metricool\n- Tribescaler\n- TweetHunter\n\nFollow👤 @Onil_Coder for curated AI content you’ll actually use. 🧠",
+      "has_media": true,
+      "quoted_tweet": "",
+      "score": 78
+    },
+    {
+      "source": "x",
+      "id": "2042110526818545794",
+      "title": "100+ AI Tools to Finish Hours of Work in Minutes:\n\n1. Presentation\n- Gamma AI\n- Decktopus\n- Beautiful AI\n- Slides AI\n- Designs AI\n\n2. Ideas\n- Claude\n- ChatGPT\n- Bing Chat\n- Perplexity\n- Copilot\n\n3. We",
+      "url": "https://x.com/Onil_coder/status/2042110526818545794",
+      "author": "Onil_coder",
+      "author_name": "Onil Coder",
+      "likes": 631,
+      "retweets": 132,
+      "replies": 52,
+      "created_at": "Thu Apr 09 05:21:04 +0000 2026",
+      "text_full": "100+ AI Tools to Finish Hours of Work in Minutes:\n\n1. Presentation\n- Gamma AI\n- Decktopus\n- Beautiful AI\n- Slides AI\n- Designs AI\n\n2. Ideas\n- Claude\n- ChatGPT\n- Bing Chat\n- Perplexity\n- Copilot\n\n3. Website\n- Dora\n- 10Web\n- Framer\n- Unicorn\n- Style AI\n\n4. Writing\n- Jasper\n- HIX AI\n- Longshot\n- Textblaze\n- Jenny AI\n\n5. Meeting\n- Tldv\n- Krisp\n- Otter\n- Fathom\n- Noty AI\n\n6. Chatbot\n- Droxy\n- Chatbase\n- Chatsimple\n- CustomGPT\n- Mutual Info\n\n7. Automation\n- Make\n- Zapier\n- Xembly\n- Bardeen\n- Levity\n\n8. UI/UX\n- Figma\n- UiMagic\n- Uizard\n- InstantAI\n- Photoshop\n\n9. Image\n- Fotor\n- Leap AI\n- Midjourney\n- Stability AI\n- Microsoft Designer\n\n10. Video\n- Klap\n- Opus\n- Eightify\n- InVideo\n- HeyGen\n\n11. Design\n- Canva\n- Flair AI\n- Designify\n- Clipdrop\n- Magician Design\n\n12. Prompts\n- FlowGPT\n- Alicent AI\n- PromptBox\n- Promptbase\n- Snack Prompt\n\n13. Productivity\n- Notion\n- Merlin\n- Trello\n- Grammarly\n- TinyWow\n\n14. Logo Generator\n- Looka\n- Brandmark\n- LogoMakr\n- Stockimg\n- Namecheap\n\n15. Marketing\n- Pencil\n- Ai-Ads\n- AdCopy\n- Simplified\n- AdCreative\n\n16. Twitter\n- Typefully\n- Tweetlify\n- Tapilo\n- Hypefury\n- TweetHunter\n\n🔖 Bookmark this post — you’ll need it later.\nFollow for more AI content. 🚀",
+      "has_media": true,
+      "quoted_tweet": "",
+      "score": 72
+    }
+  ],
+  "drafts": [
+    {
+      "signal_rank": 1,
+      "template": "news_breaking",
+      "template_avg_likes": 1401,
+      "topics": [
+        "Claude",
+        "SEO",
+        "AI agents",
+        "content marketing",
+        "automation",
+        "OpenClaw",
+        "coding",
+        "marketing"
+      ],
+      "already_posted_about": false,
+      "source_signal": "https://x.com/gregisenberg/status/2041865199485936018",
+      "source_author": "gregisenberg",
+      "instructions": {
+        "template": "news_breaking",
+        "structure": [
+          "HOOK: 🚨 BREAKING / Someone just {action}",
+          "WHAT: name the tool/person/thing",
+          "WHY: what it replaces or enables",
+          "HOW: 3-5 actionable points",
+          "CTA: like + bookmark"
+        ],
+        "hook_options": [
+          "🚨 BREAKING: {what_happened}.",
+          "Someone just {achievement} and dropped it for free.",
+          "{company} just launched {thing}. Here's why it matters for {audience}:",
+          "R.I.P {old_thing}. {new_thing} just made it obsolete."
+        ],
+        "topic": "Claude",
+        "source_material": "THE CLEAREST PATH TO A $10M+ SOFTWARE EXIT in 2 YEARS (with AI and agents)\n\nbuilding an agency right now is one of the most interesting business moves \n\nthe productized agency had its moment in 2022. it collapsed because scaling humans is a nightmare. inconsistent output, people quitting, margins getting crushed. most of the founders (and creators) who tried it got burned and moved on\n\nbut the thesis was right. the labor problem is just solved now with AI, claude code, openclaw etc.\n\nhere's the ",
+        "source_engagement": "3128 likes on x",
+        "unique_angle_prompt": "Find an angle @AIwithJai can own. Not regurgitating the source. What's the take, insight, or tutorial angle that only someone doing AI + SEO + content marketing would see?"
+      }
+    },
+    {
+      "signal_rank": 2,
+      "template": "news_breaking",
+      "template_avg_likes": 1401,
+      "topics": [
+        "Claude",
+        "AI agents",
+        "content marketing",
+        "automation",
+        "Hermes Agent",
+        "OpenClaw"
+      ],
+      "already_posted_about": false,
+      "source_signal": "https://x.com/gregisenberg/status/2051312719823810744",
+      "source_author": "gregisenberg",
+      "instructions": {
+        "template": "news_breaking",
+        "structure": [
+          "HOOK: 🚨 BREAKING / Someone just {action}",
+          "WHAT: name the tool/person/thing",
+          "WHY: what it replaces or enables",
+          "HOW: 3-5 actionable points",
+          "CTA: like + bookmark"
+        ],
+        "hook_options": [
+          "🚨 BREAKING: {what_happened}.",
+          "Someone just {achievement} and dropped it for free.",
+          "{company} just launched {thing}. Here's why it matters for {audience}:",
+          "R.I.P {old_thing}. {new_thing} just made it obsolete."
+        ],
+        "topic": "Claude",
+        "source_material": "I don't know why more people aren't buying dead SaaS companies and turning them into AI agent companies.\n\n1. Use OpenClaw, Hermes, Perplexity Computer etc to build an automation that scans Product Hunt, Acquire, and app stores for dead SaaS products. Filter for ones that launched 2019-2024, had real customers, and went quiet.\n\n2. Reach out to the founder on X. Most of them will respond within a day because they've been wanting to sell for a year and nobody asked.\n\n3. Buy it. $5-30k. Sometimes le",
+        "source_engagement": "1323 likes on x",
+        "unique_angle_prompt": "Find an angle @AIwithJai can own. Not regurgitating the source. What's the take, insight, or tutorial angle that only someone doing AI + SEO + content marketing would see?"
+      }
+    },
+    {
+      "signal_rank": 3,
+      "template": "copy_paste_prompt",
+      "template_avg_likes": 1580,
+      "topics": [
+        "Claude",
+        "AI agents",
+        "content marketing",
+        "coding",
+        "AI memory",
+        "LLM"
+      ],
+      "already_posted_about": false,
+      "source_signal": "https://x.com/seelffff/status/2044868944830644317",
+      "source_author": "seelffff",
+      "instructions": {
+        "template": "copy_paste_prompt",
+        "structure": [
+          "HOOK: bold claim about what this achieves",
+          "CONTEXT: why it matters, what it solves",
+          "THE GOODS: actual copy-paste content",
+          "EXPLANATION: why each part works",
+          "CTA: save this"
+        ],
+        "hook_options": [
+          "bookmark this. {tool} just {achievement}.",
+          "{topic} tip most people miss: add this to your {config}:",
+          "I've used this {topic} prompt for months. Results are insane:",
+          "Save this setup. 5 minutes, saves you hours:"
+        ],
+        "topic": "Claude",
+        "source_material": "10 repos blowing up on GitHub this week that replace $1,500/month in AI tools\n\n1. andrej-karpathy-skills → replaces paid Claude Code courses\n   one CLAUDE.md file from Karpathy's LLM coding observations\n   48,965 stars. 7,939 stars TODAY\n https://t.co/xjnhzKjQAo\n\n2. claude-mem → replaces paid context/memory tools\n   auto-captures everything Claude does across sessions\n   compresses with AI and injects into future sessions\n   59,373 stars. 1,907 stars today\n https://t.co/dZPWBSfRz0\n\n3. voicebox →",
+        "source_engagement": "3921 likes on x",
+        "unique_angle_prompt": "Find an angle @AIwithJai can own. Not regurgitating the source. What's the take, insight, or tutorial angle that only someone doing AI + SEO + content marketing would see?"
+      }
+    }
+  ],
+  "timestamp": "20260507_213233"
+}

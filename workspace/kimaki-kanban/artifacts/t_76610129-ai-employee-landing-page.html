@@ -1,0 +1,318 @@
+<style>
+.page-id-602 .hero-section[data-type="type-1"]{display:none}
+.page-id-602 .entry-content{margin-top:0!important}
+.aiw-page{--blue:#2563eb;--blue-dark:#1d4ed8;--ink:#0f172a;--muted:#475569;--soft:#f8fafc;--line:#e2e8f0;--red:#dc2626;--amber:#f59e0b;--green:#16a34a;--shadow:0 24px 80px rgba(15,23,42,.10);font-family:Inter,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;color:var(--ink);background:#fff}
+.aiw-page *{box-sizing:border-box}
+.aiw-shell{max-width:1120px;margin:0 auto;padding:0 22px}
+.aiw-hero{position:relative;overflow:hidden;padding:82px 0 64px;background:radial-gradient(circle at top left,rgba(37,99,235,.16),transparent 36%),linear-gradient(180deg,#f8fbff 0%,#fff 100%);border-bottom:1px solid var(--line)}
+.aiw-hero-grid{display:grid;grid-template-columns:minmax(0,1.06fr) minmax(330px,.94fr);gap:42px;align-items:center}
+.aiw-kicker{display:inline-flex;align-items:center;gap:8px;margin:0 0 18px;padding:8px 12px;border:1px solid #bfdbfe;border-radius:999px;background:#eff6ff;color:#1d4ed8;font-size:13px;font-weight:800;letter-spacing:.04em;text-transform:uppercase}
+.aiw-kicker:before{content:"";width:8px;height:8px;border-radius:50%;background:var(--green);box-shadow:0 0 0 5px rgba(22,163,74,.13)}
+.aiw-display{display:block;font-size:clamp(42px,6vw,76px);line-height:.96;letter-spacing:-.065em;margin:0 0 22px;color:#050816;max-width:760px;font-weight:900}
+.aiw-sub{font-size:clamp(18px,2.1vw,23px);line-height:1.45;color:#334155;margin:0 0 26px;max-width:680px}
+.aiw-pain{display:grid;grid-template-columns:auto 1fr;gap:14px;align-items:start;margin:0 0 28px;padding:18px 20px;background:#fff;border:1px solid #fecaca;border-left:5px solid var(--red);border-radius:16px;box-shadow:0 10px 30px rgba(220,38,38,.08)}
+.aiw-pain strong{display:block;color:#7f1d1d;margin-bottom:2px;font-size:15px}
+.aiw-pain p{margin:0;color:#7f1d1d;font-size:16px;line-height:1.55}
+.aiw-icon-bad{display:flex;width:32px;height:32px;align-items:center;justify-content:center;border-radius:10px;background:#fee2e2;color:#991b1b;font-weight:900}
+.aiw-actions{display:flex;gap:14px;flex-wrap:wrap;align-items:center;margin:0 0 20px}
+.aiw-btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:54px;padding:15px 24px;border-radius:12px;background:var(--blue);color:#fff!important;font-weight:800;text-decoration:none;box-shadow:0 14px 30px rgba(37,99,235,.28);transition:transform .18s ease,background .18s ease,box-shadow .18s ease}
+.aiw-btn:hover{background:var(--blue-dark);transform:translateY(-2px);box-shadow:0 18px 38px rgba(37,99,235,.34)}
+.aiw-btn.secondary{background:#fff;color:var(--blue)!important;border:1px solid #bfdbfe;box-shadow:none}
+.aiw-btn.secondary:hover{background:#eff6ff;box-shadow:none}
+.aiw-micro{font-size:14px;color:#64748b;margin:0}
+.aiw-proof-card{position:relative;background:#08111f;color:#fff;border-radius:28px;padding:18px;box-shadow:var(--shadow);border:1px solid rgba(255,255,255,.08)}
+.aiw-proof-top{display:flex;align-items:center;justify-content:space-between;margin-bottom:14px;color:#cbd5e1;font-size:13px}
+.aiw-dots{display:flex;gap:6px}.aiw-dots span{width:10px;height:10px;border-radius:50%;background:#475569}.aiw-dots span:first-child{background:#ef4444}.aiw-dots span:nth-child(2){background:#f59e0b}.aiw-dots span:nth-child(3){background:#22c55e}
+.aiw-video-slot{position:relative;min-height:310px;border-radius:20px;background:linear-gradient(135deg,#0f172a 0%,#111827 44%,#1e3a8a 100%);overflow:hidden;border:1px solid rgba(255,255,255,.10);padding:24px;display:flex;flex-direction:column;justify-content:space-between}
+.aiw-video-slot:before{content:"";position:absolute;inset:-40%;background:radial-gradient(circle,rgba(96,165,250,.32),transparent 34%);transform:translate(18%,8%)}
+.aiw-video-content{position:relative;z-index:1}
+.aiw-play{width:68px;height:68px;border-radius:50%;background:#fff;color:var(--blue);display:flex;align-items:center;justify-content:center;font-size:28px;font-weight:900;box-shadow:0 20px 50px rgba(0,0,0,.32);margin-bottom:24px}
+.aiw-video-slot h2{font-size:30px;line-height:1.05;letter-spacing:-.035em;margin:0 0 10px;color:#fff}
+.aiw-video-slot p{margin:0;color:#cbd5e1;line-height:1.5;font-size:15px;max-width:390px}
+.aiw-terminal{position:relative;z-index:1;margin-top:24px;border-radius:16px;background:rgba(2,6,23,.78);border:1px solid rgba(148,163,184,.22);padding:14px;font-family:ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace;font-size:12px;color:#93c5fd}
+.aiw-terminal div{padding:5px 0;border-bottom:1px solid rgba(148,163,184,.12)}.aiw-terminal div:last-child{border-bottom:0;color:#86efac}
+.aiw-stat-strip{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:14px}.aiw-stat{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.08);border-radius:16px;padding:13px}.aiw-stat b{display:block;font-size:22px;color:#fff}.aiw-stat span{font-size:12px;color:#94a3b8}
+.aiw-section{padding:72px 0;border-bottom:1px solid var(--line)}
+.aiw-section.tight{padding:48px 0}.aiw-heading{max-width:740px;margin-bottom:30px}.aiw-label{margin:0 0 8px;color:var(--blue);font-size:13px;font-weight:900;letter-spacing:.08em;text-transform:uppercase}.aiw-heading h2{font-size:clamp(30px,4vw,48px);line-height:1.05;letter-spacing:-.045em;margin:0;color:#050816}.aiw-heading p{font-size:18px;line-height:1.55;color:var(--muted);margin:14px 0 0}
+.aiw-cards{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.aiw-card{background:#fff;border:1px solid var(--line);border-radius:20px;padding:24px;box-shadow:0 14px 40px rgba(15,23,42,.05)}.aiw-card h3{font-size:20px;margin:0 0 10px;color:#0f172a;letter-spacing:-.02em}.aiw-card p{margin:0;color:var(--muted);line-height:1.55}.aiw-card .num{display:flex;width:38px;height:38px;border-radius:12px;background:#eff6ff;color:var(--blue);align-items:center;justify-content:center;font-weight:900;margin-bottom:16px}
+.aiw-split{display:grid;grid-template-columns:.85fr 1.15fr;gap:38px;align-items:start}.aiw-list{display:grid;gap:12px;margin:0;padding:0;list-style:none}.aiw-list li{display:grid;grid-template-columns:auto 1fr;gap:12px;align-items:start;padding:16px;border:1px solid var(--line);border-radius:16px;background:#fff}.aiw-check{display:flex;align-items:center;justify-content:center;width:25px;height:25px;border-radius:50%;background:#dcfce7;color:#166534;font-weight:900;font-size:13px}.aiw-list strong{display:block;color:#0f172a;margin-bottom:3px}.aiw-list span{color:var(--muted);font-size:15px;line-height:1.45}
+.aiw-process{counter-reset:step;display:grid;gap:16px}.aiw-step{position:relative;counter-increment:step;padding:22px 22px 22px 76px;background:#fff;border:1px solid var(--line);border-radius:20px}.aiw-step:before{content:counter(step);position:absolute;left:22px;top:22px;display:flex;align-items:center;justify-content:center;width:36px;height:36px;border-radius:12px;background:var(--blue);color:#fff;font-weight:900}.aiw-step h3{margin:0 0 6px;font-size:20px}.aiw-step p{margin:0;color:var(--muted);line-height:1.55}
+.aiw-price-grid{display:grid;grid-template-columns:1fr 1fr;gap:22px;align-items:stretch}.aiw-price{position:relative;padding:30px;border:1px solid var(--line);border-radius:28px;background:#fff;box-shadow:0 18px 50px rgba(15,23,42,.06)}.aiw-price.featured{border:2px solid var(--blue);background:linear-gradient(180deg,#eff6ff 0%,#fff 34%)}.aiw-badge{display:inline-flex;margin-bottom:16px;padding:7px 11px;border-radius:999px;background:var(--blue);color:#fff;font-size:12px;font-weight:900;text-transform:uppercase;letter-spacing:.05em}.aiw-price h3{font-size:24px;margin:0 0 8px}.aiw-price .money{font-size:50px;font-weight:900;letter-spacing:-.05em;color:#0f172a;line-height:1}.aiw-price .money span{font-size:18px;color:#64748b;letter-spacing:0}.aiw-price .per{color:#64748b;margin:6px 0 22px}.aiw-price ul{list-style:none;margin:0 0 24px;padding:0;display:grid;gap:11px}.aiw-price li{display:grid;grid-template-columns:auto 1fr;gap:10px;color:#334155;line-height:1.45}.aiw-price li:before{content:"✓";color:var(--green);font-weight:900}.aiw-guarantee{margin-top:18px;padding:18px 20px;border-radius:18px;background:#fffbeb;border:1px solid #fde68a;color:#78350f;line-height:1.5}
+.aiw-why{background:#0f172a;color:#fff;border-radius:28px;padding:34px;display:grid;grid-template-columns:1fr 1.1fr;gap:28px;align-items:center;box-shadow:var(--shadow)}.aiw-why h2{font-size:clamp(28px,4vw,44px);line-height:1.05;letter-spacing:-.04em;margin:0 0 14px;color:#fff}.aiw-why p{color:#cbd5e1;line-height:1.6;margin:0 0 14px}.aiw-why-box{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.10);border-radius:22px;padding:22px}.aiw-why-box ul{margin:0;padding:0;list-style:none;display:grid;gap:13px}.aiw-why-box li{display:grid;grid-template-columns:auto 1fr;gap:10px;color:#dbeafe}.aiw-why-box li:before{content:"→";color:#60a5fa;font-weight:900}
+.aiw-faq{display:grid;grid-template-columns:1fr 1fr;gap:16px}.aiw-faq details{border:1px solid var(--line);border-radius:16px;background:#fff;padding:18px}.aiw-faq summary{cursor:pointer;font-weight:800;color:#0f172a}.aiw-faq p{margin:12px 0 0;color:var(--muted);line-height:1.55}
+.aiw-final{text-align:center;padding:76px 22px;background:linear-gradient(135deg,#0f172a,#172554);color:#fff;border-radius:32px;margin:72px auto;max-width:1120px}.aiw-final h2{font-size:clamp(34px,5vw,58px);line-height:1;letter-spacing:-.055em;color:#fff;margin:0 0 16px}.aiw-final p{max-width:660px;margin:0 auto 26px;color:#cbd5e1;font-size:18px;line-height:1.55}
+@media(max-width:900px){.aiw-hero-grid,.aiw-split,.aiw-why{grid-template-columns:1fr}.aiw-cards,.aiw-price-grid,.aiw-faq{grid-template-columns:1fr}.aiw-hero{padding:54px 0 44px}.aiw-video-slot{min-height:260px}.aiw-stat-strip{grid-template-columns:1fr}.aiw-section{padding:54px 0}.aiw-actions .aiw-btn{width:100%}}
+@media(max-width:520px){.aiw-shell{padding:0 16px}.aiw-display{font-size:42px}.aiw-pain{grid-template-columns:1fr}.aiw-card,.aiw-price,.aiw-why{padding:22px}.aiw-final{border-radius:24px;margin:48px 16px}.aiw-step{padding-left:22px}.aiw-step:before{position:static;margin-bottom:12px}}
+</style>
+
+<div class="aiw-page">
+  <section class="aiw-hero">
+    <div class="aiw-shell aiw-hero-grid">
+      <div>
+        <h1 class="aiw-display">Your first AI employee starts Monday.</h1>
+        <p class="aiw-sub">A working AI employee for the repetitive follow-ups, inbox work, calendar loops, CRM updates, and open tasks your team keeps dropping.</p>
+        <div class="aiw-pain">
+          <div class="aiw-icon-bad">!</div>
+          <p>Deals fall through because nobody follows up, tasks die in inboxes, and every dropped loop quietly leaks revenue.</p>
+        </div>
+        <div class="aiw-actions">
+          <a href="https://calendly.com/jairo-rodriguez-g" class="aiw-btn">Get your AI employee - $999 setup</a>
+          <a href="#demo" class="aiw-btn secondary">See how it works</a>
+        </div>
+        <p class="aiw-micro">No token counting. No course. No tool rabbit hole. Built around your actual business.</p>
+      </div>
+      <div class="aiw-proof-card" id="demo">
+        <div class="aiw-proof-top"><div class="aiw-dots"><span></span><span></span><span></span></div><span>Demo slot</span></div>
+        <div class="aiw-video-slot">
+          <div class="aiw-video-content">
+            <div class="aiw-play">▶</div>
+            <h2>Screen capture coming next</h2>
+            <p>Use this space for a short Loom or generated video showing how Jai manages real AI employees: tasks, memory, tools, approvals, and follow-through.</p>
+          </div>
+          <div class="aiw-terminal">
+            <div>lead_followup.employee: monitoring inbox</div>
+            <div>calendar.employee: resolving scheduling conflict</div>
+            <div>crm.employee: updating open deal status</div>
+            <div>status: working</div>
+          </div>
+        </div>
+        <div class="aiw-stat-strip">
+          <div class="aiw-stat"><b>1</b><span>custom AI employee</span></div>
+          <div class="aiw-stat"><b>14</b><span>days support</span></div>
+          <div class="aiw-stat"><b>24/7</b><span>worker mindset</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="aiw-section">
+    <div class="aiw-shell aiw-split">
+      <div class="aiw-heading">
+        <p class="aiw-label">What it is</p>
+        <h2>Not a chatbot. A worker connected to your business.</h2>
+        <p>An AI employee is a custom worker connected to your email, calendar, CRM, docs, and operating tools. It handles recurring work, remembers context, and follows the rules of your business instead of waiting for perfect prompts.</p>
+      </div>
+      <ul class="aiw-list">
+        <li><span class="aiw-check">✓</span><div><strong>Follows up before leads go cold</strong><span>Email replies, reminders, CRM notes, and next steps stop depending on someone remembering.</span></div></li>
+        <li><span class="aiw-check">✓</span><div><strong>Closes open loops</strong><span>Tasks, meetings, scheduling changes, client requests, and forgotten handoffs get tracked.</span></div></li>
+        <li><span class="aiw-check">✓</span><div><strong>Works with your existing tools</strong><span>No new dashboard to babysit. It connects into the places your business already runs.</span></div></li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="aiw-section">
+    <div class="aiw-shell">
+      <div class="aiw-heading">
+        <p class="aiw-label">How it works</p>
+        <h2>From messy process to working employee.</h2>
+        <p>The setup is intentionally simple because the hard part is not another AI demo. The hard part is turning your real business context into a worker that can act safely.</p>
+      </div>
+      <div class="aiw-process">
+        <div class="aiw-step"><h3>Kickoff call</h3><p>We identify the bleeding loops: follow-ups, scheduling, CRM updates, inbox triage, reporting, client communications, or internal admin.</p></div>
+        <div class="aiw-step"><h3>Build and connect</h3><p>I configure the AI employee, connect the right tools, load your operating context, and define what it can do freely versus what needs approval.</p></div>
+        <div class="aiw-step"><h3>Walkthrough and support</h3><p>You get a walkthrough showing the employee working on real tasks, plus 14 days of support while it settles into your business.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="aiw-section">
+    <div class="aiw-shell">
+      <div class="aiw-heading">
+        <p class="aiw-label">Use cases</p>
+        <h2>Where your first AI employee earns its keep.</h2>
+      </div>
+      <div class="aiw-cards">
+        <div class="aiw-card"><div class="num">01</div><h3>Follow-up employee</h3><p>Responds to leads, drafts replies, updates CRM status, and keeps deals from disappearing into silence.</p></div>
+        <div class="aiw-card"><div class="num">02</div><h3>Calendar employee</h3><p>Handles scheduling, reminders, meeting prep, reschedules, and the annoying coordination work around every call.</p></div>
+        <div class="aiw-card"><div class="num">03</div><h3>Ops employee</h3><p>Tracks open tasks, summarizes meetings, updates boards, gathers research, and nudges the next action forward.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="aiw-section">
+    <div class="aiw-shell">
+      <div class="aiw-heading">
+        <p class="aiw-label">Pricing</p>
+        <h2>Start with one employee. Scale when it proves itself.</h2>
+      </div>
+      <div class="aiw-price-grid">
+        <div class="aiw-price featured">
+          <span class="aiw-badge">Start here</span>
+          <h3>AI Employee Setup</h3>
+          <div class="money">$999</div>
+          <p class="per">one-time setup</p>
+          <ul>
+            <li>1 custom AI employee built for your business</li>
+            <li>Connected to your email, calendar, CRM, and tools</li>
+            <li>Business context and operating rules loaded</li>
+            <li>Approval boundaries defined before it acts</li>
+            <li>Walkthrough showing it working on real tasks</li>
+            <li>14 days of setup support</li>
+          </ul>
+          <a href="https://calendly.com/jairo-rodriguez-g" class="aiw-btn" style="width:100%">Get started - $999</a>
+        </div>
+        <div class="aiw-price">
+          <h3>Managed AI Employee</h3>
+          <div class="money">$5,000<span>/mo</span></div>
+          <p class="per">ongoing improvement and monitoring</p>
+          <ul>
+            <li>Multiple AI employees as your workflows expand</li>
+            <li>Ongoing monitoring and fixes</li>
+            <li>Weekly improvements and new skills</li>
+            <li>Priority support for new requests</li>
+            <li>Reporting on what your employees handled</li>
+            <li>Built for businesses that want AI operations, not experiments</li>
+          </ul>
+          <a href="https://calendly.com/jairo-rodriguez-g" class="aiw-btn secondary" style="width:100%">Book a call</a>
+        </div>
+      </div>
+      <div class="aiw-guarantee"><strong>Simple guarantee:</strong> if the first employee does not become useful inside your real workflow during the support window, we fix the setup or refund it.</div>
+    </div>
+  </section>
+
+  <section class="aiw-section">
+    <div class="aiw-shell aiw-split">
+      <div class="aiw-heading">
+        <p class="aiw-label">Best fit</p>
+        <h2>Built for businesses where missed follow-up costs money.</h2>
+        <p>The offer is strongest when the business already has real leads, clients, vendors, meetings, or internal handoffs, and the expensive problem is follow-through.</p>
+      </div>
+      <ul class="aiw-list">
+        <li><span class="aiw-check">✓</span><div><strong>Law firms</strong><span>Client follow-ups, intake, reminders, document drafts, and case admin.</span></div></li>
+        <li><span class="aiw-check">✓</span><div><strong>Real estate teams</strong><span>Lead response, showing coordination, CRM updates, and buyer or seller follow-through.</span></div></li>
+        <li><span class="aiw-check">✓</span><div><strong>Marketing agencies</strong><span>Client updates, reporting, content drafts, campaign tasks, and internal project loops.</span></div></li>
+        <li><span class="aiw-check">✓</span><div><strong>Insurance, wholesale, and service businesses</strong><span>Renewals, supplier coordination, quote follow-ups, and repetitive operations work.</span></div></li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="aiw-section tight">
+    <div class="aiw-shell">
+      <div class="aiw-why">
+        <div>
+          <p class="aiw-label" style="color:#93c5fd">Why Jai</p>
+          <h2>I build and run AI employees in my own businesses.</h2>
+          <p>This is not a course seller repackaging ChatGPT prompts. Jai uses AI employees across operations, content, and client work, then turns those working systems into setups for businesses that need fewer open loops.</p>
+        </div>
+        <div class="aiw-why-box">
+          <ul>
+            <li>Hands-on with Hermes agents, OpenClaw, memory, tools, and business workflows</li>
+            <li>Understands the difference between a cool demo and a worker you can trust</li>
+            <li>Builds approval boundaries so the employee knows when to act and when to ask</li>
+            <li>Can turn real screen captures into proof content for the page and funnel</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="aiw-section">
+    <div class="aiw-shell">
+      <div class="aiw-heading">
+        <p class="aiw-label">FAQ</p>
+        <h2>Questions before you hire your first AI employee.</h2>
+      </div>
+      <div class="aiw-faq">
+        <details open><summary>How is this different from ChatGPT?</summary><p>ChatGPT waits for prompts. An AI employee is connected to your tools, loaded with your business context, and built around recurring work.</p></details>
+        <details><summary>Do I need to be technical?</summary><p>No. The point is that you do not touch the infrastructure. You use the output through the tools you already know.</p></details>
+        <details><summary>What if it makes a mistake?</summary><p>The setup includes approval boundaries. Some tasks can be drafted, queued, or escalated instead of sent blindly.</p></details>
+        <details><summary>Can I add a video demo?</summary><p>Yes. The hero now has a dedicated screen capture slot. A short recording of your real AI employee management flow is the best next proof asset.</p></details>
+        <details><summary>Can I start with $999 and upgrade later?</summary><p>Yes. The setup is the front door. Managed AI Employee is for businesses that want ongoing monitoring, more employees, and weekly improvements.</p></details>
+        <details><summary>What kind of business is a bad fit?</summary><p>If there are no recurring workflows, no leads, no team handoffs, and no expensive missed follow-up, the offer probably will not bite yet.</p></details>
+      </div>
+    </div>
+  </section>
+
+  <section class="aiw-final">
+    <h2>Your first AI employee starts Monday.</h2>
+    <p>Start with the follow-up, inbox, calendar, CRM, or ops loop that keeps leaking attention and revenue. I’ll build the first employee around that.</p>
+    <a href="https://calendly.com/jairo-rodriguez-g" class="aiw-btn">Get your AI employee - $999 setup</a>
+  </section>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "How is this different from ChatGPT?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "ChatGPT waits for prompts. An AI employee is connected to your tools, loaded with your business context, and built around recurring work."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Do I need to be technical?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. The point is that you do not touch the infrastructure. You use the output through the tools you already know."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What if it makes a mistake?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "The setup includes approval boundaries. Some tasks can be drafted, queued, or escalated instead of sent blindly."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can I add a video demo?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. The hero has a dedicated screen capture slot. A short recording of your real AI employee management flow is the best next proof asset."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can I start with $999 and upgrade later?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. The setup is the front door. Managed AI Employee is for businesses that want ongoing monitoring, more employees, and weekly improvements."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What kind of business is a bad fit?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "If there are no recurring workflows, no leads, no team handoffs, and no expensive missed follow-up, the offer probably will not bite yet."
+      }
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Service",
+  "name": "AI Employee Setup",
+  "description": "Get a custom AI employee built around your follow-ups, inbox, calendar, CRM, and ops loops. One-time setup starts at $999.",
+  "provider": {
+    "@type": "Person",
+    "name": "Jai Rodriguez",
+    "url": "https://ai.withjai.com/about/"
+  },
+  "offers": [
+    {
+      "@type": "Offer",
+      "name": "AI Employee Setup",
+      "price": "999",
+      "priceCurrency": "USD",
+      "description": "One AI employee built, connected, and running in your business. Kickoff call, build, and walkthrough included."
+    },
+    {
+      "@type": "Offer",
+      "name": "Managed AI Employee",
+      "price": "499",
+      "priceCurrency": "USD",
+      "description": "Ongoing monitoring, more employees, and weekly improvements for businesses that want continuous AI employee coverage."
+    }
+  ],
+  "serviceType": "AI Employee Setup and Management"
+}
+</script>
+</div>

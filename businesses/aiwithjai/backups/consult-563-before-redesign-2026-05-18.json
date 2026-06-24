@@ -1,0 +1,260 @@
+{
+  "id": 563,
+  "date": "2026-05-05T01:37:40",
+  "date_gmt": "2026-05-05T01:37:40",
+  "guid": {
+    "rendered": "https://ai.withjai.com/consult/",
+    "raw": "https://ai.withjai.com/consult/"
+  },
+  "modified": "2026-05-18T22:06:42",
+  "modified_gmt": "2026-05-18T22:06:42",
+  "password": "",
+  "slug": "consult",
+  "status": "publish",
+  "type": "page",
+  "link": "https://ai.withjai.com/consult/",
+  "title": {
+    "raw": "Book a Call",
+    "rendered": "Book a Call"
+  },
+  "content": {
+    "raw": "<!-- wp:html -->\n<style>\n.co-wrap{max-width:700px;margin:0 auto;font-family:system-ui,-apple-system,sans-serif;color:#1a1a1a;padding:0 20px}\n.co-hero{padding:60px 0 40px;text-align:center}\n.co-hero h1{font-size:2.3rem;line-height:1.15;margin:0 0 14px;letter-spacing:-.02em}\n.co-hero .sub{font-size:1.15rem;color:#555;max-width:540px;margin:0 auto 30px}\n.co-cta{display:inline-block;background:#2563eb;color:#fff!important;padding:16px 40px;border-radius:8px;font-size:1.1rem;font-weight:600;text-decoration:none;transition:background .2s}\n.co-cta:hover{background:#1d4ed8}\n.co-section{padding:32px 0}\n.co-section h2{font-size:1.4rem;margin:0 0 20px;color:#111;position:relative;padding-bottom:8px}\n.co-section h2::after{content:'';position:absolute;bottom:0;left:0;width:50px;height:3px;background:#2563eb;border-radius:2px}\n.co-steps{list-style:none;padding:0;counter-reset:step}\n.co-steps li{padding:18px 0 18px 56px;border-bottom:1px solid #f0f0f0;position:relative;counter-increment:step}\n.co-steps li::before{content:counter(step);position:absolute;left:0;top:16px;width:34px;height:34px;background:#2563eb;color:#fff;border-radius:50%;display:flex;align-items:center;justify-content:center;font-weight:700;font-size:.95rem}\n.co-steps li h3{margin:0 0 5px;font-size:1.02rem}\n.co-steps li p{margin:0;color:#555;font-size:.93rem;line-height:1.5}\n.co-who-grid{display:grid;grid-template-columns:1fr;gap:12px}\n.co-who-card{background:#f8f9fb;padding:16px;border-radius:10px}\n.co-who-card p{margin:0;font-size:.93rem}\n.co-who-card p::before{content:'\\2713 ';color:#2563eb;font-weight:700}\n.co-pricing{text-align:center;padding:36px 20px;background:#f8f9fb;border-radius:12px;margin:30px 0}\n.co-pricing .price{font-size:2.8rem;font-weight:700;color:#2563eb;margin:0}\n.co-pricing .per{color:#666;font-size:.95rem;margin:0 0 20px}\n.co-pricing ul{list-style:none;padding:0;margin:0 auto 24px;max-width:300px;text-align:left}\n.co-pricing li{padding:8px 0;color:#333;font-size:.93rem;border-bottom:1px solid #eee}\n.co-pricing li::before{content:'\\2192 ';color:#2563eb}\n.co-guarantee{text-align:center;padding:16px;color:#555;font-size:.9rem;margin-bottom:30px}\n.co-bottom{text-align:center;padding:40px 0 60px}\n</style>\n\n<div class=\"co-wrap\">\n\n<div class=\"co-hero\">\n<h1>Let&#8217;s Map Your AI Stack.<br>In 30 Minutes.</h1>\n<p class=\"sub\">We&#8217;ll figure out your first automation, your content system, or your AI agent setup. You leave with a plan &#8212; not a sales pitch.</p>\n<a href=\"https://calendly.com/jairo-rodriguez-g\" class=\"co-cta\">Book Your 30-Minute Call</a>\n</div>\n\n<div class=\"co-section\">\n<h2>What Happens on the Call</h2>\n<ol class=\"co-steps\">\n<li>\n<h3>You tell me where you&#8217;re stuck</h3>\n<p>Automating your workflow? Building an agent? Figuring out where AI even fits in your business? Lay it out. I&#8217;ve seen it all.</p>\n</li>\n<li>\n<h3>I sketch your stack in real-time</h3>\n<p>I&#8217;ve built dozens of AI workflows for solopreneurs and small teams. I&#8217;ll map the tools (Claude, OpenClaw, Hermes), the prompts, and the automation &#8212; tailored to your actual situation.</p>\n</li>\n<li>\n<h3>You leave with a battle plan</h3>\n<p>A written next-steps doc you can execute yourself or hand to someone (even me) to build. No ambiguity. No &#8220;let me think about it.&#8221;</p>\n</li>\n</ol>\n</div>\n\n<div class=\"co-section\">\n<h2>Who Gets the Most Out of This</h2>\n<div class=\"co-who-grid\">\n<div class=\"co-who-card\"><p>Solopreneurs who know AI can help but don&#8217;t know where to start</p></div>\n<div class=\"co-who-card\"><p>Small teams that want to automate without hiring a developer</p></div>\n<div class=\"co-who-card\"><p>Founders exploring AI agents for their product or workflow</p></div>\n<div class=\"co-who-card\"><p>Anyone who&#8217;s spent more time <em>researching</em> AI than actually <em>using</em> it</p></div>\n</div>\n</div>\n\n<div class=\"co-section\">\n<div class=\"co-pricing\">\n<div class=\"price\">$97</div>\n<div class=\"per\">one-time &#183; 30 minutes &#183; no subscriptions</div>\n<ul>\n<li>1-on-1 video call with Jai</li>\n<li>Custom AI stack recommendation</li>\n<li>Written follow-up with next steps</li>\n<li>Recording of the call</li>\n</ul>\n<a href=\"https://calendly.com/jairo-rodriguez-g\" class=\"co-cta\">Book Your Call &#8212; $97</a>\n</div>\n<p class=\"co-guarantee\">Not sure if it&#8217;s worth it? One good automation saves you 5+ hours/week. This call pays for itself before your next coffee order.</p>\n</div>\n\n<div class=\"co-bottom\">\n<h2>Stop Googling &#8220;how to use AI.&#8221;</h2>\n<p style=\"color:#555;margin-bottom:20px\">30 minutes. A real plan. Your AI stack, mapped.</p>\n<a href=\"https://calendly.com/jairo-rodriguez-g\" class=\"co-cta\">Book Your Call &#8212; $97</a>\n</div>\n\n</div>\n<!-- /wp:html -->",
+    "rendered": "\n<style>\n.co-wrap{max-width:700px;margin:0 auto;font-family:system-ui,-apple-system,sans-serif;color:#1a1a1a;padding:0 20px}\n.co-hero{padding:60px 0 40px;text-align:center}\n.co-hero h1{font-size:2.3rem;line-height:1.15;margin:0 0 14px;letter-spacing:-.02em}\n.co-hero .sub{font-size:1.15rem;color:#555;max-width:540px;margin:0 auto 30px}\n.co-cta{display:inline-block;background:#2563eb;color:#fff!important;padding:16px 40px;border-radius:8px;font-size:1.1rem;font-weight:600;text-decoration:none;transition:background .2s}\n.co-cta:hover{background:#1d4ed8}\n.co-section{padding:32px 0}\n.co-section h2{font-size:1.4rem;margin:0 0 20px;color:#111;position:relative;padding-bottom:8px}\n.co-section h2::after{content:'';position:absolute;bottom:0;left:0;width:50px;height:3px;background:#2563eb;border-radius:2px}\n.co-steps{list-style:none;padding:0;counter-reset:step}\n.co-steps li{padding:18px 0 18px 56px;border-bottom:1px solid #f0f0f0;position:relative;counter-increment:step}\n.co-steps li::before{content:counter(step);position:absolute;left:0;top:16px;width:34px;height:34px;background:#2563eb;color:#fff;border-radius:50%;display:flex;align-items:center;justify-content:center;font-weight:700;font-size:.95rem}\n.co-steps li h3{margin:0 0 5px;font-size:1.02rem}\n.co-steps li p{margin:0;color:#555;font-size:.93rem;line-height:1.5}\n.co-who-grid{display:grid;grid-template-columns:1fr;gap:12px}\n.co-who-card{background:#f8f9fb;padding:16px;border-radius:10px}\n.co-who-card p{margin:0;font-size:.93rem}\n.co-who-card p::before{content:'\\2713 ';color:#2563eb;font-weight:700}\n.co-pricing{text-align:center;padding:36px 20px;background:#f8f9fb;border-radius:12px;margin:30px 0}\n.co-pricing .price{font-size:2.8rem;font-weight:700;color:#2563eb;margin:0}\n.co-pricing .per{color:#666;font-size:.95rem;margin:0 0 20px}\n.co-pricing ul{list-style:none;padding:0;margin:0 auto 24px;max-width:300px;text-align:left}\n.co-pricing li{padding:8px 0;color:#333;font-size:.93rem;border-bottom:1px solid #eee}\n.co-pricing li::before{content:'\\2192 ';color:#2563eb}\n.co-guarantee{text-align:center;padding:16px;color:#555;font-size:.9rem;margin-bottom:30px}\n.co-bottom{text-align:center;padding:40px 0 60px}\n</style>\n\n<div class=\"co-wrap\">\n\n<div class=\"co-hero\">\n<h1>Let&#8217;s Map Your AI Stack.<br>In 30 Minutes.</h1>\n<p class=\"sub\">We&#8217;ll figure out your first automation, your content system, or your AI agent setup. You leave with a plan &#8212; not a sales pitch.</p>\n<a href=\"https://calendly.com/jairo-rodriguez-g\" class=\"co-cta\">Book Your 30-Minute Call</a>\n</div>\n\n<div class=\"co-section\">\n<h2>What Happens on the Call</h2>\n<ol class=\"co-steps\">\n<li>\n<h3>You tell me where you&#8217;re stuck</h3>\n<p>Automating your workflow? Building an agent? Figuring out where AI even fits in your business? Lay it out. I&#8217;ve seen it all.</p>\n</li>\n<li>\n<h3>I sketch your stack in real-time</h3>\n<p>I&#8217;ve built dozens of AI workflows for solopreneurs and small teams. I&#8217;ll map the tools (Claude, OpenClaw, Hermes), the prompts, and the automation &#8212; tailored to your actual situation.</p>\n</li>\n<li>\n<h3>You leave with a battle plan</h3>\n<p>A written next-steps doc you can execute yourself or hand to someone (even me) to build. No ambiguity. No &#8220;let me think about it.&#8221;</p>\n</li>\n</ol>\n</div>\n\n<div class=\"co-section\">\n<h2>Who Gets the Most Out of This</h2>\n<div class=\"co-who-grid\">\n<div class=\"co-who-card\"><p>Solopreneurs who know AI can help but don&#8217;t know where to start</p></div>\n<div class=\"co-who-card\"><p>Small teams that want to automate without hiring a developer</p></div>\n<div class=\"co-who-card\"><p>Founders exploring AI agents for their product or workflow</p></div>\n<div class=\"co-who-card\"><p>Anyone who&#8217;s spent more time <em>researching</em> AI than actually <em>using</em> it</p></div>\n</div>\n</div>\n\n<div class=\"co-section\">\n<div class=\"co-pricing\">\n<div class=\"price\">$97</div>\n<div class=\"per\">one-time &#183; 30 minutes &#183; no subscriptions</div>\n<ul>\n<li>1-on-1 video call with Jai</li>\n<li>Custom AI stack recommendation</li>\n<li>Written follow-up with next steps</li>\n<li>Recording of the call</li>\n</ul>\n<a href=\"https://calendly.com/jairo-rodriguez-g\" class=\"co-cta\">Book Your Call &#8212; $97</a>\n</div>\n<p class=\"co-guarantee\">Not sure if it&#8217;s worth it? One good automation saves you 5+ hours/week. This call pays for itself before your next coffee order.</p>\n</div>\n\n<div class=\"co-bottom\">\n<h2>Stop Googling &#8220;how to use AI.&#8221;</h2>\n<p style=\"color:#555;margin-bottom:20px\">30 minutes. A real plan. Your AI stack, mapped.</p>\n<a href=\"https://calendly.com/jairo-rodriguez-g\" class=\"co-cta\">Book Your Call &#8212; $97</a>\n</div>\n\n</div>\n",
+    "protected": false,
+    "block_version": 1
+  },
+  "excerpt": {
+    "raw": "",
+    "rendered": "<p>Let&#8217;s Map Your AI Stack.In 30 Minutes. We&#8217;ll figure out your first automation, your content system, or your AI agent setup. You leave with a plan &#8212; not a sales pitch. Book Your 30-Minute Call What Happens on the Call You tell me where you&#8217;re stuck Automating your workflow? Building an agent? Figuring out where [&hellip;]</p>\n",
+    "protected": false
+  },
+  "author": 1,
+  "featured_media": 0,
+  "parent": 0,
+  "menu_order": 0,
+  "comment_status": "closed",
+  "ping_status": "closed",
+  "template": "",
+  "meta": {
+    "_yoast_wpseo_focuskw": "",
+    "_yoast_wpseo_title": "Book a Call \u2014 Map Your AI Stack in 30 Min | Ai With Jai",
+    "_yoast_wpseo_metadesc": "Free 30-minute call: tell me where you are stuck, I will sketch your AI stack in real time, and you leave with a battle plan.",
+    "_yoast_wpseo_canonical": "https://ai.withjai.com/consult/",
+    "_yoast_wpseo_meta_robots_noindex": "",
+    "_yoast_wpseo_meta_robots_nofollow": "",
+    "_yoast_wpseo_opengraph_title": "Book a Call \u2014 Map Your AI Stack in 30 Min",
+    "_yoast_wpseo_opengraph_description": "Free 30-minute call: tell me where you are stuck, I sketch your AI stack, you leave with a battle plan.",
+    "_yoast_wpseo_twitter_title": "Book a Call \u2014 Map Your AI Stack in 30 Min",
+    "_yoast_wpseo_twitter_description": "Free 30-minute call: tell me where you are stuck, I sketch your AI stack, you leave with a battle plan.",
+    "saswp_enable": "",
+    "saswp_schema_type": "",
+    "saswp_schema_markup": "",
+    "saswp_metadata": "",
+    "saswp_custom_schema_field": "",
+    "footnotes": ""
+  },
+  "permalink_template": "https://ai.withjai.com/%pagename%/",
+  "generated_slug": "book-a-call",
+  "class_list": [
+    "post-563",
+    "page",
+    "type-page",
+    "status-publish",
+    "hentry"
+  ],
+  "blocksy_meta": [],
+  "yoast_head": "<!-- This site is optimized with the Yoast SEO plugin v27.6 - https://yoast.com/product/yoast-seo-wordpress/ -->\n<title>Book a Call \u2014 Map Your AI Stack in 30 Min | Ai With Jai</title>\n<meta name=\"description\" content=\"Free 30-minute call: tell me where you are stuck, I will sketch your AI stack in real time, and you leave with a battle plan.\" />\n<meta name=\"robots\" content=\"index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1\" />\n<link rel=\"canonical\" href=\"https://ai.withjai.com/consult/\" />\n<meta property=\"og:locale\" content=\"en_US\" />\n<meta property=\"og:type\" content=\"article\" />\n<meta property=\"og:title\" content=\"Book a Call \u2014 Map Your AI Stack in 30 Min | Ai With Jai\" />\n<meta property=\"og:description\" content=\"Free 30-minute call: tell me where you are stuck, I will sketch your AI stack in real time, and you leave with a battle plan.\" />\n<meta property=\"og:url\" content=\"https://ai.withjai.com/consult/\" />\n<meta property=\"og:site_name\" content=\"Ai With Jai\" />\n<meta property=\"article:modified_time\" content=\"2026-05-18T22:06:42+00:00\" />\n<meta name=\"twitter:card\" content=\"summary_large_image\" />\n<meta name=\"twitter:label1\" content=\"Est. reading time\" />\n\t<meta name=\"twitter:data1\" content=\"1 minute\" />\n<script type=\"application/ld+json\" class=\"yoast-schema-graph\">{\"@context\":\"https:\\/\\/schema.org\",\"@graph\":[{\"@type\":\"WebPage\",\"@id\":\"https:\\/\\/ai.withjai.com\\/consult\\/\",\"url\":\"https:\\/\\/ai.withjai.com\\/consult\\/\",\"name\":\"Book a Call \u2014 Map Your AI Stack in 30 Min | Ai With Jai\",\"isPartOf\":{\"@id\":\"https:\\/\\/ai.withjai.com\\/#website\"},\"datePublished\":\"2026-05-05T01:37:40+00:00\",\"dateModified\":\"2026-05-18T22:06:42+00:00\",\"description\":\"Free 30-minute call: tell me where you are stuck, I will sketch your AI stack in real time, and you leave with a battle plan.\",\"breadcrumb\":{\"@id\":\"https:\\/\\/ai.withjai.com\\/consult\\/#breadcrumb\"},\"inLanguage\":\"en-US\",\"potentialAction\":[{\"@type\":\"ReadAction\",\"target\":[\"https:\\/\\/ai.withjai.com\\/consult\\/\"]}]},{\"@type\":\"BreadcrumbList\",\"@id\":\"https:\\/\\/ai.withjai.com\\/consult\\/#breadcrumb\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Home\",\"item\":\"https:\\/\\/ai.withjai.com\\/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Book a Call\"}]},{\"@type\":\"WebSite\",\"@id\":\"https:\\/\\/ai.withjai.com\\/#website\",\"url\":\"https:\\/\\/ai.withjai.com\\/\",\"name\":\"Ai With Jai\",\"description\":\"AI employees for businesses that lose revenue to dropped follow-ups, inbox overflow, and broken processes.\",\"publisher\":{\"@id\":\"https:\\/\\/ai.withjai.com\\/#\\/schema\\/person\\/cbe494f6915d8012347768bfd18be77b\"},\"potentialAction\":[{\"@type\":\"SearchAction\",\"target\":{\"@type\":\"EntryPoint\",\"urlTemplate\":\"https:\\/\\/ai.withjai.com\\/?s={search_term_string}\"},\"query-input\":{\"@type\":\"PropertyValueSpecification\",\"valueRequired\":true,\"valueName\":\"search_term_string\"}}],\"inLanguage\":\"en-US\"},{\"@type\":[\"Person\",\"Organization\"],\"@id\":\"https:\\/\\/ai.withjai.com\\/#\\/schema\\/person\\/cbe494f6915d8012347768bfd18be77b\",\"name\":\"jairod\",\"image\":{\"@type\":\"ImageObject\",\"inLanguage\":\"en-US\",\"@id\":\"https:\\/\\/secure.gravatar.com\\/avatar\\/f147eac67a3ce3a34b225a54aab782c7ae23078fad2056e450e7d7ce14c60359?s=96&d=mm&r=g\",\"url\":\"https:\\/\\/secure.gravatar.com\\/avatar\\/f147eac67a3ce3a34b225a54aab782c7ae23078fad2056e450e7d7ce14c60359?s=96&d=mm&r=g\",\"contentUrl\":\"https:\\/\\/secure.gravatar.com\\/avatar\\/f147eac67a3ce3a34b225a54aab782c7ae23078fad2056e450e7d7ce14c60359?s=96&d=mm&r=g\",\"caption\":\"jairod\"},\"logo\":{\"@id\":\"https:\\/\\/secure.gravatar.com\\/avatar\\/f147eac67a3ce3a34b225a54aab782c7ae23078fad2056e450e7d7ce14c60359?s=96&d=mm&r=g\"},\"sameAs\":[\"https:\\/\\/withjai.com\"]}]}</script>\n<!-- / Yoast SEO plugin. -->",
+  "yoast_head_json": {
+    "title": "Book a Call \u2014 Map Your AI Stack in 30 Min | Ai With Jai",
+    "description": "Free 30-minute call: tell me where you are stuck, I will sketch your AI stack in real time, and you leave with a battle plan.",
+    "robots": {
+      "index": "index",
+      "follow": "follow",
+      "max-snippet": "max-snippet:-1",
+      "max-image-preview": "max-image-preview:large",
+      "max-video-preview": "max-video-preview:-1"
+    },
+    "canonical": "https://ai.withjai.com/consult/",
+    "og_locale": "en_US",
+    "og_type": "article",
+    "og_title": "Book a Call \u2014 Map Your AI Stack in 30 Min | Ai With Jai",
+    "og_description": "Free 30-minute call: tell me where you are stuck, I will sketch your AI stack in real time, and you leave with a battle plan.",
+    "og_url": "https://ai.withjai.com/consult/",
+    "og_site_name": "Ai With Jai",
+    "article_modified_time": "2026-05-18T22:06:42+00:00",
+    "twitter_card": "summary_large_image",
+    "twitter_misc": {
+      "Est. reading time": "1 minute"
+    },
+    "schema": {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "WebPage",
+          "@id": "https://ai.withjai.com/consult/",
+          "url": "https://ai.withjai.com/consult/",
+          "name": "Book a Call \u2014 Map Your AI Stack in 30 Min | Ai With Jai",
+          "isPartOf": {
+            "@id": "https://ai.withjai.com/#website"
+          },
+          "datePublished": "2026-05-05T01:37:40+00:00",
+          "dateModified": "2026-05-18T22:06:42+00:00",
+          "description": "Free 30-minute call: tell me where you are stuck, I will sketch your AI stack in real time, and you leave with a battle plan.",
+          "breadcrumb": {
+            "@id": "https://ai.withjai.com/consult/#breadcrumb"
+          },
+          "inLanguage": "en-US",
+          "potentialAction": [
+            {
+              "@type": "ReadAction",
+              "target": [
+                "https://ai.withjai.com/consult/"
+              ]
+            }
+          ]
+        },
+        {
+          "@type": "BreadcrumbList",
+          "@id": "https://ai.withjai.com/consult/#breadcrumb",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Home",
+              "item": "https://ai.withjai.com/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "Book a Call"
+            }
+          ]
+        },
+        {
+          "@type": "WebSite",
+          "@id": "https://ai.withjai.com/#website",
+          "url": "https://ai.withjai.com/",
+          "name": "Ai With Jai",
+          "description": "AI employees for businesses that lose revenue to dropped follow-ups, inbox overflow, and broken processes.",
+          "publisher": {
+            "@id": "https://ai.withjai.com/#/schema/person/cbe494f6915d8012347768bfd18be77b"
+          },
+          "potentialAction": [
+            {
+              "@type": "SearchAction",
+              "target": {
+                "@type": "EntryPoint",
+                "urlTemplate": "https://ai.withjai.com/?s={search_term_string}"
+              },
+              "query-input": {
+                "@type": "PropertyValueSpecification",
+                "valueRequired": true,
+                "valueName": "search_term_string"
+              }
+            }
+          ],
+          "inLanguage": "en-US"
+        },
+        {
+          "@type": [
+            "Person",
+            "Organization"
+          ],
+          "@id": "https://ai.withjai.com/#/schema/person/cbe494f6915d8012347768bfd18be77b",
+          "name": "jairod",
+          "image": {
+            "@type": "ImageObject",
+            "inLanguage": "en-US",
+            "@id": "https://secure.gravatar.com/avatar/f147eac67a3ce3a34b225a54aab782c7ae23078fad2056e450e7d7ce14c60359?s=96&d=mm&r=g",
+            "url": "https://secure.gravatar.com/avatar/f147eac67a3ce3a34b225a54aab782c7ae23078fad2056e450e7d7ce14c60359?s=96&d=mm&r=g",
+            "contentUrl": "https://secure.gravatar.com/avatar/f147eac67a3ce3a34b225a54aab782c7ae23078fad2056e450e7d7ce14c60359?s=96&d=mm&r=g",
+            "caption": "jairod"
+          },
+          "logo": {
+            "@id": "https://secure.gravatar.com/avatar/f147eac67a3ce3a34b225a54aab782c7ae23078fad2056e450e7d7ce14c60359?s=96&d=mm&r=g"
+          },
+          "sameAs": [
+            "https://withjai.com"
+          ]
+        }
+      ]
+    }
+  },
+  "_links": {
+    "self": [
+      {
+        "href": "https://ai.withjai.com/wp-json/wp/v2/pages/563",
+        "targetHints": {
+          "allow": [
+            "GET",
+            "POST",
+            "PUT",
+            "PATCH",
+            "DELETE"
+          ]
+        }
+      }
+    ],
+    "collection": [
+      {
+        "href": "https://ai.withjai.com/wp-json/wp/v2/pages"
+      }
+    ],
+    "about": [
+      {
+        "href": "https://ai.withjai.com/wp-json/wp/v2/types/page"
+      }
+    ],
+    "author": [
+      {
+        "embeddable": true,
+        "href": "https://ai.withjai.com/wp-json/wp/v2/users/1"
+      }
+    ],
+    "replies": [
+      {
+        "embeddable": true,
+        "href": "https://ai.withjai.com/wp-json/wp/v2/comments?post=563"
+      }
+    ],
+    "version-history": [
+      {
+        "count": 2,
+        "href": "https://ai.withjai.com/wp-json/wp/v2/pages/563/revisions"
+      }
+    ],
+    "predecessor-version": [
+      {
+        "id": 582,
+        "href": "https://ai.withjai.com/wp-json/wp/v2/pages/563/revisions/582"
+      }
+    ],
+    "wp:attachment": [
+      {
+        "href": "https://ai.withjai.com/wp-json/wp/v2/media?parent=563"
+      }
+    ],
+    "wp:action-publish": [
+      {
+        "href": "https://ai.withjai.com/wp-json/wp/v2/pages/563"
+      }
+    ],
+    "wp:action-unfiltered-html": [
+      {
+        "href": "https://ai.withjai.com/wp-json/wp/v2/pages/563"
+      }
+    ],
+    "wp:action-assign-author": [
+      {
+        "href": "https://ai.withjai.com/wp-json/wp/v2/pages/563"
+      }
+    ],
+    "curies": [
+      {
+        "name": "wp",
+        "href": "https://api.w.org/{rel}",
+        "templated": true
+      }
+    ]
+  }
+}

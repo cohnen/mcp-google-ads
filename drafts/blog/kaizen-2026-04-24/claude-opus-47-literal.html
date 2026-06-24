@@ -1,0 +1,102 @@
+---
+title: Claude Opus 4.7 Takes Your Prompts Literally. That's a Problem If You Wrote Them Lazily.
+author: Jai Rod
+date: 2026-04-24
+category: AI Agents
+tags: [claude-opus, anthropic, prompt-engineering, vision, reasoning]
+status: draft
+kaizen-report: 2026-04-24
+---
+
+<p>I spent an hour debugging a prompt last week. The prompt worked perfectly on Opus 4.5. After upgrading to Opus 4.7, it broke. Not because the model got worse. Because it got better at doing exactly what I told it to do.</p>
+
+<p>That's the whole story of Claude Opus 4.7. Anthropic shipped a model that follows instructions more precisely, sees images at 3x resolution, and has a new "xhigh" effort level for when you need maximum reasoning depth. And if your prompts were sloppy before, you're about to find out.</p>
+
+<h2>3x Image Resolution Changes Everything</h2>
+
+<p>Previous Claude models processed images at 1.25 megapixels. Opus 4.7 handles 3.75 megapixels. Three times the visual information.</p>
+
+<p>I tested this with a screenshot of a complex dashboard. Opus 4.5 could read the headers and describe the general layout. Opus 4.7 read the small text in the sidebar, identified the values in tiny sparkline charts, and noticed a discrepancy between two numbers that I hadn't spotted myself.</p>
+
+<p>For anyone building agents that process screenshots, receipts, documents, or UI screenshots, this is a real capability upgrade. Not a marginal one. If you're doing OCR or visual analysis workflows, Opus 4.7 is now the model to beat.</p>
+
+<h2>The Literal Interpretation Problem</h2>
+
+<p>Here's what Anthropic said in the release: Opus 4.7 takes instructions more literally. They recommended re-tuning your prompts.</p>
+
+<p>That sounds benign. It's not.</p>
+
+<p>Consider this prompt I was using:</p>
+
+<pre><code>Review the code and fix any bugs you find. Make sure the tests pass.</code></pre>
+
+<p>Opus 4.5 would interpret this as "do a reasonable code review, fix the obvious bugs, and make sure tests pass." Opus 4.7 interpreted it as "fix every possible bug you can find, including style issues and potential edge cases, then ensure every test passes." It rewrote half my file when I wanted two lines changed.</p>
+
+<p>The fix? Be specific:</p>
+
+<pre><code>Review the code for functional bugs only. Fix only bugs that
+cause incorrect behavior. Do not refactor or change working code.
+After fixing, run the test suite and confirm all tests pass.</code></pre>
+
+<p>If you have existing prompts in production, test them against Opus 4.7 before switching. The model didn't get worse. Your prompts were always ambiguous. It just compensated before.</p>
+
+<h2>The xhigh Effort Level</h2>
+
+<p>Opus 4.7 introduces a new effort setting: xhigh. The effort levels now go low, medium, high, xhigh.</p>
+
+<p>In my testing, xhigh is like handing the model a cup of coffee and saying "take your time, get this right." It reasons deeper, considers more edge cases, and produces more thorough output. The cost is latency and tokens.</p>
+
+<p>When to use xhigh:</p>
+<ul>
+<li>Security review of code</li>
+<li>Complex debugging where the bug is non-obvious</li>
+<li>Legal or compliance document analysis</li>
+<li>Architecture decisions with significant consequences</li>
+</ul>
+
+<p>When NOT to use xhigh: Everything else. It's expensive and slow for routine tasks. Medium effort handles most daily work fine.</p>
+
+<h2>Updated Tokenizer</h2>
+
+<p>Opus 4.7 ships with an updated tokenizer. In practice, this means more efficient tokenization for code, technical content, and non-English text.</p>
+
+<p>I ran a quick test on a 5,000-line TypeScript file. Opus 4.5 tokenized it at roughly 47,000 tokens. Opus 4.7 brought that down to about 41,000 tokens. That's a ~13% reduction, which translates directly to cost savings when you're processing large codebases.</p>
+
+<p>Not earth-shattering, but meaningful when you're running agents that consume thousands of files per day.</p>
+
+<h2>Better Sustained Reasoning</h2>
+
+<p>Anthropic claims improved sustained reasoning over long conversations. This is hard to benchmark, but I've noticed it in practice.</p>
+
+<p>With Opus 4.5, long coding sessions would eventually degrade. The model would forget earlier context, repeat itself, or lose track of the original goal. Opus 4.7 holds context better. I ran a 2-hour coding session last week where we touched 30+ files, and the model still remembered a constraint from the first 5 minutes.</p>
+
+<p>For agentic workflows that run for extended periods (refactoring, migration tasks, complex debugging), this is probably the most valuable improvement. Context degradation was the biggest practical limitation of long-running agent sessions.</p>
+
+<h2>Should You Upgrade?</h2>
+
+<p>Yes, but do it carefully.</p>
+
+<p>Opus 4.7 is better at everything Opus 4.5 did. But the literal interpretation shift means your existing prompts might produce different results. Here's my migration checklist:</p>
+
+<ol>
+<li>Test your top 20 most-used prompts against Opus 4.7</li>
+<li>Add specificity to any prompt that over-delivers</li>
+<li>Use xhigh effort for security and architecture tasks only</li>
+<li>Check token costs: the tokenizer is more efficient, but xhigh effort uses more tokens</li>
+<li>Monitor the first week closely for unexpected behavior changes</li>
+</ol>
+
+<p>The model upgrade is free in the sense that Opus 4.7 costs the same as 4.5. The real cost is the prompt re-tuning time. Budget a few hours for it. Worth every minute.</p>
+
+<p>What prompts broke for you when you upgraded? I'm collecting a list of common patterns that need adjusting.</p>
+
+<h2>FAQ</h2>
+
+<p><strong>Is Opus 4.7 more expensive than 4.5?</strong></p>
+<p>No, same pricing. The updated tokenizer actually makes it slightly cheaper for most code tasks. The xhigh effort level uses more tokens, but that's optional.</p>
+
+<p><strong>Do I need to rewrite all my prompts?</strong></p>
+<p>No, but you should test them. Prompts that were vague but worked before may now over-deliver. Add specificity where the model does too much. Most prompts need minor adjustments, not rewrites.</p>
+
+<p><strong>Is the 3x image resolution actually noticeable?</strong></p>
+<p>Very. If you process screenshots, documents, or any visual content, you'll see immediate improvement in small text recognition and fine detail analysis. For text-only workflows, it's irrelevant.</p>

@@ -1,0 +1,127 @@
+---
+title: My agent forgot where we deploy. Here's how I fixed it.
+author: Jai Rod
+date: 2026-04-24
+category: AI Agents
+tags: ai-agents, memory, supersession-chains, sqlite
+status: draft
+kaizen-report: 2026-04-24
+---
+
+Last month my agent told me we deploy to us-east-1. We moved to eu-west-1 three weeks ago. Both facts were sitting in memory, and when the agent retrieved "deployment region" it got two conflicting answers.
+
+<p>This is the stale fact problem, and it gets worse the longer your agent runs. Every preference change, every renamed variable, every config update creates a conflict between old and new knowledge. Most people just delete the old fact. That works until you need to know when something changed, or who changed it, or what the value was before someone "fixed" it.</p>
+
+<p>Cloudflare released a pattern for this during Agents Week. They call it <strong>supersession chains</strong>. Instead of deleting old facts, you keep them and add a forward pointer to the new version. It's a linked list of fact evolution. The agent always knows which fact is current, and you keep the full audit trail.</p>
+
+<h2>Why deletion breaks down</h2>
+
+<p>I used to delete stale facts. It worked fine for a while. Then three things happened:</p>
+
+<p><strong>1. We lost audit history.</strong> Someone asked "when did we switch from AWS to GCP?" and I couldn't answer. The old fact was gone.</p>
+
+<p><strong>2. Concurrent sessions got confused.</strong> Agent A learned the new deployment target. Agent B still had the old one in context. Deleting the database record didn't fix B's working memory.</p>
+
+<p><strong>3. We couldn't undo mistakes.</strong> An agent "learned" a wrong fact and superseded the correct one. Both the wrong fact and the correct one were gone. We had to manually re-teach it.</p>
+
+<p>Deletion is destructive. Supersession chains are additive.</p>
+
+<h2>How it works</h2>
+
+<p>Each memory record gets a <code>superseded_by</code> field. When a fact changes, you set the old record's pointer to the new record's ID instead of deleting it:</p>
+
+<pre><code>fact_117b: region = "us-east-1"  →  superseded_by: fact_882a
+fact_882a: region = "eu-west-1"  →  superseded_by: fact_c43f
+fact_c43f: region = "ap-southeast-1" → superseded_by: NULL (current)</code></pre>
+
+<p>Find the current value: follow the chain to where <code>superseded_by</code> is NULL. See the history: traverse backwards from any node. Simple.</p>
+
+<h2>Building it with SQLite</h2>
+
+<p>We use libsql + FTS5 + embeddings for our memory system. Adding supersession chains took one schema change:</p>
+
+<pre><code>CREATE TABLE memories (
+    id TEXT PRIMARY KEY,
+    topic_key TEXT NOT NULL,
+    content TEXT NOT NULL,
+    type TEXT NOT NULL DEFAULT 'fact',
+    created_at TEXT NOT NULL DEFAULT (datetime('now')),
+    superseded_by TEXT,
+    session_id TEXT,
+    embedding BLOB,
+    FOREIGN KEY (superseded_by) REFERENCES memories(id)
+);
+
+-- Find current value for any topic (fast)
+CREATE INDEX idx_current
+    ON memories(topic_key, superseded_by)
+    WHERE superseded_by IS NULL;</code></pre>
+
+<p>The key insight is <code>topic_key</code>. "Deployment Region", "deploy region", and "what region do we deploy to" all normalize to the same key. When a new fact arrives with the same topic key as an existing current fact, you supersede instead of duplicate.</p>
+
+<h2>The write pattern</h2>
+
+<pre><code>async function upsertFact(memory, db) {
+    // Find current fact for this topic
+    const current = db.prepare(`
+        SELECT id FROM memories
+        WHERE topic_key = ? AND superseded_by IS NULL AND type = 'fact'
+        LIMIT 1
+    `).get(memory.topicKey)
+
+    if (current) {
+        // Point old fact to new one
+        db.prepare(`UPDATE memories SET superseded_by = ? WHERE id = ?`)
+          .run(memory.id, current.id)
+    }
+
+    // Insert new fact
+    db.prepare(`INSERT INTO memories (id, topic_key, content, type) VALUES (?, ?, ?, ?)`)
+      .run(memory.id, memory.topicKey, memory.content, memory.type)
+}</code></pre>
+
+<p>Reading the current fact is a single query: <code>WHERE topic_key = ? AND superseded_by IS NULL</code>. Traversing history means walking <code>superseded_by</code> backwards. It's simple SQL, no fancy infrastructure needed.</p>
+
+<h2>Combining with vector search</h2>
+
+<p>Supersession chains don't replace embeddings. They layer on top. When vector search surfaces an old fact (because the embedding matches the old phrasing better), you follow the chain forward to find the current version.</p>
+
+<pre><code>async function searchMemories(query) {
+    const candidates = await vectorSearch(query, { limit: 20 })
+
+    // Resolve any stale facts to their current version
+    return candidates.map(m =&gt; {
+        if (m.superseded_by) return followChain(m.superseded_by)
+        return m
+    })
+}</code></pre>
+
+<p>This is the retrieval pattern that matters. The old phrasing might match the query better semantically, but you always return the current truth.</p>
+
+<h2>What to supersede vs what to keep immutable</h2>
+
+<p><strong>Supersede:</strong> facts that change (preferences, config, team members, deployment targets). Instructions that evolve (coding standards, review criteria). Anything auditable.</p>
+
+<p><strong>Don't supersede:</strong> events ("deployed v2.3 on April 10" happened, it doesn't change). Tasks (ephemeral, just expire them). Raw conversation (too noisy, extract facts first).</p>
+
+<p>Cloudflare's system uses a four-type taxonomy: facts, events, instructions, tasks. Only facts and instructions get supersession chains. Events are immutable. Tasks expire. That's the right split.</p>
+
+<h2>Why this matters</h2>
+
+<p>The old model for agent memory was "remember everything, search with embeddings." The new model is structured: classify memories by type, key them by topic, handle versioning explicitly. Supersession chains are one piece of that, but they're the piece that solves the most painful problem. Facts change. Your memory system should track how they change, not just overwrite the old version.</p>
+
+<p>The implementation fits in a single SQLite table. The query patterns are simple joins. The hard part isn't the code. It's deciding what counts as a "fact" versus an "event," and normalizing topic keys consistently. Get those right and the chains take care of themselves.</p>
+
+<h2>FAQ</h2>
+
+<p><strong>Does this work with existing vector stores?</strong><br>
+Yes. Add a <code>superseded_by</code> column to your existing memory table. The chain logic is pure SQL.</p>
+
+<p><strong>What if two agents update the same fact simultaneously?</strong><br>
+Last-write-wins at the chain level. Both writes create new chain nodes pointing to the same predecessor. The one with the later timestamp wins. You can detect conflicts by checking for multiple nodes with the same predecessor.</p>
+
+<p><strong>How much storage does this add?</strong><br>
+Negligible. You're keeping old facts instead of deleting them, but facts are small. A year of fact changes for our system is maybe 500KB.</p>
+
+<p><strong>Sources:</strong><br>
+<a href="https://blog.cloudflare.com/introducing-agent-memory/">Cloudflare Agent Memory</a></p>

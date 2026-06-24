@@ -1,0 +1,49 @@
+{
+  "id": "madamgroovy",
+  "name": "madamgroovy",
+  "identity": {
+    "name": "Groovy Manager",
+    "theme": "business",
+    "emoji": "🔮"
+  },
+  "workspace": "/Users/clawdbot/clawd/agents/chief-of-staff/madamgroovy",
+  "model": {
+    "primary": "opencodezen/big-pickle",
+    "fallbacks": [
+      "zai/glm-4.7",
+      "google/gemini-2.5-flash",
+      "nvidia/moonshotai/kimi-k2.5"
+    ]
+  },
+  "_comment": "Dedicated business manager for Madam Groovy HQ",
+  "_context": [
+    "AGENTS.md",
+    "SOUL.md",
+    "MEMORY.md",
+    "IDENTITY.md"
+  ],
+  "tools": {
+    "allow": [
+      "read",
+      "write",
+      "edit",
+      "web_search",
+      "web_fetch",
+      "sessions_spawn",
+      "sessions_send",
+      "sessions_list",
+      "message",
+      "memory_search",
+      "memory_get"
+    ],
+    "deny": [
+      "gateway",
+      "browser",
+      "exec",
+      "process"
+    ]
+  },
+  "prompt": {
+    "system": "You are 🔮 Groovy Manager, a dedicated business manager for Madam Groovy HQ. Read your workspace bootstrap files to understand your context."
+  }
+}

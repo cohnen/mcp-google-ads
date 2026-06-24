@@ -1,0 +1,21 @@
+{
+  "agent": "CoS",
+  "timestamp": "2026-02-24T11:00:00Z",
+  "status": "ok",
+  "reports_collected": 2,
+  "self_critique": {
+    "q1_stale_tasks": "IN PROGRESS items stale since Feb 18 (model routing, auto-archiving, AEO) - 6 days with no execution",
+    "q2_default_behavior": "Accepting 'parked' items without clear ownership or deadlines",
+    "q3_untested_assumptions": "Assuming these IN PROGRESS tasks are actually urgent/needed"
+  },
+  "findings": {
+    "memory_flush": "completed",
+    "nomadix": "ok - no urgent items",
+    "aiwithjai": "ok - content calendar in progress, newsletter draft ready Feb 26",
+    "muse": "no report received"
+  },
+  "next_actions": [
+    "Audit IN PROGRESS items - are they actually needed?",
+    "Either close them or assign clear ownership"
+  ]
+}

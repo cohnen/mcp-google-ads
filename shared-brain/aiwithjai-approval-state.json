@@ -1,0 +1,41 @@
+{
+  "last_updated": "2026-03-10T17:22:00-06:00",
+  "phase": "ideas",
+  "post_ideas": [
+    {
+      "id": 1,
+      "concept": "Most people think AI agents are experimental. OpenClaw just proved they're infrastructure.",
+      "angle": "Mainstream moment - Wikipedia entry + DigitalOcean 1-Click Deploy signals graduation from niche to critical infrastructure",
+      "hook_pattern": "Most people [do X]. Here's how to fix that.",
+      "signal_source": "OpenClaw hits Wikipedia + DigitalOcean 1-Click Deploy"
+    },
+    {
+      "id": 2,
+      "concept": "Security risks are the elephant in the AI agent room. Here's what OpenClaw gets right.",
+      "angle": "Address the Medium viral article concerns by positioning OpenClaw as security-first with isolation, permission reviews, and skill vetting",
+      "hook_pattern": "X is changing. Here's what nobody's talking about.",
+      "signal_source": "OpenClaw gains Wikipedia entry + viral Medium article on AI agent security risks"
+    },
+    {
+      "id": 3,
+      "concept": "I watched my heartbeat cron fail 553 times. Here's what it taught me about model routing.",
+      "angle": "Technical post on the cost of ambiguous defaults - design flaw exposed, explicit routing policy needed for reliable automation",
+      "hook_pattern": "I [did something]. Here's what I learned.",
+      "signal_source": "Model routing design flaw exposed — heartbeat crons fail without explicit model specification"
+    },
+    {
+      "id": 4,
+      "concept": "A local government just defied Beijing to back AI. Why that matters for every founder.",
+      "angle": "Geopolitical storytelling - Shenzhen subsidizing OpenClaw despite Beijing security warnings shows perceived economic value trumps policy",
+      "hook_pattern": "X is changing. Here's what nobody's talking about.",
+      "signal_source": "Shenzhen subsidizes OpenClaw AI ecosystem despite Beijing security warnings"
+    },
+    {
+      "id": 5,
+      "concept": "My old dashboard was pretty useless. I deployed TenacitOS and got actual control.",
+      "angle": "Real infrastructure upgrade - TenacitOS mission control (674 GitHub stars) replaced the old port 3000 dashboard with agent dashboard, cron manager, memory browser, file editor",
+      "hook_pattern": "I [did something]. Here's what I learned.",
+      "signal_source": "TenacitOS mission control deployed at localhost:3000 — replaces useless dashboard"
+    }
+  ]
+}

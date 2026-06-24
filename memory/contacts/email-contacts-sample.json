@@ -1,0 +1,71 @@
+{
+  "steve@sylvansport.com": {
+    "email": "steve@sylvansport.com",
+    "name": "Steve Conley",
+    "first_contact": "2026-02-20",
+    "last_contact": "2026-02-24",
+    "total_emails_sent": 5,
+    "total_emails_received": 3,
+    "replies_received": 2,
+    "subjects": [
+      "SylvanSport Partnership - Fabric Sourcing",
+      "Re: SylvanSport Partnership - Fabric Sourcing",
+      "Meeting follow-up: Feb 26 call"
+    ],
+    "tags": ["partner"]
+  },
+  "patrick@sylvansport.com": {
+    "email": "patrick@sylvansport.com",
+    "name": "Patrick Kennedy",
+    "first_contact": "2026-02-22",
+    "last_contact": "2026-02-21",
+    "total_emails_sent": 3,
+    "total_emails_received": 2,
+    "replies_received": 1,
+    "subjects": [
+      "Fabric specs request",
+      "Re: Fabric specs request"
+    ],
+    "tags": ["team"]
+  },
+  "customer@example.com": {
+    "email": "customer@example.com",
+    "name": "John Smith",
+    "first_contact": "2026-01-15",
+    "last_contact": "2026-01-20",
+    "total_emails_sent": 2,
+    "total_emails_received": 1,
+    "replies_received": 0,
+    "subjects": [
+      "Tent order inquiry"
+    ],
+    "tags": ["customer"]
+  },
+  "prospect@example.com": {
+    "email": "prospect@example.com",
+    "name": "Jane Doe",
+    "first_contact": "2026-02-01",
+    "last_contact": "2026-02-01",
+    "total_emails_sent": 1,
+    "total_emails_received": 0,
+    "replies_received": 0,
+    "subjects": [
+      "Partnership inquiry"
+    ],
+    "tags": ["prospect"]
+  },
+  "friend@example.com": {
+    "email": "friend@example.com",
+    "name": "Mike Johnson",
+    "first_contact": "2026-02-10",
+    "last_contact": "2026-02-10",
+    "total_emails_sent": 2,
+    "total_emails_received": 2,
+    "replies_received": 1,
+    "subjects": [
+      "Coffee catchup?",
+      "Re: Coffee catchup?"
+    ],
+    "tags": ["personal"]
+  }
+}

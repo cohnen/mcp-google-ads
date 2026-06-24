@@ -1,79 +1,84 @@
-# Python-generated files
-__pycache__/
-*.py[oc]
-build/
-dist/
-wheels/
-*.egg-info/
-*.egg
-
-# Virtual environments
+# Dependencies (re-installable)
+node_modules/
 .venv/
 venv/
-ENV/
-env/
-.env
+vendor/
+__pycache__/
+*.pyc
 
-# Environment and credentials
-.env
-*.env
-service_account_credentials.json
-credentials.json
-token.json
+# Build output
+dist/
+.next/
+out/
+build/
 
-# Editor-specific files
-.vscode/
-.idea/
-*.sublime-*
-*.swp
-*.swo
-*~
-
-# OS-specific files
+# OS junk
 .DS_Store
 Thumbs.db
-desktop.ini
 
-# Testing and coverage
-.coverage
-.coverage.*
-htmlcov/
-.pytest_cache/
-.tox/
-nosetests.xml
-coverage.xml
-*.cover
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
 
-# Documentation
-docs/_build/
-site/
+# Chrome profiles (browser data)
+chrome-profile-x/
+chrome-profile*/
 
-# Logs
+# Large generated files / temp
+tmp/
+*.tmp
 *.log
 
-google_ads_token.json
-nomadixgear-parse-emails-4a20c1d08701.json
+# SEO reports (regeneratable)
+seo-reports/
+hermes-agent/seo-reports/
 
-uv.lock
+# Secrets
+.env
+.env.*
 
-logs
-npm-debug.log*
-yarn-debug.log*
-yarn-error.log*
-dev-debug.log
-# Dependency directories
-node_modules/
-# Environment variables
-# Editor directories and files
-.idea
-.vscode
-*.suo
-*.ntvs*
-*.njsproj
-*.sln
-*.sw?
-# OS specific
+# Symlinked skills (points to ~/.claude/skills, outside repo)
+.agents/skills/
+.claude/skills/
+.agents/skills.bak/
+.claude/skills.bak/
+.agents/skills/gsap/SKILL.md
+**/.claude/skills/
+*.pem
+*.key
+credentials.json
+token.json
+google-token.json
 
-# Task files
-# tasks.json
-# tasks/ 
+# Binary blobs (re-downloadable)
+*.a
+*.so
+*.dylib
+
+# Coverage
+coverage/
+.nyc_output/
+
+# Cache
+.cache/
+.parcel-cache/
+.eslintcache
+
+# Uploads
+uploads/
+
+# ChatGPT transcripts (different user ownership, permission issues)
+chatgpt transcripts/
+
+# SQLite databases (auto-generated, binary, not diffable)
+*.sqlite
+*.sqlite-shm
+*.sqlite-wal
+
+# Typefully config (contains API key)
+.typefully/
+memory/memory.sqlite
+chatgpt transcripts/conversations.json
+businesses/natureshares/open-design/

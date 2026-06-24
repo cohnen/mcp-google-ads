@@ -1,0 +1,135 @@
+name: Topic Cluster Discovery
+description: Discover topic clusters from existing podcast transcripts using NLM mindmaps. Generates article briefs per cluster node, deduplicates against existing pipelines, and batch-stamps podcast-to-blog pipelines for each new topic. Phase 1 of the content machine.
+
+variables:
+  - name: brand
+    required: true
+    description: Brand directory slug (e.g. madamgroovy)
+  - name: source_slug
+    required: true
+    description: Source podcast topic slug with existing transcripts (e.g. stop-chasing-unavailable-guys)
+  - name: tenant
+    description: Tenant filter (defaults to brand)
+  - name: max_clusters
+    default: "10"
+    description: Max cluster topics to extract and stamp
+  - name: status
+    default: draft
+    description: Publish status for stamped pipelines
+  - name: funnel_id
+    required: false
+    description: Funnel ID (A-M). Passed through to all spawned blog-social stamps.
+
+tasks:
+  - id: discover-clusters
+    title: "Kanban: Discover topic clusters: {{source_slug}}"
+    assignee: harper
+    priority: 3
+    skills: [nlm-cli]
+    body: |
+      Discover topic clusters from existing podcast transcripts for **{{brand}}**, source **{{source_slug}}**.{{#funnel_id}}
+
+      FUNNEL: All clusters serve funnel {{funnel_id}}. Read funnels/{{funnel_id}}-*.md for CTA and conversion path.
+      Each brief must specify: funnel_id={{funnel_id}}, buyer_stage, cta, icp_segment.{{/funnel_id}}
+
+      **1. Create or reuse NLM notebook**
+      Load the `nlm-cli` skill first.
+      - Check for existing notebook: `/Users/Shared/clawd/newsletter/brands/{{brand}}/content/03-production/seo/06-article-briefs/{{source_slug}}/nlm-notebook.json`
+      - If exists, reuse the notebook ID
+      - If not, create one: `nlm create "{{brand}}: {{source_slug}} clusters"`
+      - Add ALL transcripts from `/Users/Shared/clawd/newsletter/brands/{{brand}}/content/01-research/podcast/{{source_slug}}/` as sources
+      - Save notebook ID to `nlm-notebook.json`
+
+      **2. Generate mindmap**
+      Run a mindmap query to extract topic clusters:
+      ```
+      nlm mindmap <notebook_id> --query "Extract the top {{max_clusters}} distinct psychological patterns, relationship dynamics, and personal growth topics discussed across these episodes. Focus on topics that could each become standalone SEO articles targeting different search intents."
+      ```
+
+      **3. Parse clusters**
+      From the mindmap output, extract top-level topics only (no recursive sub-clustering). Each topic becomes a potential podcast-to-blog pipeline.
+      Save to: `/Users/Shared/clawd/newsletter/brands/{{brand}}/content/03-production/seo/06-article-briefs/{{source_slug}}/nlm-topic-clusters.json`
+
+      Format:
+      ```json
+      {
+        "source_slug": "{{source_slug}}",
+        "brand": "{{brand}}",
+        "notebookId": "<id>",
+        "clusters": [
+          {
+            "topic": "Attachment Style Dynamics",
+            "slug": "attachment-style-dynamics",
+            "keywords": ["attachment styles", "anxious attachment", "avoidant attachment"],
+            "type": "hub"
+          }
+        ]
+      }
+      ```
+
+      **4. Generate brief per cluster**
+      For each cluster topic (top {{max_clusters}} only), query NLM for a focused brief:
+      ```
+      nlm query <notebook_id> --query "Generate a detailed article brief about [cluster topic]. Include: primary keyword, 5 secondary keywords, 6 H2 sections with H3 subsections, key insights with source citations, named frameworks, 5 FAQ questions with answers."
+      ```
+      Save each to: `/Users/Shared/clawd/newsletter/brands/{{brand}}/content/03-production/seo/06-article-briefs/<cluster-slug>/nlm-brief.md`
+
+      **5. Build batch stamp file**
+      Generate a JSON file at `/Users/Shared/clawd/newsletter/brands/{{brand}}/content/03-production/seo/06-article-briefs/{{source_slug}}/batch-stamp.json`:
+      ```json
+      [
+        {"brand": "{{brand}}", "podcast_slug": "attachment-style-dynamics", "tenant": "{{brand}}", "status": "{{status}}"{{#funnel_id}}, "funnel_id": "{{funnel_id}}"{{/funnel_id}}},
+        {"brand": "{{brand}}", "podcast_slug": "phantom-ex-phenomenon", "tenant": "{{brand}}", "status": "{{status}}"{{#funnel_id}}, "funnel_id": "{{funnel_id}}"{{/funnel_id}}}
+      ]
+      ```
+      Only include clusters that don't already have a published article or active pipeline.
+
+      **6. Complete**
+      ```bash
+      bun /Users/clawdbot/clawd/workspace/kimaki-kanban/src/cli.mjs complete {{task_id}} --summary "discovered N topic clusters, generated M briefs, built batch stamp file"
+      ```
+
+  - id: batch-stamp
+    title: "Kanban: Batch stamp pipelines: {{source_slug}}"
+    assignee: harper
+    parents: [discover-clusters]
+    priority: 2
+    body: |
+      Batch stamp podcast-to-blog pipelines from the cluster discovery for **{{brand}}**.
+
+      **1. Run batch stamp**
+      ```
+      bun /Users/clawdbot/clawd/workspace/kimaki-kanban/src/cli.mjs stamp-batch podcast-to-blog \
+        --file /Users/Shared/clawd/newsletter/brands/{{brand}}/content/03-production/seo/06-article-briefs/{{source_slug}}/batch-stamp.json \
+        --db /Users/clawdbot/.kimaki/kanban.db
+      ```
+
+      **2. Handle results**
+      - Report how many pipelines were stamped vs skipped (duplicates)
+      - For skipped entries, note they already have existing pipelines
+      - For stamped entries, list the task IDs so they can be tracked
+
+      **3. Verify**
+      Check that the dispatcher will pick up the new tasks:
+      ```
+      bun /Users/clawdbot/clawd/workspace/kimaki-kanban/src/cli.mjs ready --db /Users/clawdbot/.kimaki/kanban.db
+      ```
+
+      **4. Complete**
+      ```bash
+      bun /Users/clawdbot/clawd/workspace/kimaki-kanban/src/cli.mjs complete {{task_id}} --summary "batch stamped N pipelines, M skipped (duplicates)"
+      ```
+
+  # Tournament Mode (Quality Gate v2.0)
+  #
+  # For any task that produces high-impact short-form copy (headlines, subject lines,
+  # hooks, CTAs, social post first lines), run the copywriting tournament BEFORE
+  # standard quality-gate:
+  #
+  # 1. Generate 3-5 variants
+  # 2. Spawn 5 parallel judge subagents (skeptic, scanner, buyer, expert, outsider)
+  #    Each loads persona from: ~/.claude/skills/quality-gate/judge-personas/{name}.md
+  # 3. Aggregate scores, pick winner
+  # 4. Winner enters standard quality-gate (single reviewer, pass/fail)
+  #
+  # See: Skill quality-gate for full tournament prompt templates and integration patterns.

@@ -1,0 +1,19 @@
+{
+  "name": "clawd",
+  "version": "1.0.0",
+  "description": "",
+  "main": "test-dhl-playwright.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "@playwright/test": "^1.58.2",
+    "@steipete/summarize": "^0.11.1",
+    "better-sqlite3": "^12.9.0",
+    "twitter-api-v2": "^1.29.0"
+  }
+}

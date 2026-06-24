@@ -1,0 +1,51 @@
+{
+  "platform": "telegram",
+  "version": "1.0.0",
+  "description": "Agent-to-group routing for Telegram. One group per agent role.",
+  "bot_username": "your_bot_username_bot",
+  "routing": [
+    {
+      "agent_id": "support-agent",
+      "chat_name": "AI Support",
+      "chat_id": "-100XXXXXXXXXX",
+      "chat_type": "supergroup",
+      "permissions": ["read_messages", "send_messages", "pin_messages"],
+      "thread_mode": false,
+      "description": "Customer support triage and resolution"
+    },
+    {
+      "agent_id": "lead-qualifier",
+      "chat_name": "AI Leads",
+      "chat_id": "-100XXXXXXXXXX",
+      "chat_type": "supergroup",
+      "permissions": ["read_messages", "send_messages"],
+      "thread_mode": false,
+      "description": "Inbound lead scoring and enrichment"
+    },
+    {
+      "agent_id": "research-analyst",
+      "chat_name": "AI Research",
+      "chat_id": "-100XXXXXXXXXX",
+      "chat_type": "supergroup",
+      "permissions": ["read_messages", "send_messages", "send_documents"],
+      "thread_mode": false,
+      "description": "Research briefs and decision support"
+    },
+    {
+      "agent_id": "data-entry",
+      "chat_name": "AI Data Entry",
+      "chat_id": "-100XXXXXXXXXX",
+      "chat_type": "supergroup",
+      "permissions": ["read_messages", "send_messages", "send_documents"],
+      "thread_mode": false,
+      "description": "Automated data extraction and loading"
+    }
+  ],
+  "shared_chats": [
+    {
+      "chat_name": "AI Ops",
+      "chat_id": "-100XXXXXXXXXX",
+      "purpose": "System alerts, health checks, deployment notifications"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "id": "harper",
+  "name": "Harper",
+  "tools": {
+    "read": true,
+    "write": true,
+    "edit": true,
+    "exec": true,
+    "web_search": true,
+    "web_fetch": true,
+    "spawn": true,
+    "message": true
+  },
+  "compaction": {
+    "mode": "safeguard",
+    "threshold": 0.85,
+    "reserveTokens": 24000,
+    "memoryFlushSoftThreshold": 4000,
+    "memoryFlushPrompt": "Write durable memories to Inkstone now. Focus on: brand voice changes, production workflow updates, performance insights, and lessons learned."
+  },
+  "bindings": [
+    {
+      "type": "discord",
+      "channel": "1503480258442301571"
+    }
+  ],
+  "workspace": "/Users/clawdbot/clawd/businesses/harper/",
+  "_comment": "Multi-brand content writer. Identity/rules in .opencode/prompts/harper.txt. Memory via Inkstone shared DB with /businesses/harper namespace."
+}

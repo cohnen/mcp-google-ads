@@ -1,0 +1,625 @@
+name: Content Campaign (NLM-Grounded + Full Quality Stack)
+description: >
+  Full content pipeline with NLM-grounded drafts and the 10-layer Content Quality Standard.
+  Research → NLM draft → hooks → polish → enrich → publish → index → distribute → linkbacks.
+  NLM writes the article from real sources. Our skills layer applies hooks, voice DNA,
+  humanizer, and quality gate. Every asset produces narrative + AEO pair.
+  See: workspace/kimaki-kanban/content-quality-standard.md for the full spec.
+  See: workspace/kimaki-kanban/copywriting-frameworks.md for framework explanations.
+  Brand-agnostic.
+
+variables:
+  - name: topic
+    required: true
+    description: The content topic or keyword focus
+  - name: tenant
+    required: true
+    description: Brand/project tenant name (maps to a kimaki project)
+  - name: audience
+    default: general
+    description: Target audience for the content
+  - name: platforms
+    default: twitter,linkedin,reddit,medium
+    description: Comma-separated list of social platforms
+  - name: article_type
+    default: standard
+    description: "Article type: standard, vs (comparison), alternatives (roundup), storytelling, how_to, guide"
+  - name: language
+    default: en
+    description: "Article language code: en, es, fr, etc."
+  - name: funnel_id
+    required: false
+    description: Funnel ID (A-M) from the brand's funnels/ directory.
+  - name: funnel_stage
+    default: MOFU
+    description: "Funnel stage: TOFU, MOFU, or BOFU. Determines narrative arc, CTA, copywriting framework."
+  - name: narrative_arc
+    required: false
+    description: "Override narrative arc. Auto-selected by funnel_stage if not set."
+  - name: icp_segment
+    required: false
+    description: "ICP segment this article targets (e.g. backpackers, car-campers, resort-managers). Drives pain points, language, and CTA."
+  - name: cluster_node_id
+    required: false
+    description: "Node ID in brand/topic-clusters.json. Used for internal linking and status tracking."
+  - name: copywriting_framework
+    required: false
+    description: "Override copywriting framework. Auto-selected by funnel stage + keyword intent if not set: TOFU+informational=Slippery Slide, TOFU+problem=PAS, MOFU=Storytelling, BOFU+transactional=BAB, BOFU+comparison=AIDA."
+
+tasks:
+  # ── LAYER 1: INTELLIGENCE ───────────────────────────────────
+
+  - id: research
+    title: "Research: {{topic}}"
+    assignee: researcher
+    skills: [keyword-research, subreddit-pain-extraction, competitive-intel, audience-research]
+    priority: 3
+    body: |
+      Research keywords, content gaps, pain points, and audience language for "{{topic}}" targeting {{audience}}.
+      This is Layer 1 of the Content Quality Standard. Gather ALL intelligence before NLM drafting.
+      Reference: workspace/kimaki-kanban/content-quality-standard.md
+
+      Call load-business-context with include_funnels: true before starting.
+      {{#funnel_id}}
+      FUNNEL: This content serves funnel {{funnel_id}}. Read funnels/{{funnel_id}}-*.md for CTA, buyer stage, and ICP segment.
+      All research must align with this funnel's conversion path and ICP.{{/funnel_id}}
+
+      **1. Keyword research + intent classification**
+      Run keyword research for search volume, competition data, and SERP gaps.
+      Classify each keyword by intent:
+        - informational (how to, what is, best) → TOFU
+        - evaluation (comparison, review, vs) → MOFU
+        - transactional (buy, price, get) → BOFU
+      The intent classification determines the copywriting framework (see below).
+
+      **2. PAA extraction (CRITICAL for AEO version)**
+      Extract ALL People Also Ask questions from Google SERPs for the primary keyword.
+      Save these verbatim. The AEO version of the article uses these EXACT questions as H2 headings.
+      If PAA questions are not available (new/niche keyword), generate 5-7 questions from related searches.
+
+      **3. Pain point extraction**
+      Mine Reddit for pain points around "{{topic}}". Extract verbatim "pain phrases" buyers actually use.
+      These phrases go directly into the article and into the NLM prompt.
+
+      **4. ICP language bank**
+      {{#icp_segment}}
+      Target ICP: {{icp_segment}}. Build a phrase bank of exact words/phrases
+      this specific segment uses to describe their problem.
+      {{/icp_segment}}
+      {{^icp_segment}}
+      Build a phrase bank of exact words/phrases the target audience uses.
+      {{/icp_segment}}
+
+      **5. Competitor gap analysis**
+      Check who ranks, what angles they take, what they miss.
+      Identify the content gap this article fills.
+
+      **6. Copywriting framework selection**
+      Based on funnel stage + keyword intent, select the copywriting framework:
+        - TOFU + informational → Slippery Slide (maximize read-through)
+        - TOFU + problem-aware → PAS (Problem-Agitate-Solve)
+        - MOFU + evaluation → Storytelling / Hero's Journey
+        - BOFU + transactional → BAB (Before-After-Bridge)
+        - BOFU + comparison → AIDA (Attention-Interest-Desire-Action)
+      See: workspace/kimaki-kanban/copywriting-frameworks.md for framework explanations.
+      The selected framework is passed to the NLM prompt in the next task.
+      Selected framework: {{copywriting_framework}} (or auto-selected above).
+
+      **7. Topic cluster lookup**
+      Read brand/topic-clusters.json if it exists. Find the node matching this topic
+      (or create a new one). Note:
+        - Parent node (for WP category assignment and internal linking)
+        - Child nodes (for deep-dive candidates)
+        - Sibling nodes (for related content links)
+      {{#cluster_node_id}}
+      Cluster node ID: {{cluster_node_id}}. Update status to "in_progress" in topic-clusters.json.
+      {{/cluster_node_id}}
+
+      **8. Internal link map**
+      Read brand/link-map.json. Note which pages this article should link to
+      and which pages should link back to this article.
+
+      Produce a combined research brief with:
+        - Keywords with intent classification
+        - PAA questions (verbatim, for AEO structure)
+        - Pain phrases (verbatim, for article body)
+        - ICP language bank
+        - Competitive gaps
+        - Selected copywriting framework + explanation
+        - Funnel metadata (stage, CTA, arc)
+        - Topic cluster node info (parent, children, siblings)
+        - Internal link targets
+      Save output to the brand's content directory.
+
+  # ── LAYER 2: NLM GROUNDING (NEW) ────────────────────────────
+
+  - id: nlm_draft
+    title: "NLM draft: {{topic}}"
+    assignee: writer
+    skills: [nlm-cli]
+    parents: [research]
+    priority: 3
+    body: |
+      Use NLM to write a grounded article draft from real expert sources.
+      NLM produces raw content. Our skills layer (hooks, voice DNA, humanizer) shapes it later.
+
+      Load the nlm-cli skill first. Run `nlm login --check` to verify auth.
+
+      **1. Find and add sources**
+      Find relevant sources for "{{topic}}":
+        - Search YouTube for expert videos on the topic
+        - Search for podcast episodes (Podscan API or web search)
+        - Find authoritative articles and studies
+      Target 5-10 quality sources.
+
+      **2. Create or reuse NLM notebook**
+      Check if a notebook exists for this cluster (read brand/topic-clusters.json for notebook_id).
+      If not, create one:
+        ```
+        nlm notebook create "{{tenant}}: {{topic}}"
+        ```
+      Add all sources:
+        ```
+        nlm source add <notebook_id> --url "https://youtube.com/watch?v=..."
+        nlm source add <notebook_id> --url "https://example.com/article"
+        nlm source add <notebook_id> --file "path/to/transcript.txt"
+        ```
+      Also upload the copywriting frameworks reference:
+        ```
+        nlm source add <notebook_id> --file "workspace/kimaki-kanban/copywriting-frameworks.md"
+        ```
+      Wait 30-60 seconds for indexing after adding sources.
+      Save notebook_id to brand/topic-clusters.json.
+
+      **3. Generate or update mindmap**
+      Run mindmap creation to extract topic clusters:
+        ```
+        nlm mindmap create <notebook_id> --title "{{topic}} clusters"
+        ```
+      Parse the mindmap output. Save new nodes to brand/topic-clusters.json
+      (status: not_started, depth_level based on tree position).
+
+      **4. Query NLM for NARRATIVE version**
+      Use the copywriting framework selected in research ({{copywriting_framework}}).
+      Include the framework explanation INLINE in the prompt (NLM may not know the method by name).
+
+      ```
+      nlm report create <notebook_id> \
+        --format "Create Your Own" \
+        --prompt "Write a {{article_type}} article about {{topic}} for {{audience}} audience.
+
+      COPYWRITING FRAMEWORK: [Insert framework name and explanation here from copywriting-frameworks.md]
+
+      REQUIREMENTS:
+      - Primary keyword: [from research brief]
+      - Pain points to address: [verbatim pain phrases from research]
+      - Narrative arc: {{narrative_arc}}
+      - 1500-2500 words
+      - H2/H3 heading hierarchy with SEO keywords
+      - Include named frameworks and specific data from your sources
+      - Include quotable insights and stats with citations
+      - End with 5 FAQ questions and answers
+
+      Write the complete article." \
+        -y
+      ```
+      Save the narrative draft output.
+
+      **5. Query NLM for AEO version**
+      Structure around the PAA questions extracted in research. This version targets AI answer engines.
+
+      ```
+      nlm report create <notebook_id> \
+        --format "Create Your Own" \
+        --prompt "Create an AEO (Answer Engine Optimization) version about {{topic}}.
+      This version is designed to be cited by AI answer engines (ChatGPT, Perplexity, Google AI Overviews).
+
+      Structure around these EXACT questions from Google People Also Ask:
+      [Insert PAA questions verbatim from research brief]
+
+      For each question:
+      - H2 = the exact PAA phrasing (word for word)
+      - Answer: 150-300 words, direct and citable
+      - Include specific data points and named frameworks from your sources
+      - Include quotable stats
+      - End with a summary sentence that captures the key takeaway
+
+      If there are fewer than 5 PAA questions, generate additional questions from your sources." \
+        -y
+      ```
+      Save the AEO draft output.
+
+      **6. Save outputs**
+      Save to the brand's content directory:
+        - narrative-draft.md (from NLM narrative query)
+        - aeo-draft.md (from NLM AEO query)
+        - nlm-sources-used.json (sources NLM cited)
+        - nlm-notebook-id.txt (for future deep-dives)
+
+      These drafts are RAW. The hooks task generates titles, the polish task applies voice DNA and humanizer.
+
+  # ── LAYER 3: HOOKS (AFTER NLM OUTLINE) ──────────────────────
+
+  - id: hooks
+    title: "Generate hooks: {{topic}}"
+    assignee: writer
+    skills: [hook-generator]
+    parents: [nlm_draft]
+    priority: 3
+    body: |
+      Generate hooks that FIT the NLM-generated outline and incorporate SEO keywords.
+      This is Layer 3 of the Content Quality Standard.
+      Hooks come AFTER the NLM draft because titles must match the actual content.
+
+      Load the research brief (keywords, PAA questions, pain phrases) AND the NLM draft.
+
+      **Tournament mode**: Generate 5+ hook variants, run through 5 parallel quality-gate
+      judge personas (skeptic, scanner, buyer, expert, outsider). Winner proceeds to standard quality-gate.
+      See: Skill quality-gate tournament mode.
+
+      Load hook-generator skill and follow its full workflow:
+      1. Read the NLM narrative draft to understand the actual content and angle.
+      2. Feed the research brief as source context (keywords, pain phrases, ICP language).
+      3. Generate hooks that:
+         - Match the actual NLM content (not generic to the topic)
+         - Incorporate the primary SEO keyword naturally
+         - Work as the article title AND the first social post line
+         - Create curiosity without clickbait
+         - Fit the copywriting framework tone ({{copywriting_framework}})
+      4. Generate across all 6 Sentence Strategies + 6 Formulas with Spice Mixing.
+      5. Include Contrarian Angles where appropriate.
+      6. Platform-match hooks for {{platforms}}.
+      7. Score all options.
+
+      Present top 3-5 hooks to user in Discord ranked by score.
+      **BLOCK this task — do NOT proceed to polish until user picks a hook.**
+
+      Hook rules: No em dashes. No colons in hooks. Under 15 words preferred.
+      The approved hook becomes the article title and first social post line.
+      Also generate 2-3 subtitle/subheading variants for the approved hook.
+
+  # ── LAYER 4: POLISH (REPLACES write + validate) ─────────────
+
+  - id: polish
+    title: "Polish NLM draft: {{topic}}"
+    assignee: writer
+    skills: [seo-content, blog-publish-pipeline, schema-markup, marketing-psychology, voice-brand-alignment, humanizer, concreteness-fixer, quality-gate]
+    parents: [hooks]
+    priority: 2
+    body: |
+      Polish the NLM-generated draft. Apply hooks, voice DNA, humanizer, and quality gate.
+      This is Layer 4 of the Content Quality Standard.
+      The agent does NOT write from scratch. The agent refines NLM output.
+
+      **Inputs:**
+      - NLM narrative draft (from nlm_draft task)
+      - NLM AEO draft (from nlm_draft task)
+      - Approved hook + subtitles (from hooks task)
+      - Research brief (keywords, PAA questions, pain phrases, ICP language)
+
+      **POLISH SEQUENCE (run in order):**
+
+      1. **Apply hooks**
+         - Replace NLM title with approved hook
+         - Add approved subtitles as H2 where appropriate
+         - Ensure the hook works as the opening line (narrative version)
+
+      2. **Voice-brand-alignment pass**
+         Load voice-brand-alignment skill. Load brand voice DNA from brand/voice-profile.md
+         or brand/voice-dna.json (whichever exists).
+         Verify the article matches brand voice. Fix any voice drift.
+         NLM does not know the brand voice. Our voice DNA system enforces it here.
+
+      3. **Humanizer pass**
+         Load humanizer skill. Strip ALL 24 AI writing patterns:
+         - Content patterns: significance inflation, promotional language, vague attributions, rule of three, generic conclusions
+         - Language patterns: AI vocabulary, copula avoidance, negative parallelisms, elegant variation, false ranges, passive voice
+         - Style patterns: em dashes (ZERO TOLERANCE), bold overuse, title case in headings
+         - Communication patterns: chatbot artifacts, sycophantic tone, filler phrases
+         Verify: zero em dashes, average sentence length under 15 words.
+
+      4. **Concreteness fixer**
+         Load concreteness-fixer skill. Replace vague abstract NLM language with specific concrete details.
+         NLM tends toward generalities. Make everything specific.
+
+      5. **Structure verification (Layer 3)**
+         - SEO heading hierarchy: H2 to H3, no skipped levels, keyword in first H2
+         - AEO pair exists (narrative + Q&A versions, both polished)
+         - AEO version uses PAA questions as H2 headings (verbatim from research)
+         - Schema markup: Article + FAQPage (HowTo for guides, ItemList for roundups)
+         - Internal links: insert per link-map.json and topic-clusters.json
+           - Link to parent WP category (= cornerstone/hub)
+           - Link to sibling nodes (related articles in same cluster branch)
+
+      6. **Story verification (Layer 4)**
+         - Narrative arc: {{narrative_arc}}
+         - Emotional engagement: pain to hope to proof progression
+         - ICP language from research used naturally (verbatim phrases)
+         - Named frameworks included for shareability
+
+      7. **Quality gate checklist (ALL must pass):**
+         - [ ] Approved hook is the title and opening line
+         - [ ] Narrative arc matches funnel stage spec
+         - [ ] AEO pair exists (narrative + Q&A versions)
+         - [ ] AEO H2s match PAA questions verbatim
+         - [ ] Schema markup present (Article + FAQPage)
+         - [ ] At least 1 proprietary/first-party data point
+         - [ ] Internal links match link-map.json + topic-clusters.json
+         - [ ] Zero em dashes in entire article
+         - [ ] Average sentence length under 15 words
+         - [ ] No AI vocabulary or patterns
+         - [ ] Brand voice DNA match verified
+         - [ ] Funnel metadata present (funnel_stage, buyer_stage, cta, icp_segment, narrative_arc, copywriting_framework)
+
+      If ANY check fails, fix it before proceeding to enrich.
+      Do NOT pass to enrich with validation failures.
+
+      Output: polished narrative-draft.md + polished aeo-draft.md
+      Save to the brand's content directory.
+
+  # ── LAYER 5: ENRICHMENT ─────────────────────────────────────
+
+  - id: enrich
+    title: "Enrich: images + links + data: {{topic}}"
+    assignee: writer
+    skills: [image-gen, visual-style, creative]
+    parents: [polish]
+    priority: 2
+    body: |
+      Enrich the polished article with visuals, data, and links.
+      This is Layer 5 of the Content Quality Standard.
+
+      **1. Images**
+      Read brand/creative-kit.md for visual identity.
+      {{#icp_segment}}
+      Use the ICP-specific visual variant for {{icp_segment}} if defined in creative-kit.md.
+      {{/icp_segment}}
+      Generate using image-gen skill:
+      - Hero image (1200x630 for OG/social share, narrative version only)
+      - 2-3 in-content visuals (diagrams, infographics, data visualizations)
+      - All images must match brand aesthetic from creative-kit.md
+
+      Image emphasis by funnel stage ({{funnel_stage}}):
+      - TOFU: Social share image + 1 in-content visual
+      - MOFU: Hero image + 2-3 in-content visuals (infographic preferred)
+      - BOFU: Product/lifestyle images
+
+      **2. First-party data**
+      Verify at least 1 proprietary data point is present in the article.
+      If none exists, flag it and use the best available: specific number, named outcome, unique comparison.
+
+      **3. External authority links**
+      Add minimum 3 outbound links to primary sources (studies, official docs, original research).
+      No link farms, no aggregators. Link to the ORIGINAL source.
+
+      **4. Internal links verification**
+      Verify internal links from topic-clusters.json are present:
+      - Link to parent WP category page (hub/cornerstone) for link juice concentration
+      - Link to sibling articles in same cluster branch
+      - Verify the article has been assigned to the correct WP category (parent hub keyword)
+
+      **5. Backlink targets**
+      Produce a list of 5-10 sites that should link to this article (for off-page SEO outreach).
+
+      Output: enriched narrative-draft.md + enriched aeo-draft.md + image files + backlink-targets.md
+
+  # ── LAYER 6: PUBLISH ────────────────────────────────────────
+
+  - id: publish
+    title: "Publish to WordPress: {{topic}}"
+    assignee: writer
+    skills: [blog-publish-pipeline]
+    parents: [enrich]
+    priority: 1
+    body: |
+      Publish the validated article to WordPress.
+      This is Layer 6 of the Content Quality Standard.
+
+      Load the blog-publish-pipeline skill and follow its workflow.
+
+      **1. WP Category assignment**
+      Read brand/topic-clusters.json. Find this article's parent node.
+      The parent node's keyword = the WP category name.
+      If the category does not exist in WP, create it:
+        POST /wp-json/wp/v2/categories {"name": "<parent keyword>", "slug": "<parent-slug>"}
+      Assign the article to this category. NEVER use "uncategorized".
+
+      **2. Publish narrative version first**
+      - Post via WP REST API (POST /wp-json/wp/v2/posts)
+      - Set status `publish` (or `draft` for review)
+      - Article body rules: NO `<h1>` (WP adds its own), NO inline hero `<img>` at start,
+        inject scoped CSS for readability
+      - Set featured image (hero from enrich task)
+      - Set category to the parent hub category (from topic-clusters.json)
+      - If language is not `en`: append `-{lang}` to filename, set Polylang language term
+      - If slug conflicts (gets `-2` suffix), fix via WP REST API
+
+      **3. Publish AEO version second**
+      - Use narrative's URL in the AEO handshake div
+      - No featured image on AEO. No author box on AEO.
+      - Orange handshake div linking to narrative.
+      - Set AEO category (typically Guides or equivalent).
+
+      **4. Cross-link handshake divs**
+      Update both posts with real URLs (replace placeholders).
+      - Narrative: blue handshake div links to AEO
+      - AEO: orange handshake div links to narrative
+
+      **5. AIOSEO metadata** (MANDATORY on narrative version):
+      Set via WP REST API PATCH with `aioseo_meta_data`:
+      - `description`: 120-160 chars, include target keyword near start
+      - `keyphrases`: object (NOT string): `{ "focus": { "keyphrase": "primary keyword" }, "additional": ["secondary", "tertiary"] }`
+      - `og_title`, `og_description`, `twitter_title`, `twitter_description`
+
+      **6. Article CTA**
+      The article CTA links to the lead magnet (NOT a MailPoet form embedded in the article).
+      The lead magnet page has the MailPoet subscription form.
+      CTA text depends on funnel stage:
+        - TOFU: "Get the free [lead magnet name]" → links to lead magnet page
+        - MOFU: "See the full guide" → links to cornerstone
+        - BOFU: conversion action → links to landing page
+
+      **7. Update topic cluster status**
+      After successful publish, update brand/topic-clusters.json:
+      - Set node status to "published"
+      - Set article_url to the published narrative URL
+      - Set aeo_url to the published AEO URL
+      - Set wp_post_id and wp_category_id
+
+      Save the published article's post IDs and URLs.
+
+  # ── LAYER 7: INDEX ──────────────────────────────────────────
+
+  - id: indexing
+    title: "Submit to Google/Bing: {{topic}}"
+    assignee: writer
+    skills: [auto-indexing]
+    parents: [publish]
+    priority: 1
+    body: |
+      Submit the published articles to search engines for indexing.
+      This is Layer 7 of the Content Quality Standard.
+
+      1. Run the auto-indexing skill (IndexNow notifies Google, Bing, Yandex, Seznam + sitemap pings)
+      2. Submit BOTH the narrative and AEO version URLs
+      3. Verify submission succeeded (check API responses)
+      4. Note: full indexing takes 24-48h. Verify via Google Search Console URL Inspection after 48h.
+
+  # ── LAYER 8: DISTRIBUTE ─────────────────────────────────────
+
+  - id: socialize
+    title: "Social campaign: {{topic}}"
+    assignee: social
+    skills: [nlm-cli, hook-generator, voice-brand-alignment, humanizer, content-atomizer, social-campaign, content-repost-manager, medium-publisher, linkedin-publisher]
+    parents: [indexing]
+    priority: 1
+    body: |
+      Generate and distribute a balanced social campaign for this article.
+      This is Layer 8 of the Content Quality Standard.
+      Every social post links to the article as the path to solve the user's pain.
+
+      {{#funnel_id}}
+      FUNNEL: All social posts serve funnel {{funnel_id}}. Use the funnel's CTA.
+      Each post must include: funnel_id={{funnel_id}}, buyer_stage, cta, icp_segment.{{/funnel_id}}
+
+      **INPUTS:**
+      - icp_segment: {{icp_segment}} (or "general")
+      - funnel_stage: {{funnel_stage}}
+      - keyword_intent: from research brief (informational/evaluation/transactional)
+      - social_mix: read from brand/funnel-map.md (recommended TOFU/MOFU/BOFU ratio)
+      - blog_article_url: from publish task
+      - NLM notebook_id: from nlm_draft task (for querying social angles)
+
+      **STAGE 1: NLM generates raw social angles (per platform)**
+
+      NLM provides grounded insight angles. Our skills layer adds hooks, voice DNA, humanizer.
+
+      For EACH platform, query NLM for raw angles:
+      ```
+      nlm report create <notebook_id> \
+        --format "Create Your Own" \
+        --prompt "Create [N] social media post angles for [PLATFORM] about {{topic}}.
+        Target audience: {{icp_segment}}.
+        Funnel stage: {{funnel_stage}}.
+
+        For each angle provide:
+        - A hook (attention grabber)
+        - A key insight with data from your sources
+        - A CTA pointing to this URL: [blog_article_url]
+
+        Platform constraints:
+        [X/Twitter: 280 chars max, hook-first, include 1 data point, end with implied CTA]
+        [Threads: 500 chars max, conversational, observational tone]
+        [Bluesky: 300 chars max, community-oriented, share insights as observations]
+        [Reddit: value-first, genuine, NOT promotional. Include target subreddit suggestion.]" \
+        -y
+      ```
+
+      For LONG-FORM teaser platforms:
+      ```
+      nlm report create <notebook_id> \
+        --format "Create Your Own" \
+        --prompt "Create a [PLATFORM] teaser article about {{topic}}.
+        This is NOT the full article. It is a SHORTER-FORM TEASER (300-500 words for LinkedIn,
+        500-800 words for Medium, 300-500 words for Substack).
+
+        Share ONE key insight from your sources. Create a curiosity gap.
+        End with: 'Read the full breakdown: [blog_article_url]'
+
+        Platform tone:
+        [LinkedIn: professional, impact-focused for {{icp_segment}}]
+        [Medium: editorial, executive summary style]
+        [Substack: personal, conversational newsletter style]" \
+        -y
+      ```
+
+      **STAGE 2: Our system processes raw angles**
+
+      FOR EACH platform's raw angles:
+      1. hook-generator: craft platform-native hooks (tournament scored)
+         Select hooks that match funnel_stage + ICP + keyword intent
+      2. voice-brand-alignment: apply brand voice DNA
+         Load voice DNA from brand/voice-profile.md or brand/voice-dna.json
+         NLM does not know the brand voice. Our voice DNA system enforces it.
+      3. humanizer: strip any AI patterns from NLM-sourced language
+      4. Platform format verification (character limits, hashtag norms, link placement)
+
+      **STAGE 3: Campaign assembly (balanced per social_mix)**
+
+      Assemble the balanced campaign using the ratio from the funnel map:
+      - TOFU posts (awareness): pain point hooks, stat callouts, "did you know" angles
+      - MOFU posts (evaluation): comparison angles, framework explanations, data-backed insights
+      - BOFU posts (conversion): social proof, product angle, urgency
+
+      Every post links to blog_article_url as the path to solve the user's pain.
+
+      **STAGE 4: Long-form publishing**
+
+      - LinkedIn: publish via linkedin-publisher skill
+      - Medium: publish via medium-publisher skill
+      - Substack: publish via API or manual
+      - Reddit: genuine community posts in targeted subreddits
+        Use the pain phrases from research as the hook
+        Share the key finding, mention the full breakdown with link
+        Frame as helping the community, not self-promotion
+
+      **STAGE 5: Repurposing schedule**
+      Load content-repost-manager skill. Create an evergreen reposting schedule.
+
+  # ── LAYER 9: LINK NETWORK ───────────────────────────────────
+
+  - id: linkbacks
+    title: "Build link network: {{topic}}"
+    assignee: linker
+    skills: [off-page-seo, link-building-seo]
+    parents: [socialize]
+    priority: 1
+    body: |
+      Build internal and external links for the published article.
+      This is Layer 9 of the Content Quality Standard.
+
+      **1. Internal link verification**
+      Verify the article contains all internal links from topic-clusters.json:
+      - Links to parent WP category (hub/cornerstone) for link juice concentration
+      - Links to sibling articles in same cluster branch
+      Verify that the parent category page and sibling articles link back to this article.
+
+      **2. External backlinks**
+      Load off-page-seo and link-building-seo skills.
+      From the backlink targets identified in the enrich task:
+      - Directory submission opportunities
+      - Guest post targets
+      - Social profile link opportunities
+      - Resource page link opportunities
+
+      **3. Produce link building action plan**
+      For each target: site name, URL, link type, contact method, priority.
+
+      **4. Social signals**
+      Ensure social posts from the socialize task are live and generating engagement signals.
+
+      **5. Topic cluster update**
+      Update brand/topic-clusters.json: mark any deep-dive child nodes as candidates
+      for future content production based on article performance.
+
+      Output: link-building-action-plan.md with prioritized targets.

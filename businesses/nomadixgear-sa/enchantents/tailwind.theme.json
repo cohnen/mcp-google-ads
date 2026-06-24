@@ -1,0 +1,118 @@
+{
+  "theme": {
+    "extend": {
+      "colors": {
+        "primary": "#3e2727",
+        "secondary": "#633f31",
+        "tertiary": "#d3b574",
+        "neutral": "#edeae0",
+        "accent": "#4054b2",
+        "dark": "#4e3232",
+        "link": "#b4a682",
+        "link-hover": "#e0d6ac",
+        "cream": "#faf9f6",
+        "overlay": "#000000",
+        "rich-brown": "#89674a",
+        "pale-gold": "#ddcfa7",
+        "body-text": "#333333",
+        "footer-muted": "#d7d7d9"
+      },
+      "fontFamily": {
+        "h1": [
+          "Cormorant Garamond"
+        ],
+        "h2": [
+          "Cormorant SC"
+        ],
+        "h3": [
+          "Cormorant SC"
+        ],
+        "h4": [
+          "Cormorant Infant"
+        ],
+        "body-lg": [
+          "Cormorant Infant"
+        ],
+        "body-md": [
+          "system-ui"
+        ],
+        "caption": [
+          "Raleway"
+        ],
+        "nav": [
+          "Cormorant Infant"
+        ]
+      },
+      "fontSize": {
+        "h1": [
+          "3.125rem",
+          {
+            "letterSpacing": "0.156rem",
+            "fontWeight": "900"
+          }
+        ],
+        "h2": [
+          "2.75rem",
+          {
+            "letterSpacing": "0px",
+            "fontWeight": "500"
+          }
+        ],
+        "h3": [
+          "2.5rem",
+          {
+            "letterSpacing": "0.0625rem",
+            "fontWeight": "300"
+          }
+        ],
+        "h4": [
+          "1.5rem",
+          {
+            "letterSpacing": "0px",
+            "fontWeight": "500"
+          }
+        ],
+        "body-lg": [
+          "1.8125rem",
+          {
+            "letterSpacing": "0px",
+            "fontWeight": "400"
+          }
+        ],
+        "body-md": [
+          "1.625rem",
+          {
+            "letterSpacing": "0px",
+            "fontWeight": "400"
+          }
+        ],
+        "caption": [
+          "0.875rem",
+          {
+            "letterSpacing": "0px",
+            "fontWeight": "300"
+          }
+        ],
+        "nav": [
+          "1.3125rem",
+          {
+            "letterSpacing": "0px",
+            "fontWeight": "300"
+          }
+        ]
+      },
+      "borderRadius": {
+        "sm": "4px",
+        "md": "8px",
+        "lg": "16px"
+      },
+      "spacing": {
+        "sm": "8px",
+        "md": "16px",
+        "lg": "24px",
+        "xl": "48px",
+        "section": "80px"
+      }
+    }
+  }
+}

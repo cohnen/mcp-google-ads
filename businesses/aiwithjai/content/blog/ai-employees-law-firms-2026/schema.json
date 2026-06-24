@@ -1,0 +1,16 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "AI Employees for Law Firms: Complete 2026 Guide",
+  "author": {
+    "@type": "Person",
+    "name": "Jairo Duque"
+  },
+  "datePublished": "2026-06-01",
+  "dateModified": "2026-06-01",
+  "description": "Law firms are spending $1,200/seat/month on legal AI tools. Here's how to get a custom AI employee handling intake, research, and document review for a fraction of that.",
+  "publisher": {
+    "@type": "Organization",
+    "name": "AIwithJai"
+  }
+}

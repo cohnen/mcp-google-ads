@@ -1,0 +1,33 @@
+{
+  "report_type": "x_feed_pulse",
+  "timestamp": "2026-03-05T07:00:00-06:00",
+  "accounts": [
+    {
+      "handle": "@AIwithJai",
+      "status": "active",
+      "recent_tweets": [],
+      "engagement": {
+        "impressions": "N/A - offline",
+        "likes": "N/A - offline",
+        "retweets": "N/A - offline"
+      },
+      "opportunities": [
+        "No new opportunities detected - system offline due to power outage"
+      ]
+    },
+    {
+      "handle": "@LinkedGraphix",
+      "status": "active",
+      "recent_tweets": [],
+      "engagement": {
+        "impressions": "N/A - offline",
+        "likes": "N/A - offline",
+        "retweets": "N/A - offline"
+      },
+      "opportunities": [
+        "No new opportunities detected - system offline due to power outage"
+      ]
+    }
+  ],
+  "notes": "Report missed due to 8-hour power outage at farm. All systems now recovering as of 10:20 AM CST."
+}

@@ -1,0 +1,360 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Kimaki Kanban</title>
+  <style>
+    :root {
+      color-scheme: dark;
+      --bg: #0a0c10;
+      --panel: #111621;
+      --panel-2: #151c2a;
+      --text: #eef2ff;
+      --muted: #8d99ae;
+      --line: #263247;
+      --blue: #60a5fa;
+      --green: #34d399;
+      --yellow: #fbbf24;
+      --red: #fb7185;
+      --purple: #a78bfa;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: radial-gradient(circle at top left, #172554 0, transparent 32rem), var(--bg);
+      color: var(--text);
+      font: 14px/1.45 Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    }
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 22px 26px;
+      border-bottom: 1px solid var(--line);
+      background: rgba(10, 12, 16, .84);
+      backdrop-filter: blur(18px);
+      position: sticky;
+      top: 0;
+      z-index: 10;
+    }
+    h1 { margin: 0; font-size: 22px; letter-spacing: -.03em; }
+    .sub { color: var(--muted); margin-top: 3px; }
+    .toolbar { display: flex; gap: 10px; align-items: center; }
+    input, select, button, textarea {
+      border: 1px solid var(--line);
+      background: #0d1320;
+      color: var(--text);
+      border-radius: 10px;
+      padding: 9px 11px;
+      font: inherit;
+    }
+    button { cursor: pointer; background: #1d4ed8; border-color: #2563eb; }
+    button.secondary { background: #111827; border-color: var(--line); }
+    .board {
+      display: grid;
+      grid-template-columns: repeat(6, minmax(230px, 1fr));
+      gap: 14px;
+      padding: 18px;
+      min-height: calc(100vh - 90px);
+      overflow-x: auto;
+    }
+    .column {
+      background: rgba(17, 22, 33, .78);
+      border: 1px solid var(--line);
+      border-radius: 18px;
+      padding: 12px;
+      min-height: 400px;
+    }
+    .column h2 {
+      margin: 0 0 12px;
+      font-size: 13px;
+      color: var(--muted);
+      display: flex;
+      justify-content: space-between;
+      text-transform: uppercase;
+      letter-spacing: .08em;
+    }
+    .card {
+      background: linear-gradient(180deg, var(--panel-2), #0f1420);
+      border: 1px solid var(--line);
+      border-radius: 14px;
+      padding: 12px;
+      margin-bottom: 10px;
+      box-shadow: 0 10px 30px rgba(0,0,0,.22);
+    }
+    .card:hover { border-color: #3b82f6; }
+    .meta { display: flex; gap: 6px; flex-wrap: wrap; margin-bottom: 8px; }
+    .pill {
+      border-radius: 999px;
+      padding: 2px 7px;
+      font-size: 11px;
+      color: #dbeafe;
+      background: #1e293b;
+      border: 1px solid #334155;
+    }
+    .pill.assignee { color: #dcfce7; border-color: #166534; }
+    .pill.tenant { color: #f5d0fe; border-color: #7e22ce; }
+    .pill.thread-link { color: #60a5fa; border-color: #1d4ed8; text-decoration: none; font-weight: 700; cursor: pointer; }
+    .pill.thread-link:hover { background: #1d4ed8; color: #fff; }
+    .title { font-weight: 650; letter-spacing: -.01em; margin-bottom: 8px; }
+    .body { color: var(--muted); max-height: 58px; overflow: hidden; }
+    .actions { display: flex; gap: 6px; margin-top: 10px; }
+    .actions button { padding: 5px 8px; font-size: 12px; }
+    dialog {
+      width: min(760px, 92vw);
+      border: 1px solid var(--line);
+      border-radius: 18px;
+      background: #0b1020;
+      color: var(--text);
+      padding: 0;
+      box-shadow: 0 30px 90px rgba(0,0,0,.55);
+    }
+    dialog::backdrop { background: rgba(0,0,0,.6); }
+    .modal-head { padding: 18px 20px; border-bottom: 1px solid var(--line); display: flex; justify-content: space-between; }
+    .modal-body { padding: 20px; }
+    pre { white-space: pre-wrap; background: #060a12; border: 1px solid var(--line); border-radius: 12px; padding: 12px; color: #cbd5e1; }
+    .new-task { display: grid; gap: 8px; margin-bottom: 12px; }
+
+    .pipeline-bar {
+      background: var(--panel);
+      border-bottom: 1px solid var(--line);
+      padding: 14px 26px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 14px;
+    }
+    .pipeline-bar .label { font-size: 12px; color: var(--muted); text-transform: uppercase; letter-spacing: .06em; }
+    .pipeline-bar .tenant-select { background: #0d1320; border: 1px solid var(--line); border-radius: 8px; padding: 6px 10px; color: var(--text); font-size: 13px; }
+    .progress-block { display: flex; align-items: center; gap: 10px; flex: 1; min-width: 200px; }
+    .progress-track { flex: 1; height: 18px; background: #0d1320; border-radius: 999px; overflow: hidden; display: flex; min-width: 120px; border: 1px solid var(--line); }
+    .progress-seg { height: 100%; transition: width .4s ease; }
+    .progress-seg.done { background: var(--green); }
+    .progress-seg.running { background: var(--blue); }
+    .progress-seg.blocked { background: var(--red); }
+    .progress-seg.ready { background: var(--yellow); }
+    .progress-seg.todo { background: #334155; }
+    .progress-seg.triage { background: #475569; }
+    .progress-legend { display: flex; gap: 10px; flex-wrap: wrap; font-size: 11px; }
+    .progress-legend span { display: flex; align-items: center; gap: 4px; }
+    .legend-dot { width: 8px; height: 8px; border-radius: 999px; display: inline-block; }
+    .legend-dot.done { background: var(--green); }
+    .legend-dot.running { background: var(--blue); }
+    .legend-dot.blocked { background: var(--red); }
+    .legend-dot.ready { background: var(--yellow); }
+    .legend-dot.todo { background: #334155; }
+    .pipeline-count { font-size: 20px; font-weight: 700; letter-spacing: -.02em; min-width: 50px; text-align: right; }
+
+    .card-progress { display: flex; align-items: center; gap: 8px; margin-top: 8px; }
+    .cp-track { flex: 1; height: 6px; background: #0d1320; border-radius: 999px; overflow: hidden; }
+    .cp-fill { height: 100%; border-radius: 999px; transition: width .5s ease; min-width: 2px; }
+    .cp-fill.green { background: var(--green); }
+    .cp-fill.blue { background: var(--blue); }
+    .cp-fill.gray { background: #475569; }
+    .cp-pct { font-size: 13px; font-weight: 700; min-width: 36px; text-align: right; color: var(--muted); }
+
+    @media (max-width: 900px) {
+      header { display: block; }
+      .toolbar { margin-top: 12px; flex-wrap: wrap; }
+      .board { grid-template-columns: repeat(6, 82vw); }
+      .pipeline-bar { flex-direction: column; align-items: stretch; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div>
+      <h1>Kimaki Kanban</h1>
+      <div class="sub">Multi-agent task orchestration powered by Opencode/Kimaki</div>
+    </div>
+    <div class="toolbar">
+      <input id="search" placeholder="Filter tasks" />
+      <button id="refresh">Refresh</button>
+      <button id="new">New task</button>
+    </div>
+  </header>
+  <div class="pipeline-bar">
+    <span class="label">Pipeline</span>
+    <select id="tenant-filter" class="tenant-select">
+      <option value="">All tenants</option>
+    </select>
+    <div class="progress-block" id="progress-block">
+      <div class="progress-track" id="progress-track"></div>
+      <span class="pipeline-count" id="pipeline-count">0/0</span>
+    </div>
+    <div class="progress-legend" id="progress-legend"></div>
+  </div>
+  <main class="board" id="board"></main>
+  <dialog id="detail"><div id="detail-content"></div></dialog>
+  <dialog id="newTask">
+    <div class="modal-head"><strong>Create task</strong><button class="secondary" onclick="newTask.close()">Close</button></div>
+    <div class="modal-body new-task">
+      <input id="nt-title" placeholder="Title" />
+      <textarea id="nt-body" placeholder="Body" rows="5"></textarea>
+      <input id="nt-assignee" placeholder="Assignee (optional)" />
+      <input id="nt-tenant" placeholder="Tenant/project (optional)" />
+      <input id="nt-skills" placeholder="Skills comma-separated (optional)" />
+      <button id="nt-create">Create</button>
+    </div>
+  </dialog>
+  <script>
+    const statuses = ['triage', 'todo', 'ready', 'running', 'blocked', 'done']
+    const orderWeight = { triage: 0, todo: 1, ready: 2, running: 3, blocked: 3.5, done: 4 }
+    let tasks = []
+
+    async function api(path, opts) {
+      const res = await fetch(path, { headers: { 'content-type': 'application/json' }, ...opts })
+      if (!res.ok) throw new Error(await res.text())
+      return res.json()
+    }
+
+    async function load() {
+      tasks = await api('/api/tasks')
+      const sel = document.getElementById('tenant-filter')
+      const current = sel.value
+      sel.innerHTML = '<option value="">All tenants</option>' + getTenants().map(t => `<option value="${t}">${t}</option>`).join('')
+      if (current) sel.value = current
+      render()
+    }
+
+    function getTenants() {
+      const t = new Set()
+      tasks.forEach(tk => { if (tk.tenant) t.add(tk.tenant) })
+      return [...t].sort()
+    }
+
+    function computeProgress(tenant) {
+      const subset = tenant ? tasks.filter(t => t.tenant === tenant) : tasks
+      const counts = { done: 0, running: 0, blocked: 0, ready: 0, todo: 0, triage: 0 }
+      subset.forEach(t => { if (counts[t.status] !== undefined) counts[t.status]++ })
+      const total = subset.length
+      const done = counts.done
+      return { counts, total, done, pct: total ? Math.round(done / total * 100) : 0 }
+    }
+
+    function renderProgress() {
+      const tenant = document.getElementById('tenant-filter').value
+      const prog = computeProgress(tenant)
+      const track = document.getElementById('progress-track')
+      const count = document.getElementById('pipeline-count')
+
+      const segs = ['done', 'running', 'blocked', 'ready', 'todo', 'triage']
+        .filter(s => prog.counts[s] > 0)
+        .map(s => `<div class="progress-seg ${s}" style="width:${(prog.counts[s] / prog.total * 100).toFixed(1)}%"></div>`).join('')
+      track.innerHTML = segs || '<div style="height:18px"></div>'
+      count.textContent = `${prog.done}/${prog.total} (${prog.pct}%)`
+
+      const legend = ['done', 'running', 'blocked', 'ready', 'todo']
+        .filter(s => prog.counts[s] > 0)
+        .map(s => `<span><span class="legend-dot ${s}"></span> ${s} ${prog.counts[s]}</span>`).join('')
+      document.getElementById('progress-legend').innerHTML = legend
+    }
+
+    function getPipelineMap() {
+      const groups = {}
+      tasks.forEach(t => {
+        const key = t.tenant || '__none__'
+        if (!groups[key]) groups[key] = []
+        groups[key].push(t)
+      })
+      Object.values(groups).forEach(list => list.sort((a, b) => a.id.localeCompare(b.id)))
+      return groups
+    }
+
+    function render() {
+      const q = document.getElementById('search').value.toLowerCase()
+      const board = document.getElementById('board')
+      const filtered = tasks.filter(t => !q || [t.title, t.body, t.assignee, t.tenant].join(' ').toLowerCase().includes(q))
+
+      const pipeMap = getPipelineMap()
+
+      board.innerHTML = statuses.map(status => {
+        const cards = filtered.filter(t => t.status === status)
+        return `<section class="column" ondragover="event.preventDefault()" ondrop="dropStatus(event, '${status}')"><h2><span>${status}</span><span>${cards.length}</span></h2>${cards.map(t => cardHtml(t, pipeMap[t.tenant || '__none__'] || [t])).join('')}</section>`
+      }).join('')
+      renderProgress()
+    }
+
+    function cardHtml(t, pipeTasks) {
+      const idx = pipeTasks.indexOf(t)
+      const total = pipeTasks.length
+      let pct, colorClass
+      if (t.status === 'done') { pct = 100; colorClass = 'green' }
+      else if (t.status === 'running') {
+        const doneBefore = pipeTasks.filter((p, i) => i < idx && p.status === 'done').length
+        pct = total > 1 ? Math.round((doneBefore + 1) / total * 100) : 50
+        colorClass = 'blue'
+      }
+      else { pct = 0; colorClass = 'gray' }
+      const stepInfo = total > 1 ? `<div class="card-progress">
+        <div class="cp-track"><div class="cp-fill ${colorClass}" style="width:${pct}%"></div></div>
+        <span class="cp-pct">${pct}%</span>
+      </div>` : ''
+
+      return `<article class="card" draggable="true" ondragstart="event.dataTransfer.setData('text/plain','${t.id}')" onclick="show('${t.id}')">
+        <div class="meta">
+          <span class="pill">${t.id}</span>
+          ${t.thread_id ? `<a href="https://discord.com/channels/1109630805409529916/${t.thread_id}" target="_blank" class="pill thread-link" title="Open Discord thread">#</a>` : ''}
+          ${t.assignee ? `<span class="pill assignee">${t.assignee}</span>` : ''}
+          ${t.tenant ? `<span class="pill tenant">${t.tenant}</span>` : ''}
+        </div>
+        <div class="title">${escapeHtml(t.title)}</div>
+        <div class="body">${escapeHtml(t.body || '')}</div>
+        ${stepInfo}
+        <div class="actions" onclick="event.stopPropagation()">
+          ${t.status === 'triage' ? `<button onclick="promote('${t.id}')">Promote</button>` : ''}
+          ${t.status === 'blocked' ? `<button onclick="unblock('${t.id}')">Unblock</button>` : ''}
+          ${t.status !== 'done' ? `<button class="secondary" onclick="complete('${t.id}')">Done</button>` : ''}
+        </div>
+      </article>`
+    }
+
+    async function show(id) {
+      const t = await api('/api/tasks/' + id)
+      const detail = document.getElementById('detail')
+      document.getElementById('detail-content').innerHTML = `<div class="modal-head"><strong>${escapeHtml(t.title)}</strong><button class="secondary" onclick="detail.close()">Close</button></div>
+        <div class="modal-body">
+          <p><span class="pill">${t.id}</span> <span class="pill">${t.status}</span> ${t.assignee ? `<span class="pill assignee">${t.assignee}</span>` : ''}</p>
+          <pre>${escapeHtml(t.body || '')}</pre>
+          <h3>Parent results</h3><pre>${escapeHtml((t.parentResults || []).map(p => `${p.id} ${p.status} ${p.title}: ${p.result || ''}`).join('\n') || '(none)')}</pre>
+          <h3>Comments</h3><pre>${escapeHtml((t.comments || []).map(c => `${c.author}: ${c.body}`).join('\n') || '(none)')}</pre>
+          <h3>Events</h3><pre>${escapeHtml((t.events || []).map(e => `${e.kind} ${e.payload || ''}`).join('\n') || '(none)')}</pre>
+        </div>`
+      detail.showModal()
+    }
+
+    async function unblock(id) { await api('/api/tasks/' + id + '/unblock', { method: 'POST', body: '{}' }); await load() }
+    async function complete(id) { await api('/api/tasks/' + id + '/complete', { method: 'POST', body: JSON.stringify({ summary: 'Marked done from dashboard' }) }); await load() }
+    async function promote(id) {
+      const assignee = prompt('Assignee?', 'copywriter')
+      const skill = prompt('Skills comma-separated?', 'direct-response-copy')
+      await api('/api/tasks/' + id + '/promote', { method: 'POST', body: JSON.stringify({ assignee, skills: skill.split(',').map(s => s.trim()).filter(Boolean) }) })
+      await load()
+    }
+    async function dropStatus(event, status) {
+      const id = event.dataTransfer.getData('text/plain')
+      if (!id) return
+      await api('/api/tasks/' + id, { method: 'PATCH', body: JSON.stringify({ status }) })
+      await load()
+    }
+    function escapeHtml(s) { return String(s).replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c])) }
+
+    document.getElementById('refresh').onclick = load
+    document.getElementById('search').oninput = render
+    document.getElementById('tenant-filter').onchange = render
+    document.getElementById('new').onclick = () => newTask.showModal()
+    document.getElementById('nt-create').onclick = async () => {
+      await api('/api/tasks', { method: 'POST', body: JSON.stringify({
+        title: document.getElementById('nt-title').value,
+        body: document.getElementById('nt-body').value,
+        assignee: document.getElementById('nt-assignee').value || null,
+        tenant: document.getElementById('nt-tenant').value || null,
+        skills: document.getElementById('nt-skills').value.split(',').map(s => s.trim()).filter(Boolean),
+      }) })
+      newTask.close(); await load()
+    }
+    load(); setInterval(load, 5000)
+  </script>
+</body>
+</html>

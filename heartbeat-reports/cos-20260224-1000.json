@@ -1,0 +1,11 @@
+{
+  "agent": "CoS",
+  "timestamp": "2026-02-24T10:00:00-06:00",
+  "status": "ok",
+  "reports_collected": 5,
+  "summary": {
+    "nomadix": "ok - no priority items",
+    "aiwithjai": "ok - 4 tasks in progress, 1 draft pending review",
+    "muse": "ok - posted to LinkedGraphix"
+  }
+}

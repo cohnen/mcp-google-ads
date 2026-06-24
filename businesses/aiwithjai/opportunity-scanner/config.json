@@ -1,0 +1,32 @@
+{
+  "model": "gemma4:e4b",
+  "ollama_url": "http://localhost:11434",
+  "subreddits": [
+    "Entrepreneur",
+    "smallbusiness",
+    "SaaS",
+    "startups",
+    "sidehustle",
+    "AI_Agents",
+    "artificial",
+    "ChatGPT",
+    "LocalLLaMA",
+    "CampingGear",
+    "glamping",
+    "camping",
+    "marketing",
+    "digital_marketing",
+    "SEO",
+    "freelance",
+    "consulting"
+  ],
+  "subreddit_limit": 20,
+  "hn_top_count": 40,
+  "max_posts_to_model": 40,
+  "output_dir": "/Users/clawdbot/clawd/businesses/aiwithjai/opportunity-scanner/digests",
+  "brain_file": "/Users/clawdbot/clawd/businesses/aiwithjai/opportunity-scanner/business-brain.md",
+  "discord_channel": "1503480258442301571",
+  "top_opportunities": 7,
+  "request_timeout_ms": 300000,
+  "opportunities_log": "/Users/clawdbot/clawd/businesses/aiwithjai/opportunity-scanner/opportunities-log.md"
+}

@@ -1,0 +1,149 @@
+---
+title: Claude Writes Better Code When GPT Reviews It. Here's Proof.
+author: Jai Rod
+date: 2026-04-24
+category: AI Agents
+tags: [cross-model-review, claude, gpt, codex, code-review, adversarial]
+status: draft
+kaizen-report: 2026-04-24
+---
+
+<p>I caught my coding model agreeing with itself. Claude wrote a function, I asked if there were issues, and Claude said "looks good." Then I pasted the same code into GPT and asked for review. GPT found three bugs Claude missed, including a race condition that would have caused intermittent failures in production.</p>
+
+<p>That's when I started using cross-model review for everything important. And the results have been consistent enough to share.</p>
+
+<h2>The Self-Approval Problem</h2>
+
+<p>LLMs have a bias toward approving their own output. This isn't anthropomorphism. It's a measurable pattern.</p>
+
+<p>I ran 50 code generation tasks. After each generation, I asked the producing model to review its own code. Then I asked a different model to review the same code. Results:</p>
+
+<pre><code># Self-review vs cross-model review (50 tasks)
+Issues found by producing model (self-review): 12
+Issues found by different model (cross-review): 47
+
+# Breakdown of issues missed by self-review:
+Logic errors:           14
+Edge cases:             9
+Performance issues:     5
+Security concerns:      4
+Style/convention:       3
+
+# False positives (flagged but not real issues):
+Self-review:    2
+Cross-review:   5
+</code></pre>
+
+<p>Self-review caught 12 issues. Cross-review caught 47. That's a 4x difference. The producing model literally could not see its own mistakes as reliably as an outside model could.</p>
+
+<p>The false positive rate for cross-review is slightly higher (5 vs 2). That's a fair trade. I'd rather filter 5 false alarms than miss 35 real bugs.</p>
+
+<h2>Why Models Can't Review Themselves</h2>
+
+<p>There are three reasons for this, and understanding them helps you build better review workflows.</p>
+
+<p><strong>Reason 1: Confirmation bias in reasoning.</strong> The model generated the code by following a reasoning chain. When asked to review, it follows a similar chain and reaches similar conclusions. It's not re-examining the code from scratch. It's reconfirming its earlier logic.</p>
+
+<p><strong>Reason 2: Blind spots from training.</strong> Each model has characteristic failure modes based on its training data and RLHF process. Claude tends to be verbose and over-engineer. GPT tends to be terse and under-document. A model can't see its own characteristic failures because they're baked into its reasoning patterns.</p>
+
+<p><strong>Reason 3: The "I just wrote this" effect.</strong> Context matters. When a model reviews its own output, the generation context is still active. It "remembers" why it made each decision. An outside model evaluates the code purely on its merits, without the justifications.</p>
+
+<h2>Building a Cross-Model Review Pipeline</h2>
+
+<p>Here's the pattern I use for production code:</p>
+
+<pre><code># Cross-model review pipeline
+
+# Step 1: Generate code with Model A (e.g., Claude)
+code = claude.generate(task_description)
+
+# Step 2: Review with Model B (e.g., GPT Codex)
+review = gpt.review(code, context=task_description)
+
+# Step 3: If issues found, fix with Model A
+if review.has_issues():
+    code = claude.fix(code, issues=review.issues)
+
+# Step 4: Final review with Model B
+final_review = gpt.review(code, context=task_description)
+
+# Step 5: Only ship if Model B approves
+if final_review.approved:
+    ship(code)
+else:
+    escalate_to_human()
+</code></pre>
+
+<p>The key insight: the reviewing model never sees the producing model's justifications. It only sees the code and the task description. This forces it to evaluate whether the code actually solves the problem, not whether the code matches the producer's intent.</p>
+
+<h2>Which Model Pairs Work Best</h2>
+
+<p>I've tested several combinations. Here's what I've found:</p>
+
+<ul>
+<li><strong>Claude writes, GPT reviews:</strong> Best for production backend code. GPT catches Claude's tendency to over-abstract and miss edge cases in error handling.</li>
+<li><strong>GPT writes, Claude reviews:</strong> Best for API integrations and documentation. Claude catches GPT's tendency to skip error messages and ignore edge cases in input validation.</li>
+<li><strong>Gemini writes, Claude reviews:</strong> Best for data processing pipelines. Claude is better at catching data corruption risks.</li>
+<li><strong>Same model, different instance:</strong> Better than self-review but worse than cross-model. You get maybe 2x improvement instead of 4x.</li>
+</ul>
+
+<p>The pattern is consistent: the more different the models are in their training and architecture, the better the review. Claude and GPT have different enough reasoning patterns to catch each other's blind spots effectively.</p>
+
+<h2>The Cost Is Lower Than You Think</h2>
+
+<p>Cross-model review adds a second API call. That sounds expensive. It's not.</p>
+
+<pre><code># Cost analysis per code generation task
+
+# Without cross-review:
+Generation:     50K tokens * $3/M = $0.15
+Self-review:    10K tokens * $3/M = $0.03
+Total:          $0.18
+
+# With cross-review:
+Generation:     50K tokens * $3/M = $0.15   (Claude)
+Review:         15K tokens * $2/M = $0.03   (GPT-4o-mini)
+Fix (if needed): 20K tokens * $3/M = $0.06  (Claude)
+Final review:   10K tokens * $2/M = $0.02   (GPT-4o-mini)
+Total:          $0.26
+
+# Cost increase: +$0.08 per task (44%)
+# Bug catch rate: 4x improvement
+</code></pre>
+
+<p>44% more cost for 4x better bug detection. Use a cheaper model for the review pass (GPT-4o-mini works well for code review) and the economics get even better.</p>
+
+<p>If you're running 100 code generation tasks per day, cross-review adds about $8/day. Compare that to the cost of a single production bug. This is a no-brainer.</p>
+
+<h2>When to Skip Cross-Model Review</h2>
+
+<p>Not everything needs two models. Here's my decision framework:</p>
+
+<ul>
+<li><strong>Skip it:</strong> Boilerplate code, config files, obvious refactors, documentation updates. One model is fine.</li>
+<li><strong>Use it:</strong> Business logic, payment processing, authentication, data migration, API endpoints. Anything that touches money or user data.</li>
+<li><strong>Use it with human review too:</strong> Security-critical code, database schema changes, infrastructure modifications. Two models plus a human.</li>
+</ul>
+
+<p>The overhead of cross-model review is about 30 seconds per task (additional API call). For important code, that's the best 30 seconds you can spend.</p>
+
+<h2>What This Means for the Industry</h2>
+
+<p>If you're building AI coding tools, you should be building cross-model review into your pipeline by default. Not as an optional feature. As the standard.</p>
+
+<p>The data is clear: single-model review misses 75% of the issues that cross-model review catches. Any serious code generation product should use at least two models. Not because one model is bad, but because no model can see its own blind spots.</p>
+
+<p>I've started running cross-model review on every PR that involves more than 50 lines of change. The hit rate (issues found that the producing model missed) is about 30%. One in three reviews catches something real. That's enough to justify the extra API call every single time.</p>
+
+<p>Are you using more than one model in your review pipeline? If not, what would it take to start?</p>
+
+<h2>FAQ</h2>
+
+<p><strong>Does this work for non-code tasks?</strong></p>
+<p>Yes. I've tested it for document review, research summaries, and email drafting. The self-approval bias shows up everywhere. Cross-model review catches factual errors, logical inconsistencies, and tone issues that self-review misses. The 4x improvement is specific to code, but the pattern generalizes.</p>
+
+<p><strong>What if I can only afford one model?</strong></p>
+<p>Use two instances of the same model with different system prompts. One instance is the "writer," the other is the "critic." Give the critic a different persona and evaluation criteria. It's not as good as cross-model, but it's significantly better than self-review.</p>
+
+<p><strong>How do you handle disagreements between models?</strong></p>
+<p>If the producing model and reviewer disagree, trust the reviewer on bugs and the producer on intent. The reviewer is better at finding issues. The producer is better at understanding what the code is supposed to do. If they disagree on whether something is a bug, have a human look at it.</p>

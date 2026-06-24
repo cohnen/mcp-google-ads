@@ -1,0 +1,23 @@
+{
+  "maxConcurrency": 3,
+  "intervalMs": 30000,
+  "dailyLimits": {
+    "perTenant": {
+      "nomadixgear": 3,
+      "enchantents": 3,
+      "aiwithjai": 3,
+      "madamgroovy": 2,
+      "default": 2
+    },
+    "perAssignee": {
+      "writer": 4,
+      "researcher": 5,
+      "social": 3,
+      "default": 3
+    },
+    "global": 10
+  },
+  "cooldownOnRateLimit": 3600000,
+  "retryOnRateLimit": true,
+  "maxRetries": 3
+}

@@ -1,0 +1,9 @@
+Claude Cowork just added scheduled tasks.
+
+Is it an OpenClaw killer?
+
+No. Here's why:
+
+Cowork is one AI in one app. OpenClaw is multiple agents across WhatsApp, Discord, and Telegram, on infrastructure you own.
+
+Scheduling is a feature. What OpenClaw built is an OS.

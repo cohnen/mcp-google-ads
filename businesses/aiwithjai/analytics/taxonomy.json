@@ -1,0 +1,50 @@
+{
+  "brand": "aiwithjai",
+  "display_name": "AI with Jai",
+  "accounts": {
+    "x": "AIwithJai",
+    "linkedin": null,
+    "medium": null,
+    "bluesky": null,
+    "threads": null,
+    "instagram": null
+  },
+  "pain_angles": {
+    "tool_overload": ["tool", "tools", "bookmarks", "tabs", "app", "apps", "saas"],
+    "manual_loops": ["copy", "pasting", "data entry", "manual", "between apps", "spreadsheet"],
+    "founder_router": ["router", "decision", "decisions", "operator", "founder", "desk"],
+    "unfinished_workflow": ["workflow", "unfinished", "wired", "wiring", "pipeline", "last 30"],
+    "proof_test": ["demo", "friday", "48", "test", "experiment", "live"],
+    "context_bloat": ["context", "config", "prompt", "instructions", "memory", "forget"],
+    "template_confusion": ["template", "templates", "skills", "defaults", "starter pack"],
+    "expensive_mistake": ["runaway", "wrong", "cost", "overrun", "security", "dry run", "broken"],
+    "agent_lifestyle": ["ai employee", "ai employees", "ai worker", "monday", "hiring ai", "automate"],
+    "market_signal": ["trend", "shift", "everyone is", "nobody", "the future", "new normal"],
+    "vertical_law": ["law", "legal", "billable", "case", "client intake"],
+    "vertical_real_estate": ["real estate", "showing", "listing", "lead goes cold", "offer"]
+  },
+  "hook_patterns": {
+    "direct_value": ["here is", "checklist", "prompt", "save", "use this", "exact"],
+    "pain_pill": ["$", "cost", "year", "month", "leaking", "bleeding", "line item"],
+    "contrarian": ["rarely the problem", "wrong", "stop", "do not", "don't", "instead"],
+    "first_person": ["i ", "my ", "we ", "i've", "i watched", "i built"],
+    "warning": ["danger", "warning", "costs more", "wrong", "break", "fails"],
+    "identity": ["founder", "operator", "employee", "job", "business"],
+    "experiment": ["test", "experiment", "48", "friday", "try"],
+    "curiosity": ["the thing", "secret", "nobody", "hidden", "rarely"]
+  },
+  "cta_types": {
+    "reply_link": ["link", "\u2193", "ai.withjai.com", "audit/"],
+    "lead_magnet": ["checklist", "download", "free"],
+    "offer": ["$999", "setup", "live in 48", "by thursday", "ai employee"],
+    "conversation": ["reply", "dm", "tell me", "comment"]
+  },
+  "paths": {
+    "analytics_root": "businesses/aiwithjai/analytics",
+    "snapshots_dir": "businesses/aiwithjai/analytics/snapshots",
+    "reports_dir": "businesses/aiwithjai/analytics/reports",
+    "content_queue_dir": "businesses/aiwithjai/content/queues",
+    "hook_intel_dir": "businesses/aiwithjai/content-systems",
+    "shared_hook_dir": "/Users/Shared/clawd/newsletter/brands/ai.withjai/content/06-analytics"
+  }
+}

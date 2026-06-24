@@ -1,0 +1,18 @@
+{
+  "agents": {
+    "defaults": {
+      "model": {
+        "primary": "nvidia/moonshotai/kimi-k2.5",
+        "fallbacks": [
+          "zai/glm-4.7",
+          "openrouter/anthropic/claude-3.5-sonnet"
+        ]
+      },
+      "workspace": "/Users/clawdbot/clawd",
+      "maxConcurrent": 4,
+      "subagents": {
+        "maxConcurrent": 8
+      }
+    }
+  }
+}

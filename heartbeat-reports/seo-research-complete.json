@@ -1,0 +1,113 @@
+{
+  "status": "complete",
+  "task": "AIwithJai SEO + AEO Strategy Research 2026",
+  "session_id": "agent:chief-of-staff:subagent:20cf1f20-86dd-4847-925c-df1d68a396c9",
+  "timestamp": "2026-02-18T08:55:00-06:00",
+  "research_scope": {
+    "aeo_research": "2025-2026 AEO landscape, platform-specific citation signals, structured data requirements",
+    "seo_research": "Personal brand/newsletter SEO for 2026, keyword strategy for creator/solopreneur niche",
+    "competitive_analysis": "AI newsletter competitors, The AI Solopreneur, content gap identification"
+  },
+  "key_findings": [
+    "AEO drives 4.4x higher conversion rates than traditional search; personal brands with real expertise signals uniquely positioned to win",
+    "Farm-to-founder angle is a genuine content gap — no competitor owns practical AI workflows + real constraints + solopreneur identity",
+    "Standalone domain required: Substack/Beehiiv SEO limitations (shared domain authority, minimal structured data) are deal-breakers for AI citation",
+    "Structure beats volume: FAQ sections cited 200% more, 1,500+ word guides cited 180% more, sequential headings increase citation odds 2.8x",
+    "E-E-A-T (Experience, Expertise, Authoritativeness, Trustworthiness) is the dominant 2026 ranking factor — Jai's farm/glamping context is a defensible moat"
+  ],
+  "report_summary": {
+    "sections": [
+      "Executive Summary: 5 actionable findings",
+      "AEO Deep Dive: Platform-specific citation mechanics (ChatGPT 2.62 citations/answer, Perplexity 6.61, Google 6.1)",
+      "SEO for Newsletters 2026: Platform comparison, E-E-A-T dominance, branded search importance",
+      "6 Content Clusters: AI Workflows, X Growth, Solopreneur OS, Glamping Business, Prompt Library, Newsletter Strategy",
+      "Competitive Gap Analysis: 5 content gaps AIwithJai can own in 90 days",
+      "90-Day Action Plan: Week-by-week execution roadmap with benchmarks"
+    ],
+    "word_count": "~12,000 words",
+    "cluster_recommendations": [
+      {
+        "name": "AI Workflow Systems for Content Creators",
+        "priority": "highest",
+        "hub_keyword": "AI workflows for content creators",
+        "supporting_articles": 6
+      },
+      {
+        "name": "X Audience Growth with AI",
+        "priority": "high",
+        "hub_keyword": "X growth with AI",
+        "supporting_articles": 6,
+        "note": "Near-zero competition for this specific angle"
+      },
+      {
+        "name": "Solopreneur AI Operating System",
+        "priority": "high",
+        "hub_keyword": "AI automation for solopreneurs",
+        "supporting_articles": 6
+      },
+      {
+        "name": "Glamping Business Intelligence + AI",
+        "priority": "high",
+        "hub_keyword": "glamping business automation",
+        "note": "Fastest SEO win — zero competition, first-mover advantage"
+      },
+      {
+        "name": "AI Prompts Reference Library",
+        "priority": "medium",
+        "hub_keyword": "AI prompts for content creators",
+        "note": "Highly citable by AI engines"
+      },
+      {
+        "name": "Newsletter Business Strategy",
+        "priority": "medium",
+        "hub_keyword": "AI newsletter strategy",
+        "note": "Positions Jai as meta-authority (lives the format)"
+      }
+    ]
+  },
+  "competitive_insights": {
+    "closest_competitor": "The AI Solopreneur (Henri Louberge) — Substack-based, weak SEO, strong social",
+    "weakness_to_exploit": "All AI newsletters publish ephemeral news; AIwithJai can win on evergreen playbook/how-to content",
+    "content_gaps_owned": [
+      "Proof-first AI workflow documentation with real numbers",
+      "AI for land/glamping business owners (zero competition)",
+      "Preserving authentic voice while using AI",
+      "Farm-to-founder systems thinking philosophy",
+      "X-specific AI growth strategies for creators"
+    ]
+  },
+  "deliverables": {
+    "full_report_path": "/Users/clawdbot/clawd/newsletter-research/ai.withjai/seo-aeo-strategy-2026.md",
+    "target_path": "/Users/Shared/clawd/newsletter/brands/ai.withjai/content/01-research/seo-aeo-strategy-2026.md",
+    "note": "Target path requires permissions fix on /Users/Shared/clawd (currently owned by bernardojrodriguez, clawdbot cannot write)"
+  },
+  "90_day_priorities": [
+    "Launch standalone domain (aiwithjai.com or equivalent) — highest leverage infrastructure move",
+    "Publish Cluster 1 hub page: 'AI workflows for content creators' with proper schema",
+    "Allow AI crawlers in robots.txt (GPTBot, ClaudeBot, PerplexityBot)",
+    "Establish AEO tracking baseline with 6 manual prompts on ChatGPT/Perplexity",
+    "Publish Glamping AI cluster (fastest SEO win)",
+    "One third-party guest post or podcast appearance live",
+    "Run end-of-days 30/60/90 checklist and document AEO progress"
+  ],
+  "metrics_to_track": {
+    "traditional_seo": [
+      "Hub page ranking in top 30 for target keyword",
+      "Referral traffic from Perplexity visible in GA4",
+      "Backlinks from third-party sites"
+    ],
+    "aeo": [
+      "Brand mentions across ChatGPT/Perplexity/Gemini",
+      "Citation position in AI-generated answers",
+      "Brand awareness mentions in AI responses"
+    ]
+  },
+  "recommendations_for_main_agent": [
+    "Copy or move report from clawdbot workspace to /Users/Shared/clawd/newsletter/brands/ai.withjai/content/01-research/ once permissions allow",
+    "Fix permissions on /Users/Shared/clawd/ to allow clawdbot writes, or document workflow for future reports",
+    "Present to Jai the 5 executive summary findings and the 90-day action plan first — the full report is reference material",
+    "Immediate priority: domain registration + technical setup (Days 1-14 of action plan)",
+    "Consider Otterly.ai ($50/mo) or manual tracking for AEO after Day 30 if budget allows"
+  ],
+  "completion_status": "Research complete, report written, ready for review and action"
+}

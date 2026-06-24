@@ -1,0 +1,129 @@
+{
+  "version": 1,
+  "domains": {
+    "business": {
+      "label": "Business Ops",
+      "tags_match": [
+        "nomadix",
+        "natureshares",
+        "supplier",
+        "qatar",
+        "atlas",
+        "enchantents",
+        "glamping",
+        "leads",
+        "po ",
+        "zoho",
+        "crm"
+      ],
+      "active_notebook": {
+        "id": "c879f206-32d4-4bea-baa8-aaba043987c9",
+        "name": "Clawver Memory — Business Ops 2026-06",
+        "created": "2026-06-01",
+        "month": "2026-06"
+      },
+      "archive_notebooks": [
+        {
+          "id": "40bf4d99-7910-4eff-a097-2d6a63248167",
+          "name": "Archive — Business Ops 2026-04",
+          "month": "2026-04"
+        },
+        {
+          "id": "bba45c24-6b0c-419d-b415-fc143d75ab94",
+          "name": "Archive — Business Ops 2026-05",
+          "month": "2026-05"
+        }
+      ],
+      "long_term_notebook": {
+        "id": "c7e95c7f-8d89-4ecc-bba9-dd14f61b2392",
+        "name": "Long-Term — Business Ops",
+        "created": "2026-04-26",
+        "quarterly_sources": 2
+      }
+    },
+    "content": {
+      "label": "Content & Brand",
+      "tags_match": [
+        "aiwithjai",
+        "newsletter",
+        "blog",
+        "seo",
+        "thegptshop",
+        "madamgroovy",
+        "content",
+        "brand",
+        "social"
+      ],
+      "active_notebook": {
+        "id": "7332ac3d-f2c0-45f6-a29a-ae7db2f97fe5",
+        "name": "Clawver Memory — Content & Brand 2026-06",
+        "created": "2026-06-01",
+        "month": "2026-06"
+      },
+      "archive_notebooks": [
+        {
+          "id": "a40691df-2d15-4f3d-ba22-fd0aefb6f9f3",
+          "name": "Archive — Content & Brand 2026-04",
+          "month": "2026-04"
+        },
+        {
+          "id": "f0a389a0-9ae7-4f85-bc46-eb460afd164e",
+          "name": "Archive — Content & Brand 2026-05",
+          "month": "2026-05"
+        }
+      ],
+      "long_term_notebook": {
+        "id": "e527aaf3-4a94-48be-8c0d-ed940cc1eed2",
+        "name": "Long-Term — Content & Brand",
+        "created": "2026-04-26",
+        "quarterly_sources": 2
+      }
+    },
+    "system": {
+      "label": "System & Agent Ops",
+      "tags_match": [
+        "config",
+        "agent",
+        "kimaki",
+        "memory",
+        "security",
+        "harper",
+        "archie",
+        "kestrel",
+        "cron",
+        "heartbeat"
+      ],
+      "active_notebook": {
+        "id": "f3477a2d-b0fe-4f2c-93d6-7f860090ef6d",
+        "name": "Clawver Memory — System & Agent Ops 2026-06",
+        "created": "2026-06-01",
+        "month": "2026-06"
+      },
+      "archive_notebooks": [
+        {
+          "id": "a84d6194-857d-4a8f-9b19-ecafbe3c2f83",
+          "name": "Archive — System & Agent Ops 2026-04",
+          "month": "2026-04"
+        },
+        {
+          "id": "1edb9c3c-4ede-4b80-bf94-784379eefef4",
+          "name": "Archive — System & Agent Ops 2026-05",
+          "month": "2026-05"
+        }
+      ],
+      "long_term_notebook": {
+        "id": "b74b97c5-5444-4acb-a9f2-cdfb8697ac9a",
+        "name": "Long-Term — System & Agent Ops",
+        "created": "2026-04-26",
+        "quarterly_sources": 2
+      }
+    }
+  },
+  "pipeline": {
+    "last_daily_run": "2026-05-15T22:34:29.229Z",
+    "last_weekly_run": "2026-05-25T09:32:59.784Z",
+    "last_dream_cycle": "2026-06-01T02:14:00.616Z",
+    "last_quarterly_dream": null,
+    "sessions_processed": 220
+  }
+}

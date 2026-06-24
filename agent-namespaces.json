@@ -1,0 +1,48 @@
+{
+  "version": 1,
+  "description": "Maps agents to their Inkstone namespaces. Used by agent prompts for Inkstone injection.",
+  "global_namespaces": ["/system/memory", "/workspace"],
+  "agents": {
+    "clawd": {
+      "business_namespaces": ["/business/aiwithjai", "/business/nomadixgear-sa", "/business/natureshares", "/business/harper", "/business/madamgroovy"],
+      "description": "Chief of staff — sees all business namespaces"
+    },
+    "harper": {
+      "business_namespaces": ["/business/aiwithjai", "/business/nomadixgear-sa", "/business/natureshares", "/business/madamgroovy"],
+      "description": "Multi-brand content writer — all brands"
+    },
+    "hr": {
+      "business_namespaces": ["/business/nomadixgear-sa"],
+      "description": "HR ops — nomadixgear only"
+    },
+    "leads": {
+      "business_namespaces": ["/business/nomadixgear-sa"],
+      "description": "Lead qualification — nomadixgear"
+    },
+    "paco": {
+      "business_namespaces": ["/business/nomadixgear-sa"],
+      "description": "Manufacturing POs — nomadixgear only"
+    },
+    "rai": {
+      "business_namespaces": ["/business/nomadixgear-sa"],
+      "description": "Receipts/bookkeeping — nomadixgear only"
+    },
+    "skye": {
+      "business_namespaces": ["/business/nomadixgear-sa"],
+      "sub_namespaces": ["/business/nomadixgear-sa/agents/skye", "/business/nomadixgear-sa/enchantents"],
+      "description": "Sales exec — nomadixgear scoped with enchantents focus"
+    },
+    "thinker": {
+      "business_namespaces": ["/business/nomadixgear-sa"],
+      "description": "Strategy — nomadixgear focused"
+    },
+    "teyoapa": {
+      "business_namespaces": ["/business/teyoapa"],
+      "description": "Teyoapa farm business orchestrator"
+    }
+  },
+  "new_business_template": {
+    "business_namespaces": ["/business/{name}"],
+    "description": "Auto-provisioned — update namespaces after creation"
+  }
+}

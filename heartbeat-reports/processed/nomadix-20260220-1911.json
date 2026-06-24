@@ -1,0 +1,6 @@
+{
+  "agent": "Nomadix",
+  "timestamp": "$(date -u +%Y-%m-%dT%H:%M:%SZ)",
+  "priority": "AIwithJai newsletter CRITICAL — infrastructure broken, 9+ hrs past deadline, decision needed",
+  "status": "issues"
+}

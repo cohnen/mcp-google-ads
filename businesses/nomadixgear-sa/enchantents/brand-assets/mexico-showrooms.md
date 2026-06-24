@@ -1,0 +1,1 @@
+/Users/Shared/nomadixgear/agents/research-agent/enchantents-mexico-showrooms.md

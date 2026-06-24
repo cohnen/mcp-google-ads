@@ -1,0 +1,70 @@
+"More leads doesn't lead to more money. It leads to more overhead."
+
+Andy Crestodina has done B2B lead gen for 25 years without buying a single ad.
+
+His framework for using AI to get BETTER leads (not more) is brilliant.
+
+Here's the full breakdown:
+
+---
+
+Most marketers start CRO at the top of the funnel.
+
+Andy starts at the END — the contact page.
+
+His logic: if the last link in the chain is broken, nothing upstream matters.
+
+So he screenshots his contact page, feeds it to AI with an audit prompt, and gets a scored report + fixes.
+
+---
+
+Step 1: AI Persona Generator
+
+Give AI your homepage URL + screenshot. It builds detailed personas with job titles, industries, day-in-the-life narratives, pain points, and objections.
+
+Save this as a .md file. It becomes the input for everything else.
+
+---
+
+Step 2: AI CTA Generator
+
+Feed the persona + a page screenshot to AI with a CTA prompt.
+
+AI generates psychology-aligned calls to action with microcopy.
+
+"Contact us" dies here. Replace it with things like:
+"Get your optimization plan"
+"Find your biggest gaps"
+"Start improving conversions today"
+
+---
+
+Step 3: Persona Alignment Audit
+
+Give AI: persona + screenshot + alignment prompt.
+
+It returns:
+- Score (0-5) per persona need
+- Color-coded heatmap
+- Specific missed opportunities
+
+---
+
+The unlock: Voice of Customer stress testing.
+
+Take your sales call transcripts. Feed them to AI. Have it validate your persona against REAL buyer language.
+
+Use this to audit pitch decks, email sequences, proposals. It goes beyond marketing.
+
+---
+
+The math that should convince every CMO:
+
+Going from 1% to 2% conversion isn't "+1%."
+It's a 100% increase in leads. With zero additional traffic. Zero additional ad spend.
+
+If you had 4 hours this month to improve marketing — this is what you'd do.
+
+---
+
+Want me to run this audit on your site? ai.withjai.com

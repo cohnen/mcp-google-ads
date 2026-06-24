@@ -1,0 +1,11 @@
+{
+  "agent": "CoS",
+  "timestamp": "2026-02-25T08:00:00-06:00",
+  "status": "ok",
+  "reports_collected": 2,
+  "notes": {
+    "nomadix": "ok - no urgent items",
+    "aiwithjai": "No urgent items - content calendar in progress",
+    "muse": "No report received"
+  }
+}

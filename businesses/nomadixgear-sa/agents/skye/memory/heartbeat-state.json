@@ -1,0 +1,64 @@
+{
+  "lastChecks": {
+    "pipelineReview": "2026-05-05",
+    "draftQueue": "2026-05-05",
+    "memoryConsolidation": "2026-05-05"
+  },
+  "last_heartbeat": "2026-05-05T12:00:00Z",
+  "active_tasks": [
+    {
+      "lead": "Celine Qatar",
+      "amount": "$1,500,000",
+      "stage": "Cotización de propuesta/precio",
+      "status": "STALE 209d — ESCALATE TO ATLAS 🔴",
+      "date": "2026-05-05"
+    },
+    {
+      "lead": "Juan Pablo Mondragon (Origina MX)",
+      "amount": "$700,000",
+      "stage": "Cotización de propuesta/precio",
+      "status": "STALE 206d — ESCALATE TO ATLAS 🔴",
+      "date": "2026-05-05",
+      "inquiry": "Models: Quasar, Tatun. Forest events area with glamping."
+    },
+    {
+      "lead": "Lourdes Colin",
+      "amount": "$115,825",
+      "stage": "Primer contacto",
+      "status": "STALE 208d — DRAFT READY 🟡",
+      "date": "2026-05-05",
+      "inquiry": "Hexagome kit, requested catalog + prices (Spanish)"
+    }
+  ],
+  "stale_leads": [
+    "Celine Qatar ($1.5M, 209d old)",
+    "Juan Pablo Mondragon ($700K, 206d old)",
+    "Lourdes Colin ($115K, 208d old)",
+    "Aaron Chan (193d old)",
+    "Hubert Burns (193d old)"
+  ],
+  "emails_in_review": 0,
+  "pipeline_value": "Celine $1.5M + JPM $700K + Lourdes $115K + 269 others = ~$3M+",
+  "hot_leads": [
+    "Celine Qatar: $1.5M — ESCALATE TO ATLAS (209d stale)",
+    "Juan Pablo Mondragon: $700K — ESCALATE TO ATLAS (206d stale)",
+    "Lourdes Colin: $115K — Spanish draft (Hexagome inquiry)"
+  ],
+  "pending_quotes": [],
+  "last_sync": "2026-05-05T12:00:00Z",
+  "escalation_posted": "2026-05-05",
+  "stale_drafts_killed": [
+    "shannon-gongora-reengage-2026-04-10.md",
+    "aaron-chan-reengagement-2026-04-10.md",
+    "juan-pablo-mondragon-reengage-2026-04-12.md",
+    "hubert-burns-outreach-2026-04-11.md",
+    "matteo-murro-followup-2026-03-24.md",
+    "cozy-hills-followup-2026-03-24.md",
+    "cristian-perez-day5-followup-2026-03-21.md",
+    "shannon-gongora-reengage-2026-04-22.md",
+    "aaron-chan-reengagement-2026-04-22.md",
+    "juan-pablo-mondragon-reengage-2026-04-22.md",
+    "hubert-burns-outreach-2026-04-22.md"
+  ],
+  "emails_sent_to_review_today": []
+}

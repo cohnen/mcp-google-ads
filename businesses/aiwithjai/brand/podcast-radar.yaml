@@ -1,0 +1,40 @@
+# Podcast Radar — AIwithJai
+# Maps ICP pain language to search queries for discovering relevant podcast episodes.
+# The cron reads this, searches YouTube for recent episodes, and auto-triggers content pipeline.
+
+brand: aiwithjai
+tenant: aiwithjai
+language_mines_path: businesses/aiwithjai/brand/language-mines.md
+output_dir: businesses/aiwithjai/research/podcast-radar
+landing_page: https://ai.withjai.com/ai-employee/
+
+# Search queries derived from ICP pain categories.
+# Each query targets a pain cluster from language-mines.md.
+# Keep queries few and high-signal — the cron runs often so we don't need volume.
+search_queries:
+  - query: "AI employee small business 2026"
+    pain_category: "Admin Drowning"
+
+  - query: "automate business operations AI agent podcast"
+    pain_category: "Tech Stack Overwhelm"
+
+  - query: "AI automation solo founder overwhelmed"
+    pain_category: "Founder Bottleneck"
+
+  - query: "small business AI tools hiring automation"
+    pain_category: "Financial Bleed"
+
+# How far back to search for episodes (this niche isn't weekly-prolific)
+max_episode_age_days: 60
+
+# Minimum episode duration (short clips are noise)
+min_duration_seconds: 600
+
+# Maximum episodes to process per run
+max_episodes_per_run: 2
+
+# Minimum channel subscriber count (filters out spam/junk channels)
+min_channel_subscribers: 5000
+
+# Already-processed episode tracking (populated by script)
+processed_file: businesses/aiwithjai/research/podcast-radar/processed.json

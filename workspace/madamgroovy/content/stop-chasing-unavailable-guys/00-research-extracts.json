@@ -1,0 +1,64 @@
+{
+  "topic": "stop-chasing-unavailable-guys",
+  "brand": "madamgroovy.com",
+  "created": "2026-06-03",
+  "source_type": "podcast_episodes",
+  "sources": [
+    {
+      "podcast": "Sabrina Zohar Show",
+      "episode": 206,
+      "title": "Did You Mean Anything To Them? What's Really Going On With The Avoidant After A Breakup",
+      "date": "2026-05-29",
+      "icp_score": 91,
+      "big_ideas": [
+        "The avoidant-anxious trap is co-created",
+        "'Did I mean anything?' is the wrong question — reclaiming your worth is the right one",
+        "The avoidant's withdrawal isn't about your value"
+      ],
+      "keywords": ["avoidant attachment", "breakup recovery", "did I mean anything", "self-worth"],
+      "actionability_score": 8,
+      "systems_score": 7
+    },
+    {
+      "podcast": "Sabrina Zohar Show",
+      "episode": 204,
+      "title": "Stop Trying to Be Picked. Start Picking Yourself. (Live Coaching)",
+      "date": "2026-05-15",
+      "icp_score": 85,
+      "big_ideas": [
+        "The deepest wound isn't rejection — it's self-abandonment to be chosen",
+        "Stop performing for someone who was never available to choose you",
+        "Choosing yourself isn't selfish — it's survival"
+      ],
+      "keywords": ["self-abandonment", "being picked", "self-worth", "stop chasing"],
+      "actionability_score": 9,
+      "systems_score": 8
+    },
+    {
+      "podcast": "Sabrina Zohar Show",
+      "episode": 205,
+      "title": "Related avoidant/anxious dynamic episode",
+      "icp_score": 80,
+      "big_ideas": [
+        "Pattern recognition over personality — the specific guy doesn't matter",
+        "Same story, different face — the pattern is the message",
+        "Breaking the cycle requires recognizing your role in co-creating it"
+      ],
+      "keywords": ["pattern recognition", "anxious attachment", "relationship patterns", "breaking cycles"],
+      "actionability_score": 7,
+      "systems_score": 8
+    }
+  ],
+  "consolidated_big_ideas": [
+    "The avoidant-anxious trap — co-created dynamic where pursuit and withdrawal feed each other",
+    "Stop trying to be picked — self-abandonment is the deeper wound, not rejection",
+    "Pattern over personality — same story, different face. The pattern IS the message.",
+    "The chase is an energetic loop, not a dating strategy problem"
+  ],
+  "brand_pillars_matched": [
+    "Pattern recognition",
+    "Heartbreak as initiation",
+    "Self-reclamation",
+    "Soul work"
+  ]
+}

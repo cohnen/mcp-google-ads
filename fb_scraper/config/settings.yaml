@@ -1,0 +1,125 @@
+# Facebook Group Lead Scraper Configuration
+
+scraper:
+  # Group IDs to monitor (numeric IDs from facebook.com/groups/ID)
+  group_ids:
+    - "123456789"  # Replace with actual group IDs
+    - "987654321"
+  
+  # Pages to fetch per group per run (each page ~10-20 posts)
+  pages_per_group: 3
+  
+  # Delay between requests (seconds) - randomized within range
+  request_delay:
+    min: 3
+    max: 8
+  
+  # Delay between groups (seconds)
+  group_delay:
+    min: 30
+    max: 90
+  
+  # Maximum posts to process per group per run (safety limit)
+  max_posts_per_group: 100
+
+# Lead detection keywords (case-insensitive, substring match)
+keywords:
+  - "need a website"
+  - "need website"
+  - "looking for developer"
+  - "build an app"
+  - "need an app"
+  - "software development"
+  - "web development"
+  - "web design"
+  - "ecommerce site"
+  - "e-commerce"
+  - "landing page"
+  - "automation"
+  - "crm"
+  - "dashboard"
+  - "api integration"
+  - "hiring developer"
+  - "freelance developer"
+  - "freelance dev"
+  - "agency"
+  - "custom software"
+  - "saas development"
+  - "mobile app"
+  - "wordpress developer"
+  - "shopify developer"
+  - "react developer"
+  - "python developer"
+
+# Exclusion keywords (filter out noise)
+exclude_keywords:
+  - "job offer"
+  - "hiring"
+  - "career"
+  - "full time"
+  - "part time"
+  - "salary"
+  - "benefits"
+  - "remote job"
+  - "on-site"
+  - "onsite"
+  - "w2"
+  - "contractor"
+  - "recruiter"
+  - "headhunter"
+
+# Cookie authentication
+auth:
+  # Path to cookies file (Netscape/JSON format)
+  cookies_file: "fb_cookies.txt"
+  
+  # Alternative: "from_browser" to auto-extract from Chrome/Firefox
+  # cookies_file: "from_browser"
+
+# Persistence (SQLite database)
+database:
+  path: "data/leads.db"
+  
+  # Retention: days to keep leads before cleanup
+  retention_days: 90
+  
+  # Deduplication window: hours to consider duplicate
+  dedup_window_hours: 24
+
+# Output
+output:
+  # CSV export directory
+  csv_dir: "data/exports"
+  
+  # Export leads newer than N hours (0 = all)
+  export_since_hours: 0
+  
+  # Include full post text in export
+  include_full_text: true
+
+# Monitoring & Alerting
+monitoring:
+  # Log level: DEBUG, INFO, WARNING, WARNING, ERROR
+  log_level: "INFO"
+  
+  # Log file (empty = stdout only)
+  log_file: "logs/scraper.log"
+  
+  # Metrics endpoint (Prometheus format) - optional
+  metrics_port: 0  # 0 = disabled
+  
+  # Health check file (updated on successful run)
+  health_check_file: "data/health.json"
+  
+  # Alert on new leads (webhook URL)
+  alert_webhook: ""
+  
+  # Minimum leads to trigger alert
+  alert_threshold: 1
+
+# Scheduler (for running as daemon)
+scheduler:
+  enabled: false
+  interval_minutes: 30
+  # Cron expression (overrides interval if set)
+  # cron: "*/30 * * * *"

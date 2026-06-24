@@ -1,0 +1,70 @@
+{
+  "approvals": [
+    {
+      "topic": "claude-code-mastery",
+      "action": "approve",
+      "reason": "Excellent hook",
+      "timestamp": "2026-04-20T20:15:00.000Z"
+    },
+    {
+      "topic": "ai-agents-in-production",
+      "action": "approve",
+      "reason": "Strong financial angle",
+      "timestamp": "2026-04-20T20:15:00.000Z"
+    },
+    {
+      "topic": "kimaki-developer-tools",
+      "action": "approve",
+      "reason": "Good but overlap with ai-agents",
+      "timestamp": "2026-04-20T20:15:00.000Z"
+    }
+  ],
+  "rejections": [
+    {
+      "topic": "the-side-rain-test-waterproof-glamping-tents-need-before-wet-season",
+      "action": "reject",
+      "reason": "failed Jairo review: unreadable contrast, title overlaps nav/logo, mobile font too small, wall-of-text AI slop, weak AI title; skipped humanizer/hook/gatekeeper",
+      "timestamp": "2026-05-18T17:50:14.171Z"
+    },
+    {
+      "topic": "ai-agents-in-production",
+      "action": "reject",
+      "reason": "46 days stale, never approved, Jairo confirmed it's shit",
+      "timestamp": "2026-05-30T16:04:58.699Z"
+    }
+  ],
+  "patterns": {
+    "likedHooks": [
+      "secret",
+      "hiding",
+      "$500",
+      "time bomb",
+      "financial",
+      "bankrupt",
+      "protocol",
+      "ant",
+      "hiding from you",
+      "coffee break"
+    ],
+    "likedAngles": [
+      "insider knowledge",
+      "cost shock",
+      "leaked",
+      "hidden variable",
+      "wallet-aware",
+      "financial black hole",
+      "hiding better version"
+    ],
+    "dislikedPatterns": [
+      "vibe coding is dead",
+      "failed jairo review: unreadable contrast, title overlaps nav/logo, mobile font too small, wall-of-text ai slop, weak ai title; skipped humanizer/hook/gatekeeper",
+      "46 days stale, never approved, jairo confirmed it's shit"
+    ]
+  },
+  "scoreWeights": {
+    "hookStrength": 0.3,
+    "voiceAuthenticity": 0.25,
+    "shareability": 0.25,
+    "topicRelevance": 0.2
+  }
+}

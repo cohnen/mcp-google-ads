@@ -1,0 +1,19 @@
+{
+  "agent": "CoS",
+  "timestamp": "2026-02-24T14:30:00Z",
+  "status": "ok",
+  "reports_collected": 2,
+  "reports": [
+    {
+      "agent": "Nomadix",
+      "status": "ok",
+      "priority": "refresh Zoho leads (blocked - no API access)"
+    },
+    {
+      "agent": "AIwithJai",
+      "status": "no urgent items",
+      "notes": "stale tasks, old draft in 04-ready"
+    }
+  ],
+  "muse_status": "no report received"
+}

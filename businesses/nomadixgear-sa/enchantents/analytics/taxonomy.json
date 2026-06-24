@@ -1,0 +1,48 @@
+{
+  "brand": "enchantents",
+  "display_name": "Enchantents",
+  "accounts": {
+    "x": null,
+    "linkedin": null,
+    "medium": null,
+    "bluesky": null,
+    "threads": null,
+    "instagram": null
+  },
+  "pain_angles": {
+    "guest_experience": ["guest", "experience", "comfort", "complaint", "review", "satisfaction"],
+    "weather_durability": ["weather", "wind", "rain", "storm", "season", "durability", "UV"],
+    "setup_logistics": ["setup", "install", "assembly", "time", "crew", "logistics"],
+    "roi_investment": ["ROI", "investment", "cost", "revenue", "occupancy", "rate", "payback"],
+    "design_aesthetics": ["design", "aesthetic", "luxury", "look", "feel", "premium", "beautiful"],
+    "regulatory_compliance": ["permit", "code", "regulation", "fire", "safety", "compliance"],
+    "maintenance_upkeep": ["maintenance", "clean", "upkeep", "repair", "replace", "lifecycle"],
+    "market_differentiation": ["unique", "stand out", "differentiate", "competition", "competitive"],
+    "seasonal_revenue": ["off-season", "shoulder season", "winter", "year-round", "seasonal"],
+    "sustainability_eco": ["sustainable", "eco", "green", "environmental", "carbon", "footprint"]
+  },
+  "hook_patterns": {
+    "data_proof": ["study", "data", "percent", "number", "stat", "report"],
+    "comparison": ["vs", "compared", "better than", "instead of", "upgrade"],
+    "contrarian": ["stop", "wrong", "don't", "myth", "nobody tells you"],
+    "first_person": ["i ", "my ", "we ", "our resort", "our property"],
+    "authority": ["expert", "architect", "designer", "developer", "consultant"],
+    "warning": ["avoid", "mistake", "danger", "risk", "don't build"],
+    "aspirational": ["imagine", "dream", "luxury", "transformation", "elevate"],
+    "curiosity": ["secret", "nobody", "hidden", "underrated", "surprising"]
+  },
+  "cta_types": {
+    "product_link": ["enchantents", "shop", "catalog", "link"],
+    "guide_download": ["guide", "checklist", "download", "free", "pdf", "ebook"],
+    "conversation": ["comment", "share", "dm", "reply", "tell me"],
+    "consultation": ["call", "consult", "book", "schedule", "demo"]
+  },
+  "paths": {
+    "analytics_root": "businesses/nomadixgear-sa/enchantents/analytics",
+    "snapshots_dir": "businesses/nomadixgear-sa/enchantents/analytics/snapshots",
+    "reports_dir": "businesses/nomadixgear-sa/enchantents/analytics/reports",
+    "content_queue_dir": "businesses/nomadixgear-sa/enchantents/content/queues",
+    "hook_intel_dir": "businesses/nomadixgear-sa/enchantents/content-systems",
+    "shared_hook_dir": null
+  }
+}

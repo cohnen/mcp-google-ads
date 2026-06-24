@@ -1,0 +1,100 @@
+{
+  "topic": "stop-chasing-unavailable-guys",
+  "brand": "madamgroovy.com",
+  "created": "2026-06-03",
+  "primary_keyword": {
+    "keyword": "stop chasing unavailable guys",
+    "intent": "informational/transactional",
+    "estimated_monthly_volume": "2,400-6,500",
+    "estimated_kd": "25-35",
+    "notes": "Exact match is a podcast name (Spotify), but the phrase has strong organic intent. Mix of podcast navigational + informational searches."
+  },
+  "long_tail_variants": [
+    {
+      "keyword": "how to stop chasing emotionally unavailable men",
+      "intent": "informational",
+      "estimated_volume": "1,000-3,000",
+      "estimated_kd": "20-30",
+      "serp_competition": "TherapyJeff, Reddit, Elephant Journal, Jay Shetty podcast — strong but not impenetrable. No dedicated long-form SEO article dominates."
+    },
+    {
+      "keyword": "why do I attract emotionally unavailable men",
+      "intent": "informational",
+      "estimated_volume": "3,000-8,000",
+      "estimated_kd": "30-40",
+      "serp_competition": "Eva Elly, Reddit, PlayWithTheWorld, YouTube, Instagram — high volume but dominated by listicles. Angle opportunity: spiritual/energetic perspective."
+    },
+    {
+      "keyword": "stop falling for unavailable people",
+      "intent": "informational",
+      "estimated_volume": "500-1,500",
+      "estimated_kd": "15-25",
+      "serp_competition": "TherapyJeff, Reddit — low competition, good long-tail opportunity."
+    },
+    {
+      "keyword": "signs you're chasing an unavailable man",
+      "intent": "informational",
+      "estimated_volume": "500-2,000",
+      "estimated_kd": "15-25",
+      "serp_competition": "Scattered blog posts, no dominant authority."
+    }
+  ],
+  "validation": {
+    "passes_kd_gate": true,
+    "passes_volume_gate": true,
+    "kd_estimate": "25-35 (primary) / 15-30 (long-tail variants)",
+    "volume_estimate": "2,400+ monthly (primary) with long-tail variants adding 5,000+",
+    "content_gap": "SERP is dominated by dating coaches (TherapyJeff, Matthew Hussey) and general advice forums (Reddit). NO spiritual/energetic perspective exists. Madam Groovy's angle — pattern recognition, energetic attachment, soul-level healing — is completely unoccupied in the SERP.",
+    "recommended_angle": "Spiritual pattern recognition: 'You're not chasing a person — you're tracing a pattern.' Frame the chase as an energetic loop, not a dating strategy problem. This differentiates from every therapist/coach in the SERP.",
+    "decision": "PASS — proceed with article. Primary keyword + long-tail variants all under KD 40. Strong content gap in spiritual/energetic framing."
+  },
+  "serp_analysis": {
+    "top_competitors": [
+      {
+        "url": "https://www.therapyjeff.com/videos/this-is-how-you-stop-falling-for-unavailable-people",
+        "type": "video/blog",
+        "authority": "high",
+        "angle": "psychological — 13 reasons you attract unavailable people"
+      },
+      {
+        "url": "https://www.elephantjournal.com/2021/05/how-i-stopped-chasing-emotionally-unavailable-men-michelle-kennedy/",
+        "type": "personal essay",
+        "authority": "medium",
+        "angle": "personal story — attachment styles, therapy journey"
+      },
+      {
+        "url": "https://matthewhussey.com/blog/are-they-emotionally-unavailable/",
+        "type": "blog",
+        "authority": "high",
+        "angle": "dating advice — don't chase, do this instead"
+      },
+      {
+        "url": "https://open.spotify.com/show/6LWp9yGUjM1ky8tqX9Wd8k",
+        "type": "podcast",
+        "authority": "high (Spotify)",
+        "angle": "podcast for single women over 40"
+      }
+    ],
+    "gap_summary": "Zero spiritual/energetic content in SERP. All results are therapy-framed or dating-coach-framed. Madam Groovy owns this angle uniquely."
+  },
+  "source_episodes": [
+    {
+      "podcast": "Sabrina Zohar Show",
+      "episode": 206,
+      "title": "Did You Mean Anything To Them? What's Really Going On With The Avoidant After A Breakup",
+      "score": 91
+    },
+    {
+      "podcast": "Sabrina Zohar Show",
+      "episode": 204,
+      "title": "Stop Trying to Be Picked. Start Picking Yourself. (Live Coaching)",
+      "score": 85
+    },
+    {
+      "podcast": "Sabrina Zohar Show",
+      "episode": 205,
+      "title": "Related avoidant/anxious dynamic episode",
+      "score": 80
+    }
+  ]
+}

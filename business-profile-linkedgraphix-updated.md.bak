@@ -1,0 +1,120 @@
+# LinkedGraphix Business Profile
+
+## Business Model
+**Primary Model**: SaaS - LinkedIn infographic generation platform
+**Revenue Streams**:
+- Primary: Credit-based pricing (one-time purchases, no monthly subscription)
+- Potential Secondary: Tiered volume discounts
+- Potential Tertiary: Agency/team packages with volume pricing
+
+## Key Metrics
+- **Product**: AI-powered text-to-LinkedIn-infographic conversion platform
+- **Pricing**: Credit packages ($5/10cr, $15/35cr, $30/75cr)
+- **Infrastructure**: React 19.2.0, Google GenAI API, LinkedIn-optimized output
+- **Target Market**: LinkedIn content creators, marketing professionals, B2B businesses
+- **Geographic Focus**: Global (LinkedIn user base, emphasis on English-speaking markets)
+
+**Pricing Structure** (Credit-Based, No Monthly Subscription):
+- **Starter**: $5 for 10 credits ($0.50/credit)
+- **Basic**: $15 for 35 credits ($0.43/credit) — Save 14%
+- **Pro**: $30 for 75 credits ($0.40/credit) — Save 20% (Most Popular)
+
+## Strategic Goals (12 months)
+**Primary Goal**: Become go-to visual content tool for LinkedIn creators
+
+**Target Metrics**:
+- Credit purchase volume
+- Average infographics generated per credit package
+- LinkedIn engagement lift (before/after metrics)
+- User retention rate (monthly churn target: <5%)
+- Revenue growth (revenue from credit sales)
+
+**Key Initiatives**:
+- Content-driven acquisition (education builds trust before purchase)
+- Template library expansion (50+ professional templates)
+- LinkedIn direct publishing integration
+- Success story and engagement metric publication (social proof critical)
+- Creator community and showcase gallery
+- Educational content (LinkedIn growth strategies)
+- Referral program for organic growth (existing customers drive new sales)
+
+## Market Position
+**Target Market**: LinkedIn content creators seeking visual content without design expertise
+
+**Ideal Customer Profile**:
+- Active LinkedIn users posting 3+ times per week
+- Content creators with growing followings (1k-100k followers)
+- Marketing professionals managing company LinkedIn presence
+- B2B SaaS companies building thought leadership
+- Coaches, consultants, and personal brands
+- Social media agencies managing multiple client accounts
+
+**Market Size**:
+- LinkedIn: 1 billion+ users globally
+- Active content creators: ~10-15 million
+- Target addressable market: 1-2 million regular content creators
+
+**Growth Stage**: Early-stage SaaS in established market (LinkedIn content tools)
+
+## Customer Profile
+**Primary Audience Characteristics**:
+- **Platform**: Active LinkedIn users (3+ posts/week)
+- **Technical Level**: Non-designers needing visual content
+- **Main Challenges**:
+  - Time-consuming manual design work
+  - Lack of design skills or resources
+  - Generic Canva templates don't fit LinkedIn aesthetics
+  - Inconsistent visual branding
+  - Scaling visual content production
+- **Goals**:
+  - Increase LinkedIn engagement rates
+  - Professional visual presence without designers
+  - Fast content repurposing (blog → infographic)
+  - Consistent brand aesthetic across posts
+  - Scale content production efficiently
+
+**Decision-Making Process**:
+1. Realize LinkedIn posts with visuals get higher engagement
+2. Try manual design (Canva, Figma) - too time-consuming
+3. Search for LinkedIn-specific tools or AI solutions
+4. Discover LinkedGraphix via LinkedIn post/ad/recommendation
+5. Purchase Starter package ($5/10cr) to test
+6. Experience engagement lift from visual content
+7. Purchase larger credit package as needed (Basic $15/35cr or Pro $30/75cr)
+8. Become regular user, integrate into content workflow
+
+## Competitive Positioning
+**Unique Value**: AI-powered, LinkedIn-native infographic automation for non-designers
+
+**Differentiation**:
+- LinkedIn-specific optimization (vs generic Canva)
+- AI-powered content processing (vs manual design)
+- Text-first workflow (write, then visualize)
+- No design skills required (vs Figma, Adobe)
+- Fast output (seconds vs hours)
+- Flexible credit-based pricing (vs monthly subscriptions)
+- Consistent professional aesthetic
+
+**Competitive Landscape**:
+- Canva: Generic, requires manual design, not LinkedIn-specific
+- Adobe Express: Complex, expensive, design expertise needed
+- Visme/Venngage: Generic infographic tools, manual work
+- Piktochart: AI-powered but more expensive per credit
+- NotebookLM: Free but limited control and features
+
+**Market Gap**:
+Purpose-built for LinkedIn creators who need professional visual content at scale without design expertise or time investment.
+
+## Founder & Positioning
+**Founder**: Jairo Rodriguez (also founder of XElite One, Tektiqua, The GPT Shop)
+**Technical Stack**: React, Google GenAI, modern web technologies
+
+**Brand Positioning**:
+- Creator-first platform
+- LinkedIn growth enabler
+- Design democratization (no skills required)
+- AI-powered efficiency
+- Professional output without professional designers
+
+*Updated for LinkedGraphix on 2026-02-03*
+*Last Updated: 2026-02-03*

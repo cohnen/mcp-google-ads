@@ -1,0 +1,1 @@
+/Users/Shared/nomadixgear/brand-assets/official-pricing.md

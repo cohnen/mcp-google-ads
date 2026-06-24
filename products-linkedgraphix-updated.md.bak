@@ -1,0 +1,229 @@
+# LinkedGraphix - Product Catalog
+
+## Core Product
+
+### LinkedGraphix Platform
+**Category**: AI-powered LinkedIn visual content automation
+**Tagline**: "Transform Text into LinkedIn Infographics"
+**Website**: https://linkedgraphix.app
+
+**Description**:
+AI-powered platform that converts written content into professional infographic format optimized for LinkedIn distribution. Built with Google GenAI for intelligent content processing and React for modern, responsive interface.
+
+**Speed**: Generates infographics in a few seconds (not minutes or hours)
+
+**Target Customer**:
+- LinkedIn content creators (3+ posts/week)
+- Marketing professionals managing company LinkedIn
+- Social media managers
+- Business communicators and thought leaders
+- B2B SaaS companies building authority
+- Agencies managing multiple client accounts
+
+---
+
+## Product Features
+
+### Core Capabilities
+1. **Text-to-Visual Conversion**
+   - Paste text, receive professional infographic
+   - AI-powered content analysis and layout
+   - Intelligent visual hierarchy generation
+
+2. **LinkedIn Optimization**
+   - Platform-specific sizing (1200x627px recommended)
+   - Color schemes optimized for LinkedIn feed
+   - Typography designed for mobile + desktop readability
+   - Aspect ratios tested for maximum engagement
+
+3. **Template Library** (Roadmap)
+   - Business insights templates
+   - Data visualization formats
+   - Listicle and framework layouts
+   - Quote and testimonial designs
+   - Process diagram templates
+
+4. **Brand Customization**
+   - Custom color palettes
+   - Logo integration
+   - Font selection
+   - Consistent brand aesthetic across infographics
+
+5. **Fast Generation**
+   - Seconds instead of hours
+   - Batch processing capability (roadmap)
+   - One-click regeneration with variations
+
+---
+
+## Pricing Tiers
+
+### Credit-Based Pricing
+**Pricing Model**: Token/credit packages (no monthly subscriptions)
+**How it works**: Each infographic costs 1 credit. Purchase credits in bundles, use as needed.
+
+**Why Credit-Based**:
+- Pay for what you use (no wasted monthly fees)
+- Flexible for both light and heavy users
+- No subscription cancellation hassle
+- Upgrade/downgrade anytime by buying different package
+
+### Pricing Packages
+
+#### Starter Package
+**Price**: $5
+**Credits**: 10
+**Cost Per Credit**: $0.50
+**Best For**:
+- Testing the platform
+- Occasional infographic needs (1-2/month)
+- First-time users wanting to try before committing
+
+#### Basic Package (Save 14%)
+**Price**: $15
+**Credits**: 35
+**Cost Per Credit**: $0.43
+**Best For**:
+- Regular content creators (3-5 infographics/month)
+- Consistent weekly posting
+- Testing content strategy
+
+#### Pro Package (Save 20%) — Most Popular
+**Price**: $30
+**Credits**: 75
+**Cost Per Credit**: $0.40
+**Best For**:
+- Power users (10-20 infographics/month)
+- Marketing professionals managing company accounts
+- Agencies with multiple clients
+
+---
+
+## Monetization Strategy
+
+### Usage-Based Acquisition
+**Goal**: High-intent user acquisition through education and social proof
+- No monthly subscription commitment
+- Users purchase credits as needed
+- Lower barrier to entry ($5 to start)
+- Volume discounts for heavy users (up to 20% savings)
+
+### Usage-Based Upsell
+- Users run low on credits → prompt for next package
+- Engagement metrics show ROI → justify larger purchase
+- Feature flexibility drives upgrades
+
+### Growth Loop
+- Every infographic created = potential brand exposure (watermark option on Starter)
+- Share button for direct LinkedIn posting
+- User-generated content showcases platform capability
+- Referral program (credit bonuses for bringing users)
+
+---
+
+## Product Roadmap
+
+### Phase 1: Core Product (Current)
+- Text-to-infographic conversion
+- Basic templates
+- LinkedIn optimization
+- Credit-based pricing
+
+### Phase 2: Enhanced Features (Q1 2026)
+- Template library expansion (50+ templates)
+- Custom branding options
+- Batch processing
+- Analytics dashboard (engagement tracking)
+
+### Phase 3: Integration & Scale (Q2 2026)
+- LinkedIn direct publish API
+- Buffer/Hootsuite integrations
+- Multi-platform export (Instagram, Twitter)
+- Team collaboration features
+
+### Phase 4: Enterprise (Q3 2026)
+- White-label options for agencies
+- API access for developers
+- Custom template builder
+- Advanced analytics and reporting
+
+---
+
+## Use Cases
+
+### Solo Creator Workflow
+1. Write LinkedIn post or article
+2. Paste text into LinkedGraphix
+3. AI generates professional infographic in seconds
+4. Customize colors/branding
+5. Download and post to LinkedIn
+6. Track engagement lift
+
+### Marketing Team Workflow
+1. Content team writes thought leadership posts
+2. Social media manager batches infographics
+3. Brand guidelines automatically applied
+4. Team reviews and approves
+5. Schedule and publish across company accounts
+6. Track performance in analytics dashboard
+
+### Agency Workflow
+1. Create content for multiple clients
+2. Use credits as needed across clients
+3. Separate brand profiles per client
+4. Bulk generate visuals for content calendar
+5. Client approval workflow
+6. White-label reporting
+
+---
+
+## Success Metrics
+
+### User Engagement
+- Infographics generated per user per month
+- Average credits used per user
+- Credit purchase frequency
+- User retention rate
+
+### Product Performance
+- Average generation time (target: <5 seconds)
+- User satisfaction (NPS score)
+- Feature usage rates (templates, customization)
+- LinkedIn engagement lift (before/after)
+
+### Business Metrics
+- Monthly Recurring Revenue (MRR equivalent) growth
+- Customer Acquisition Cost (CAC)
+- Lifetime Value (LTV)
+- Churn rate (target: <5%/month)
+
+---
+
+## Competitive Advantages
+
+1. **LinkedIn-Native**: Built specifically for LinkedIn aesthetics and specs
+2. **AI-Powered**: Google GenAI intelligence vs manual design
+3. **Speed**: Seconds vs hours for professional output
+4. **No Design Skills**: Accessible to non-designers
+5. **Flexible Pricing**: Credits used as needed, no subscription waste
+6. **Focused**: Solves one problem exceptionally well
+
+---
+
+## Integration Opportunities
+
+**Current**:
+- Google GenAI API (content processing)
+- Stripe (payment processing)
+
+**Roadmap**:
+- LinkedIn Publishing API (direct posting)
+- Buffer/Hootsuite (scheduling)
+- Zapier (workflow automation)
+- Notion/Obsidian (content creation tools)
+- Ghost/WordPress (blog repurposing)
+
+---
+
+*Updated: 2026-02-03*
+*Last Updated: 2026-02-03*

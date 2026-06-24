@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>clawd</title>
+    <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Playfair+Display:ital,wght@0,400;1,400&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            min-height: 100vh;
+            background: linear-gradient(135deg, #1a1a2e 0%, #16213e 50%, #0f3460 100%);
+            background-size: 400% 400%;
+            animation: gradientShift 15s ease infinite;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            position: relative;
+            overflow: hidden;
+        }
+
+        /* Polka dot overlay */
+        body::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background-image: radial-gradient(circle at center, rgba(255, 215, 0, 0.08) 1.5px, transparent 1.5px);
+            background-size: 40px 40px;
+            background-position: 0 0, 20px 20px;
+            pointer-events: none;
+        }
+
+        /* Second layer of dots for dynamic effect */
+        body::after {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background-image: radial-gradient(circle at center, rgba(212, 175, 55, 0.05) 2px, transparent 2px);
+            background-size: 60px 60px;
+            background-position: 30px 30px;
+            pointer-events: none;
+        }
+
+        @keyframes gradientShift {
+            0% { background-position: 0% 50%; }
+            50% { background-position: 100% 50%; }
+            100% { background-position: 0% 50%; }
+        }
+
+        .container {
+            position: relative;
+            z-index: 10;
+            text-align: center;
+            padding: 40px;
+        }
+
+        .clawd-text {
+            font-family: 'Great Vibes', cursive;
+            font-size: 15vw;
+            background: linear-gradient(45deg, #FFD700 0%, #FDB931 25%, #FFD700 50%, #D4AF37 75%, #FFD700 100%);
+            background-size: 200% auto;
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            text-shadow: 
+                0 0 40px rgba(255, 215, 0, 0.3),
+                0 0 80px rgba(255, 215, 0, 0.1);
+            filter: drop-shadow(0 4px 8px rgba(0, 0, 0, 0.5));
+            animation: shimmer 3s ease-in-out infinite;
+            letter-spacing: 0.15em;
+            line-height: 1;
+            transform: rotate(-3deg);
+        }
+
+        @keyframes shimmer {
+            0% { background-position: 0% 50%; }
+            50% { background-position: 100% 50%; }
+            100% { background-position: 0% 50%; }
+        }
+
+        .subtitle {
+            font-family: 'Playfair Display', serif;
+            font-style: italic;
+            font-size: 1.5vw;
+            color: rgba(255, 255, 255, 0.7);
+            letter-spacing: 0.3em;
+            text-transform: uppercase;
+            margin-top: 20px;
+            opacity: 0;
+            animation: fadeIn 2s ease-out 1s forwards;
+        }
+
+        @keyframes fadeIn {
+            to { opacity: 1; }
+        }
+
+        /* Decorative sparkle elements */
+        .sparkle {
+            position: absolute;
+            font-size: 2vw;
+            color: rgba(255, 215, 0, 0.6);
+            animation: twinkle 2s ease-in-out infinite;
+            transform: rotate(-3deg);
+        }
+
+        .sparkle:nth-child(1) { top: 20%; left: 15%; animation-delay: 0s; }
+        .sparkle:nth-child(2) { top: 30%; right: 20%; animation-delay: 0.5s; }
+        .sparkle:nth-child(3) { bottom: 25%; left: 25%; animation-delay: 1s; }
+        .sparkle:nth-child(4) { bottom: 35%; right: 15%; animation-delay: 1.5s; }
+
+        @keyframes twinkle {
+            0%, 100% { opacity: 0.3; transform: rotate(-3deg) scale(0.8); }
+            50% { opacity: 0.8; transform: rotate(-3deg) scale(1.2); }
+        }
+
+        /* Responsive adjustments */
+        @media (max-width: 768px) {
+            .clawd-text {
+                font-size: 20vw;
+            }
+            .subtitle {
+                font-size: 3vw;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="sparkle">✦</div>
+    <div class="sparkle">✦</div>
+    <div class="sparkle">✦</div>
+    <div class="sparkle">✦</div>
+    
+    <div class="container">
+        <h1 class="clawd-text">clawd</h1>
+        <p class="subtitle">Chief of Staff</p>
+    </div>
+</body>
+</html>

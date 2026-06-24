@@ -1,0 +1,48 @@
+{
+  "brand": "nomadixgear",
+  "display_name": "Nomadix Gear",
+  "accounts": {
+    "x": null,
+    "linkedin": null,
+    "medium": null,
+    "bluesky": null,
+    "threads": null,
+    "instagram": null
+  },
+  "pain_angles": {
+    "gear_failure": ["broke", "broke on", "ripped", "tore", "failed", "fell apart", "leaked"],
+    "weight_packing": ["weight", "heavy", "ounces", "grams", "ultralight", "pack weight"],
+    "weather_protection": ["rain", "waterproof", "wet", "storm", "wind", "cold", "freeze"],
+    "durability_cost": ["last", "seasons", "years", "replace", "warranty", "cheap"],
+    "comfort_tradeoff": ["comfort", "sleep", "pad", "mattress", "chair", "ergonomic"],
+    "organization_chaos": ["organize", "stuff sack", "compartment", "pocket", "tangled", "mess"],
+    "beginner_overwhelm": ["beginner", "first time", "start", "what do i need", "recommend"],
+    "multi_use": ["versatile", "multi-use", "dual", "camping hiking", "travel backpack"],
+    "sustainability": ["sustainable", "eco", "recycled", "greenwashing", "environmental"],
+    "seasonal_prep": ["season", "summer", "winter", "shoulder season", "layer"]
+  },
+  "hook_patterns": {
+    "direct_value": ["here is", "best", "top", "favorite", "essential", "must have"],
+    "comparison": ["vs", "compared", "better than", "instead of", "upgrade from"],
+    "contrarian": ["stop", "wrong", "don't", "myth", "nobody tells you", "unpopular"],
+    "first_person": ["i ", "my ", "we ", "i've", "tested", "used for"],
+    "story": ["trip", "trail", "mile", "day", "night", "adventure"],
+    "warning": ["avoid", "danger", "mistake", "don't buy", "waste", "regret"],
+    "data_driven": ["test", "review", "measured", "weighed", "compared", "benchmark"],
+    "curiosity": ["secret", "hack", "trick", "nobody", "hidden", "underrated"]
+  },
+  "cta_types": {
+    "product_link": ["shop", "buy", "nomadixgear", "link", "check out"],
+    "review_request": ["review", "reviewed", "tested", "hands on"],
+    "conversation": ["comment", "share", "what's your", "reply", "dm"],
+    "guide_download": ["guide", "checklist", "download", "free", "pdf"]
+  },
+  "paths": {
+    "analytics_root": "businesses/nomadixgear-sa/nomadixgear/analytics",
+    "snapshots_dir": "businesses/nomadixgear-sa/nomadixgear/analytics/snapshots",
+    "reports_dir": "businesses/nomadixgear-sa/nomadixgear/analytics/reports",
+    "content_queue_dir": "businesses/nomadixgear-sa/nomadixgear/content/queues",
+    "hook_intel_dir": "businesses/nomadixgear-sa/nomadixgear/content-systems",
+    "shared_hook_dir": null
+  }
+}

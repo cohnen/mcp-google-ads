@@ -1,0 +1,553 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=1920, height=1080" />
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.14.2/dist/gsap.min.js"></script>
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+html,
+body {
+  margin: 0;
+  width: 1920px;
+  height: 1080px;
+  overflow: hidden;
+  background: #1a2420;
+  font-family: "DM Serif Display", serif;
+}
+
+:root {
+  --bg-deep: #1a2420;
+  --bg-scene: #2F3E46;
+  --fg: #FEFAE0;
+  --fg-muted: #DDE5B6;
+  --olive: #606C38;
+  --olive-light: #A3B18A;
+  --amber: #DDA15E;
+  --burnt: #BC6C25;
+  --red-accent: #BC4749;
+}
+
+.scene {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 1920px;
+  height: 1080px;
+  overflow: hidden;
+}
+
+#scene1 { z-index: 1; background: var(--bg-deep); }
+#scene2 { z-index: 2; background: var(--bg-deep); opacity: 0; }
+#scene3 { z-index: 3; background: var(--bg-deep); opacity: 0; }
+#scene4 { z-index: 4; background: var(--bg-deep); opacity: 0; }
+#scene5 { z-index: 5; background: var(--bg-deep); opacity: 0; }
+
+.bg-image {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 1920px;
+  height: 1080px;
+  object-fit: cover;
+  opacity: 0.35;
+}
+
+.bg-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(180deg, rgba(26,36,32,0.6) 0%, rgba(26,36,32,0.85) 60%, rgba(26,36,32,0.95) 100%);
+}
+
+.scene-content {
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  width: 100%;
+  height: 100%;
+  padding: 80px 120px;
+  gap: 20px;
+  box-sizing: border-box;
+  position: relative;
+  z-index: 2;
+}
+
+.scene-content.top-align {
+  justify-content: flex-start;
+  padding-top: 160px;
+}
+
+.scene-content.center {
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+}
+
+.scene-tag {
+  font-family: "IBM Plex Mono", monospace;
+  font-size: 18px;
+  font-weight: 500;
+  color: var(--amber);
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+}
+
+.scene-headline {
+  font-size: 84px;
+  font-weight: 400;
+  color: var(--fg);
+  line-height: 1.05;
+  max-width: 1200px;
+  letter-spacing: -0.03em;
+}
+
+.scene-headline .accent {
+  color: var(--burnt);
+}
+
+.scene-headline .stat {
+  font-family: "IBM Plex Mono", monospace;
+  font-weight: 700;
+  color: var(--red-accent);
+  font-variant-numeric: tabular-nums;
+}
+
+.scene-sub {
+  font-family: "IBM Plex Mono", monospace;
+  font-size: 22px;
+  font-weight: 400;
+  color: var(--fg-muted);
+  line-height: 1.6;
+  max-width: 900px;
+  letter-spacing: -0.01em;
+}
+
+.divider-line {
+  width: 80px;
+  height: 3px;
+  background: var(--amber);
+}
+
+.spec-grid {
+  display: flex;
+  gap: 40px;
+  margin-top: 10px;
+}
+
+.spec-item {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.spec-label {
+  font-family: "IBM Plex Mono", monospace;
+  font-size: 16px;
+  font-weight: 500;
+  color: var(--olive-light);
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+}
+
+.spec-value {
+  font-size: 36px;
+  color: var(--fg);
+  font-weight: 400;
+}
+
+.cta-headline {
+  font-size: 72px;
+  font-weight: 400;
+  color: var(--fg);
+  line-height: 1.1;
+  max-width: 1100px;
+}
+
+.cta-sub {
+  font-family: "IBM Plex Mono", monospace;
+  font-size: 20px;
+  color: var(--fg-muted);
+  margin-top: 12px;
+  letter-spacing: 0.02em;
+}
+
+.logo-mark {
+  position: absolute;
+  top: 40px;
+  right: 60px;
+  z-index: 10;
+  width: 48px;
+  height: 48px;
+  opacity: 0.6;
+}
+
+.ambient-glow {
+  position: absolute;
+  border-radius: 50%;
+  filter: blur(120px);
+  pointer-events: none;
+}
+
+.glow-1 {
+  width: 600px;
+  height: 600px;
+  background: rgba(96, 108, 56, 0.15);
+  top: -200px;
+  left: -100px;
+}
+
+.glow-2 {
+  width: 500px;
+  height: 500px;
+  background: rgba(221, 161, 94, 0.1);
+  bottom: -150px;
+  right: -100px;
+}
+
+.glow-3 {
+  width: 800px;
+  height: 800px;
+  background: rgba(188, 108, 37, 0.08);
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+}
+
+.ghost-text {
+  position: absolute;
+  font-size: 200px;
+  font-weight: 400;
+  color: rgba(254, 250, 224, 0.03);
+  white-space: nowrap;
+  pointer-events: none;
+  left: 50%;
+  top: 50%;
+}
+
+.caption-container {
+  position: absolute;
+  bottom: 30px;
+  left: 0;
+  width: 100%;
+  text-align: center;
+  z-index: 20;
+  pointer-events: none;
+}
+
+.caption-group {
+  display: inline-block;
+}
+
+.caption-word {
+  display: inline-block;
+  font-family: "IBM Plex Mono", monospace;
+  font-size: 24px;
+  font-weight: 700;
+  color: var(--fg);
+  margin: 0 3px;
+  opacity: 0;
+  text-shadow: 0 2px 8px rgba(0,0,0,0.8);
+}
+
+.caption-word.accent-word {
+  color: var(--amber);
+  font-size: 28px;
+}
+
+.caption-word.stat-word {
+  color: var(--red-accent);
+  font-size: 30px;
+}
+
+.caption-word.emotion-word {
+  color: var(--burnt);
+  font-style: italic;
+}
+
+audio {
+  display: none;
+}
+</style>
+</head>
+<body>
+
+<div
+  id="root"
+  data-composition-id="main"
+  data-start="0"
+  data-duration="42"
+  data-width="1920"
+  data-height="1080"
+>
+
+  <audio id="narration" data-start="0" data-duration="42" data-track-index="0" src="narration.wav" data-volume="1"></audio>
+
+  <div id="scene1" class="scene">
+    <img class="bg-image" src="assets/render-scenic-2.jpg" crossorigin="anonymous" />
+    <div class="bg-overlay"></div>
+    <div class="ambient-glow glow-1"></div>
+    <div class="ambient-glow glow-2"></div>
+    <div class="ghost-text" aria-hidden="true" data-no-capture>SEASON</div>
+    <div class="scene-content">
+      <div class="scene-tag" id="s1-tag">Week 3 — First Season</div>
+      <div class="divider-line" id="s1-divider"></div>
+      <div class="scene-headline" id="s1-headline">Storm hit.<br/>Three <span class="accent">dome tents</span> leaked.</div>
+      <div class="scene-sub" id="s1-sub">We refunded <span class="stat" style="font-family: 'IBM Plex Mono', monospace; font-weight: 700; color: #BC4749;">$4,200</span> in bookings that night.</div>
+    </div>
+  </div>
+
+  <div id="scene2" class="scene">
+    <img class="bg-image" src="assets/tent-real-photo-3.jpeg" crossorigin="anonymous" />
+    <div class="bg-overlay"></div>
+    <div class="ambient-glow glow-1"></div>
+    <div class="ambient-glow glow-3"></div>
+    <div class="ghost-text" aria-hidden="true" data-no-capture>REVIEWS</div>
+    <div class="scene-content">
+      <div class="scene-tag" id="s2-tag">The damage</div>
+      <div class="divider-line" id="s2-divider"></div>
+      <div class="scene-headline" id="s2-headline" style="font-size: 68px;">The reviews<br/><span class="accent">never recovered.</span></div>
+      <div class="scene-sub" id="s2-sub">"Woke up in a puddle at 3 AM" — a real guest review.<br/>We spent the rest of the season fighting bad reviews<br/>instead of getting new bookings.</div>
+    </div>
+  </div>
+
+  <div id="scene3" class="scene">
+    <img class="bg-image" src="assets/tent-hero.jpeg" crossorigin="anonymous" />
+    <div class="bg-overlay"></div>
+    <div class="ambient-glow glow-2"></div>
+    <div class="ambient-glow glow-3"></div>
+    <div class="ghost-text" aria-hidden="true" data-no-capture>TWICE</div>
+    <div class="scene-content center">
+      <div class="scene-tag" id="s3-tag">The lesson</div>
+      <div class="divider-line" id="s3-divider" style="margin: 0 auto;"></div>
+      <div class="scene-headline" id="s3-headline" style="font-size: 78px; text-align: center;">Cheap structures<br/>cost you <span class="accent">twice.</span></div>
+      <div class="scene-sub" id="s3-sub" style="text-align: center;">Once when you buy them.<br/>And again when they fail.</div>
+    </div>
+  </div>
+
+  <div id="scene4" class="scene">
+    <img class="bg-image" src="assets/aerial-drone.jpeg" crossorigin="anonymous" />
+    <div class="bg-overlay" style="background: linear-gradient(180deg, rgba(26,36,32,0.4) 0%, rgba(47,62,70,0.7) 50%, rgba(26,36,32,0.9) 100%);"></div>
+    <div class="ambient-glow glow-1"></div>
+    <div class="ambient-glow glow-3"></div>
+    <div class="ghost-text" aria-hidden="true" data-no-capture style="color: rgba(163,177,138,0.04);">WEATHER</div>
+    <div class="scene-content">
+      <div class="scene-tag" id="s4-tag">The solution</div>
+      <div class="divider-line" id="s4-divider"></div>
+      <div class="scene-headline" id="s4-headline" style="font-size: 62px;">Weather anxiety<br/><span style="color: #A3B18A;">disappeared. Completely.</span></div>
+      <div class="spec-grid" id="s4-specs">
+        <div class="spec-item" id="s4-spec1">
+          <div class="spec-label">Structure</div>
+          <div class="spec-value">4-Season Geometric</div>
+        </div>
+        <div class="spec-item" id="s4-spec2">
+          <div class="spec-label">Material</div>
+          <div class="spec-value">Marine-Grade</div>
+        </div>
+        <div class="spec-item" id="s4-spec3">
+          <div class="spec-label">Warranty</div>
+          <div class="spec-value">5-Year</div>
+        </div>
+        <div class="spec-item" id="s4-spec4">
+          <div class="spec-label">Ventilation</div>
+          <div class="spec-value">Clerestory</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div id="scene5" class="scene">
+    <img class="bg-image" src="assets/beach-resort-render.jpg" crossorigin="anonymous" />
+    <div class="bg-overlay" style="background: linear-gradient(180deg, rgba(26,36,32,0.3) 0%, rgba(47,62,70,0.5) 40%, rgba(26,36,32,0.85) 100%);"></div>
+    <div class="ambient-glow glow-1"></div>
+    <div class="ambient-glow glow-2"></div>
+    <div class="scene-content center">
+      <div class="cta-headline" id="s5-headline">Don't let a single storm<br/><span style="color: #DDA15E;">define your season.</span></div>
+      <div class="cta-sub" id="s5-cta">enchantents.com</div>
+    </div>
+  </div>
+
+  <div class="caption-container" id="caption-container"></div>
+
+</div>
+
+<script>
+window.__timelines = window.__timelines || {};
+var tl = gsap.timeline({ paused: true });
+
+var T1 = 8.85;
+var T2 = 22.07;
+var T3 = 27.0;
+var T4 = 38.73;
+var TOTAL = 42.0;
+
+tl.from("#s1-tag", { y: 20, opacity: 0, duration: 0.5, ease: "power3.out" }, 0.2);
+tl.from("#s1-divider", { scaleX: 0, duration: 0.4, ease: "expo.out" }, 0.4);
+tl.from("#s1-headline", { y: 50, opacity: 0, duration: 0.7, ease: "power3.out" }, 0.5);
+tl.from("#s1-sub", { y: 30, opacity: 0, duration: 0.5, ease: "power2.out" }, 0.9);
+tl.to(".glow-1", { scale: 1.1, duration: 3, ease: "sine.inOut", yoyo: true, repeat: 3 }, 0);
+tl.fromTo(".ghost-text", { xPercent: -50, yPercent: -50, x: 0 }, { x: 10, duration: 4, ease: "sine.inOut", yoyo: true, repeat: 2 }, 0);
+
+tl.to("#scene1", { filter: "blur(20px)", scale: 1.04, opacity: 0, duration: 0.6, ease: "power1.inOut" }, T1);
+tl.set("#scene1", { visibility: "hidden" }, T1 + 0.6 + 0.01);
+tl.fromTo("#scene2", { opacity: 0, filter: "blur(20px)", scale: 0.96 }, { filter: "blur(0px)", scale: 1, opacity: 1, duration: 0.6, ease: "power1.inOut" }, T1 + 0.15);
+
+tl.from("#s2-tag", { y: 20, opacity: 0, duration: 0.5, ease: "power3.out" }, T1 + 0.4);
+tl.from("#s2-divider", { scaleX: 0, duration: 0.4, ease: "expo.out" }, T1 + 0.6);
+tl.from("#s2-headline", { y: 50, opacity: 0, duration: 0.7, ease: "power3.out" }, T1 + 0.7);
+tl.from("#s2-sub", { y: 30, opacity: 0, duration: 0.5, ease: "power2.out" }, T1 + 1.1);
+
+tl.to("#scene2", { filter: "blur(15px)", scale: 1.03, opacity: 0, duration: 0.5, ease: "power1.inOut" }, T2);
+tl.set("#scene2", { visibility: "hidden" }, T2 + 0.5 + 0.01);
+tl.fromTo("#scene3", { opacity: 0, filter: "blur(15px)", scale: 0.97 }, { filter: "blur(0px)", scale: 1, opacity: 1, duration: 0.5, ease: "power1.inOut" }, T2 + 0.12);
+
+tl.from("#s3-tag", { y: 20, opacity: 0, duration: 0.4, ease: "power3.out" }, T2 + 0.3);
+tl.from("#s3-divider", { scaleX: 0, duration: 0.35, ease: "expo.out" }, T2 + 0.5);
+tl.from("#s3-headline", { scale: 0.9, opacity: 0, duration: 0.6, ease: "expo.out" }, T2 + 0.6);
+tl.from("#s3-sub", { y: 20, opacity: 0, duration: 0.4, ease: "power2.out" }, T2 + 1.0);
+
+tl.to("#scene3", { filter: "blur(18px)", scale: 1.04, opacity: 0, duration: 0.6, ease: "power1.inOut" }, T3);
+tl.set("#scene3", { visibility: "hidden" }, T3 + 0.6 + 0.01);
+tl.fromTo("#scene4", { opacity: 0, filter: "blur(18px)", scale: 0.96 }, { filter: "blur(0px)", scale: 1, opacity: 1, duration: 0.6, ease: "power1.inOut" }, T3 + 0.15);
+
+tl.from("#s4-tag", { y: 20, opacity: 0, duration: 0.5, ease: "power3.out" }, T3 + 0.4);
+tl.from("#s4-divider", { scaleX: 0, duration: 0.4, ease: "expo.out" }, T3 + 0.6);
+tl.from("#s4-headline", { y: 40, opacity: 0, duration: 0.6, ease: "power3.out" }, T3 + 0.7);
+tl.from("#s4-spec1", { x: -30, opacity: 0, duration: 0.4, ease: "power2.out" }, T3 + 1.0);
+tl.from("#s4-spec2", { x: -30, opacity: 0, duration: 0.4, ease: "power2.out" }, T3 + 1.15);
+tl.from("#s4-spec3", { x: -30, opacity: 0, duration: 0.4, ease: "power2.out" }, T3 + 1.3);
+tl.from("#s4-spec4", { x: -30, opacity: 0, duration: 0.4, ease: "power2.out" }, T3 + 1.45);
+
+tl.to("#scene4", { filter: "blur(20px)", scale: 1.05, opacity: 0, duration: 0.7, ease: "power1.inOut" }, T4);
+tl.set("#scene4", { visibility: "hidden" }, T4 + 0.7 + 0.01);
+tl.fromTo("#scene5", { opacity: 0, filter: "blur(20px)", scale: 0.95 }, { filter: "blur(0px)", scale: 1, opacity: 1, duration: 0.7, ease: "power1.inOut" }, T4 + 0.2);
+
+tl.from("#s5-headline", { scale: 0.92, opacity: 0, duration: 0.8, ease: "expo.out" }, T4 + 0.5);
+tl.from("#s5-cta", { y: 20, opacity: 0, duration: 0.5, ease: "power2.out" }, T4 + 1.0);
+
+tl.to("#s5-headline", { opacity: 0, duration: 0.6, ease: "power2.in" }, TOTAL - 1.5);
+tl.to("#s5-cta", { opacity: 0, duration: 0.5, ease: "power2.in" }, TOTAL - 1.2);
+tl.set("#scene5", { visibility: "hidden" }, TOTAL - 0.01);
+
+var WORDS = [
+  {text:"Our",s:0.09,e:0.19},{text:"first",s:0.19,e:0.49},{text:"glamping",s:0.57,e:1.03},{text:"season.",s:1.03,e:1.45},
+  {text:"Storm",s:1.84,e:2.25,cls:"accent-word"},{text:"hit",s:2.25,e:2.54},{text:"week",s:2.54,e:2.93},{text:"three.",s:2.93,e:3.55},
+  {text:"Three",s:3.63,e:3.75},{text:"of",s:3.75,e:3.81},{text:"our",s:3.85,e:4.01},{text:"dome",s:4.08,e:4.33},{text:"tents",s:4.33,e:4.68},{text:"leaked.",s:4.7,e:5.36,cls:"accent-word"},
+  {text:"We",s:5.55,e:5.6},{text:"refunded",s:5.6,e:6.07},{text:"$",s:6.07,e:6.43,cls:"stat-word"},{text:"4,200",s:6.57,e:7.37,cls:"stat-word"},
+  {text:"in",s:7.37,e:7.5},{text:"bookings",s:7.5,e:7.93},{text:"that",s:8.3,e:8.31},{text:"night.",s:8.32,e:8.85},
+  {text:"The",s:8.85,e:9.05},{text:"reviews",s:9.05,e:9.53},{text:"never",s:9.53,e:9.59,cls:"emotion-word"},{text:"recovered.",s:10.1,e:10.69,cls:"emotion-word"},
+  {text:"One",s:10.69,e:10.87},{text:"guest",s:10.92,e:11.23},{text:"posted",s:11.23,e:11.44},
+  {text:"photos",s:12.03,e:12.16},{text:"of",s:12.16,e:12.21},{text:"their",s:12.33,e:12.48},{text:"soaked",s:12.48,e:12.8,cls:"accent-word"},
+  {text:"sleeping",s:12.89,e:13.41},{text:"bag.",s:13.41,e:13.86},
+  {text:"Another",s:13.86,e:14.2},{text:"said,",s:14.62,e:14.69},
+  {text:"woke",s:14.69,e:14.99},{text:"up",s:14.99,e:15.08},{text:"in",s:15.14,e:15.24},
+  {text:"a",s:15.32,e:15.36},{text:"puddle",s:15.36,e:15.81,cls:"accent-word"},
+  {text:"at",s:15.81,e:15.88},{text:"3",s:15.95,e:15.97,cls:"stat-word"},{text:"a.m.",s:16.26,e:16.77,cls:"stat-word"},
+  {text:"We",s:16.77,e:16.92},{text:"spent",s:16.92,e:17.28},
+  {text:"the",s:17.31,e:17.53},{text:"rest",s:17.53,e:17.76},{text:"of",s:17.93,e:17.95},
+  {text:"the",s:17.95,e:18.36},{text:"season",s:18.36,e:18.87},
+  {text:"fighting",s:18.87,e:19.23,cls:"emotion-word"},{text:"bad",s:19.37,e:19.48},{text:"reviews",s:19.61,e:19.98},
+  {text:"instead",s:19.98,e:20.47},{text:"of",s:20.47,e:20.61},{text:"getting",s:20.61,e:20.72},
+  {text:"new",s:21.12,e:21.31},{text:"bookings.",s:21.31,e:22.07},
+  {text:"Cheap",s:22.12,e:22.38,cls:"accent-word"},{text:"structures",s:22.88,e:23.13},
+  {text:"cost",s:23.13,e:23.41},{text:"you",s:23.41,e:23.62},{text:"twice.",s:23.62,e:24.18,cls:"accent-word"},
+  {text:"Once",s:24.18,e:24.41},{text:"when",s:24.41,e:24.84},{text:"you",s:24.84,e:25.03},
+  {text:"buy",s:25.13,e:25.28},{text:"them",s:25.28,e:25.52},
+  {text:"and",s:25.61,e:25.72},{text:"again",s:25.85,e:26.01},{text:"when",s:26.09,e:26.33},
+  {text:"they",s:26.38,e:26.62},{text:"fail.",s:26.64,e:27.0,cls:"accent-word"},
+  {text:"When",s:27.34,e:27.41},{text:"we",s:27.41,e:27.55},{text:"replace",s:27.55,e:27.94},
+  {text:"them",s:28.03,e:28.29},{text:"with",s:28.37,e:28.6},
+  {text:"four",s:28.6,e:28.63},{text:"season",s:29.14,e:29.3},
+  {text:"geometric",s:29.3,e:29.91,cls:"accent-word"},{text:"structures,",s:29.96,e:30.81},
+  {text:"marine",s:31.07,e:31.2},{text:"grade",s:31.29,e:31.59},
+  {text:"canvas,",s:31.59,e:32.19},{text:"five-year",s:32.2,e:32.68,cls:"stat-word"},
+  {text:"warranty,",s:33.04,e:33.63},
+  {text:"clerestory",s:33.71,e:34.28,cls:"accent-word"},{text:"ventilation,",s:34.8,e:35.42},
+  {text:"our",s:35.42,e:35.64},{text:"weather",s:35.64,e:36.16},
+  {text:"anxiety",s:36.16,e:36.76,cls:"emotion-word"},
+  {text:"disappeared.",s:36.76,e:37.68,cls:"emotion-word"},
+  {text:"Completely.",s:37.77,e:38.73,cls:"accent-word"},
+  {text:"Don't",s:38.73,e:39.11},{text:"let",s:39.11,e:39.17},
+  {text:"a",s:39.17,e:39.52},{text:"single",s:39.52,e:39.93},
+  {text:"storm",s:39.93,e:40.33,cls:"accent-word"},
+  {text:"define",s:40.33,e:40.76},{text:"your",s:40.8,e:40.85},
+  {text:"season.",s:41.31,e:41.92}
+];
+
+var GROUPS = [];
+var group = [];
+var groupStart = 0;
+var MAX_WORDS = 4;
+var PAUSE_GAP = 0.3;
+
+for (var i = 0; i < WORDS.length; i++) {
+  var w = WORDS[i];
+  if (group.length === 0) groupStart = w.s;
+  var prevEnd = group.length > 0 ? group[group.length - 1].e : w.s;
+  var gap = w.s - prevEnd;
+  if (group.length >= MAX_WORDS || (gap > PAUSE_GAP && group.length > 0)) {
+    GROUPS.push({ words: group.slice(), start: groupStart, end: group[group.length - 1].e });
+    group = [];
+    groupStart = w.s;
+  }
+  group.push(w);
+}
+if (group.length > 0) {
+  GROUPS.push({ words: group.slice(), start: groupStart, end: group[group.length - 1].e });
+}
+
+var captionContainer = document.getElementById("caption-container");
+GROUPS.forEach(function(g, gi) {
+  var gEl = document.createElement("div");
+  gEl.className = "caption-group";
+  gEl.id = "cg-" + gi;
+  gEl.style.cssText = "opacity:0; display:inline-block;";
+  g.words.forEach(function(w) {
+    var span = document.createElement("span");
+    span.className = "caption-word" + (w.cls ? " " + w.cls : "");
+    span.textContent = w.text;
+    gEl.appendChild(span);
+    gEl.appendChild(document.createTextNode(" "));
+  });
+  captionContainer.appendChild(gEl);
+});
+
+GROUPS.forEach(function(g, gi) {
+  var el = document.getElementById("cg-" + gi);
+  if (!el) return;
+  var wordEls = el.querySelectorAll(".caption-word");
+  tl.fromTo(el, { opacity: 0 }, { opacity: 1, duration: 0.15, ease: "power2.out" }, g.start);
+  wordEls.forEach(function(wordEl, wi) {
+    tl.from(wordEl, { y: 8, opacity: 0, duration: 0.2, ease: "power2.out" }, g.start + wi * 0.04);
+  });
+  var fadeOutStart = g.end - 0.12;
+  if (gi < GROUPS.length - 1) {
+    var nextStart = GROUPS[gi + 1].start;
+    fadeOutStart = Math.min(fadeOutStart, nextStart - 0.08);
+  }
+  tl.to(el, { opacity: 0, scale: 0.97, duration: 0.1, ease: "power2.in" }, fadeOutStart);
+  tl.set(el, { opacity: 0, visibility: "hidden" }, g.end);
+});
+
+GROUPS.forEach(function(g, gi) {
+  var el = document.getElementById("cg-" + gi);
+  if (!el) return;
+  tl.seek(g.end + 0.01);
+  var computed = window.getComputedStyle(el);
+  if (computed.opacity !== "0" && computed.visibility !== "hidden") {
+    console.warn("[caption-lint] group " + gi + " still visible at t=" + (g.end + 0.01).toFixed(2) + "s");
+  }
+});
+tl.seek(0);
+
+window.__timelines["main"] = tl;
+</script>
+
+</body>
+</html>

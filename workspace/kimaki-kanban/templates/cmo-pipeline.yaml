@@ -1,0 +1,695 @@
+name: CMO Pipeline — Content Engine (Multi-ICP + NLM-Grounded)
+description: >
+  Master orchestrator for building a complete web presence from zero to launched.
+  Produces: foundation (voice, multi-ICP audience, competitors, landscape, positioning),
+  identity (visual style per ICP), strategy (keywords + NLM mindmap topic clusters + funnel map + social mix + link map),
+  content production (stamps blog-social-campaign per asset per ICP: TOFU spokes → MOFU cornerstones → BOFU landing page),
+  lead capture (per-ICP lead magnets promising pain relief, MailPoet nurture flows per pain point),
+  link network (WP category hierarchy for link juice concentration), distribution, and evergreen optimization.
+  Every content asset passes the full 10-layer Content Quality Standard.
+  See: workspace/kimaki-kanban/content-quality-standard.md
+  See: workspace/kimaki-kanban/copywriting-frameworks.md
+  Brand-agnostic. Stamp for any product in any market.
+
+variables:
+  - name: product
+    required: true
+    description: Product or service name being marketed
+  - name: tenant
+    required: true
+    description: Brand/project tenant name (maps to a kimaki project)
+  - name: vertical
+    default: tech
+    description: Industry vertical (e.g. "saas", "resorts", "e-commerce", "camping")
+  - name: website_url
+    required: false
+    description: Existing website URL. Enables scrape-based voice extraction and page audit.
+  - name: business_idea
+    required: false
+    description: Business description if no website exists yet (alternative to website_url)
+  - name: launch_date
+    required: false
+    description: Target launch date (YYYY-MM-DD). Leave empty for no specific date.
+  - name: spoke_count
+    default: "10"
+    description: Target number of TOFU spoke pages PER ICP
+  - name: cornerstone_count
+    default: "3"
+    description: Number of MOFU cornerstone articles PER ICP
+  - name: icp_count
+    default: "2"
+    description: Number of ICP segments to build content for. Default 2 (most businesses have 2-3 primary ICPs).
+  - name: platforms
+    default: twitter,linkedin,reddit,medium
+    description: Comma-separated social platforms for distribution
+  - name: audience_hint
+    required: false
+    description: Quick audience description. Skipped if brand/audience.md exists.
+  - name: competitor_hint
+    required: false
+    description: Known competitor names (comma-separated). Seeds competitive-intel research.
+  - name: funnel_id
+    required: false
+    description: Funnel ID (A-M) from the brand's funnels/ directory.
+
+tasks:
+  # ── PHASE 0: CLIENT INTAKE ─────────────────────────────────
+
+  - id: intake
+    title: "Client intake: {{product}}"
+    assignee: researcher
+    skills: [brand-voice, visual-style]
+    priority: 5
+    body: |
+      Client intake for "{{product}}".
+
+      **If website_url is provided:**
+      1. Scrape the website for existing content, voice patterns, and visual style
+      2. Extract brand voice signals (tone, vocabulary, sentence patterns)
+      3. Extract visual patterns (colors, fonts, imagery style)
+      4. Catalog existing pages and content structure
+      5. Identify conversion points (forms, CTAs, checkout)
+
+      **If business_idea is provided (no website):**
+      1. Use the business description as the starting point
+      2. Research similar businesses in {{vertical}} for voice/visual references
+      3. Flag that brand voice and visual identity will be built from scratch
+
+      Produce: intake-report.md with existing assets, gaps, and recommended approach.
+
+  # ── PHASE 1: FOUNDATION ────────────────────────────────────
+
+  - id: voice
+    title: "Build brand voice: {{product}}"
+    assignee: brand-strategist
+    skills: [brand-voice]
+    parents: [intake]
+    priority: 5
+    body: |
+      Define the brand voice for "{{product}}" in the {{vertical}} space.
+
+      Use the intake report from Phase 0. Extract voice patterns from the existing website
+      if available, or build voice through interview-style questions about tone, personality,
+      and communication style.
+
+      Produce brand/voice-profile.md with: tone attributes, vocabulary patterns, sentence
+      structure, do/don't list, and 3 example paragraphs.
+      This file is the foundation. Every downstream task reads it.
+
+  - id: audience
+    title: "Research multi-ICP audience + pain points: {{product}}"
+    assignee: researcher
+    skills: [audience-research, subreddit-pain-extraction]
+    parents: [intake]
+    priority: 4
+    body: |
+      Build a detailed multi-ICP audience profile for "{{product}}" in {{vertical}}.
+      Audience hint (if provided): "{{audience_hint}}".
+      Target ICP count: {{icp_count}}.
+
+      **1. Identify ICP segments**
+      Research and define {{icp_count}} distinct Ideal Customer Profile segments.
+      Each ICP needs:
+      - Name and description (e.g. "backpackers", "car-campers", "resort-managers")
+      - Demographics and psychographics
+      - Specific pain points (different ICPs have different pains)
+      - Entry keywords (where they enter the funnel, what they search for)
+      - Buying triggers and objections
+      - Visual preferences (what imagery resonates with this segment)
+
+      **2. Pain point extraction per ICP**
+      Mine Reddit and forums for verbatim "pain phrases" PER ICP segment.
+      Each ICP has distinct pain language. These phrases go directly into content.
+
+      **3. ICP language bank**
+      Build a "voice of customer" phrase bank for EACH ICP with exact phrases.
+
+      **4. Pain-to-product mapping**
+      For each ICP, map their pains to how the product relieves them.
+      This drives lead magnet creation (each lead magnet promises to relieve a specific pain).
+
+      Produce brand/audience.md AND brand/icp-segments.md with:
+      - N ICP profiles (personas, pain points, entry keywords, language bank)
+      - Pain-to-product mapping per ICP
+      - Visual preferences per ICP
+
+  - id: competitors
+    title: "Competitive intel: {{product}} in {{vertical}}"
+    assignee: researcher
+    skills: [competitive-intel]
+    parents: [intake]
+    priority: 4
+    body: |
+      Research and analyze competitors for "{{product}}" in {{vertical}}.
+      Known competitors (if provided): "{{competitor_hint}}".
+
+      Run a Deep Teardown: identify top 5-8 competitors, analyze positioning, pricing,
+      features, messaging gaps.
+      Produce brand/competitors.md with: competitor cards, positioning map, gaps/opportunities,
+      and a "differentiation brief".
+
+  - id: landscape
+    title: "Landscape scan: {{vertical}}"
+    assignee: researcher
+    skills: [landscape-scan, last30days]
+    parents: [intake]
+    priority: 4
+    body: |
+      Scan the current {{vertical}} landscape and produce a ground-truth ecosystem snapshot.
+      Use last30days research to cover recent developments across Reddit, X, YouTube, HN, and web.
+
+      Produce brand/landscape.md with: key trends, market claims (with Claims Blacklist),
+      emerging players, and validated talking points.
+
+  - id: positioning
+    title: "Position: {{product}}"
+    assignee: strategist
+    skills: [positioning-angles]
+    parents: [voice, audience, competitors, landscape]
+    priority: 4
+    body: |
+      Find the positioning angle for "{{product}}" using voice + multi-ICP audience + competitive
+      intel + landscape context.
+      Generate 3-5 positioning angles with competitive web research validation.
+      Consider how positioning resonates differently across ICPs.
+
+      Pick the strongest angle and produce brand/positioning.md with: chosen angle, key messages,
+      proof points, elevator pitch, ICP-specific messaging variations, and "why us" framing.
+
+  # ── PHASE 1b: FUNNEL MAP + SOCIAL MIX ───────────────────────
+
+  - id: funnel_map
+    title: "Define funnel map + social mix: {{product}}"
+    assignee: strategist
+    skills: [marketing-psychology]
+    parents: [positioning, audience]
+    priority: 4
+    body: |
+      Define the content funnel map AND social campaign mix for "{{product}}".
+      This map is PER ICP. Each ICP has its own funnel stages, keywords, CTAs, and social mix.
+
+      **PER ICP, map the buyer journey into three funnel stages:**
+
+      **TOFU (Top of Funnel: Awareness)**
+      - Intent: Informational (how to, what is, best)
+      - Keywords: Broad, high-volume, low-KD (specific to this ICP's entry points)
+      - CTA: "Learn more" or "Get the free [lead magnet]" → links to lead magnet or cornerstone
+      - Copywriting framework: Slippery Slide (informational) or PAS (problem-aware)
+      - Narrative arc: PAS (Problem-Agitate-Solve)
+      - Content type: Spoke pages (SEO silo)
+
+      **MOFU (Middle of Funnel: Evaluation)**
+      - Intent: Evaluation (comparison, review, vs)
+      - Keywords: Medium-volume, medium-KD
+      - CTA: "See how it works" → links to landing page
+      - Copywriting framework: Storytelling / Hero's Journey
+      - Narrative arc: Hero's Journey
+      - Content type: Cornerstone articles
+
+      **BOFU (Bottom of Funnel: Conversion)**
+      - Intent: Transactional (buy, price, get, download)
+      - Keywords: High-intent, lower volume
+      - CTA: Conversion action (signup, buy, demo)
+      - Copywriting framework: BAB (transactional) or AIDA (comparison)
+      - Narrative arc: BAB (Before-After-Bridge)
+      - Content type: Landing page
+
+      **SOCIAL MIX RECOMMENDATION:**
+      Define the recommended ratio of social post types:
+      ```
+      social_mix:
+        TOFU: 40%   # awareness hooks, pain points, "did you know" content
+        MOFU: 40%   # thought leadership, comparisons, proof points
+        BOFU: 20%   # offers, testimonials, urgency, product demos
+      ```
+      Also define per-ICP social angles:
+      ```
+      per_icp:
+        [icp-1]:
+          TOFU: "[specific hook example for this ICP]"
+          MOFU: "[specific proof angle]"
+          BOFU: "[specific offer angle]"
+        [icp-2]:
+          TOFU: "[different hook for this ICP]"
+          ...
+      ```
+
+      The socialize task in blog-social-campaign reads this mix.
+      The social_schedule task in this pipeline uses it to plan balanced content.
+
+      Produce funnels/funnel-map.md with all stages mapped per ICP, plus the social_mix section.
+      {{#funnel_id}}
+      Align this map with funnel {{funnel_id}}.{{/funnel_id}}
+
+  # ── PHASE 2: VISUAL IDENTITY ────────────────────────────────
+
+  - id: visual
+    title: "Visual identity (per ICP): {{product}}"
+    assignee: designer
+    skills: [visual-style]
+    parents: [positioning]
+    priority: 3
+    body: |
+      Build a persistent visual brand identity for "{{product}}".
+      Define base aesthetic, then create PER-ICP variants.
+
+      **1. Base visual identity**
+      Define: aesthetic, lighting, composition, mood, color palette, typography, image style.
+      Use intake report for visual extraction if website was provided: "{{website_url}}".
+      Produce brand/creative-kit.md.
+
+      **2. Per-ICP visual variants**
+      Read brand/icp-segments.md. For each ICP, define how the base aesthetic adapts:
+      - Color palette adjustments (different ICPs respond to different palettes)
+      - Composition style (rugged vs cozy, minimalist vs detailed)
+      - Lighting mood (dramatic vs bright, golden hour vs airy)
+      - Image type (action shots vs lifestyle, product vs people)
+
+      Add an `icp_variants` section to creative-kit.md with per-ICP overrides.
+      image-gen reads the ICP variant when icp_segment is set.
+
+  # ── PHASE 3: STRATEGY (keywords + NLM clusters + link map) ──
+
+  - id: keywords
+    title: "Keyword silo + NLM topic clusters + link map: {{product}}"
+    assignee: seo-strategist
+    skills: [keyword-research, nlm-cli]
+    parents: [positioning, funnel_map, visual]
+    priority: 3
+    body: |
+      Research SEO keywords, generate NLM topic clusters, and build the content silo
+      structure for "{{product}}". This is PER ICP.
+
+      Load the nlm-cli skill. Run `nlm login --check` before starting.
+
+      **1. Keyword research per ICP**
+      Use the positioning brief, funnel map, and icp-segments.md to inform seed keywords.
+      For EACH ICP:
+      - Research keywords by funnel stage (TOFU/MOFU/BOFU)
+      - Classify intent: informational, evaluation, transactional
+      - Map each keyword to its copywriting framework
+      Produce brand/keyword-plan.md.
+
+      **2. NLM topic cluster mindmap (CRITICAL)**
+      Create an NLM notebook for the brand/vertical:
+      ```
+      nlm notebook create "{{product}}: {{vertical}} topic clusters"
+      ```
+      Upload copywriting frameworks reference:
+      ```
+      nlm source add <notebook_id> --file "workspace/kimaki-kanban/copywriting-frameworks.md"
+      ```
+      Add authoritative sources for the vertical:
+      ```
+      nlm research start <notebook_id> --query "{{vertical}} core topics" --depth deep
+      ```
+      Generate mindmap:
+      ```
+      nlm mindmap create <notebook_id> --title "{{product}} topic clusters"
+      ```
+
+      **3. Build topic cluster database**
+      Parse the NLM mindmap into a hierarchical topic tree.
+      Save to brand/topic-clusters.json:
+
+      ```json
+      {
+        "brand": "{{tenant}}",
+        "vertical": "{{vertical}}",
+        "notebook_id": "<NLM notebook ID>",
+        "last_updated": "YYYY-MM-DD",
+        "clusters": [
+          {
+            "node_id": "<slug>",
+            "parent_id": null,
+            "topic": "<hub topic>",
+            "slug": "<slug>",
+            "keyword": "<hub keyword>",
+            "search_volume": 0,
+            "kd": 0,
+            "depth_level": 0,
+            "funnel_stage": "MOFU",
+            "icp_segment": "<ICP>",
+            "wp_category_id": null,
+            "status": "not_started",
+            "is_cornerstone": true,
+            "children": [
+              {
+                "node_id": "<child-slug>",
+                "parent_id": "<parent-slug>",
+                "topic": "<spoke topic>",
+                "depth_level": 1,
+                "funnel_stage": "TOFU",
+                "status": "not_started",
+                "is_cornerstone": false,
+                "children": []
+              }
+            ]
+          }
+        ]
+      }
+      ```
+
+      Status values: not_started → in_progress → published → deep_dive_candidate.
+      When blog-social-campaign publishes an article, it updates the node status.
+
+      **4. WP category structure**
+      Plan the WordPress category hierarchy:
+      - Each hub node (depth_level 0) = a WP category named after the hub keyword
+      - Spoke articles assigned to their parent's category
+      - Category page displays the cornerstone (requires WP theme template override)
+      - Link juice flows: spokes → category page (cornerstone) → landing page
+
+      **5. Link map**
+      Produce brand/link-map.json defining internal linking per ICP:
+      ```json
+      {
+        "icps": {
+          "<icp-1>": {
+            "spokes": [...],
+            "cornerstones": [...],
+            "landing_page": {...}
+          },
+          "<icp-2>": {...}
+        }
+      }
+      ```
+      Each spoke links to its parent cornerstone (WP category page).
+      Each cornerstone links to the landing page.
+      This concentrates link equity upward to the conversion endpoint.
+
+  - id: pricing
+    title: "Pricing strategy: {{product}}"
+    assignee: strategist
+    skills: [pricing-strategy]
+    parents: [positioning, competitors]
+    priority: 2
+    body: |
+      Develop a pricing strategy for "{{product}}" based on positioning and competitive intel.
+      Skip if product pricing is already established.
+
+  # ── PHASE 4: CONTENT PRODUCTION (per ICP, sequential deps) ──
+
+  - id: spoke_batch
+    title: "Produce {{spoke_count}} TOFU spokes per ICP: {{product}}"
+    assignee: launcher
+    parents: [keywords, voice, visual]
+    priority: 2
+    body: |
+      Produce all TOFU spoke pages for ALL ICPs.
+
+      Read brand/topic-clusters.json, brand/keyword-plan.md, brand/icp-segments.md.
+
+      FOR EACH ICP segment:
+        FOR EACH spoke keyword ({{spoke_count}} per ICP):
+          Find the matching node in topic-clusters.json (or create one).
+          Stamp a blog-social-campaign pipeline:
+
+      ```bash
+      bun /Users/clawdbot/clawd/workspace/kimaki-kanban/src/cli.mjs stamp blog-social-campaign \
+        --var topic="<spoke keyword>" \
+        --var tenant="{{tenant}}" \
+        --var funnel_stage="TOFU" \
+        --var narrative_arc="PAS" \
+        --var copywriting_framework="Slippery Slide" \
+        --var icp_segment="<icp-slug>" \
+        --var cluster_node_id="<node-id from topic-clusters.json>" \
+        --var platforms="{{platforms}}" \
+        --db /Users/clawdbot/.kimaki/kanban.db
+      ```
+
+      Use stamp-batch for efficiency. Build a JSON file with all stamps across all ICPs.
+      Each pipeline runs the full Content Quality Standard with NLM grounding.
+
+      Each spoke's CTA links to its lead magnet or cornerstone (per funnel map).
+      Each spoke is assigned to its parent WP category for link juice concentration.
+
+      Report: pipelines stamped per ICP, task IDs for tracking.
+
+  - id: cornerstones
+    title: "Produce {{cornerstone_count}} MOFU cornerstones per ICP: {{product}}"
+    assignee: launcher
+    parents: [spoke_batch]
+    priority: 2
+    body: |
+      Produce all MOFU cornerstone articles for ALL ICPs.
+
+      Read brand/topic-clusters.json and brand/keyword-plan.md.
+
+      FOR EACH ICP segment:
+        FOR EACH cornerstone ({{cornerstone_count}} per ICP):
+          Find the hub node in topic-clusters.json.
+          Stamp a blog-social-campaign pipeline:
+
+      ```bash
+      bun /Users/clawdbot/clawd/workspace/kimaki-kanban/src/cli.mjs stamp blog-social-campaign \
+        --var topic="<cornerstone keyword>" \
+        --var tenant="{{tenant}}" \
+        --var funnel_stage="MOFU" \
+        --var narrative_arc="Hero_Journey" \
+        --var copywriting_framework="Storytelling" \
+        --var icp_segment="<icp-slug>" \
+        --var cluster_node_id="<hub-node-id>" \
+        --var platforms="{{platforms}}" \
+        --db /Users/clawdbot/.kimaki/kanban.db
+      ```
+
+      Cornerstones are assigned as STICKY posts in their WP category.
+      The WP category template override displays the sticky post as full content
+      (the category page IS the hub).
+
+      Each cornerstone's CTA = "see how it works" → links to landing page.
+      Cornerstones receive internal links FROM their assigned spoke pages.
+
+      Report: pipelines stamped per ICP, task IDs for tracking.
+
+  - id: landing_page
+    title: "Landing page (2 variants per ICP) + A/B test: {{product}}"
+    assignee: copywriter
+    skills: [landing-page-architect]
+    parents: [cornerstones]
+    priority: 2
+    body: |
+      Write high-converting landing page copy for "{{product}}" per ICP.
+      Produce 2 variants per ICP for A/B testing.
+
+      FOR EACH ICP segment:
+        **Variant A (control):**
+        - Primary headline using ICP pain language
+        - Standard CTA
+        - Social proof section
+
+        **Variant B (challenger):**
+        - Different headline angle
+        - Different CTA placement or wording
+        - Different layout emphasis (proof vs features)
+
+      Load the landing-page-architect skill for the 8-section architecture.
+      Use positioning angle from brand/positioning.md (ICP-specific messaging).
+      Funnel stage: BOFU. Copywriting framework: BAB or AIDA.
+
+      **A/B Testing Setup:**
+      - Set up the test using a WordPress A/B testing plugin OR Google Experiments
+      - Configure GA4 tracking for conversion events per variant
+      - Define success metrics: form submissions, CTA clicks, time on page
+      - Define test duration (minimum 2 weeks for statistical significance)
+
+      Verify: all cornerstone articles link to this landing page per ICP.
+
+  - id: lead_magnet
+    title: "Lead magnets per ICP × pain point: {{product}}"
+    assignee: writer
+    skills: [lead-magnets]
+    parents: [positioning, audience, keywords]
+    priority: 2
+    body: |
+      Create lead magnets for "{{product}}". One per ICP × primary pain point.
+      Lead magnets promise to relieve a SPECIFIC pain (inferred from entry keywords).
+
+      Read brand/icp-segments.md for pain-to-product mapping.
+
+      FOR EACH ICP segment:
+        Identify the top 1-2 pain points for this ICP.
+        Create a lead magnet that promises to relieve that specific pain:
+
+        Format options: checklist, worksheet, calculator, template, toolkit, ebook.
+        Pick the format best suited to the pain point.
+
+        Lead magnet requirements:
+        - Title promises specific pain relief (not generic "download our guide")
+        - Deliver immediate value (usable in under 5 minutes)
+        - Natural transition to product positioning (not forced)
+        - MailPoet subscription form on the lead magnet page (NOT on articles)
+        - Subscribers tagged: icp=<icp-slug>, pain_point=<pain-slug>, source=<article-slug>
+
+        Example:
+        ICP: backpackers
+        Pain: pack weight destroying knees
+        Lead magnet: "The 10-Item Ultralight Gear Checklist" (promises: cut 5 lbs today)
+
+      Each article's CTA links to its ICP's lead magnet.
+      The lead magnet page captures the email via MailPoet.
+      The email_sequences task configures the nurture flow that triggers on signup.
+
+      Produce: lead magnet files + MailPoet form setup documentation.
+
+  - id: email_sequences
+    title: "MailPoet nurture flows per ICP × pain point: {{product}}"
+    assignee: email-strategist
+    skills: [email-sequences]
+    parents: [positioning, voice, audience, lead_magnet]
+    priority: 2
+    body: |
+      Build MailPoet automated nurture flows for "{{product}}".
+      Each flow targets a SPECIFIC pain point inferred from the subscriber's entry article/keyword.
+
+      Read brand/icp-segments.md for pain-to-product mapping.
+
+      FOR EACH ICP × pain point:
+        Design a 5-email nurture sequence that addresses that specific pain:
+
+        Email 1 (day 0): Welcome + lead magnet delivery
+          - Acknowledge the specific pain they entered with
+          - Deliver the lead magnet
+          - Tease the next email
+
+        Email 2 (day 2): Related content / deeper pain exploration
+          - Share the cornerstone article related to their pain
+          - Build on the pain, show understanding
+
+        Email 3 (day 5): Product positioning
+          - How the product specifically relieves this pain
+          - Feature-to-benefit mapping for this ICP
+
+        Email 4 (day 8): Social proof / case study
+          - Someone with the same pain who found relief
+          - Specific results, not vague claims
+
+        Email 5 (day 12): Soft CTA
+          - Low-friction offer (free trial, demo, discount)
+          - Link to landing page (A/B tested variant)
+
+      **MailPoet Configuration:**
+      Note: MailPoet may need initial setup in WP Admin (forms, lists, subscribers).
+      Document the setup requirements. If MailPoet is already configured:
+      - Create a subscriber list per ICP
+      - Set up automated welcome/nurture flows triggered by list signup
+      - Tag subscribers by: icp, pain_point, source_article
+      - Configure the flow emails with subject lines, body copy, timing
+
+      Follow brand voice from brand/voice-profile.md.
+      Use audience pain points as email hooks.
+
+  # ── PHASE 5: LINK NETWORK ───────────────────────────────────
+
+  - id: link_network
+    title: "Build link network: {{product}}"
+    assignee: linker
+    skills: [off-page-seo, link-building-seo]
+    parents: [cornerstones, landing_page]
+    priority: 1
+    body: |
+      Build the complete link network for "{{product}}".
+
+      **WP Category Template Override:**
+      Document the requirement for a custom WP category template that:
+      - Displays the sticky cornerstone post as full content (not post list)
+      - Lists child spoke posts below as "Related guides"
+      - Makes the category page function as a topical authority hub
+      This concentrates link juice: spokes → category (cornerstone) → landing page.
+
+      **Internal links verification:**
+      Verify all internal links from topic-clusters.json and link-map.json:
+      - Spokes → parent WP category (cornerstone) per ICP
+      - Cornerstones → landing page per ICP
+      - Sibling articles cross-linked within cluster branches
+      Run a crawler check to verify all internal links resolve.
+
+      **External backlinks:**
+      - Directory submissions (relevant to {{vertical}})
+      - Guest post targets (5-10 sites)
+      - Social profile links (all brand profiles)
+      - Resource page link opportunities
+      - Review site claiming
+
+      Produce: link-building-roadmap.md with prioritized targets.
+
+  # ── PHASE 6: DISTRIBUTION ───────────────────────────────────
+
+  - id: launch_plan
+    title: "Launch strategy: {{product}}"
+    assignee: strategist
+    skills: [launch-strategy]
+    parents: [landing_page, email_sequences]
+    priority: 1
+    body: |
+      Plan the product launch for "{{product}}".
+      Target launch date: "{{launch_date}}".
+      Coordinate with email sequences and social atomization from spoke/cornerstone pipelines.
+
+  - id: directories
+    title: "Directory launch: {{product}}"
+    assignee: launcher
+    skills: [startup-launcher]
+    parents: [launch_plan, landing_page]
+    priority: 1
+    body: |
+      Submit "{{product}}" to 30+ discovery platforms.
+      Targets: Product Hunt, Hacker News, relevant directories, review sites.
+      Generate ready-to-submit drafts. Human gates before external posting.
+
+  - id: social_schedule
+    title: "Schedule social (balanced per funnel map): {{product}}"
+    assignee: social
+    skills: [social-campaign, content-repost-manager]
+    parents: [launch_plan]
+    priority: 1
+    body: |
+      Schedule the social content for "{{product}}" using the social mix from the funnel map.
+
+      Read funnels/funnel-map.md for the recommended TOFU/MOFU/BOFU ratio.
+      Read the per-ICP social angles from the funnel map.
+
+      Each spoke and cornerstone pipeline produces atomized social posts (from socialize task).
+      Coordinate those posts into a balanced launch schedule:
+      - Ensure the TOFU/MOFU/BOFU ratio matches the funnel map recommendation
+      - Ensure ICP coverage is balanced (not all posts for one ICP)
+      - Schedule across platforms: {{platforms}}
+
+      Set up evergreen reposting via content-repost-manager.
+
+  # ── PHASE 7: EVERGREEN ──────────────────────────────────────
+
+  - id: audit
+    title: "Brand audit: {{product}}"
+    assignee: reviewer
+    skills: [document-review]
+    parents: [social_schedule, directories, link_network]
+    priority: 1
+    body: |
+      Run a full brand document audit for "{{product}}".
+      Check all brand/ files for: completeness, consistency, freshness, cross-file contradictions.
+      Score each file 1-10. Flag stale files (>30 days) and missing files.
+      Verify topic-clusters.json is up to date with all published articles.
+
+  - id: learnings
+    title: "Capture learnings + deep-dive plan: {{product}}"
+    assignee: strategist
+    skills: [cmo]
+    parents: [audit]
+    priority: 1
+    body: |
+      Review the entire pipeline run for "{{product}}" and capture learnings.
+
+      **1. Pipeline learnings**
+      What worked, what didn't, what to do differently next time.
+      Append to brand/learnings.md.
+
+      **2. Topic cluster deep-dive plan**
+      Read brand/topic-clusters.json. Identify:
+      - Nodes with status "not_started" that are high-priority (high search volume, strategic)
+      - Deep-dive candidates (depth_level 2+) worth expanding
+      - Published nodes with good performance that could spawn child articles
+      Plan the next batch of content based on cluster gaps.
+
+      These learnings compound. Every future pipeline run is smarter.

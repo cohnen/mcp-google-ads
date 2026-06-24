@@ -1,0 +1,148 @@
+name: SEO Content Silo (Multi-ICP + NLM-Grounded)
+description: >
+  Build an SEO content silo of TOFU spoke pages from keyword research through publication.
+  Supports multi-ICP: stamps blog-social-campaign per spoke per ICP with cluster_node_id.
+  Reads brand/topic-clusters.json for cluster-aware internal linking.
+  Each spoke page passes the full 10-layer Content Quality Standard with NLM grounding.
+  Can run standalone OR be called from cmo-pipeline as the TOFU batch producer.
+  See: workspace/kimaki-kanban/content-quality-standard.md
+
+variables:
+  - name: seed_keyword
+    required: true
+    description: Root keyword for the silo (e.g. "solar chargers", "project management")
+  - name: tenant
+    required: true
+    description: Brand/project tenant name
+  - name: page_count
+    default: "20"
+    description: Target number of spoke pages to generate (total across all ICPs)
+  - name: platforms
+    default: twitter,linkedin,reddit,medium
+    description: Comma-separated social platforms for distribution
+  - name: funnel_id
+    required: false
+    description: Funnel ID (A-M) from the brand's funnels/ directory.
+  - name: icp_segment
+    required: false
+    description: "Specific ICP to build silo for. If not set, reads brand/icp-segments.md and builds for all ICPs."
+
+tasks:
+  - id: keywords
+    title: "Keyword silo + topic clusters: {{seed_keyword}}"
+    assignee: researcher
+    skills: [keyword-research, nlm-cli]
+    priority: 3
+    body: |
+      Research and validate a keyword silo around "{{seed_keyword}}".
+      Produces spoke keywords and updates brand/topic-clusters.json.
+
+      Load the nlm-cli skill. Run `nlm login --check` before starting.
+
+      **1. Generate spoke keywords per ICP**
+      Read brand/icp-segments.md for ICP definitions.
+      {{#icp_segment}}
+      Building silo for ICP: {{icp_segment}} only.
+      {{/icp_segment}}
+      {{^icp_segment}}
+      Building silo for ALL ICPs defined in icp-segments.md.
+      {{/icp_segment}}
+
+      For each ICP, expand the seed keyword into spoke keywords:
+      - Informational intent (TOFU): "how to", "best", "what is", "guide"
+      - Search volume: 100-1000/mo
+      - Keyword Difficulty: < 40
+      - Classify each keyword's copywriting framework:
+        informational → Slippery Slide, problem-aware → PAS
+
+      **2. NLM topic cluster integration**
+      Check if brand/topic-clusters.json exists.
+      If not, create it by running NLM mindmap:
+      ```
+      nlm notebook create "{{tenant}}: {{seed_keyword}} clusters"
+      nlm source add <notebook_id> --file "workspace/kimaki-kanban/copywriting-frameworks.md"
+      nlm research start <notebook_id> --query "{{seed_keyword}}" --depth deep
+      nlm mindmap create <notebook_id> --title "{{seed_keyword}} topic clusters"
+      ```
+      Parse mindmap into topic tree. Save to brand/topic-clusters.json.
+      Each spoke keyword maps to a cluster node.
+
+      **3. Map to cornerstones and WP categories**
+      Each spoke must be assigned to a cornerstone (hub node in topic-clusters.json).
+      The hub keyword = WP category name.
+      Each spoke will be assigned to this category on publish.
+      Link juice: spoke → category (cornerstone) → landing page.
+
+      **4. Update link-map.json**
+      Ensure link-map.json has entries per ICP with:
+      - spokes linking to their cornerstone
+      - cornerstones linking to landing page
+
+      Produce: spoke-keyword-list.json with all spoke keywords, their:
+        - target cornerstone
+        - ICP segment
+        - cluster_node_id (from topic-clusters.json)
+        - copywriting framework
+        - search volume/KD data
+
+  - id: produce_spokes
+    title: "Produce {{page_count}} spoke pages: {{seed_keyword}}"
+    assignee: launcher
+    parents: [keywords]
+    priority: 2
+    body: |
+      Produce all spoke pages by stamping blog-social-campaign pipelines.
+
+      Read spoke-keyword-list.json from the keywords task.
+      Build a batch stamp file with ALL spokes across all ICPs:
+
+      ```json
+      [
+        {
+          "topic": "<spoke keyword>",
+          "tenant": "{{tenant}}",
+          "funnel_stage": "TOFU",
+          "narrative_arc": "PAS",
+          "copywriting_framework": "Slippery Slide",
+          "icp_segment": "<icp-slug>",
+          "cluster_node_id": "<node-id from topic-clusters.json>",
+          "platforms": "{{platforms}}"
+        }
+      ]
+      ```
+
+      Stamp all spoke pipelines:
+      ```bash
+      bun /Users/clawdbot/clawd/workspace/kimaki-kanban/src/cli.mjs stamp-batch blog-social-campaign \
+        --file <path-to-spoke-batch.json> \
+        --db /Users/clawdbot/.kimaki/kanban.db
+      ```
+
+      Each spoke pipeline runs the full Content Quality Standard:
+      research → nlm_draft → hooks → polish → enrich → publish → index → socialize → linkbacks
+
+      Each spoke:
+      - CTA links to lead magnet or cornerstone (per funnel map)
+      - Assigned to parent WP category for link juice concentration
+      - Uses PAS or Slippery Slide framework (TOFU standard)
+      - NLM writes grounded draft from real sources
+
+      Report: pipelines stamped per ICP, task IDs for tracking.
+
+  - id: off_page
+    title: "Off-page SEO: {{seed_keyword}}"
+    assignee: linker
+    skills: [off-page-seo, link-building-seo]
+    parents: [produce_spokes]
+    priority: 1
+    body: |
+      Build backlinks for the new spoke pages.
+      This is Layer 9 of the Content Quality Standard.
+
+      Focus link equity on spoke pages first (they feed cornerstones via WP categories):
+      - Directory submissions relevant to {{seed_keyword}}
+      - Social profile links
+      - Forum/community participation (genuine, not spam)
+      - Guest post targets for the silo topic
+
+      Produce: backlink-action-plan.md with prioritized targets.

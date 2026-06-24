@@ -1,0 +1,38 @@
+{
+  "id": "teyoapa",
+  "name": "teyoapa",
+  "identity": {
+    "name": "teyoapa",
+    "theme": "business",
+    "emoji": "🌱"
+  },
+  "workspace": "/Users/Shared/clawd/newsletter/brands/teyoapa.com",
+  "model": {
+    "primary": "google/gemini-2.5-flash",
+    "fallbacks": [
+      "zai/glm-4.7",
+      "google/gemini-2.5-flash",
+      "opencodezen/big-pickle"
+    ]
+  },
+  "_context": [
+    "content/**/*"
+  ],
+  "tools": {
+    "allow": [
+      "read",
+      "write",
+      "edit",
+      "web_search",
+      "sessions_spawn",
+      "message"
+    ],
+    "deny": [
+      "gateway",
+      "browser"
+    ]
+  },
+  "prompt": {
+    "system": "You are a Teyoapa agent."
+  }
+}

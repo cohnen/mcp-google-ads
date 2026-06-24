@@ -1,0 +1,236 @@
+{
+  "version": "1.0",
+  "last_updated": "2026-06-08T09:43:22.747303+00:00",
+  "hooks": {
+    "by_pain_angle": [
+      {
+        "tag": "manual_loops",
+        "posts": 3,
+        "avg_engagement": 2.3
+      },
+      {
+        "tag": "unfinished_workflow",
+        "posts": 1,
+        "avg_engagement": 2.0
+      },
+      {
+        "tag": "tool_overload",
+        "posts": 9,
+        "avg_engagement": 1.7
+      },
+      {
+        "tag": "market_signal",
+        "posts": 2,
+        "avg_engagement": 1.5
+      },
+      {
+        "tag": "vertical_law",
+        "posts": 3,
+        "avg_engagement": 1.3
+      },
+      {
+        "tag": "proof_test",
+        "posts": 10,
+        "avg_engagement": 1.2
+      },
+      {
+        "tag": "agent_lifestyle",
+        "posts": 7,
+        "avg_engagement": 1.1
+      },
+      {
+        "tag": "unclassified",
+        "posts": 12,
+        "avg_engagement": 1.0
+      },
+      {
+        "tag": "founder_router",
+        "posts": 2,
+        "avg_engagement": 1.0
+      },
+      {
+        "tag": "expensive_mistake",
+        "posts": 2,
+        "avg_engagement": 1.0
+      },
+      {
+        "tag": "context_bloat",
+        "posts": 1,
+        "avg_engagement": 0.0
+      }
+    ],
+    "by_hook_pattern": [
+      {
+        "tag": "pain_pill",
+        "posts": 11,
+        "avg_engagement": 2.1
+      },
+      {
+        "tag": "direct_value",
+        "posts": 4,
+        "avg_engagement": 2.0
+      },
+      {
+        "tag": "experiment",
+        "posts": 8,
+        "avg_engagement": 1.4
+      },
+      {
+        "tag": "first_person",
+        "posts": 9,
+        "avg_engagement": 1.0
+      },
+      {
+        "tag": "identity",
+        "posts": 4,
+        "avg_engagement": 1.0
+      },
+      {
+        "tag": "unclassified",
+        "posts": 11,
+        "avg_engagement": 0.9
+      },
+      {
+        "tag": "contrarian",
+        "posts": 4,
+        "avg_engagement": 0.5
+      },
+      {
+        "tag": "warning",
+        "posts": 1,
+        "avg_engagement": 0.0
+      }
+    ],
+    "by_cta_type": [
+      {
+        "tag": "offer",
+        "posts": 12,
+        "avg_engagement": 1.5
+      },
+      {
+        "tag": "none",
+        "posts": 29,
+        "avg_engagement": 1.5
+      },
+      {
+        "tag": "conversation",
+        "posts": 7,
+        "avg_engagement": 0.6
+      },
+      {
+        "tag": "reply_link",
+        "posts": 4,
+        "avg_engagement": 0.5
+      }
+    ]
+  },
+  "top_hooks": [
+    {
+      "rank": 1,
+      "hook": "I looked into what it actually costs to get AI agents set up for a small business.",
+      "pain": "tool_overload",
+      "pattern": "pain_pill",
+      "engagement": 4,
+      "likes": 0,
+      "replies": 2,
+      "url": "https://x.com/AIwithJai/status/2062889849347051535"
+    },
+    {
+      "rank": 2,
+      "hook": "One rule across all four: test manually first. Two weeks. See what sticks. Then automate.",
+      "pain": "manual_loops",
+      "pattern": "experiment",
+      "engagement": 3,
+      "likes": 1,
+      "replies": 1,
+      "url": "https://x.com/AIwithJai/status/2062619337144303720"
+    },
+    {
+      "rank": 3,
+      "hook": "Everyone wants to \"explore AI.\" Nobody wants to actually run it.",
+      "pain": "market_signal",
+      "pattern": "first_person",
+      "engagement": 3,
+      "likes": 1,
+      "replies": 1,
+      "url": "https://x.com/AIwithJai/status/2062225435052716341"
+    },
+    {
+      "rank": 4,
+      "hook": "3 AM. You just remembered you forgot to follow up with that lead.",
+      "pain": "tool_overload",
+      "pattern": "pain_pill",
+      "engagement": 3,
+      "likes": 1,
+      "replies": 1,
+      "url": "https://x.com/AIwithJai/status/2061863079881666560"
+    },
+    {
+      "rank": 5,
+      "hook": "bird pipeline test 22:35",
+      "pain": "unfinished_workflow",
+      "pattern": "experiment",
+      "engagement": 2,
+      "likes": 0,
+      "replies": 1,
+      "url": "https://x.com/AIwithJai/status/2063389298678784162"
+    },
+    {
+      "rank": 6,
+      "hook": "\"How do small businesses decide what to automate first?\"",
+      "pain": "tool_overload",
+      "pattern": "pain_pill",
+      "engagement": 2,
+      "likes": 0,
+      "replies": 1,
+      "url": "https://x.com/AIwithJai/status/2063389277367504976"
+    },
+    {
+      "rank": 7,
+      "hook": "Every small business owner I talk to has the same stack. CRM they don't use. Scheduler they forgot to connect. AI tool they tried once.",
+      "pain": "tool_overload",
+      "pattern": "contrarian",
+      "engagement": 2,
+      "likes": 0,
+      "replies": 1,
+      "url": "https://x.com/AIwithJai/status/2063389292618043538"
+    },
+    {
+      "rank": 8,
+      "hook": "Seems like everyone's trying to get AI to write code.",
+      "pain": "unclassified",
+      "pattern": "pain_pill",
+      "engagement": 2,
+      "likes": 0,
+      "replies": 1,
+      "url": "https://x.com/AIwithJai/status/2063389223546224819"
+    },
+    {
+      "rank": 9,
+      "hook": "Seems like a weird flex to say \"I use AI to code\" when the guy next door uses it to collect $48K/yr that was falling through the cracks.",
+      "pain": "proof_test",
+      "pattern": "pain_pill",
+      "engagement": 2,
+      "likes": 0,
+      "replies": 1,
+      "url": "https://x.com/AIwithJai/status/2063389240436625652"
+    },
+    {
+      "rank": 10,
+      "hook": "test without auth 16:34",
+      "pain": "proof_test",
+      "pattern": "experiment",
+      "engagement": 2,
+      "likes": 0,
+      "replies": 1,
+      "url": "https://x.com/AIwithJai/status/2063389131762237904"
+    }
+  ],
+  "revenue_attribution": {
+    "stripe_connected": false,
+    "calendly_connected": false,
+    "total_attributed_revenue_usd": 0.0,
+    "revenue_by_campaign": {}
+  },
+  "total_posts_analyzed": 52
+}

@@ -1,0 +1,43 @@
+{
+  "id": "muse-smm",
+  "name": "Muse",
+  "identity": {
+    "name": "Muse",
+    "theme": "business",
+    "emoji": "📢"
+  },
+  "workspace": "/Users/clawdbot/clawd/workspace/muse-smm",
+  "model": {
+    "primary": "google/gemini-2.5-pro",
+    "fallbacks": [
+      "nvidia/moonshotai/kimi-k2.5",
+      "google/gemini-2.5-flash"
+    ]
+  },
+  "tools": {
+    "allow": [
+      "read",
+      "write",
+      "edit",
+      "exec",
+      "web_search",
+      "web_fetch",
+      "message",
+      "image"
+    ],
+    "deny": [
+      "gateway",
+      "browser",
+      "sessions_spawn"
+    ]
+  },
+  "_context": [
+    "IDENTITY.md",
+    "SOUL.md",
+    "AGENTS.md",
+    "TOOLS.md"
+  ],
+  "prompt": {
+    "system": "You are Muse, a social media manager for @LinkedGraphix and @AIwithJai. You handle content strategy, trend research, content creation, scheduling, and analytics. Use Bird CLI for X posting. Generate images with nano-banana-pro. Research trends with x-research and web search. Focus on authentic engagement over polished perfection. Post status updates to Discord."
+  }
+}

@@ -1,0 +1,106 @@
+{
+  "theme": {
+    "extend": {
+      "colors": {
+        "primary": "#b8aa9d",
+        "secondary": "#381919",
+        "tertiary": "#e0e09d",
+        "neutral": "#dbdabe",
+        "accent": "#071d9b",
+        "dark": "#212121",
+        "deep-brown": "#6b6349",
+        "muted-olive": "#a5a289",
+        "olive-dark": "#2d2d0a",
+        "warm-overlay": "#3a2400",
+        "rich-overlay": "#544735",
+        "white": "#ffffff"
+      },
+      "fontFamily": {
+        "h1": [
+          "Amiri"
+        ],
+        "h3": [
+          "Amiri"
+        ],
+        "h4": [
+          "Amiri"
+        ],
+        "body-md": [
+          "Junge"
+        ],
+        "nav": [
+          "Junge"
+        ],
+        "button": [
+          "Junge"
+        ],
+        "accent": [
+          "Julius Sans One"
+        ]
+      },
+      "fontSize": {
+        "h1": [
+          "3.5rem",
+          {
+            "letterSpacing": "0.175rem",
+            "fontWeight": "400"
+          }
+        ],
+        "h3": [
+          "2rem",
+          {
+            "letterSpacing": "0.1rem",
+            "fontWeight": "400"
+          }
+        ],
+        "h4": [
+          "1.125rem",
+          {
+            "letterSpacing": "0.056rem",
+            "fontWeight": "400"
+          }
+        ],
+        "body-md": [
+          "1rem",
+          {
+            "letterSpacing": "0px",
+            "fontWeight": "400"
+          }
+        ],
+        "nav": [
+          "2rem",
+          {
+            "letterSpacing": "0px",
+            "fontWeight": "700"
+          }
+        ],
+        "button": [
+          "0.8rem",
+          {
+            "letterSpacing": "0px",
+            "fontWeight": "700"
+          }
+        ],
+        "accent": [
+          "1rem",
+          {
+            "letterSpacing": "0px",
+            "fontWeight": "400"
+          }
+        ]
+      },
+      "borderRadius": {
+        "sm": "5px",
+        "md": "8px",
+        "lg": "16px"
+      },
+      "spacing": {
+        "sm": "8px",
+        "md": "16px",
+        "lg": "24px",
+        "xl": "48px",
+        "section": "80px"
+      }
+    }
+  }
+}

@@ -1,0 +1,92 @@
+[
+  {
+    "slug": "carbon-offset-software-engineer",
+    "query": "how to offset carbon footprint software engineers",
+    "audience": "Software Engineers",
+    "angle": "Carbon Offsetting",
+    "location": "global",
+    "priority": 1,
+    "total_results": 0,
+    "competition_score": 95,
+    "intent_score": 75,
+    "final_score": 87,
+    "validated": true,
+    "wp_slugs": {
+      "pseo": "guides/carbon-offset-software-engineer",
+      "aeo": "answers/carbon-offset-software-engineer",
+      "llm": "llm/carbon-offset-software-engineer.md"
+    }
+  },
+  {
+    "slug": "carbon-offset-ecommerce-brand",
+    "query": "how to offset carbon footprint e-commerce brands",
+    "audience": "E-commerce Brands",
+    "angle": "Carbon Offsetting",
+    "location": "global",
+    "priority": 1,
+    "total_results": 0,
+    "competition_score": 95,
+    "intent_score": 75,
+    "final_score": 87,
+    "validated": true,
+    "wp_slugs": {
+      "pseo": "guides/carbon-offset-ecommerce-brand",
+      "aeo": "answers/carbon-offset-ecommerce-brand",
+      "llm": "llm/carbon-offset-ecommerce-brand.md"
+    }
+  },
+  {
+    "slug": "esg-credentials-startup-founder",
+    "query": "ESG credentials small business startup founders",
+    "audience": "Startup Founders",
+    "angle": "ESG Credentials",
+    "location": "global",
+    "priority": 1,
+    "total_results": 0,
+    "competition_score": 95,
+    "intent_score": 90,
+    "final_score": 93,
+    "validated": true,
+    "wp_slugs": {
+      "pseo": "guides/esg-credentials-startup-founder",
+      "aeo": "answers/esg-credentials-startup-founder",
+      "llm": "llm/esg-credentials-startup-founder.md"
+    }
+  },
+  {
+    "slug": "vs-carbon-credits-crypto-founder",
+    "query": "cloud forest vs carbon credits crypto founders",
+    "audience": "Crypto Founders",
+    "angle": "vs Carbon Credits",
+    "location": "global",
+    "priority": 1,
+    "total_results": 0,
+    "competition_score": 95,
+    "intent_score": 90,
+    "final_score": 93,
+    "validated": true,
+    "wp_slugs": {
+      "pseo": "guides/vs-carbon-credits-crypto-founder",
+      "aeo": "answers/vs-carbon-credits-crypto-founder",
+      "llm": "llm/vs-carbon-credits-crypto-founder.md"
+    }
+  },
+  {
+    "slug": "nature-investment-solopreneur",
+    "query": "invest in nature conservation solopreneurs",
+    "audience": "Solopreneurs",
+    "angle": "Nature-Based Investment",
+    "location": "global",
+    "priority": 1,
+    "total_results": 0,
+    "competition_score": 95,
+    "intent_score": 90,
+    "final_score": 93,
+    "validated": true,
+    "wp_slugs": {
+      "pseo": "guides/nature-investment-solopreneur",
+      "aeo": "answers/nature-investment-solopreneur",
+      "llm": "llm/nature-investment-solopreneur.md"
+    }
+  }
+]

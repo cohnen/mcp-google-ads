@@ -1,0 +1,26 @@
+Submitted: 2026-05-18T00:28:31Z
+URL: https://checkout-americas.huttopia.com/en/contact
+Confirmation: Thank you for your message Jairo! Our team will answer you as soon as possible.
+Form hash: e065e9891df078ed7f667c533f384fc5
+
+Fields:
+Title: Mr
+First name: Jairo
+Surname: Rodriguez
+Email: jairo@enchantents.com
+Phone: +52 55 8648 5970
+Question about: Something else > Other
+Contact preference: Email
+
+Message:
+Enchantents manufactures resort-grade glamping tents in Mexico for outdoor hospitality operators.
+
+We supply tent structures for North American outdoor hospitality projects. The models most relevant for Huttopia are Octagome (https://enchantents.com/octagome/) and Decagome (https://enchantents.com/decagome/) - acrylic canvas 300 g/m2, galvanized steel frames, marine-grade Tenara thread, 5-year warranty.
+
+LJS Chichikan in Valladolid runs 34 of our units and Habitas Bacalar is a repeat client. We can support phased delivery from within the Americas.
+
+Happy to send specs and material samples for your development team to evaluate.
+
+Jairo
+Enchantents
+enchantents.com

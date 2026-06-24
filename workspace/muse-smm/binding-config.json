@@ -1,0 +1,11 @@
+{
+  "agentId": "muse-smm",
+  "match": {
+    "channel": "discord",
+    "peer": {
+      "kind": "channel",
+      "id": "1468740111528362034"
+    },
+    "guildId": "1109630805409529916"
+  }
+}

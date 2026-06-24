@@ -1,0 +1,46 @@
+{
+  "meta": {
+    "site": "natureshares.lat",
+    "goal": "Drive conservation land purchases to fund $500K cloud forest expansion",
+    "last_updated": "2026-03-31"
+  },
+  "audiences": [
+    { "id": "software-engineer", "label": "Software Engineers", "pain": "high income, guilty conscience about tech's carbon footprint" },
+    { "id": "creative-agency", "label": "Creative Agencies", "pain": "clients demand ESG credentials, need tangible proof" },
+    { "id": "ecommerce-brand", "label": "E-commerce Brands", "pain": "shipping & packaging emissions, want credible offsetting" },
+    { "id": "crypto-founder", "label": "Crypto Founders", "pain": "proof-of-work guilt, community expects green credentials" },
+    { "id": "solopreneur", "label": "Solopreneurs", "pain": "want legacy beyond business, values-aligned investing" },
+    { "id": "startup-founder", "label": "Startup Founders", "pain": "ESG for investors, B Corp path, team values alignment" },
+    { "id": "real-estate-investor", "label": "Real Estate Investors", "pain": "portfolio diversification into nature-backed assets" },
+    { "id": "remote-worker", "label": "Remote Workers", "pain": "offset travel/flights, digital nomad lifestyle guilt" },
+    { "id": "content-creator", "label": "Content Creators", "pain": "audience expects sustainability, personal brand alignment" },
+    { "id": "corporate-team", "label": "Corporate Teams", "pain": "ESG reporting, team building, CSR budget to spend" }
+  ],
+  "angles": [
+    { "id": "carbon-offset", "label": "Carbon Offsetting", "intent": "informational+commercial", "query_pattern": "how to offset carbon footprint {audience}" },
+    { "id": "vs-carbon-credits", "label": "vs Carbon Credits", "intent": "commercial", "query_pattern": "cloud forest vs carbon credits {audience}" },
+    { "id": "nature-investment", "label": "Nature-Based Investment", "intent": "commercial", "query_pattern": "invest in nature conservation {audience}" },
+    { "id": "vs-tree-planting", "label": "vs Tree Planting", "intent": "informational", "query_pattern": "cloud forest vs tree planting which is better" },
+    { "id": "biodiversity", "label": "Biodiversity Protection", "intent": "informational", "query_pattern": "how to protect biodiversity {audience}" },
+    { "id": "land-ownership", "label": "Own a Piece of Forest", "intent": "commercial", "query_pattern": "buy cloud forest land Costa Rica {audience}" },
+    { "id": "esg-credentials", "label": "ESG Credentials", "intent": "commercial", "query_pattern": "ESG credentials small business {audience}" },
+    { "id": "legacy", "label": "Conservation Legacy", "intent": "emotional", "query_pattern": "leave environmental legacy {audience}" }
+  ],
+  "locations": [
+    { "id": "costa-rica", "label": "Costa Rica", "context": "Primary site location — high credibility" },
+    { "id": "latin-america", "label": "Latin America", "context": "Regional authority" },
+    { "id": "global", "label": "Global", "context": "Broad reach" }
+  ],
+  "priority_combinations": [
+    { "audience": "software-engineer", "angle": "carbon-offset", "location": "global", "priority": 1 },
+    { "audience": "ecommerce-brand", "angle": "carbon-offset", "location": "global", "priority": 1 },
+    { "audience": "startup-founder", "angle": "esg-credentials", "location": "global", "priority": 1 },
+    { "audience": "crypto-founder", "angle": "vs-carbon-credits", "location": "global", "priority": 1 },
+    { "audience": "solopreneur", "angle": "nature-investment", "location": "global", "priority": 1 },
+    { "audience": "real-estate-investor", "angle": "land-ownership", "location": "costa-rica", "priority": 2 },
+    { "audience": "remote-worker", "angle": "carbon-offset", "location": "global", "priority": 2 },
+    { "audience": "creative-agency", "angle": "esg-credentials", "location": "global", "priority": 2 },
+    { "audience": "content-creator", "angle": "legacy", "location": "global", "priority": 2 },
+    { "audience": "corporate-team", "angle": "esg-credentials", "location": "global", "priority": 2 }
+  ]
+}

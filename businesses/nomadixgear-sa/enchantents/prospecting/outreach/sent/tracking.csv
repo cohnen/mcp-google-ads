@@ -1,0 +1,36 @@
+enc_id,business_name,contact_name,lead_email,send_count,confirmed_delivery,bounce_type,reply_status,route_status,next_action,notes
+ENC-001,GatherGrounds Resorts,,whinfo@gathergroundsresorts.com,1,sent-via-smtp,none,no-reply-yet,live-awaiting,Wait for reply or send touch3,Sent May 22. No bounce. No reply.
+ENC-001,GatherGrounds Resorts,,whinfo@gathergroundsresorts.com,0,not-yet-sent,n/a,no-reply-yet,breakup-draft-ready,SEND: touch3-breakup draft exists in outreach/drafts/,Touch 3 breakup. Draft ready.
+ENC-002,Under Canvas,Dirk,info@undercanvas.com,1,sent-via-smtp,none,no-reply-yet,live-awaiting,Wait for reply or send touch3,Sent May 22. No bounce. No reply.
+ENC-002,Under Canvas,Dirk,info@undercanvas.com,0,not-yet-sent,n/a,no-reply-yet,breakup-draft-ready,SEND: touch3-breakup draft exists in outreach/drafts/,Touch 3 breakup. Draft ready.
+ENC-003,Collective Retreats,,hello@collective-retreats.com,1,sent-via-smtp,none,no-reply-yet,live-awaiting,Wait for reply or send touch3,Sent May 22. No bounce. No reply.
+ENC-003,Collective Retreats,,hello@collective-retreats.com,0,not-yet-sent,n/a,no-reply-yet,breakup-draft-ready,SEND: touch3-breakup draft exists in outreach/drafts/,Touch 3 breakup. Draft ready.
+ENC-004,Trailborn,Ben,ben@trailborn.com,1,sent-via-smtp,none,no-reply-yet,live-awaiting,Wait for reply or send touch3,Sent May 22. No bounce. No reply.
+ENC-004,Trailborn,Ben,ben@trailborn.com,0,not-yet-sent,n/a,no-reply-yet,breakup-draft-ready,SEND: touch3-breakup draft exists in outreach/drafts/,Touch 3 breakup. Draft ready.
+ENC-005,AutoCamp,Antoinette Haggard,antoinette@autocamp.com,1,sent-via-smtp,none,no-reply-yet,live-awaiting,Wait for reply or send touch3,Sent earlier (no date in sent folder). OOO returned May 20. No reply.
+ENC-005,AutoCamp,Antoinette Haggard,antoinette@autocamp.com,0,not-yet-sent,n/a,n/a,draft-ready,SEND: draft exists in outreach/drafts/,Draft ready but NOT yet sent.
+ENC-005,AutoCamp,,development@autocamp.com,1,sent-via-smtp,none,no-reply-yet,live-awaiting,Wait for reply or send touch3,Sent May 22. No bounce. No reply.
+ENC-006,Huttopia,Antoine Renaudet,antoine.renaudet@huttopia.com,0,not-yet-sent,n/a,n/a,draft-ready,SEND: draft exists in outreach/drafts/,"New contact, draft ready, NOT sent."
+ENC-006,Huttopia,Margaux,margaux@huttopia.com,0,not-yet-sent,n/a,n/a,draft-ready,SEND: draft exists in outreach/drafts/,"Only bounced via old MTA, NOT retried via direct SMTP. Draft ready."
+ENC-006,Huttopia,N/A,mbossanne@huttopia.com,0,no,Outlook 554 hop-count exceeded (pre-May22),n/a,dead-server-block,Find new contact at Huttopia,
+ENC-006,Huttopia,N/A,na@huttopia.com,2,no,Outlook 554 hop-count exceeded x2 (May22),n/a,dead-server-block,Find new contact at Huttopia,
+ENC-006,Huttopia,,na@huttopia.com,1,sent-via-smtp,none,no-reply-yet,live-awaiting,Wait for reply or send touch3,Sent May 22 x2. Outlook 554 hop-count bounce = confirmed dead.
+ENC-007,Postcard Cabins,Jon,hello@getaway.co,0,not-yet-sent,n/a,n/a,draft-ready,SEND: draft exists in outreach/drafts/,"Only bounced via old MTA, NOT retried via direct SMTP. Draft ready."
+ENC-007,Postcard Cabins,Jon,jon@postcardcabins.com,1,sent-via-smtp,none,no-reply-yet,live-awaiting,Wait for reply or send touch3,"Sent May 22. No bounce. No reply. (Note: this was sent to jon@postcardcabins.com, NOT jon@getaway.house — our contact map was wrong)"
+ENC-007,Postcard Cabins,Jon,jon@postcardcabins.com,0,not-yet-sent,n/a,no-reply-yet,breakup-draft-ready,SEND: touch3-breakup draft exists in outreach/drafts/,Touch 3 breakup. Draft ready.
+ENC-008,Our Habitas,Oliver,oliver@ourhabitas.com,1,sent-via-smtp,none,no-reply-yet,live-awaiting,Wait for reply or send touch3,Sent May 22. No bounce. No reply.
+ENC-008,Our Habitas,Oliver,oliver@ourhabitas.com,0,not-yet-sent,n/a,no-reply-yet,breakup-draft-ready,SEND: touch3-breakup draft exists in outreach/drafts/,Touch 3 breakup. Draft ready.
+ENC-009,Dunton Hot Springs,Christoph,christoph@duntonhotsprings.com,1,sent-via-smtp,none,no-reply-yet,live-awaiting,Wait for reply or send touch3,Sent May 22. No bounce. No reply.
+ENC-009,Dunton Hot Springs,Christoph,christoph@duntonhotsprings.com,0,not-yet-sent,n/a,no-reply-yet,breakup-draft-ready,SEND: touch3-breakup draft exists in outreach/drafts/,Touch 3 breakup. Draft ready.
+ENC-010,Sacred Sands,,info@sacredsands.com,1,sent-via-smtp,none,no-reply-yet,live-awaiting,Wait for reply or send touch3,Sent May 22. No bounce. No reply.
+ENC-010,Sacred Sands,,info@sacredsands.com,0,not-yet-sent,n/a,no-reply-yet,breakup-draft-ready,SEND: touch3-breakup draft exists in outreach/drafts/,Touch 3 breakup. Draft ready.
+ENC-011,Base Camp Terlingua,,info@basecampterlingua.com,1,sent-via-smtp,none,no-reply-yet,live-awaiting,Wait for reply or send touch3,Sent May 22. No bounce. No reply.
+ENC-011,Base Camp Terlingua,,info@basecampterlingua.com,0,not-yet-sent,n/a,no-reply-yet,breakup-draft-ready,SEND: touch3-breakup draft exists in outreach/drafts/,Touch 3 breakup. Draft ready.
+ENC-012,Loka,Aaron Chan,aaron@lokainc.com,1,sent-via-smtp + human-reply-negative,none,stop-contact,suppressed,SUPPRESS — do not contact,Sent May 22. Aaron replied STOP EMAILING ME. Suppress.
+ENC-013,Hipcamp,Ashley,ashley.fredrickson@hipcamp.com,1,sent-via-smtp,none,no-reply-yet,live-awaiting,Wait for reply or send touch3,Sent May 22. No bounce. No reply.
+ENC-013,Hipcamp,Ashley Fredrickson,ashley.fredrickson@hipcamp.com,0,not-yet-sent,n/a,no-reply-yet,breakup-draft-ready,SEND: touch3-breakup draft exists in outreach/drafts/,Touch 3 breakup. Draft ready.
+ENC-014,SEI,Camilo Giraldo,camilo@se-ind.com,1,sent-via-smtp + human-reply-received,none,soft-no-archive,cold-archive,"Cold: not buying now, possible future referral","Sent May 22 touch2 + later catalog/price links. Camilo replied May 29 ""not buying at this time, just having info for the future."" Soft no. Cold archive."
+EXT-001,Playa Viva,,info@playaviva.com,1,sent-via-smtp,none,no-reply-yet,live-awaiting,Wait for reply or send touch3,Sent May 22. No bounce. No reply.
+EXT-002,Papaya Playa Project,,info@papayaplayaproject.com,1,sent-via-smtp,none,no-reply-yet,live-awaiting,Wait for reply or send touch3,Sent May 22. No bounce. No reply.
+EXT-003,Casachela,,reservations@casachable.com,1,sent-via-smtp,none,no-reply-yet,live-awaiting,Wait for reply or send touch3,Sent May 22. No bounce. No reply.
+EXT-004,Sana Ratulum,,info@sanaratulum.com,1,sent-via-smtp,none,no-reply-yet,live-awaiting,Wait for reply or send touch3,Sent May 22. No bounce. No reply.

@@ -1,0 +1,258 @@
+{
+  "id": 602,
+  "date": "2026-05-12T03:10:59",
+  "date_gmt": "2026-05-12T03:10:59",
+  "guid": {
+    "rendered": "https://ai.withjai.com/?page_id=602",
+    "raw": "https://ai.withjai.com/?page_id=602"
+  },
+  "modified": "2026-05-13T02:17:47",
+  "modified_gmt": "2026-05-13T02:17:47",
+  "password": "",
+  "slug": "ai-employee",
+  "status": "publish",
+  "type": "page",
+  "link": "https://ai.withjai.com/",
+  "title": {
+    "raw": "AI Employee Setup",
+    "rendered": "AI Employee Setup"
+  },
+  "content": {
+    "raw": "<style>\n.co-wrap{max-width:700px;margin:0 auto;font-family:system-ui,-apple-system,sans-serif;color:#1a1a1a;padding:0 20px}\n.co-hero{padding:60px 0 40px;text-align:center}\n.co-hero h1{font-size:2.3rem;line-height:1.15;margin:0 0 14px;letter-spacing:-.02em}\n.co-hero .sub{font-size:1.15rem;color:#555;max-width:560px;margin:0 auto 30px}\n.co-cta{display:inline-block;background:#2563eb;color:#fff!important;padding:16px 40px;border-radius:8px;font-size:1.1rem;font-weight:600;text-decoration:none;transition:background .2s}\n.co-cta:hover{background:#1d4ed8}\n.co-cta-outline{display:inline-block;border:2px solid #2563eb;color:#2563eb!important;padding:14px 36px;border-radius:8px;font-size:1rem;font-weight:600;text-decoration:none;transition:all .2s;background:transparent}\n.co-cta-outline:hover{background:#2563eb;color:#fff!important}\n.co-section{padding:32px 0}\n.co-section h2{font-size:1.4rem;margin:0 0 20px;color:#111;position:relative;padding-bottom:8px}\n.co-section h2::after{content:'';position:absolute;bottom:0;left:0;width:50px;height:3px;background:#2563eb;border-radius:2px}\n.co-pain{padding:20px 24px;background:#fef2f2;border-left:4px solid #ef4444;border-radius:0 8px 8px 0;margin:20px 0}\n.co-pain p{margin:0;color:#7f1d1d;font-size:1rem;line-height:1.6}\n.co-steps{list-style:none;padding:0;counter-reset:step}\n.co-steps li{padding:18px 0 18px 56px;border-bottom:1px solid #f0f0f0;position:relative;counter-increment:step}\n.co-steps li::before{content:counter(step);position:absolute;left:0;top:16px;width:34px;height:34px;background:#2563eb;color:#fff;border-radius:50%;display:flex;align-items:center;justify-content:center;font-weight:700;font-size:.95rem}\n.co-steps li h3{margin:0 0 5px;font-size:1.02rem}\n.co-steps li p{margin:0;color:#555;font-size:.93rem;line-height:1.5}\n.co-deliverables{list-style:none;padding:0}\n.co-deliverables li{padding:10px 0 10px 28px;border-bottom:1px solid #f0f0f0;position:relative;font-size:.93rem;color:#333}\n.co-deliverables li::before{content:'\\2192 ';position:absolute;left:0;color:#2563eb;font-weight:700}\n.co-tiers{display:flex;gap:20px;margin:20px 0;flex-wrap:wrap}\n.co-tier{flex:1;min-width:280px;border:2px solid #e5e7eb;border-radius:12px;padding:28px 24px;position:relative}\n.co-tier.featured{border-color:#2563eb;background:#f8f9fb}\n.co-tier .badge{position:absolute;top:-12px;left:24px;background:#2563eb;color:#fff;font-size:.75rem;font-weight:700;padding:4px 12px;border-radius:12px;text-transform:uppercase;letter-spacing:.05em}\n.co-tier h3{font-size:1.15rem;margin:0 0 4px;color:#111}\n.co-tier .price{font-size:2rem;font-weight:700;color:#2563eb;margin:0 0 4px}\n.co-tier .per{color:#666;font-size:.85rem;margin:0 0 16px}\n.co-tier ul{list-style:none;padding:0;margin:0}\n.co-tier li{padding:6px 0;color:#333;font-size:.88rem;border-bottom:1px solid #f0f0f0}\n.co-tier li::before{content:'\\2713 ';color:#2563eb;font-weight:700}\n.co-tier li:last-child{border-bottom:none}\n.co-pricing{text-align:center;padding:36px 20px;background:#f8f9fb;border-radius:12px;margin:30px 0}\n.co-pricing .price{font-size:2.8rem;font-weight:700;color:#2563eb;margin:0}\n.co-pricing .per{color:#666;font-size:.95rem;margin:0 0 20px}\n.co-pricing ul{list-style:none;padding:0;margin:0 auto 24px;max-width:340px;text-align:left}\n.co-pricing li{padding:8px 0;color:#333;font-size:.93rem;border-bottom:1px solid #eee}\n.co-pricing li::before{content:'\\2713 ';color:#2563eb;font-weight:700}\n.co-guarantee{text-align:center;padding:16px;color:#555;font-size:.9rem;margin-bottom:30px;border:1px dashed #ccc;border-radius:8px;max-width:500px;margin-left:auto;margin-right:auto}\n.co-faq{padding:0}\n.co-faq dt{font-weight:600;font-size:1rem;color:#111;margin-top:20px;padding-top:12px;border-top:1px solid #f0f0f0}\n.co-faq dd{margin:8px 0 0;color:#555;font-size:.93rem;line-height:1.6}\n.co-bottom{text-align:center;padding:40px 0 60px}\n.co-urgency{background:#fffbeb;border:1px solid #f59e0b;border-radius:8px;padding:14px 20px;margin:16px 0;text-align:center;font-size:.9rem;color:#92400e}\n</style>\n<div class=\"co-wrap\">\n<div class=\"co-hero\">\n<h1>Your First AI Employee Starts Monday.<br />I'll Build It by Thursday.</h1>\n<p class=\"sub\">No tokens. No tech stack. No training period. Just an AI worker that knows your business, handles the work you hate, and gets better every week.</p>\n<p><a href=\"https://calendly.com/jairo-rodriguez-g\" class=\"co-cta\">Get Your AI Employee — $999 Setup</a></p>\n</div>\n\n<div class=\"co-pain\">\n<p><strong>Right now:</strong> Deals are falling through because nobody follows up. Tasks die in inboxes. Your team spends 3+ hours daily on work an AI employee handles in minutes. And every week you wait, that's revenue walking out the door.</p>\n</div>\n\n<div class=\"co-section\">\n<h2>What's an AI Employee?</h2>\n<p style=\"color:#555;font-size:.95rem;line-height:1.6;margin-bottom:16px\">It's not a chatbot. It's not a course. It's a custom AI worker connected to your email, calendar, CRM, and tools — running 24/7, following up on leads, managing your schedule, drafting proposals, and handling the repetitive work that eats your day.</p>\n<p style=\"color:#555;font-size:.95rem;line-height:1.6\">Think of it as a team member who never sleeps, never forgets, and never misses a follow-up. It lives in a secure cloud environment. It learns your business. And it works <em>with</em> your existing tools — not against them.</p>\n</div>\n\n<div class=\"co-section\">\n<h2>How It Works</h2>\n<ol class=\"co-steps\">\n<li>\n<h3>30-minute kickoff call.</h3>\n<p>We identify your top 3 pain points, which tools to connect, and what \"done\" looks like for your first AI employee.</p>\n</li>\n<li>\n<h3>I build your AI employee.</h3>\n<p>Custom setup in a secure cloud environment. Connected to your email, calendar, CRM, and tools. Loaded with your business context so it actually understands your work.</p>\n</li>\n<li>\n<h3>48 hours later, it's live.</h3>\n<p>You get a Loom walkthrough showing your AI employee in action. Working on real tasks. Not a demo — your actual business.</p>\n</li>\n</ol>\n</div>\n\n<div class=\"co-section\">\n<h2>What Your AI Employee Handles</h2>\n<ul class=\"co-deliverables\">\n<li>Email follow-ups — every lead gets a response in minutes, not days</li>\n<li>Calendar management — scheduling, rescheduling, reminders, no double-bookings</li>\n<li>Lead tracking — CRM updates, pipeline alerts, no deal falls through the cracks</li>\n<li>Task management — open loops closed, deadlines tracked, nothing forgotten</li>\n<li>Research — competitor analysis, market intel, supplier quotes on demand</li>\n<li>Content drafting — proposals, emails, social posts, client communications</li>\n<li>Meeting prep — agendas, summaries, action items, follow-through</li>\n</ul>\n</div>\n\n<div class=\"co-section\">\n<h2>Pricing</h2>\n<div class=\"co-tiers\">\n<div class=\"co-tier featured\">\n<span class=\"badge\">Most Popular</span>\n<h3>AI Employee Setup</h3>\n<div class=\"price\">$999</div>\n<div class=\"per\">one-time setup</div>\n<ul>\n<li>1 custom AI employee built for your business</li>\n<li>Connected to your email, calendar, and tools</li>\n<li>Live within 48 hours of our kickoff</li>\n<li>14 days of unlimited support</li>\n<li>Loom walkthrough showing it in action</li>\n<li>Secure cloud environment included</li>\n</ul>\n<p style=\"margin-top:20px\"><a href=\"https://calendly.com/jairo-rodriguez-g\" class=\"co-cta\" style=\"width:100%;text-align:center;box-sizing:border-box;display:block\">Get Started — $999</a></p>\n</div>\n<div class=\"co-tier\">\n<h3>Managed AI Employee</h3>\n<div class=\"price\">$5,000<span style=\"font-size:.5em;color:#666\">/mo</span></div>\n<div class=\"per\">ongoing retainer</div>\n<ul>\n<li>Unlimited AI employees (most use 1-3)</li>\n<li>Unlimited usage — no token counting</li>\n<li>24/7 monitoring — I fix it before you notice</li>\n<li>1-2 new skills/requests every 48 hours</li>\n<li>Weekly Loom updates on improvements</li>\n<li>Dedicated Trello board for requests</li>\n</ul>\n<p style=\"margin-top:20px\"><a href=\"https://calendly.com/jairo-rodriguez-g\" class=\"co-cta-outline\" style=\"width:100%;text-align:center;box-sizing:border-box;display:block\">Book a Call</a></p>\n</div>\n</div>\n</div>\n\n<div class=\"co-guarantee\"><strong>The guarantee:</strong> If your AI employee doesn't save your team 10+ hours in the first week, you don't pay. Full refund. No questions.</div>\n\n<div class=\"co-section\">\n<h2>Who This Is For</h2>\n<ul class=\"co-deliverables\">\n<li><strong>Law firms</strong> — case management, demand letters, client follow-ups on autopilot</li>\n<li><strong>Real estate agencies</strong> — every lead gets a response in 60 seconds, showings scheduled automatically</li>\n<li><strong>Marketing agencies</strong> — client reporting, content drafting, campaign tracking without the manual grind</li>\n<li><strong>Insurance agencies</strong> — policy follow-ups, renewal reminders, claim status updates handled 24/7</li>\n<li><strong>Wholesale &amp; distribution</strong> — supplier coordination, order tracking, PO management automated</li>\n<li><strong>Any business owner</strong> drowning in emails, meetings, and follow-ups that never happen</li>\n</ul>\n</div>\n\n<div class=\"co-section\">\n<h2>Why Me</h2>\n<p style=\"color:#555;font-size:.95rem;line-height:1.6;margin-bottom:16px\">I don't just teach AI — I run 3 businesses with it. My own AI employees manage operations, content, and client work across multiple companies. I use the same stack I sell: OpenClaw, Hermes agents, Composio connections, Obsidian knowledge bases.</p>\n<p style=\"color:#555;font-size:.95rem;line-height:1.6\">When you hire me, you're not getting a consultant who read a blog post. You're getting someone who builds, monitors, and lives inside AI agents every single day.</p>\n</div>\n\n<div class=\"co-section\">\n<h2>FAQ</h2>\n<dl class=\"co-faq\">\n<dt>What's the difference between this and just using ChatGPT?</dt>\n<dd>ChatGPT is a tool you have to prompt every time. An AI employee runs 24/7, connected to your actual tools, with memory of your business. It doesn't wait for you to ask — it acts.</dd>\n\n<dt>I'm not technical. Can I still use this?</dt>\n<dd>That's the point. You never touch the infrastructure. I build it, monitor it, and fix it. You just tell it what to do via your existing tools (email, Telegram, Trello).</dd>\n\n<dt>How fast do I see results?</dt>\n<dd>48 hours to live. First week, expect 10+ hours saved. By week 2, your AI employee will be handling tasks you forgot were still on your plate.</dd>\n\n<dt>What if something breaks?</dt>\n<dd>I set up watchdogs that auto-restart crashed processes. If something breaks, I get an alert and fix it before you even notice. That's what the $5K/mo retainer covers.</dd>\n\n<dt>Is my data secure?</dt>\n<dd>Your AI employee runs in an isolated cloud environment. Nothing touches your local machines. You can delete the entire environment in one click.</dd>\n\n<dt>Can I start with the $999 and upgrade later?</dt>\n<dd>Absolutely. Most clients start with setup, see the results in week 1, and upgrade to managed. The $999 proves the value. The retainer scales it.</dd>\n\n<dt>What industries do you work with?</dt>\n<dd>Law firms, real estate, marketing agencies, insurance, wholesale, manufacturing. Any business with repetitive processes and decision-makers who want their time back.</dd>\n</dl>\n</div>\n\n<div class=\"co-urgency\">\n<strong>Spots are limited.</strong> I personally build and monitor every AI employee. When capacity fills, this page comes down. <a href=\"https://calendly.com/jairo-rodriguez-g\" style=\"color:#92400e;font-weight:600\">Book your call before that happens.</a>\n</div>\n\n<div class=\"co-bottom\">\n<h2>Your AI Employee Is Ready.<br />Are You?</h2>\n<p style=\"color:#555;margin-bottom:20px\">48 hours from our call, you'll have an AI worker handling your follow-ups, managing your calendar, and closing your open loops.</p>\n<p><a href=\"https://calendly.com/jairo-rodriguez-g\" class=\"co-cta\">Get Your AI Employee — $999 Setup</a></p>\n</div>\n</div>\n",
+    "rendered": "<style>\n.co-wrap{max-width:700px;margin:0 auto;font-family:system-ui,-apple-system,sans-serif;color:#1a1a1a;padding:0 20px}\n.co-hero{padding:60px 0 40px;text-align:center}\n.co-hero h1{font-size:2.3rem;line-height:1.15;margin:0 0 14px;letter-spacing:-.02em}\n.co-hero .sub{font-size:1.15rem;color:#555;max-width:560px;margin:0 auto 30px}\n.co-cta{display:inline-block;background:#2563eb;color:#fff!important;padding:16px 40px;border-radius:8px;font-size:1.1rem;font-weight:600;text-decoration:none;transition:background .2s}\n.co-cta:hover{background:#1d4ed8}\n.co-cta-outline{display:inline-block;border:2px solid #2563eb;color:#2563eb!important;padding:14px 36px;border-radius:8px;font-size:1rem;font-weight:600;text-decoration:none;transition:all .2s;background:transparent}\n.co-cta-outline:hover{background:#2563eb;color:#fff!important}\n.co-section{padding:32px 0}\n.co-section h2{font-size:1.4rem;margin:0 0 20px;color:#111;position:relative;padding-bottom:8px}\n.co-section h2::after{content:'';position:absolute;bottom:0;left:0;width:50px;height:3px;background:#2563eb;border-radius:2px}\n.co-pain{padding:20px 24px;background:#fef2f2;border-left:4px solid #ef4444;border-radius:0 8px 8px 0;margin:20px 0}\n.co-pain p{margin:0;color:#7f1d1d;font-size:1rem;line-height:1.6}\n.co-steps{list-style:none;padding:0;counter-reset:step}\n.co-steps li{padding:18px 0 18px 56px;border-bottom:1px solid #f0f0f0;position:relative;counter-increment:step}\n.co-steps li::before{content:counter(step);position:absolute;left:0;top:16px;width:34px;height:34px;background:#2563eb;color:#fff;border-radius:50%;display:flex;align-items:center;justify-content:center;font-weight:700;font-size:.95rem}\n.co-steps li h3{margin:0 0 5px;font-size:1.02rem}\n.co-steps li p{margin:0;color:#555;font-size:.93rem;line-height:1.5}\n.co-deliverables{list-style:none;padding:0}\n.co-deliverables li{padding:10px 0 10px 28px;border-bottom:1px solid #f0f0f0;position:relative;font-size:.93rem;color:#333}\n.co-deliverables li::before{content:'\\2192 ';position:absolute;left:0;color:#2563eb;font-weight:700}\n.co-tiers{display:flex;gap:20px;margin:20px 0;flex-wrap:wrap}\n.co-tier{flex:1;min-width:280px;border:2px solid #e5e7eb;border-radius:12px;padding:28px 24px;position:relative}\n.co-tier.featured{border-color:#2563eb;background:#f8f9fb}\n.co-tier .badge{position:absolute;top:-12px;left:24px;background:#2563eb;color:#fff;font-size:.75rem;font-weight:700;padding:4px 12px;border-radius:12px;text-transform:uppercase;letter-spacing:.05em}\n.co-tier h3{font-size:1.15rem;margin:0 0 4px;color:#111}\n.co-tier .price{font-size:2rem;font-weight:700;color:#2563eb;margin:0 0 4px}\n.co-tier .per{color:#666;font-size:.85rem;margin:0 0 16px}\n.co-tier ul{list-style:none;padding:0;margin:0}\n.co-tier li{padding:6px 0;color:#333;font-size:.88rem;border-bottom:1px solid #f0f0f0}\n.co-tier li::before{content:'\\2713 ';color:#2563eb;font-weight:700}\n.co-tier li:last-child{border-bottom:none}\n.co-pricing{text-align:center;padding:36px 20px;background:#f8f9fb;border-radius:12px;margin:30px 0}\n.co-pricing .price{font-size:2.8rem;font-weight:700;color:#2563eb;margin:0}\n.co-pricing .per{color:#666;font-size:.95rem;margin:0 0 20px}\n.co-pricing ul{list-style:none;padding:0;margin:0 auto 24px;max-width:340px;text-align:left}\n.co-pricing li{padding:8px 0;color:#333;font-size:.93rem;border-bottom:1px solid #eee}\n.co-pricing li::before{content:'\\2713 ';color:#2563eb;font-weight:700}\n.co-guarantee{text-align:center;padding:16px;color:#555;font-size:.9rem;margin-bottom:30px;border:1px dashed #ccc;border-radius:8px;max-width:500px;margin-left:auto;margin-right:auto}\n.co-faq{padding:0}\n.co-faq dt{font-weight:600;font-size:1rem;color:#111;margin-top:20px;padding-top:12px;border-top:1px solid #f0f0f0}\n.co-faq dd{margin:8px 0 0;color:#555;font-size:.93rem;line-height:1.6}\n.co-bottom{text-align:center;padding:40px 0 60px}\n.co-urgency{background:#fffbeb;border:1px solid #f59e0b;border-radius:8px;padding:14px 20px;margin:16px 0;text-align:center;font-size:.9rem;color:#92400e}\n</style>\n<div class=\"co-wrap\">\n<div class=\"co-hero\">\n<h1>Your First AI Employee Starts Monday.<br />I&#8217;ll Build It by Thursday.</h1>\n<p class=\"sub\">No tokens. No tech stack. No training period. Just an AI worker that knows your business, handles the work you hate, and gets better every week.</p>\n<p><a href=\"https://calendly.com/jairo-rodriguez-g\" class=\"co-cta\">Get Your AI Employee — $999 Setup</a></p>\n</div>\n<div class=\"co-pain\">\n<p><strong>Right now:</strong> Deals are falling through because nobody follows up. Tasks die in inboxes. Your team spends 3+ hours daily on work an AI employee handles in minutes. And every week you wait, that&#8217;s revenue walking out the door.</p>\n</div>\n<div class=\"co-section\">\n<h2>What&#8217;s an AI Employee?</h2>\n<p style=\"color:#555;font-size:.95rem;line-height:1.6;margin-bottom:16px\">It&#8217;s not a chatbot. It&#8217;s not a course. It&#8217;s a custom AI worker connected to your email, calendar, CRM, and tools — running 24/7, following up on leads, managing your schedule, drafting proposals, and handling the repetitive work that eats your day.</p>\n<p style=\"color:#555;font-size:.95rem;line-height:1.6\">Think of it as a team member who never sleeps, never forgets, and never misses a follow-up. It lives in a secure cloud environment. It learns your business. And it works <em>with</em> your existing tools — not against them.</p>\n</div>\n<div class=\"co-section\">\n<h2>How It Works</h2>\n<ol class=\"co-steps\">\n<li>\n<h3>30-minute kickoff call.</h3>\n<p>We identify your top 3 pain points, which tools to connect, and what &#8220;done&#8221; looks like for your first AI employee.</p>\n</li>\n<li>\n<h3>I build your AI employee.</h3>\n<p>Custom setup in a secure cloud environment. Connected to your email, calendar, CRM, and tools. Loaded with your business context so it actually understands your work.</p>\n</li>\n<li>\n<h3>48 hours later, it&#8217;s live.</h3>\n<p>You get a Loom walkthrough showing your AI employee in action. Working on real tasks. Not a demo — your actual business.</p>\n</li>\n</ol>\n</div>\n<div class=\"co-section\">\n<h2>What Your AI Employee Handles</h2>\n<ul class=\"co-deliverables\">\n<li>Email follow-ups — every lead gets a response in minutes, not days</li>\n<li>Calendar management — scheduling, rescheduling, reminders, no double-bookings</li>\n<li>Lead tracking — CRM updates, pipeline alerts, no deal falls through the cracks</li>\n<li>Task management — open loops closed, deadlines tracked, nothing forgotten</li>\n<li>Research — competitor analysis, market intel, supplier quotes on demand</li>\n<li>Content drafting — proposals, emails, social posts, client communications</li>\n<li>Meeting prep — agendas, summaries, action items, follow-through</li>\n</ul>\n</div>\n<div class=\"co-section\">\n<h2>Pricing</h2>\n<div class=\"co-tiers\">\n<div class=\"co-tier featured\">\n<span class=\"badge\">Most Popular</span></p>\n<h3>AI Employee Setup</h3>\n<div class=\"price\">$999</div>\n<div class=\"per\">one-time setup</div>\n<ul>\n<li>1 custom AI employee built for your business</li>\n<li>Connected to your email, calendar, and tools</li>\n<li>Live within 48 hours of our kickoff</li>\n<li>14 days of unlimited support</li>\n<li>Loom walkthrough showing it in action</li>\n<li>Secure cloud environment included</li>\n</ul>\n<p style=\"margin-top:20px\"><a href=\"https://calendly.com/jairo-rodriguez-g\" class=\"co-cta\" style=\"width:100%;text-align:center;box-sizing:border-box;display:block\">Get Started — $999</a></p>\n</div>\n<div class=\"co-tier\">\n<h3>Managed AI Employee</h3>\n<div class=\"price\">$5,000<span style=\"font-size:.5em;color:#666\">/mo</span></div>\n<div class=\"per\">ongoing retainer</div>\n<ul>\n<li>Unlimited AI employees (most use 1-3)</li>\n<li>Unlimited usage — no token counting</li>\n<li>24/7 monitoring — I fix it before you notice</li>\n<li>1-2 new skills/requests every 48 hours</li>\n<li>Weekly Loom updates on improvements</li>\n<li>Dedicated Trello board for requests</li>\n</ul>\n<p style=\"margin-top:20px\"><a href=\"https://calendly.com/jairo-rodriguez-g\" class=\"co-cta-outline\" style=\"width:100%;text-align:center;box-sizing:border-box;display:block\">Book a Call</a></p>\n</div>\n</div>\n</div>\n<div class=\"co-guarantee\"><strong>The guarantee:</strong> If your AI employee doesn&#8217;t save your team 10+ hours in the first week, you don&#8217;t pay. Full refund. No questions.</div>\n<div class=\"co-section\">\n<h2>Who This Is For</h2>\n<ul class=\"co-deliverables\">\n<li><strong>Law firms</strong> — case management, demand letters, client follow-ups on autopilot</li>\n<li><strong>Real estate agencies</strong> — every lead gets a response in 60 seconds, showings scheduled automatically</li>\n<li><strong>Marketing agencies</strong> — client reporting, content drafting, campaign tracking without the manual grind</li>\n<li><strong>Insurance agencies</strong> — policy follow-ups, renewal reminders, claim status updates handled 24/7</li>\n<li><strong>Wholesale &amp; distribution</strong> — supplier coordination, order tracking, PO management automated</li>\n<li><strong>Any business owner</strong> drowning in emails, meetings, and follow-ups that never happen</li>\n</ul>\n</div>\n<div class=\"co-section\">\n<h2>Why Me</h2>\n<p style=\"color:#555;font-size:.95rem;line-height:1.6;margin-bottom:16px\">I don&#8217;t just teach AI — I run 3 businesses with it. My own AI employees manage operations, content, and client work across multiple companies. I use the same stack I sell: OpenClaw, Hermes agents, Composio connections, Obsidian knowledge bases.</p>\n<p style=\"color:#555;font-size:.95rem;line-height:1.6\">When you hire me, you&#8217;re not getting a consultant who read a blog post. You&#8217;re getting someone who builds, monitors, and lives inside AI agents every single day.</p>\n</div>\n<div class=\"co-section\">\n<h2>FAQ</h2>\n<dl class=\"co-faq\">\n<dt>What&#8217;s the difference between this and just using ChatGPT?</dt>\n<dd>ChatGPT is a tool you have to prompt every time. An AI employee runs 24/7, connected to your actual tools, with memory of your business. It doesn&#8217;t wait for you to ask — it acts.</dd>\n<dt>I&#8217;m not technical. Can I still use this?</dt>\n<dd>That&#8217;s the point. You never touch the infrastructure. I build it, monitor it, and fix it. You just tell it what to do via your existing tools (email, Telegram, Trello).</dd>\n<dt>How fast do I see results?</dt>\n<dd>48 hours to live. First week, expect 10+ hours saved. By week 2, your AI employee will be handling tasks you forgot were still on your plate.</dd>\n<dt>What if something breaks?</dt>\n<dd>I set up watchdogs that auto-restart crashed processes. If something breaks, I get an alert and fix it before you even notice. That&#8217;s what the $5K/mo retainer covers.</dd>\n<dt>Is my data secure?</dt>\n<dd>Your AI employee runs in an isolated cloud environment. Nothing touches your local machines. You can delete the entire environment in one click.</dd>\n<dt>Can I start with the $999 and upgrade later?</dt>\n<dd>Absolutely. Most clients start with setup, see the results in week 1, and upgrade to managed. The $999 proves the value. The retainer scales it.</dd>\n<dt>What industries do you work with?</dt>\n<dd>Law firms, real estate, marketing agencies, insurance, wholesale, manufacturing. Any business with repetitive processes and decision-makers who want their time back.</dd>\n</dl>\n</div>\n<div class=\"co-urgency\">\n<strong>Spots are limited.</strong> I personally build and monitor every AI employee. When capacity fills, this page comes down. <a href=\"https://calendly.com/jairo-rodriguez-g\" style=\"color:#92400e;font-weight:600\">Book your call before that happens.</a>\n</div>\n<div class=\"co-bottom\">\n<h2>Your AI Employee Is Ready.<br />Are You?</h2>\n<p style=\"color:#555;margin-bottom:20px\">48 hours from our call, you&#8217;ll have an AI worker handling your follow-ups, managing your calendar, and closing your open loops.</p>\n<p><a href=\"https://calendly.com/jairo-rodriguez-g\" class=\"co-cta\">Get Your AI Employee — $999 Setup</a></p>\n</div>\n</div>\n",
+    "protected": false,
+    "block_version": 0
+  },
+  "excerpt": {
+    "raw": "",
+    "rendered": "<p>Your First AI Employee Starts Monday.I&#8217;ll Build It by Thursday. No tokens. No tech stack. No training period. Just an AI worker that knows your business, handles the work you hate, and gets better every week. Get Your AI Employee — $999 Setup Right now: Deals are falling through because nobody follows up. Tasks die [&hellip;]</p>\n",
+    "protected": false
+  },
+  "author": 1,
+  "featured_media": 0,
+  "parent": 0,
+  "menu_order": 0,
+  "comment_status": "closed",
+  "ping_status": "closed",
+  "template": "",
+  "meta": {
+    "_yoast_wpseo_focuskw": "",
+    "_yoast_wpseo_title": "",
+    "_yoast_wpseo_metadesc": "",
+    "_yoast_wpseo_canonical": "",
+    "_yoast_wpseo_meta_robots_noindex": "",
+    "_yoast_wpseo_meta_robots_nofollow": "",
+    "_yoast_wpseo_opengraph_title": "",
+    "_yoast_wpseo_opengraph_description": "",
+    "_yoast_wpseo_twitter_title": "",
+    "_yoast_wpseo_twitter_description": "",
+    "saswp_enable": "",
+    "saswp_schema_type": "",
+    "saswp_schema_markup": "",
+    "saswp_metadata": "",
+    "saswp_custom_schema_field": "",
+    "footnotes": ""
+  },
+  "permalink_template": "https://ai.withjai.com/",
+  "generated_slug": "ai-employee-setup",
+  "class_list": [
+    "post-602",
+    "page",
+    "type-page",
+    "status-publish",
+    "hentry"
+  ],
+  "blocksy_meta": [],
+  "yoast_head": "<!-- This site is optimized with the Yoast SEO plugin v27.6 - https://yoast.com/product/yoast-seo-wordpress/ -->\n<title>AI Employee Setup - Build a $40k/Month AI Content Engine | Ai With Jai</title>\n<!-- Admin only notice: this page does not show a meta description because it does not have one, either write it for this page specifically or go into the [Yoast SEO - Settings] menu and set up a template. -->\n<meta name=\"robots\" content=\"index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1\" />\n<link rel=\"canonical\" href=\"https://ai.withjai.com/\" />\n<meta property=\"og:locale\" content=\"en_US\" />\n<meta property=\"og:type\" content=\"article\" />\n<meta property=\"og:title\" content=\"AI Employee Setup - Build a $40k/Month AI Content Engine | Ai With Jai\" />\n<meta property=\"og:description\" content=\"Your First AI Employee Starts Monday.I&#8217;ll Build It by Thursday. No tokens. No tech stack. No training period. Just an AI worker that knows your business, handles the work you hate, and gets better every week. Get Your AI Employee — $999 Setup Right now: Deals are falling through because nobody follows up. Tasks die [&hellip;]\" />\n<meta property=\"og:url\" content=\"https://ai.withjai.com/\" />\n<meta property=\"og:site_name\" content=\"Build a $40k/Month AI Content Engine | Ai With Jai\" />\n<meta property=\"article:modified_time\" content=\"2026-05-13T02:17:47+00:00\" />\n<meta name=\"twitter:card\" content=\"summary_large_image\" />\n<meta name=\"twitter:label1\" content=\"Est. reading time\" />\n\t<meta name=\"twitter:data1\" content=\"4 minutes\" />\n<script type=\"application/ld+json\" class=\"yoast-schema-graph\">{\"@context\":\"https:\\/\\/schema.org\",\"@graph\":[{\"@type\":\"WebPage\",\"@id\":\"https:\\/\\/ai.withjai.com\\/\",\"url\":\"https:\\/\\/ai.withjai.com\\/\",\"name\":\"AI Employee Setup - Build a $40k\\/Month AI Content Engine | Ai With Jai\",\"isPartOf\":{\"@id\":\"http:\\/\\/ai.withjai.com\\/#website\"},\"datePublished\":\"2026-05-12T03:10:59+00:00\",\"dateModified\":\"2026-05-13T02:17:47+00:00\",\"breadcrumb\":{\"@id\":\"https:\\/\\/ai.withjai.com\\/#breadcrumb\"},\"inLanguage\":\"en-US\",\"potentialAction\":[{\"@type\":\"ReadAction\",\"target\":[\"https:\\/\\/ai.withjai.com\\/\"]}]},{\"@type\":\"BreadcrumbList\",\"@id\":\"https:\\/\\/ai.withjai.com\\/#breadcrumb\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Home\",\"item\":\"https:\\/\\/ai.withjai.com\\/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"AI Employee Setup\"}]},{\"@type\":\"WebSite\",\"@id\":\"http:\\/\\/ai.withjai.com\\/#website\",\"url\":\"http:\\/\\/ai.withjai.com\\/\",\"name\":\"Build a $40k\\/Month AI Content Engine | Ai With Jai\",\"description\":\"Learn how to build AI-powered content systems that write, publish, and distribute for you—so you can focus on strategy while your digital employees do the work.\",\"publisher\":{\"@id\":\"http:\\/\\/ai.withjai.com\\/#\\/schema\\/person\\/cbe494f6915d8012347768bfd18be77b\"},\"potentialAction\":[{\"@type\":\"SearchAction\",\"target\":{\"@type\":\"EntryPoint\",\"urlTemplate\":\"http:\\/\\/ai.withjai.com\\/?s={search_term_string}\"},\"query-input\":{\"@type\":\"PropertyValueSpecification\",\"valueRequired\":true,\"valueName\":\"search_term_string\"}}],\"inLanguage\":\"en-US\"},{\"@type\":[\"Person\",\"Organization\"],\"@id\":\"http:\\/\\/ai.withjai.com\\/#\\/schema\\/person\\/cbe494f6915d8012347768bfd18be77b\",\"name\":\"jairod\",\"image\":{\"@type\":\"ImageObject\",\"inLanguage\":\"en-US\",\"@id\":\"https:\\/\\/secure.gravatar.com\\/avatar\\/f147eac67a3ce3a34b225a54aab782c7ae23078fad2056e450e7d7ce14c60359?s=96&d=mm&r=g\",\"url\":\"https:\\/\\/secure.gravatar.com\\/avatar\\/f147eac67a3ce3a34b225a54aab782c7ae23078fad2056e450e7d7ce14c60359?s=96&d=mm&r=g\",\"contentUrl\":\"https:\\/\\/secure.gravatar.com\\/avatar\\/f147eac67a3ce3a34b225a54aab782c7ae23078fad2056e450e7d7ce14c60359?s=96&d=mm&r=g\",\"caption\":\"jairod\"},\"logo\":{\"@id\":\"https:\\/\\/secure.gravatar.com\\/avatar\\/f147eac67a3ce3a34b225a54aab782c7ae23078fad2056e450e7d7ce14c60359?s=96&d=mm&r=g\"},\"sameAs\":[\"https:\\/\\/withjai.com\"]}]}</script>\n<!-- / Yoast SEO plugin. -->",
+  "yoast_head_json": {
+    "title": "AI Employee Setup - Build a $40k/Month AI Content Engine | Ai With Jai",
+    "robots": {
+      "index": "index",
+      "follow": "follow",
+      "max-snippet": "max-snippet:-1",
+      "max-image-preview": "max-image-preview:large",
+      "max-video-preview": "max-video-preview:-1"
+    },
+    "canonical": "https://ai.withjai.com/",
+    "og_locale": "en_US",
+    "og_type": "article",
+    "og_title": "AI Employee Setup - Build a $40k/Month AI Content Engine | Ai With Jai",
+    "og_description": "Your First AI Employee Starts Monday.I&#8217;ll Build It by Thursday. No tokens. No tech stack. No training period. Just an AI worker that knows your business, handles the work you hate, and gets better every week. Get Your AI Employee — $999 Setup Right now: Deals are falling through because nobody follows up. Tasks die [&hellip;]",
+    "og_url": "https://ai.withjai.com/",
+    "og_site_name": "Build a $40k/Month AI Content Engine | Ai With Jai",
+    "article_modified_time": "2026-05-13T02:17:47+00:00",
+    "twitter_card": "summary_large_image",
+    "twitter_misc": {
+      "Est. reading time": "4 minutes"
+    },
+    "schema": {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "WebPage",
+          "@id": "https://ai.withjai.com/",
+          "url": "https://ai.withjai.com/",
+          "name": "AI Employee Setup - Build a $40k/Month AI Content Engine | Ai With Jai",
+          "isPartOf": {
+            "@id": "http://ai.withjai.com/#website"
+          },
+          "datePublished": "2026-05-12T03:10:59+00:00",
+          "dateModified": "2026-05-13T02:17:47+00:00",
+          "breadcrumb": {
+            "@id": "https://ai.withjai.com/#breadcrumb"
+          },
+          "inLanguage": "en-US",
+          "potentialAction": [
+            {
+              "@type": "ReadAction",
+              "target": [
+                "https://ai.withjai.com/"
+              ]
+            }
+          ]
+        },
+        {
+          "@type": "BreadcrumbList",
+          "@id": "https://ai.withjai.com/#breadcrumb",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Home",
+              "item": "https://ai.withjai.com/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "AI Employee Setup"
+            }
+          ]
+        },
+        {
+          "@type": "WebSite",
+          "@id": "http://ai.withjai.com/#website",
+          "url": "http://ai.withjai.com/",
+          "name": "Build a $40k/Month AI Content Engine | Ai With Jai",
+          "description": "Learn how to build AI-powered content systems that write, publish, and distribute for you—so you can focus on strategy while your digital employees do the work.",
+          "publisher": {
+            "@id": "http://ai.withjai.com/#/schema/person/cbe494f6915d8012347768bfd18be77b"
+          },
+          "potentialAction": [
+            {
+              "@type": "SearchAction",
+              "target": {
+                "@type": "EntryPoint",
+                "urlTemplate": "http://ai.withjai.com/?s={search_term_string}"
+              },
+              "query-input": {
+                "@type": "PropertyValueSpecification",
+                "valueRequired": true,
+                "valueName": "search_term_string"
+              }
+            }
+          ],
+          "inLanguage": "en-US"
+        },
+        {
+          "@type": [
+            "Person",
+            "Organization"
+          ],
+          "@id": "http://ai.withjai.com/#/schema/person/cbe494f6915d8012347768bfd18be77b",
+          "name": "jairod",
+          "image": {
+            "@type": "ImageObject",
+            "inLanguage": "en-US",
+            "@id": "https://secure.gravatar.com/avatar/f147eac67a3ce3a34b225a54aab782c7ae23078fad2056e450e7d7ce14c60359?s=96&d=mm&r=g",
+            "url": "https://secure.gravatar.com/avatar/f147eac67a3ce3a34b225a54aab782c7ae23078fad2056e450e7d7ce14c60359?s=96&d=mm&r=g",
+            "contentUrl": "https://secure.gravatar.com/avatar/f147eac67a3ce3a34b225a54aab782c7ae23078fad2056e450e7d7ce14c60359?s=96&d=mm&r=g",
+            "caption": "jairod"
+          },
+          "logo": {
+            "@id": "https://secure.gravatar.com/avatar/f147eac67a3ce3a34b225a54aab782c7ae23078fad2056e450e7d7ce14c60359?s=96&d=mm&r=g"
+          },
+          "sameAs": [
+            "https://withjai.com"
+          ]
+        }
+      ]
+    }
+  },
+  "_links": {
+    "self": [
+      {
+        "href": "https://ai.withjai.com/wp-json/wp/v2/pages/602",
+        "targetHints": {
+          "allow": [
+            "GET",
+            "POST",
+            "PUT",
+            "PATCH",
+            "DELETE"
+          ]
+        }
+      }
+    ],
+    "collection": [
+      {
+        "href": "https://ai.withjai.com/wp-json/wp/v2/pages"
+      }
+    ],
+    "about": [
+      {
+        "href": "https://ai.withjai.com/wp-json/wp/v2/types/page"
+      }
+    ],
+    "author": [
+      {
+        "embeddable": true,
+        "href": "https://ai.withjai.com/wp-json/wp/v2/users/1"
+      }
+    ],
+    "replies": [
+      {
+        "embeddable": true,
+        "href": "https://ai.withjai.com/wp-json/wp/v2/comments?post=602"
+      }
+    ],
+    "version-history": [
+      {
+        "count": 2,
+        "href": "https://ai.withjai.com/wp-json/wp/v2/pages/602/revisions"
+      }
+    ],
+    "predecessor-version": [
+      {
+        "id": 604,
+        "href": "https://ai.withjai.com/wp-json/wp/v2/pages/602/revisions/604"
+      }
+    ],
+    "wp:attachment": [
+      {
+        "href": "https://ai.withjai.com/wp-json/wp/v2/media?parent=602"
+      }
+    ],
+    "wp:action-publish": [
+      {
+        "href": "https://ai.withjai.com/wp-json/wp/v2/pages/602"
+      }
+    ],
+    "wp:action-unfiltered-html": [
+      {
+        "href": "https://ai.withjai.com/wp-json/wp/v2/pages/602"
+      }
+    ],
+    "wp:action-assign-author": [
+      {
+        "href": "https://ai.withjai.com/wp-json/wp/v2/pages/602"
+      }
+    ],
+    "curies": [
+      {
+        "name": "wp",
+        "href": "https://api.w.org/{rel}",
+        "templated": true
+      }
+    ]
+  }
+}

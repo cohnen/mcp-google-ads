@@ -1,0 +1,16 @@
+{
+  "agent": "CoS",
+  "timestamp": "2026-02-24T20:00:00Z",
+  "status": "ok",
+  "reports_collected": 2,
+  "reports": {
+    "nomadix": "issues - follow-up-ocr-blocked",
+    "aiwithjai": "No urgent items",
+    "muse": "No report received"
+  },
+  "self_critique": {
+    "stale_tasks": ["Model routing (6 days)", "AIwithJai AEO execution (6 days)"],
+    "pattern": "Tendency to report vs. fix",
+    "infra_status": "healthy"
+  }
+}

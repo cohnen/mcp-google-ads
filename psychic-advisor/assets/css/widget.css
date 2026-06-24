@@ -1,0 +1,322 @@
+/* ============================================================
+   Harmony Advisor Widget
+   ============================================================ */
+
+.pa-widget {
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    max-width: 420px;
+    margin: 0 auto;
+    background: #fff;
+    border-radius: 16px;
+    box-shadow: 0 4px 24px rgba(0, 0, 0, 0.10);
+    overflow: hidden;
+}
+
+/* ------ Header ------ */
+.pa-widget__header {
+    background: linear-gradient(135deg, #6c3fc5 0%, #9b59b6 100%);
+    padding: 24px 20px 20px;
+    text-align: center;
+    color: #fff;
+}
+
+.pa-widget__header h2 {
+    margin: 0 0 6px;
+    font-size: 1.3rem;
+    font-weight: 700;
+    letter-spacing: 0.02em;
+}
+
+.pa-widget__header p {
+    margin: 0;
+    font-size: 0.9rem;
+    opacity: 0.85;
+}
+
+/* ------ Status badge ------ */
+.pa-widget__status {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    padding: 4px 12px;
+    border-radius: 100px;
+    font-size: 0.78rem;
+    font-weight: 600;
+    margin-top: 10px;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+}
+
+.pa-widget__status--online {
+    background: rgba(255,255,255,0.25);
+    color: #fff;
+}
+
+.pa-widget__status--away {
+    background: rgba(255,255,255,0.15);
+    color: rgba(255,255,255,0.8);
+}
+
+.pa-widget__status__dot {
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    background: #2ecc71;
+    display: inline-block;
+}
+
+.pa-widget__status--away .pa-widget__status__dot {
+    background: #f39c12;
+}
+
+/* ------ Body ------ */
+.pa-widget__body {
+    padding: 24px 20px;
+}
+
+/* ------ Screens (views) ------ */
+.pa-screen { display: none; }
+.pa-screen.active { display: block; }
+
+/* ------ Online buttons ------ */
+.pa-buttons {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.pa-btn {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    padding: 14px 20px;
+    border: none;
+    border-radius: 10px;
+    font-size: 1rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: transform 0.12s ease, box-shadow 0.12s ease;
+    text-decoration: none;
+    color: #fff;
+}
+
+.pa-btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 16px rgba(0,0,0,0.15);
+}
+
+.pa-btn:active {
+    transform: translateY(0);
+}
+
+.pa-btn--chat {
+    background: linear-gradient(135deg, #6c3fc5, #9b59b6);
+}
+
+.pa-btn--whatsapp {
+    background: linear-gradient(135deg, #25d366, #128c7e);
+}
+
+.pa-btn--call {
+    background: linear-gradient(135deg, #3498db, #1a6da8);
+}
+
+.pa-btn__icon {
+    font-size: 1.2rem;
+}
+
+/* ------ Away form ------ */
+.pa-away-form {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+}
+
+.pa-away-form p {
+    margin: 0;
+    font-size: 0.95rem;
+    color: #555;
+    text-align: center;
+}
+
+.pa-away-form input[type="tel"] {
+    width: 100%;
+    padding: 13px 16px;
+    border: 2px solid #e0e0e0;
+    border-radius: 10px;
+    font-size: 1rem;
+    outline: none;
+    transition: border-color 0.2s;
+    box-sizing: border-box;
+}
+
+.pa-away-form input[type="tel"]:focus {
+    border-color: #9b59b6;
+}
+
+.pa-btn--submit {
+    background: linear-gradient(135deg, #6c3fc5, #9b59b6);
+    width: 100%;
+}
+
+/* ------ Chat / Timer screen ------ */
+.pa-chat-screen {
+    text-align: center;
+}
+
+.pa-timer {
+    font-size: 3rem;
+    font-weight: 800;
+    color: #6c3fc5;
+    font-variant-numeric: tabular-nums;
+    margin: 16px 0 8px;
+    letter-spacing: 0.05em;
+}
+
+.pa-timer-label {
+    font-size: 0.85rem;
+    color: #888;
+    margin-bottom: 20px;
+}
+
+.pa-timer--expired .pa-timer {
+    color: #e74c3c;
+}
+
+.pa-chat-message {
+    font-size: 0.95rem;
+    color: #444;
+    line-height: 1.5;
+    margin-bottom: 0;
+}
+
+/* ------ Payment screen ------ */
+.pa-payment-screen {
+    text-align: center;
+}
+
+.pa-payment-screen p {
+    margin: 0 0 18px;
+    font-size: 0.95rem;
+    color: #444;
+    line-height: 1.5;
+}
+
+.pa-payment-options {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.pa-btn--pay {
+    background: linear-gradient(135deg, #e67e22, #d35400);
+    justify-content: space-between;
+    padding: 13px 18px;
+}
+
+.pa-btn--pay .pa-btn__price {
+    font-weight: 800;
+    font-size: 1.05rem;
+}
+
+.pa-btn--pay .pa-btn__label {
+    font-size: 0.85rem;
+    opacity: 0.9;
+}
+
+/* ------ Success / confirmation ------ */
+.pa-success-screen {
+    text-align: center;
+    padding: 10px 0;
+}
+
+.pa-success-screen .pa-icon-big {
+    font-size: 3rem;
+    display: block;
+    margin-bottom: 12px;
+}
+
+.pa-success-screen h3 {
+    margin: 0 0 8px;
+    font-size: 1.1rem;
+    color: #333;
+}
+
+.pa-success-screen p {
+    margin: 0;
+    font-size: 0.9rem;
+    color: #666;
+    line-height: 1.5;
+}
+
+/* ------ Error message ------ */
+.pa-error {
+    background: #fdf0f0;
+    border: 1px solid #f5c6c6;
+    border-radius: 8px;
+    color: #c0392b;
+    font-size: 0.85rem;
+    padding: 10px 14px;
+    margin-top: 8px;
+    display: none;
+}
+
+.pa-error.visible { display: block; }
+
+/* ------ Loading spinner ------ */
+.pa-spinner {
+    display: inline-block;
+    width: 18px;
+    height: 18px;
+    border: 2px solid rgba(255,255,255,0.5);
+    border-top-color: #fff;
+    border-radius: 50%;
+    animation: pa-spin 0.7s linear infinite;
+    vertical-align: middle;
+}
+
+@keyframes pa-spin {
+    to { transform: rotate(360deg); }
+}
+
+/* ------ Pending notice (WhatsApp/Call) ------ */
+.pa-pending-screen {
+    text-align: center;
+}
+
+.pa-pending-screen .pa-icon-big {
+    font-size: 2.8rem;
+    display: block;
+    margin-bottom: 12px;
+}
+
+.pa-pending-screen h3 {
+    margin: 0 0 8px;
+    font-size: 1.1rem;
+    color: #333;
+}
+
+.pa-pending-screen p {
+    margin: 0;
+    font-size: 0.9rem;
+    color: #666;
+    line-height: 1.5;
+}
+
+/* ------ Footer ------ */
+.pa-widget__footer {
+    padding: 12px 20px;
+    border-top: 1px solid #f0f0f0;
+    font-size: 0.78rem;
+    color: #aaa;
+    text-align: center;
+}
+
+/* ------ Responsive ------ */
+@media (max-width: 480px) {
+    .pa-widget {
+        border-radius: 0;
+        box-shadow: none;
+    }
+}

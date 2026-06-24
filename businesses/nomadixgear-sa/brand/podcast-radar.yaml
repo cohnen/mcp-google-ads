@@ -1,0 +1,28 @@
+# Podcast Radar — Enchantents (Nomadixgear B2B)
+# Maps ICP pain language to search queries for discovering relevant podcast episodes.
+# Targets resort developers, hotel owners, glamping operators.
+
+brand: enchantents
+tenant: nomadixgear-sa
+language_mines_path: businesses/nomadixgear-sa/brand/language-mines.md
+output_dir: businesses/nomadixgear-sa/research/podcast-radar
+landing_page: https://enchantents.com
+
+search_queries:
+  - query: "glamping resort investment ROI 2026"
+    pain_category: "ROI Uncertainty"
+
+  - query: "glamping tent durability weather tropical podcast"
+    pain_category: "Weather & Durability Fear"
+
+  - query: "hotel adding glamping accommodation installation"
+    pain_category: "Operational Complexity"
+
+  - query: "resort differentiation eco luxury hospitality 2026"
+    pain_category: "Differentiation Pressure"
+
+max_episode_age_days: 90
+min_duration_seconds: 600
+max_episodes_per_run: 2
+min_channel_subscribers: 5000
+processed_file: businesses/nomadixgear-sa/research/podcast-radar/processed.json

@@ -1,0 +1,126 @@
+name: AI Visibility Sprint (AEO)
+description: End-to-end audit-to-action sprint for AI search visibility. Run citation audit, analyze gaps, overhaul content, claim review site profiles, distribute across high-citation platforms, and set up tracking. Based on the "3 things to do immediately" framework from HubSpot's Marketing Against The Grain podcast.
+
+variables:
+  - name: brand
+    required: true
+    description: Brand/project name to audit
+  - name: tenant
+    required: true
+    description: Brand/project tenant name (maps to a kimaki project)
+  - name: prompt_count
+    default: "15"
+    description: Number of buyer prompts to test (10-20 recommended)
+  - name: engines
+    default: google-ai,chatgpt,perplexity
+    description: Comma-separated list of AI engines to test
+
+tasks:
+  - id: audit
+    title: "Citation audit: {{brand}}"
+    assignee: auditor
+    skills: [ai-visibility-audit]
+    priority: 3
+    body: |
+      Run a full AI visibility audit for "{{brand}}".
+      Generate {{prompt_count}} buyer prompts from brand files (positioning, competitors, keyword plan).
+      Test each prompt across these AI engines: {{engines}}.
+      For each prompt, record: mentioned (Y/N), cited (Y/N), competitors present, sources AI pulled from.
+      Screenshot every AI response.
+      Calculate visibility score per engine.
+      Write full audit to brand/marketing/seo/ai-visibility-audit.md.
+
+  - id: gap_analysis
+    title: "Gap analysis: {{brand}}"
+    assignee: strategist
+    skills: [ai-seo, competitive-intel]
+    parents: [audit]
+    priority: 2
+    body: |
+      Analyze the audit results from the parent task.
+      For each prompt where {{brand}} was absent:
+      1. Which competitors appeared? What do they have that we don't?
+      2. What sources did AI cite? (YouTube, Reddit, Forbes, G2, etc.)
+      3. What content gap does this reveal? (missing topic, missing depth, missing platform)
+      4. How hard to fix? (quick optimization vs new content vs new platform presence)
+      Produce a prioritized action list: P0 (critical), P1 (high), P2 (medium), P3 (maintain).
+      For each action, specify which skill to use and estimated effort.
+
+  - id: content_overhaul
+    title: "Content overhaul: {{brand}}"
+    assignee: writer
+    skills: [ai-seo, seo-content, original-research]
+    parents: [gap_analysis]
+    priority: 1
+    body: |
+      Based on the gap analysis, execute the content improvements:
+      1. For "missing topic" gaps: Write new playbook-pattern pages (2500+ words, HowTo schema, named author)
+      2. For "missing depth" gaps: Add FAQ sections, comparison tables, specific stats to existing pages
+      3. For "missing data" gaps: Design and outline an original research piece
+      4. For "missing structure" gaps: Add schema markup, fix heading hierarchy, add stat callouts
+      Target: Fix all P0 gaps and at least half of P1 gaps.
+      Each piece must be formatted for AI citation (question-answer pattern, quotable stats).
+
+  - id: distribute
+    title: "Multi-platform distribution: {{brand}}"
+    assignee: distributor
+    skills: [content-atomizer, social-campaign, linkedin-publisher, medium-publisher]
+    parents: [content_overhaul]
+    priority: 1
+    body: |
+      Distribute the new/optimized content across high-citation platforms.
+      AI search builds consensus across sites — showing up everywhere matters.
+      Required distribution:
+      1. LinkedIn: Publish key findings as LinkedIn article
+      2. Medium: Cross-post the full report
+      3. X/Twitter: Thread with stat callouts via typefully
+      4. Reddit: Genuine participation in relevant subreddits (not spam)
+      If audit showed AI pulling from YouTube or review sites, flag those as next-step platform gaps.
+
+  - id: review_sites
+    title: "Review site claiming: {{brand}}"
+    assignee: optimizer
+    skills: [review-sites]
+    parents: [audit]
+    priority: 2
+    body: |
+      Claim and optimize review site profiles for {{brand}}.
+      AI engines use review sites (G2, Capterra, Product Hunt) as credibility signals.
+      1. Search for existing listings on G2, Capterra, Product Hunt, AlternativeTo, There's An AI For That
+      2. Claim or create profiles with optimized descriptions (lead with what IS + WHO it's for)
+      3. Include specific pricing — "contact for pricing" is a negative AI signal
+      4. Add 3-5 screenshots, feature descriptions, and relevant tags
+      5. Write profile status to brand/marketing/review-sites/profiles.md
+      If any profile already exists, optimize it instead of creating a new one.
+
+  - id: tracking_setup
+    title: "Setup weekly tracking: {{brand}}"
+    assignee: tracker
+    skills: [ai-visibility-audit]
+    parents: [audit]
+    priority: 2
+    body: |
+      Set up a weekly cron to re-run the citation audit and track changes.
+      1. Create a cron task: "AI VISIBILITY PULSE — {{brand}}"
+      2. Schedule: Monday 10am UTC (0 10 * * 1)
+      3. The cron should:
+         - Re-run the same {{prompt_count}} buyer prompts from the audit
+         - Compare to previous week's results
+         - Post delta summary to Discord (mentions gained/lost, citations gained/lost, competitor movements)
+         - Only alert human if visibility dropped significantly
+      Use the ai-visibility-audit skill's delta tracking feature.
+      Confirm the cron was created by showing the task ID.
+
+  # Tournament Mode (Quality Gate v2.0)
+  #
+  # For any task that produces high-impact short-form copy (headlines, subject lines,
+  # hooks, CTAs, social post first lines), run the copywriting tournament BEFORE
+  # standard quality-gate:
+  #
+  # 1. Generate 3-5 variants
+  # 2. Spawn 5 parallel judge subagents (skeptic, scanner, buyer, expert, outsider)
+  #    Each loads persona from: ~/.claude/skills/quality-gate/judge-personas/{name}.md
+  # 3. Aggregate scores, pick winner
+  # 4. Winner enters standard quality-gate (single reviewer, pass/fail)
+  #
+  # See: Skill quality-gate for full tournament prompt templates and integration patterns.

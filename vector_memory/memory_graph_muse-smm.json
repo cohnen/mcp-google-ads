@@ -1,0 +1,28 @@
+{
+  "directed": true,
+  "multigraph": false,
+  "graph": {},
+  "nodes": [
+    {
+      "type": "section",
+      "id": "Overview"
+    },
+    {
+      "type": "section",
+      "id": "Priorities"
+    },
+    {
+      "type": "section",
+      "id": "Active Campaigns"
+    },
+    {
+      "type": "section",
+      "id": "Tone & Style"
+    },
+    {
+      "type": "section",
+      "id": "Performance Metrics"
+    }
+  ],
+  "edges": []
+}

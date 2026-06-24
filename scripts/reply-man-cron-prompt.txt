@@ -1,0 +1,16 @@
+Reply Man monitoring run. SCOPE: Check watchlist accounts for new posts, run gap analysis, draft replies. DO NOT post anything. DO NOT start other work.
+
+STEP 1 — Load watchlist from businesses/aiwithjai/ai-workflow-audit/reply-man-watchlist.md
+STEP 2 — Load playbook from businesses/aiwithjai/ai-workflow-audit/reply-man-playbook.md
+STEP 3 — Load tracker from businesses/aiwithjai/ai-workflow-audit/reply-man-tracker.md
+STEP 4 — Load the reply-man skill from .claude/skills/reply-man/SKILL.md
+STEP 5 — For each PRIMARY account: run ~/.local/bin/bird-authed user-tweets <handle> -n 3 --json. Parse JSON from first [ char.
+STEP 6 — For any new posts: read post + replies via bird, build consensus map
+STEP 7 — Create disposable NLM notebook, add post + replies as source, query for gap angles
+STEP 8 — Draft replies following ANTI-SLOP rules. Every draft must pass slop checklist.
+STEP 9 — Present drafts in thread: post link, gap type, draft, confidence
+STEP 10 — Update tracker
+
+ANTI-SLOP: NO contrast structures, NO "most X", NO "hidden cost", NO colons, NO buzzwords, NO em dashes. Write like texting a friend.
+
+If no new posts, post "Reply Man: No new posts." and stop. Max 5 accounts, 3 drafts per run.

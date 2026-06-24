@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Free AI Mini Assessment — Book Your Call</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif;background:#0a0a0a;color:#e5e5e5;min-height:100vh;display:flex;align-items:center;justify-content:center;padding:20px}
+.container{max-width:640px;width:100%}
+h1{font-size:1.75rem;font-weight:700;margin-bottom:.5rem;color:#fff}
+.sub{font-size:.95rem;color:#999;margin-bottom:2rem;line-height:1.5}
+.field{margin-bottom:1.25rem}
+label{display:block;font-size:.85rem;font-weight:600;margin-bottom:.35rem;color:#ccc}
+.hint{font-size:.75rem;color:#666;margin-bottom:.35rem}
+input[type=text],input[type=email],input[type=url],select,textarea{width:100%;padding:.7rem .9rem;background:#1a1a1a;border:1px solid #333;border-radius:8px;color:#e5e5e5;font-size:.9rem;transition:border-color .2s}
+input:focus,select:focus,textarea:focus{outline:none;border-color:#6366f1}
+textarea{resize:vertical;min-height:80px}
+select{appearance:none;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' fill='%23999' viewBox='0 0 16 16'%3E%3Cpath d='M8 11L3 6h10z'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:right .9rem center}
+.radio-group{display:flex;flex-wrap:wrap;gap:.5rem}
+.radio-group label{display:inline-flex;align-items:center;gap:.4rem;padding:.5rem .9rem;background:#1a1a1a;border:1px solid #333;border-radius:8px;cursor:pointer;font-size:.85rem;font-weight:400;color:#ccc;transition:all .2s}
+.radio-group input{display:none}
+.radio-group input:checked+span{color:#fff}
+.radio-group label:has(input:checked){border-color:#6366f1;background:#1e1b4b}
+button{width:100%;padding:.85rem;background:#6366f1;color:#fff;border:none;border-radius:8px;font-size:1rem;font-weight:600;cursor:pointer;transition:background .2s;margin-top:.5rem}
+button:hover{background:#4f46e5}
+.msg{margin-top:1rem;padding:.75rem;border-radius:8px;text-align:center;font-size:.9rem;display:none}
+.msg.ok{display:block;background:#052e16;color:#4ade80}
+.msg.err{display:block;background:#450a0a;color:#f87171}
+.tier-note{background:#1a1a1a;border:1px solid #333;border-radius:8px;padding:1rem;margin-bottom:2rem;font-size:.85rem;line-height:1.6;color:#999}
+.tier-note strong{color:#e5e5e5}
+</style>
+</head>
+<body>
+<div class="container">
+<h1>Free AI Mini Assessment</h1>
+<p class="sub">Tell me about your business. I'll book a <strong>15-minute call</strong> to find exactly where AI can save you time and money. No pitch, no pressure — just a clear answer.</p>
+
+<div class="tier-note">
+<strong>What happens next:</strong> After you submit, I'll review your answers and send a Calendly link for your first 15-minute fact-finding call. I'll ask 5 quick questions, then do some research and come back with a specific recommendation — free of charge. <strong>No commitment, no credit card.</strong>
+</div>
+
+<form id="intake">
+<div class="field">
+<label for="name">Your name</label>
+<input type="text" id="name" name="name" required>
+</div>
+
+<div class="field">
+<label for="email">Business email</label>
+<input type="email" id="email" name="email" required>
+</div>
+
+<div class="field">
+<label for="company">Company name</label>
+<input type="text" id="company" name="company" required>
+</div>
+
+<div class="field">
+<label for="industry">Industry / vertical</label>
+<select id="industry" name="industry" required>
+<option value="" disabled selected>Select one</option>
+<option value="law">Law firm</option>
+<option value="real-estate">Real estate</option>
+<option value="marketing">Marketing agency</option>
+<option value="insurance">Insurance</option>
+<option value="wholesale">Wholesale / distribution</option>
+<option value="ecommerce">E-commerce</option>
+<option value="saas">SaaS / tech</option>
+<option value="other">Other</option>
+</select>
+</div>
+
+<div class="field">
+<label for="team_size">Team size</label>
+<select id="team_size" name="team_size" required>
+<option value="" disabled selected>Select one</option>
+<option value="solo">Solo (just me)</option>
+<option value="2-5">2–5 people</option>
+<option value="6-15">6–15 people</option>
+<option value="16-50">16–50 people</option>
+<option value="50+">50+ people</option>
+</select>
+</div>
+
+<div class="field">
+<label>Walk us through a typical day — what's the one task you spend the most time on?</label>
+<p class="hint">The thing that eats up the biggest slice of your day.</p>
+<textarea id="forking" name="forking" rows="2" required></textarea>
+</div>
+
+<div class="field">
+<label>What do you find yourself doing over and over that feels like it should be automated?</label>
+<p class="hint">If you've thought "there should be an app for this," write it down.</p>
+<textarea id="repetition" name="repetition" rows="2" required></textarea>
+</div>
+
+<div class="field">
+<label>What's the most frustrating or painful part of your day?</label>
+<p class="hint">The thing you dread opening, the task you'd pay someone else to do.</p>
+<textarea id="friction" name="friction" rows="2" required></textarea>
+</div>
+
+<div class="field">
+<label>How many hours per week do you or your team spend on these tasks?</label>
+<p class="hint">Rough estimate is fine. What's an hour of your time worth?</p>
+<textarea id="roi_anchor" name="roi_anchor" rows="2" required placeholder="e.g., "10 hrs/week at $200/hr — that's $2,000/week"" ></textarea>
+</div>
+
+<div class="field">
+<label>If you could wave a magic wand and fix one thing in your business — just one — what would it be?</label>
+<p class="hint">The one change that would make the biggest difference.</p>
+<textarea id="magic_wand" name="magic_wand" rows="2" required></textarea>
+</div>
+
+<div class="field">
+<label>Which tools does your business run on?</label>
+<p class="hint">CRM, email, calendar, project management, accounting, etc.</p>
+<textarea id="tools" name="tools" rows="2" required placeholder="e.g., Gmail, Calendly, HubSpot, QuickBooks, Slack..."></textarea>
+</div>
+
+<div class="field">
+<label>Have you tried using AI in your business before?</label>
+<div class="radio-group">
+<label><input type="radio" name="ai_exp" value="no" required><span>Nope, starting from zero</span></label>
+<label><input type="radio" name="ai_exp" value="dabbled"><span>Dabbled with ChatGPT / free tools</span></label>
+<label><input type="radio" name="ai_exp" value="some"><span>Some automation set up</span></label>
+<label><input type="radio" name="ai_exp" value="advanced"><span>Advanced — running custom agents</span></label>
+</div>
+</div>
+
+<div class="field">
+<label>Monthly revenue range</label>
+<select id="revenue" name="revenue" required>
+<option value="" disabled selected>Select one (confidential)</option>
+<option value="<10k">Under $10K</option>
+<option value="10k-50k">$10K – $50K</option>
+<option value="50k-250k">$50K – $250K</option>
+<option value="250k-1m">$250K – $1M</option>
+<option value="1m+">$1M+</option>
+</select>
+</div>
+
+<div class="field">
+<label>How did you hear about AIwithJai?</label>
+<select id="source" name="source">
+<option value="" disabled selected>Select one</option>
+<option value="x">X / Twitter</option>
+<option value="linkedin">LinkedIn</option>
+<option value="reddit">Reddit</option>
+<option value="google">Google search</option>
+<option value="referral">Referral</option>
+<option value="podcast">Podcast</option>
+<option value="other">Other</option>
+</select>
+</div>
+
+<button type="submit">Book My Free 15-Min Call</button>
+<div id="msg" class="msg"></div>
+</form>
+</div>
+
+<script>
+document.getElementById('intake').addEventListener('submit', async function(e) {
+  e.preventDefault();
+  const msg = document.getElementById('msg');
+  const btn = this.querySelector('button');
+  btn.disabled = true;
+  btn.textContent = 'Submitting...';
+
+  const data = new FormData(this);
+  const payload = {};
+  data.forEach((v, k) => payload[k] = v);
+
+  try {
+    const res = await fetch('/wp-json/aij/v1/concierge-intake', {
+      method: 'POST',
+      headers: {'Content-Type': 'application/json'},
+      body: JSON.stringify(payload)
+    });
+    if (!res.ok) throw new Error('Server error');
+    msg.className = 'msg ok';
+    msg.textContent = 'Submitted! Check your email for your Calendly booking link to schedule your free 15-min call.';
+    this.reset();
+  } catch (err) {
+    const wpFallback = '/wp-admin/admin-post.php?action=concierge_intake';
+    try {
+      const fd = new FormData();
+      Object.entries(payload).forEach(([k, v]) => fd.append(k, v));
+      const r2 = await fetch(wpFallback, {method: 'POST', body: fd});
+      if (!r2.ok) throw new Error();
+      msg.className = 'msg ok';
+      msg.textContent = 'Submitted! Check your email for your Calendly booking link.';
+      this.reset();
+    } catch {
+      msg.className = 'msg err';
+      msg.textContent = 'Something went wrong. Please try again or email jai@withjai.com directly.';
+    }
+  }
+  btn.disabled = false;
+  btn.textContent = 'Submit & Book Your Call';
+});
+</script>
+</body>
+</html>

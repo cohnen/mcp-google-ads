@@ -1,0 +1,24 @@
+{
+  "directed": true,
+  "multigraph": false,
+  "graph": {},
+  "nodes": [
+    {
+      "type": "section",
+      "id": "Key Learnings"
+    },
+    {
+      "type": "section",
+      "id": "Seasonal Notes"
+    },
+    {
+      "type": "section",
+      "id": "Important Relationships"
+    },
+    {
+      "type": "section",
+      "id": "Systems & Tools"
+    }
+  ],
+  "edges": []
+}

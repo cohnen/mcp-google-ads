@@ -1,0 +1,56 @@
+{
+  "runId": "2026-06-24",
+  "startedAt": "2026-06-24T08:40:29.354Z",
+  "steps": [
+    {
+      "step": "ingest-sessions",
+      "status": "ok",
+      "exitCode": 0,
+      "durationSec": 7,
+      "timestamp": "2026-06-24T08:40:29.463Z"
+    },
+    {
+      "step": "ingest-files",
+      "status": "fail",
+      "durationSec": 14400,
+      "error": "spawnSync node ETIMEDOUT",
+      "timestamp": "2026-06-24T08:40:36.895Z"
+    },
+    {
+      "step": "index-wiki",
+      "status": "ok",
+      "exitCode": 0,
+      "durationSec": 455,
+      "timestamp": "2026-06-24T12:40:36.491Z"
+    },
+    {
+      "step": "dream-fast",
+      "status": "ok",
+      "exitCode": 0,
+      "durationSec": 10,
+      "timestamp": "2026-06-24T12:48:11.024Z"
+    },
+    {
+      "step": "dream-llm",
+      "status": "ok",
+      "exitCode": 0,
+      "durationSec": 125,
+      "timestamp": "2026-06-24T12:48:21.507Z"
+    },
+    {
+      "step": "git-push",
+      "status": "skip",
+      "durationSec": 0,
+      "timestamp": "2026-06-24T12:50:26.932Z"
+    },
+    {
+      "step": "ingest-files",
+      "status": "ok",
+      "exitCode": 0,
+      "durationSec": 7737,
+      "timestamp": "2026-06-24T15:21:16.412Z"
+    }
+  ],
+  "failures": 1,
+  "completedAt": "2026-06-24T17:30:31.396Z"
+}

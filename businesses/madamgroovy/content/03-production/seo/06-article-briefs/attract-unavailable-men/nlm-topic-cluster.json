@@ -1,0 +1,50 @@
+{
+  "concept": "Attract Unavailable Men",
+  "brand": "madamgroovy",
+  "source": "notebooklm",
+  "generatedAt": "2026-06-04",
+  "notebookId": "c342e407-0e25-4fa8-86ce-515fdac70775",
+  "topicClusters": [
+    {
+      "pillar": "Attachment Style Dynamics",
+      "type": "hub"
+    },
+    {
+      "pillar": "Childhood Conditioning and Parental Patterns",
+      "type": "spoke"
+    },
+    {
+      "pillar": "Nervous System Regulation and Physiological Pulls",
+      "type": "spoke"
+    },
+    {
+      "pillar": "Self-Abandonment and Identity Collapse",
+      "type": "spoke"
+    },
+    {
+      "pillar": "The Myth of the Cool Girl and Suppressing Needs",
+      "type": "spoke"
+    },
+    {
+      "pillar": "Intermittent Reinforcement and the Slot Machine Effect",
+      "type": "spoke"
+    },
+    {
+      "pillar": "Rumination Loops and Self-Punishment Coping",
+      "type": "spoke"
+    },
+    {
+      "pillar": "Deactivation Strategies and Emotional Suppression",
+      "type": "spoke"
+    },
+    {
+      "pillar": "The Psychology of Being Picked vs Choosing",
+      "type": "spoke"
+    },
+    {
+      "pillar": "Phantom Ex Phenomenon and Idealization",
+      "type": "spoke"
+    }
+  ],
+  "totalPillars": 10
+}

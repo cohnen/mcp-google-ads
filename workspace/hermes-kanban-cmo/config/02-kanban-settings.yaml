@@ -1,0 +1,34 @@
+# Add/merge these settings into ~/.hermes/config.yaml
+#
+# Kanban dispatcher + board configuration for the CMO pipeline.
+
+kanban:
+  # Dispatcher runs inside the gateway process
+  dispatch_in_gateway: true
+  # Check for ready tasks every 30 seconds (faster than default 60s for pipeline responsiveness)
+  dispatch_interval_seconds: 30
+  # Circuit breaker: give up after 3 consecutive spawn failures (default 2)
+  failure_limit: 3
+
+# Delegation config — orchestrator spawns workers
+delegation:
+  max_concurrent_children: 5
+  max_spawn_depth: 2
+  orchestrator_enabled: true
+
+# Auxiliary model for triage specifier (expands rough ideas into specs)
+# Use a fast cheap model for this
+auxiliary:
+  triage_specifier:
+    provider: "openrouter"
+    model: "anthropic/claude-sonnet-4"
+    timeout: 120
+
+# Context engine for long-running pipeline sessions
+context:
+  engine: "compressor"
+
+# Increase max turns for workers doing deep research
+agent:
+  max_turns: 90
+  gateway_timeout: 1800

@@ -1,0 +1,28 @@
+{
+  "skipped": [
+    {
+      "topic": "claude-code-mastery",
+      "status": "stale",
+      "reason": "Wrong ICP — targets developers not SMB owners. Decided May 2026",
+      "timestamp": "2026-05-25T15:39:26.898Z"
+    },
+    {
+      "topic": "kimaki-developer-tools",
+      "status": "killed",
+      "reason": "Duplicate of ai-agents-in-production — same  coffee break hook",
+      "timestamp": "2026-05-25T15:39:26.950Z"
+    },
+    {
+      "topic": "ai-harness-engineering",
+      "status": "killed",
+      "reason": "Incomplete (253 words). Failed Jairo review. Vibe Coding is Dead framing rejected",
+      "timestamp": "2026-05-25T15:39:26.998Z"
+    },
+    {
+      "topic": "ai-agents-in-production",
+      "status": "killed",
+      "reason": "46 days stale, never approved, Jairo confirmed its shit",
+      "timestamp": "2026-05-30T16:05:15.618Z"
+    }
+  ]
+}

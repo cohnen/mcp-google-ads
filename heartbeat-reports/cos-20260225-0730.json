@@ -1,0 +1,11 @@
+{
+  "agent": "CoS",
+  "timestamp": "2026-02-25T07:30:00-06:00",
+  "status": "ok",
+  "reports_collected": 3,
+  "reports": [
+    "aiwithjai-20260225-0720.json",
+    "muse-20260225-0706.json",
+    "nomadix-20260225-0710.json"
+  ]
+}

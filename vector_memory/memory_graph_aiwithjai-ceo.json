@@ -1,0 +1,20 @@
+{
+  "directed": true,
+  "multigraph": false,
+  "graph": {},
+  "nodes": [
+    {
+      "type": "section",
+      "id": "Overview"
+    },
+    {
+      "type": "section",
+      "id": "Focus"
+    },
+    {
+      "type": "section",
+      "id": "Key Projects"
+    }
+  ],
+  "edges": []
+}

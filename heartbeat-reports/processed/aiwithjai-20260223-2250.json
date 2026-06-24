@@ -1,0 +1,51 @@
+{
+  "agent": "AIwithJai",
+  "timestamp": "2026-02-23T22:50:00-06:00",
+  "status": "No urgent items",
+  "dayOfWeek": "Monday",
+  "timeOfDay": "Late night (22:50 CST)",
+  "selfCritique": {
+    "pendingDrafts": false,
+    "incompleteResearch": false,
+    "unactedBookmarks": false,
+    "pendingContent": false
+  },
+  "activeTasks": [
+    {
+      "task": "Content calendar this week",
+      "status": "IN_PROGRESS",
+      "started": "2026-02-23",
+      "note": "Daytime task, not urgent at night"
+    },
+    {
+      "task": "Newsletter draft",
+      "status": "PENDING",
+      "note": "Thursday is publication day"
+    },
+    {
+      "task": "YouTube ideas (5 videos)",
+      "status": "PENDING"
+    },
+    {
+      "task": "Engagement check (mentions/DMs)",
+      "status": "PENDING"
+    }
+  ],
+  "newsletterStatus": {
+    "nextPublication": "Thursday 2026-02-26 09:00 AM CT",
+    "daysUntil": 3,
+    "currentPhase": "Pre-production (Monday night)",
+    "draftReady": false,
+    "in04Ready": false
+  },
+  "xTwitterStatus": {
+    "lastPost": "2026-02-20 (newsletter teaser)",
+    "pendingTrends": false,
+    "pendingReplies": false
+  },
+  "memoryFlush": {
+    "executed": true,
+    "output": "/Users/clawdbot/clawd/memory/2026-02-23.md"
+  },
+  "lastHeartbeat": "2026-02-23T22:50:00-06:00"
+}

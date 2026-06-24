@@ -1,0 +1,128 @@
+---
+title: Multi-Agent Systems Sound Elegant. Then Your Token Bill 15x's.
+author: Jai Rod
+date: 2026-04-24
+category: AI Agents
+tags: [multi-agent, token-cost, distributed-systems, orchestrator, circuit-breaker, bulkhead]
+status: draft
+kaizen-report: 2026-04-24
+---
+
+<p>I built a multi-agent system to handle customer support. Three agents: one for triage, one for technical issues, one for billing. Sounded clean. The orchestrator would receive a message, classify it, and route it to the right agent. Elegant. Well-architected. Infrastructure porn.</p>
+
+<p>First month's token bill: $2,400. Previous single-agent setup: $160. My elegant architecture cost 15x more for roughly the same output quality.</p>
+
+<p>The orchestrator trap is real. And most people building multi-agent systems are falling into it.</p>
+
+<h2>Why Multi-Agent Costs Explode</h2>
+
+<p>Here's the math that nobody talks about:</p>
+
+<pre><code># Single agent handling a support ticket
+Input:  conversation (2K) + system prompt (5K) + tools (3K) = 10K
+Output: response = 1K
+Total: ~11K tokens per ticket
+
+# Multi-agent handling same ticket
+Orchestrator input:  conversation (2K) + system prompt (8K) = 10K
+Orchestrator output: classification + routing = 500
+Sub-agent input:  conversation (2K) + system prompt (5K) + tools (3K) = 10K
+Sub-agent output: response = 1K
+Total: ~21.5K tokens per ticket
+</code></pre>
+
+<p>Same ticket. Same result. Twice the tokens. And that's the simple case. If your orchestrator delegates to sub-agents that delegate to other sub-agents, the multiplier compounds. Three levels of delegation can easily hit 15x.</p>
+
+<p>The context duplication is the killer. Every agent in the chain needs to understand the conversation. That means the same conversation gets processed and re-processed at every level. You're paying for the same information multiple times.</p>
+
+<h2>Distributed Systems Principles That Apply</h2>
+
+<p>Multi-agent systems are distributed systems. The same principles that keep microservices from collapsing apply to agents. Most people building agents have never built distributed systems. That's a problem.</p>
+
+<p><strong>Bulkhead Isolation</strong></p>
+
+<p>In shipping, bulkheads are walls that compartmentalize a ship. If one compartment floods, the ship doesn't sink. Your agents need the same thing.</p>
+
+<p>If your billing agent crashes, your technical support agent should keep working. If your research agent goes into an infinite loop, it shouldn't consume the tokens allocated to your writing agent.</p>
+
+<pre><code># Bad: shared state, shared failure
+agents = [triage_agent, tech_agent, billing_agent]
+# If billing_agent hangs, tech_agent waits forever
+
+# Good: isolated state, isolated failure
+agents = {
+  triage: Agent(budget=50K_tokens, timeout=30s),
+  tech:    Agent(budget=200K_tokens, timeout=120s),
+  billing: Agent(budget=100K_tokens, timeout=60s),
+}
+# Each agent has its own budget and timeout
+</code></pre>
+
+<p><strong>Circuit Breakers</strong></p>
+
+<p>If an agent fails three times in a row, stop sending it requests. Fail fast. Fall back to a simpler agent or handle it yourself.</p>
+
+<p>This sounds obvious. It's not. I've watched agents retry the same failing call 20 times because nobody installed a circuit breaker. Each retry costs tokens. Each retry wastes time. And the user is sitting there wondering if the system is broken (it is).</p>
+
+<p><strong>Deadline Propagation</strong></p>
+
+<p>If the user expects a response in 30 seconds, and your orchestrator takes 10 seconds to classify, your sub-agent has 20 seconds. Not 30. The deadline shrinks as it passes through the chain.</p>
+
+<p>Most multi-agent systems ignore deadlines entirely. The orchestrator has no concept of "I need to respond by X time." Sub-agents have no concept of "I was spawned with a deadline." The result is agents that work perfectly in testing but time out in production because the deadline was consumed by upstream processing.</p>
+
+<h2>Idempotent Tool Calls</h2>
+
+<p>This one cost me real money. My billing agent had a tool to issue refunds. It got called twice due to a retry. Customer got refunded twice. $340 gone.</p>
+
+<p>Tool calls must be idempotent. If you call "refund $50 for order #1234" twice, the second call should be a no-op, not a second refund. Every tool your agents use needs to handle duplicate calls gracefully.</p>
+
+<pre><code># Bad: non-idempotent refund
+async function processRefund(orderId, amount) {
+  await stripe.refunds.create({ amount, orderId });
+}
+
+# Good: idempotent refund with idempotency key
+async function processRefund(orderId, amount) {
+  const key = `refund-${orderId}-${amount}`;
+  await stripe.refunds.create({
+    amount,
+    metadata: { idempotencyKey: key }
+  });
+}
+</code></pre>
+
+<p>Build idempotency into your tools from day one. Not after the first double-charge incident. Your customers (and your accountant) will thank you.</p>
+
+<h2>When Multi-Agent Is Actually Worth It</h2>
+
+<p>I'm not anti-multi-agent. I'm anti-multi-agent-for-everything. Here's when the 15x cost premium is justified:</p>
+
+<ul>
+<li><strong>Different capability requirements:</strong> One agent writes code, another reviews security. These need different system prompts, different tools, different effort levels. Worth the overhead.</li>
+<li><strong>Parallel execution:</strong> If three agents can work simultaneously and you need all three results, multi-agent is faster than sequential processing. The time savings justify the token cost.</li>
+<li><strong>Specialized knowledge:</strong> An agent fine-tuned on legal documents will outperform a generalist on contract review. The quality improvement justifies the routing overhead.</li>
+<li><strong>Compliance and isolation:</strong> Some workflows require audit trails between different processing stages. Multi-agent gives you natural checkpoints.</li>
+</ul>
+
+<p>When is multi-agent NOT worth it? When you're routing to agents with the same model, same capabilities, and only slightly different prompts. Just use one agent with conditional logic. It's cheaper, faster, and less error-prone.</p>
+
+<h2>The Simple Alternative That Works</h2>
+
+<p>For most tasks, a single agent with good tooling beats an orchestrator with sub-agents. Here's what I use now for support:</p>
+
+<p>One agent. One system prompt with routing logic built in. The agent classifies the message internally, then pulls from the right knowledge base using tools. Same result. One agent. One token stream. No context duplication.</p>
+
+<p>The token bill dropped from $2,400/month back to $200/month. Response quality actually improved because the agent had full context instead of whatever the orchestrator decided to pass along.</p>
+
+<p>Multi-agent is a tool, not an architecture. Use it when the problem demands it. Not because it sounds more sophisticated.</p>
+
+<h2>FAQ</h2>
+
+<p><strong>Is multi-agent ever the right default?</strong></p>
+<p>Rarely. Start with a single agent. Add sub-agents only when you hit a specific limitation: different models needed, parallel execution required, or compliance isolation mandatory. If you can't articulate why one agent can't do the job, one agent should do the job.</p>
+
+<p><strong>How do I measure if my multi-agent system is worth the cost?</strong></p>
+<p>Track token usage per task type. Compare against a single-agent baseline. If your multi-agent setup costs 5x more but produces 5x better output, great. If it costs 10x more and produces marginally better output, simplify.</p>
+
+<p><strong>What about the orchestrator pattern that AI frameworks promote?</strong></p>
+<p>Frameworks push orchestrators because they're composable and sell enterprise features. That doesn't mean they're the right pattern for your use case. Evaluate the cost, not the architecture diagram. A simple agent with tools beats a complex agent with sub-agents in most real-world scenarios.</p>

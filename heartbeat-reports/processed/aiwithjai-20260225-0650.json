@@ -1,0 +1,26 @@
+{
+  "agent": "AIwithJai",
+  "timestamp": "2026-02-25T06:50:00-06:00",
+  "status": "No urgent items",
+  "day_of_week": "Wednesday",
+  "days_until_newsletter": 1,
+  "self_critique": {
+    "content_drafts_pending": false,
+    "research_pending": false,
+    "x_posts_unacted": false
+  },
+  "tasks_summary": {
+    "active": [
+      {"task": "Content calendar this week", "status": "IN_PROGRESS"},
+      {"task": "Newsletter draft", "status": "PENDING"},
+      {"task": "YouTube ideas (5 videos)", "status": "PENDING"},
+      {"task": "Engagement check (mentions/DMs)", "status": "PENDING"}
+    ]
+  },
+  "newsletter_status": {
+    "last_published": "2026-02-20",
+    "next_deadline": "2026-02-26T09:00:00-06:00",
+    "draft_ready": false
+  },
+  "notes": "Wednesday morning - newsletter day is Thursday. Time to prepare draft if not ready."
+}

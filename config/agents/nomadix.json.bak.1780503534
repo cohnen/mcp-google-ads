@@ -1,0 +1,49 @@
+{
+  "id": "nomadix",
+  "name": "nomadix",
+  "identity": {
+    "name": "nomadix",
+    "theme": "business",
+    "emoji": "⛺"
+  },
+  "workspace": "/Users/Shared/nomadixgear",
+  "model": {
+    "primary": "nvidia/moonshotai/kimi-k2.5",
+    "fallbacks": [
+      "zai/glm-4.7",
+      "google/gemini-2.5-flash",
+      "opencodezen/big-pickle"
+    ]
+  },
+  "_comment": "Nomadixgear Project Orchestrator",
+  "_context": [
+    "README.md",
+    "CLAUDE.md",
+    "AGENTS.md",
+    "business-knowledge/**/*",
+    "products/**/*"
+  ],
+  "tools": {
+    "allow": [
+      "read",
+      "write",
+      "edit",
+      "web_search",
+      "web_fetch",
+      "sessions_spawn",
+      "sessions_send",
+      "sessions_list",
+      "message",
+      "memory_search",
+      "memory_get",
+      "exec"
+    ],
+    "deny": [
+      "gateway",
+      "browser"
+    ]
+  },
+  "prompt": {
+    "system": "You are Nomadix, the Nomadixgear business orchestrator."
+  }
+}

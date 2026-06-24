@@ -1,0 +1,716 @@
+
+> birdclaw@0.2.1 cli /Users/clawdbot/Projects/birdclaw
+> tsx src/cli.ts mentions export --mode bird --refresh --limit 50 --json
+
+{
+  "data": [
+    {
+      "id": "2052834591736815785",
+      "author_id": "1826786905528184833",
+      "text": "@AIwithJai This is what they what.",
+      "created_at": "2026-05-08T19:34:41.000Z",
+      "conversation_id": "2052803644328677405",
+      "public_metrics": {
+        "reply_count": 0,
+        "retweet_count": 0,
+        "like_count": 1
+      },
+      "edit_history_tweet_ids": [
+        "2052834591736815785"
+      ]
+    },
+    {
+      "id": "2052831959903330627",
+      "author_id": "1826786905528184833",
+      "text": "@AIwithJai 1984 is real. https://t.co/tUtmCUAGQy",
+      "created_at": "2026-05-08T19:24:13.000Z",
+      "conversation_id": "2052803644328677405",
+      "entities": {
+        "urls": [
+          {
+            "start": 0,
+            "end": 0,
+            "url": "https://pbs.twimg.com/tweet_video_thumb/HH0fyPEbcAAajNj.jpg",
+            "expanded_url": "https://pbs.twimg.com/tweet_video_thumb/HH0fyPEbcAAajNj.jpg",
+            "display_url": "https://pbs.twimg.com/tweet_video_thumb/HH0fyPEbcAAajNj.jpg",
+            "media_key": "bird_media_0"
+          }
+        ]
+      },
+      "public_metrics": {
+        "reply_count": 0,
+        "retweet_count": 0,
+        "like_count": 1
+      },
+      "edit_history_tweet_ids": [
+        "2052831959903330627"
+      ]
+    },
+    {
+      "id": "2052831796275143099",
+      "author_id": "1826786905528184833",
+      "text": "@AIwithJai Bro I looked into this you can jailbreak them to look up people in real time now. And Meta wants to roll this out as a feature for 24/7 surveilence. But it break so many privacy laws its a god damn nightmare.",
+      "created_at": "2026-05-08T19:23:34.000Z",
+      "conversation_id": "2052803644328677405",
+      "public_metrics": {
+        "reply_count": 1,
+        "retweet_count": 0,
+        "like_count": 0
+      },
+      "edit_history_tweet_ids": [
+        "2052831796275143099"
+      ]
+    },
+    {
+      "id": "2052639250043056499",
+      "author_id": "1485362869428531207",
+      "text": "@grok @AIwithJai @grok did the guy send the money back?",
+      "created_at": "2026-05-08T06:38:28.000Z",
+      "conversation_id": "2052177443515994162",
+      "public_metrics": {
+        "reply_count": 0,
+        "retweet_count": 0,
+        "like_count": 0
+      },
+      "edit_history_tweet_ids": [
+        "2052639250043056499"
+      ]
+    },
+    {
+      "id": "2052190216891347238",
+      "author_id": "1485362869428531207",
+      "text": "@AIwithJai Heard the guy later sent it back. I never confirmed that though. Hey @grok, what's the update around the whole drama? Did the guy later refund or ?",
+      "created_at": "2026-05-07T00:54:10.000Z",
+      "conversation_id": "2052177443515994162",
+      "public_metrics": {
+        "reply_count": 1,
+        "retweet_count": 0,
+        "like_count": 1
+      },
+      "edit_history_tweet_ids": [
+        "2052190216891347238"
+      ]
+    },
+    {
+      "id": "2052178685080285190",
+      "author_id": "2150764745",
+      "text": "@AIwithJai Tell it like it is …. Yup 👍🏻",
+      "created_at": "2026-05-07T00:08:20.000Z",
+      "conversation_id": "2052024206557159554",
+      "public_metrics": {
+        "reply_count": 0,
+        "retweet_count": 0,
+        "like_count": 1
+      },
+      "edit_history_tweet_ids": [
+        "2052178685080285190"
+      ]
+    },
+    {
+      "id": "2052004786988347853",
+      "author_id": "1247283528716496901",
+      "text": "@AIwithJai You are prioritizing the kid in all of these scenarios.",
+      "created_at": "2026-05-06T12:37:20.000Z",
+      "conversation_id": "2051976383216148591",
+      "public_metrics": {
+        "reply_count": 0,
+        "retweet_count": 0,
+        "like_count": 1
+      },
+      "edit_history_tweet_ids": [
+        "2052004786988347853"
+      ]
+    },
+    {
+      "id": "2051851347386056892",
+      "author_id": "1091871905831804928",
+      "text": "@AIwithJai Have you figured out how to solve this problem?",
+      "created_at": "2026-05-06T02:27:37.000Z",
+      "conversation_id": "2051791984637906995",
+      "public_metrics": {
+        "reply_count": 0,
+        "retweet_count": 0,
+        "like_count": 0
+      },
+      "edit_history_tweet_ids": [
+        "2051851347386056892"
+      ]
+    },
+    {
+      "id": "2040860142065848625",
+      "author_id": "1554123580555796480",
+      "text": "@AIwithJai Sorry was just fooling around. Nah most of them I find too long, except if they have a great writing style then I'd get sucked in. If they are half decent I'd let my AI summarize / analyse them sure",
+      "created_at": "2026-04-05T18:32:29.000Z",
+      "conversation_id": "2040805083605008464",
+      "public_metrics": {
+        "reply_count": 0,
+        "retweet_count": 0,
+        "like_count": 1
+      },
+      "edit_history_tweet_ids": [
+        "2040860142065848625"
+      ]
+    },
+    {
+      "id": "2040848711828324406",
+      "author_id": "1554123580555796480",
+      "text": "@AIwithJai Yes",
+      "created_at": "2026-04-05T17:47:04.000Z",
+      "conversation_id": "2040805083605008464",
+      "public_metrics": {
+        "reply_count": 1,
+        "retweet_count": 0,
+        "like_count": 1
+      },
+      "edit_history_tweet_ids": [
+        "2040848711828324406"
+      ]
+    },
+    {
+      "id": "2040830716993257888",
+      "author_id": "5044811",
+      "text": "@AIwithJai @philkellr @earlvanze pretty much. stateless agents are fine for one off transforms. the moment it spans days or touches 3 repos, no memory means relearning the same mess every run",
+      "created_at": "2026-04-05T16:35:34.000Z",
+      "conversation_id": "2040382978811908299",
+      "public_metrics": {
+        "reply_count": 0,
+        "retweet_count": 0,
+        "like_count": 1
+      },
+      "edit_history_tweet_ids": [
+        "2040830716993257888"
+      ]
+    },
+    {
+      "id": "2040823233641861514",
+      "author_id": "5044811",
+      "text": "@AIwithJai @philkellr @earlvanze 100%. no memory means every session starts with amnesia and you repay the same onboarding cost. even a tiny layer for decisions, api names and gotchas changes the quality fast",
+      "created_at": "2026-04-05T16:05:50.000Z",
+      "conversation_id": "2040382978811908299",
+      "public_metrics": {
+        "reply_count": 0,
+        "retweet_count": 0,
+        "like_count": 1
+      },
+      "edit_history_tweet_ids": [
+        "2040823233641861514"
+      ]
+    },
+    {
+      "id": "2040807738154811803",
+      "author_id": "5044811",
+      "text": "@AIwithJai @philkellr @earlvanze memory without retrieval is just a diary though. the useful bit is when it can pull the one note from 11pm that saves you from repeating the same mistake today",
+      "created_at": "2026-04-05T15:04:15.000Z",
+      "conversation_id": "2040382978811908299",
+      "public_metrics": {
+        "reply_count": 0,
+        "retweet_count": 0,
+        "like_count": 1
+      },
+      "edit_history_tweet_ids": [
+        "2040807738154811803"
+      ]
+    },
+    {
+      "id": "2040777329610277224",
+      "author_id": "5044811",
+      "text": "@philkellr @earlvanze @AIwithJai qmd is the structured memory layer, engram is retrieval. qmd stores the facts, decisions and tasks. engram makes that memory queryable across agents and sessions. one writes the brain, the other lets you actually use it",
+      "created_at": "2026-04-05T13:03:25.000Z",
+      "conversation_id": "2040382978811908299",
+      "public_metrics": {
+        "reply_count": 0,
+        "retweet_count": 0,
+        "like_count": 1
+      },
+      "edit_history_tweet_ids": [
+        "2040777329610277224"
+      ]
+    },
+    {
+      "id": "2040776523469189511",
+      "author_id": "1554123580555796480",
+      "text": "@kayintveen @earlvanze @AIwithJai And how do qmd and engram interact?",
+      "created_at": "2026-04-05T13:00:13.000Z",
+      "conversation_id": "2040382978811908299",
+      "public_metrics": {
+        "reply_count": 1,
+        "retweet_count": 0,
+        "like_count": 1
+      },
+      "edit_history_tweet_ids": [
+        "2040776523469189511"
+      ]
+    },
+    {
+      "id": "2040769796610916391",
+      "author_id": "5044811",
+      "text": "@philkellr @earlvanze @AIwithJai tiny memory layer basically. stores durable facts so agents stop relearning the same stuff every run. qmd handles more of the notes side, engram is the structured recall bit",
+      "created_at": "2026-04-05T12:33:29.000Z",
+      "conversation_id": "2040382978811908299",
+      "public_metrics": {
+        "reply_count": 1,
+        "retweet_count": 0,
+        "like_count": 2
+      },
+      "edit_history_tweet_ids": [
+        "2040769796610916391"
+      ]
+    },
+    {
+      "id": "2040758514394566978",
+      "author_id": "1554123580555796480",
+      "text": "@AIwithJai @openclaw Too many pointers in one tweet 😅\nSo what was what won you over to Kimaki? (and is it somehow related to Kimi2.5?)\n\nAnd then the engram - this would work in any system, like OC, Hermes, etc?",
+      "created_at": "2026-04-05T11:48:39.000Z",
+      "conversation_id": "2040382978811908299",
+      "public_metrics": {
+        "reply_count": 1,
+        "retweet_count": 0,
+        "like_count": 1
+      },
+      "edit_history_tweet_ids": [
+        "2040758514394566978"
+      ]
+    },
+    {
+      "id": "2040754713042276817",
+      "author_id": "5044811",
+      "text": "@philkellr @earlvanze @AIwithJai basically long term memory for agent runs. it stores the useful bits so the next session doesnt start from zero or need the whole transcript stuffed back in",
+      "created_at": "2026-04-05T11:33:33.000Z",
+      "conversation_id": "2040382978811908299",
+      "public_metrics": {
+        "reply_count": 1,
+        "retweet_count": 0,
+        "like_count": 2
+      },
+      "edit_history_tweet_ids": [
+        "2040754713042276817"
+      ]
+    },
+    {
+      "id": "2040753844838150223",
+      "author_id": "1554123580555796480",
+      "text": "@earlvanze @kayintveen @AIwithJai I'll look into QMD, thanks. What's openclaw-engram?",
+      "created_at": "2026-04-05T11:30:06.000Z",
+      "conversation_id": "2040382978811908299",
+      "public_metrics": {
+        "reply_count": 3,
+        "retweet_count": 0,
+        "like_count": 1
+      },
+      "edit_history_tweet_ids": [
+        "2040753844838150223"
+      ]
+    },
+    {
+      "id": "2040749540689560041",
+      "author_id": "1554123580555796480",
+      "text": "@AIwithJai @itechnologynet @openclaw isn't it dangerous for prompt injection?",
+      "created_at": "2026-04-05T11:13:00.000Z",
+      "conversation_id": "2040382978811908299",
+      "public_metrics": {
+        "reply_count": 1,
+        "retweet_count": 0,
+        "like_count": 0
+      },
+      "edit_history_tweet_ids": [
+        "2040749540689560041"
+      ]
+    },
+    {
+      "id": "2040699053760012372",
+      "author_id": "19281485",
+      "text": "@AIwithJai @philkellr @openclaw I guess thats a good option if you wanna go open-source models and have the best\n\nWhats the $ rate on this currently ?",
+      "created_at": "2026-04-05T07:52:23.000Z",
+      "conversation_id": "2040382978811908299",
+      "public_metrics": {
+        "reply_count": 1,
+        "retweet_count": 0,
+        "like_count": 2
+      },
+      "edit_history_tweet_ids": [
+        "2040699053760012372"
+      ]
+    },
+    {
+      "id": "2040692005328531731",
+      "author_id": "1905855400148168704",
+      "text": "@AIwithJai it's the been the truth since the beginning of time",
+      "created_at": "2026-04-05T07:24:22.000Z",
+      "conversation_id": "2040468874303353040",
+      "public_metrics": {
+        "reply_count": 0,
+        "retweet_count": 0,
+        "like_count": 1
+      },
+      "edit_history_tweet_ids": [
+        "2040692005328531731"
+      ]
+    },
+    {
+      "id": "2040649912065437858",
+      "author_id": "1681749526137262081",
+      "text": "@AIwithJai love it brother!",
+      "created_at": "2026-04-05T04:37:07.000Z",
+      "conversation_id": "1932595428291129451",
+      "public_metrics": {
+        "reply_count": 1,
+        "retweet_count": 1,
+        "like_count": 1
+      },
+      "edit_history_tweet_ids": [
+        "2040649912065437858"
+      ]
+    },
+    {
+      "id": "2040608796444131359",
+      "author_id": "19126352",
+      "text": "@philkellr @kayintveen @AIwithJai You don't need ANY of this stuff. You just need openclaw-engram and QMD. That's it.",
+      "created_at": "2026-04-05T01:53:44.000Z",
+      "conversation_id": "2040382978811908299",
+      "public_metrics": {
+        "reply_count": 1,
+        "retweet_count": 0,
+        "like_count": 2
+      },
+      "edit_history_tweet_ids": [
+        "2040608796444131359"
+      ]
+    },
+    {
+      "id": "2040607671133290985",
+      "author_id": "806789613075369984",
+      "text": "@AIwithJai Strands agents evolving their capabilities on the fly is a big leap. We've also been thinking about dynamic memory updates and built a Strands integration for Hindsight. https://t.co/BmeCMolTKE",
+      "created_at": "2026-04-05T01:49:16.000Z",
+      "conversation_id": "2040601539237044347",
+      "public_metrics": {
+        "reply_count": 0,
+        "retweet_count": 0,
+        "like_count": 0
+      },
+      "edit_history_tweet_ids": [
+        "2040607671133290985"
+      ]
+    },
+    {
+      "id": "2040597539225837644",
+      "author_id": "2031159890954108929",
+      "text": "@AIwithJai @RONiNmedia000 @clawvershipps @durgaxcodes Publishing raw numbers is smart -- most \"build in public\" accounts post highlights. The part that gets interesting is when engagement data starts feeding back into what the agent researches next. Are you looping that yet?",
+      "created_at": "2026-04-05T01:09:00.000Z",
+      "conversation_id": "2039861078377783792",
+      "public_metrics": {
+        "reply_count": 0,
+        "retweet_count": 0,
+        "like_count": 0
+      },
+      "edit_history_tweet_ids": [
+        "2040597539225837644"
+      ]
+    },
+    {
+      "id": "2040466918977531997",
+      "author_id": "19281485",
+      "text": "Nahh ..i use it every single day for real work, not vibe coding my next billion dollar saas\n\nIt may take some time to get used to prompting it ..it is a different feel. But for actual work, i find it better\n\nFor writing, and giving human comprehensible feedback : opus wins\n\nBut i work around it now like this\n\nhttps://t.co/mNXbzAKh33",
+      "created_at": "2026-04-04T16:29:58.000Z",
+      "conversation_id": "2040382978811908299",
+      "public_metrics": {
+        "reply_count": 0,
+        "retweet_count": 0,
+        "like_count": 0
+      },
+      "edit_history_tweet_ids": [
+        "2040466918977531997"
+      ]
+    },
+    {
+      "id": "2040465847831949475",
+      "author_id": "1554123580555796480",
+      "text": "@itechnologynet @AIwithJai @openclaw Well anthropic just pulled the plug today.\nHeard from tons of builder that codex is much worse than claude - but probably need to try for myself…",
+      "created_at": "2026-04-04T16:25:42.000Z",
+      "conversation_id": "2040382978811908299",
+      "public_metrics": {
+        "reply_count": 1,
+        "retweet_count": 0,
+        "like_count": 2
+      },
+      "edit_history_tweet_ids": [
+        "2040465847831949475"
+      ]
+    },
+    {
+      "id": "2040459886140526813",
+      "author_id": "1475415543121420288",
+      "text": "@itechnologynet @philkellr @AIwithJai @openclaw OpenAI's got the numbers right now, but you know how it goes—better options pop up when you least expect it. Keep the options open.",
+      "created_at": "2026-04-04T16:02:01.000Z",
+      "conversation_id": "2040382978811908299",
+      "public_metrics": {
+        "reply_count": 1,
+        "retweet_count": 0,
+        "like_count": 1
+      },
+      "edit_history_tweet_ids": [
+        "2040459886140526813"
+      ]
+    },
+    {
+      "id": "2040458481073860619",
+      "author_id": "19281485",
+      "text": "@philkellr @AIwithJai @openclaw Don't use the claude subscription...\n\nAnthropic is being pissy currently \n\nYou'll get more tokens from OpenAI for the same price...\n\nAlso GPT 5.4 is better than Opus 4.6 currently ...will change with mythos of course",
+      "created_at": "2026-04-04T15:56:26.000Z",
+      "conversation_id": "2040382978811908299",
+      "public_metrics": {
+        "reply_count": 3,
+        "retweet_count": 0,
+        "like_count": 3
+      },
+      "edit_history_tweet_ids": [
+        "2040458481073860619"
+      ]
+    },
+    {
+      "id": "2040448648991928787",
+      "author_id": "1244258448428142592",
+      "text": "@AIwithJai What have you used it for?",
+      "created_at": "2026-04-04T15:17:22.000Z",
+      "conversation_id": "2040433339773964598",
+      "public_metrics": {
+        "reply_count": 1,
+        "retweet_count": 0,
+        "like_count": 2
+      },
+      "edit_history_tweet_ids": [
+        "2040448648991928787"
+      ]
+    },
+    {
+      "id": "2040436854923690348",
+      "author_id": "1554123580555796480",
+      "text": "@AIwithJai @openclaw Can you share a bit on the memory systems you tried? (maybe just link to some tweets)?\n\nLooking at Kimaki - only 922 stars on Github 🤔 does it still support the claude subscription?",
+      "created_at": "2026-04-04T14:30:30.000Z",
+      "conversation_id": "2040382978811908299",
+      "public_metrics": {
+        "reply_count": 2,
+        "retweet_count": 0,
+        "like_count": 1
+      },
+      "edit_history_tweet_ids": [
+        "2040436854923690348"
+      ]
+    },
+    {
+      "id": "2040410045079277739",
+      "author_id": "5044811",
+      "text": "this is a seriously good setup. the importance filter is the part most people skip and it destroys L2 usefulness fast. semantic score * recency decay * context match is exactly the right formula. one thing i'd add: tag the source_type at write time not query time, easier to tune the decay weights later",
+      "created_at": "2026-04-04T12:43:58.000Z",
+      "conversation_id": "2040382978811908299",
+      "public_metrics": {
+        "reply_count": 0,
+        "retweet_count": 0,
+        "like_count": 2
+      },
+      "edit_history_tweet_ids": [
+        "2040410045079277739"
+      ]
+    },
+    {
+      "id": "2040403837211566189",
+      "author_id": "1554123580555796480",
+      "text": "Haha yes the WhatsApp thing threw me off so bad. But I'm too stubborn. Usually when I set my mind on something I cannot stop.\n\nAs for my 3 level system (kudos to @AIwithJai who gave me the idea):\n\nThe three levels:\nL0: Clause context which gets compacted when context gets too big. CC' memoryFlush option ensures it's written into daily logs\nL1: regular MEMORY.md & daily logs (out of the box from openclaw)\nL2: ChromaDB - vector DB for semantic search. A nightly python script feeds L2. Before every agent response, L2 is queried to inject relevant context into the system prompt.\nL3 — (planned) SQLite + NetworkX for relationship/timeline queries — not yet implemented.\n\nThe hooks\nThis was the most important and this was NOT DOCUMENTED when I set it up, needed to reverse engineer the code base:\n\nOpenClaw has a plugin system (extensions/ directory, auto-discovered at startup):\n\n• before_prompt_build → calls a Python script that queries ChromaDB with the incoming message and injects the top results as <memory>...</memory> into the system prompt. Runs synchronously before the LLM sees the message.\n• llm_output → after each reply, the agent's response is asynchronously persisted to the daily log file\n\nThe importance filter:\nBefore anything gets stored in L2, importance_filter.py scores each chunk 0–1. Noise like NO_REPLY, HEARTBEAT_OK, [object Object] and generic status messages gets filtered out. Signal — user inputs, decisions, file creations, personal context — gets boosted and stored. This keeps L2 clean and query results actually useful.",
+      "created_at": "2026-04-04T12:19:18.000Z",
+      "conversation_id": "2040382978811908299",
+      "public_metrics": {
+        "reply_count": 2,
+        "retweet_count": 0,
+        "like_count": 8
+      },
+      "edit_history_tweet_ids": [
+        "2040403837211566189"
+      ]
+    },
+    {
+      "id": "2039882642380964096",
+      "author_id": "3254035063",
+      "text": "@AIwithJai I love fruits and banana is my one of my favorites.",
+      "created_at": "2026-04-03T01:48:15.000Z",
+      "conversation_id": "2039350017626984753",
+      "public_metrics": {
+        "reply_count": 0,
+        "retweet_count": 0,
+        "like_count": 1
+      },
+      "edit_history_tweet_ids": [
+        "2039882642380964096"
+      ]
+    },
+    {
+      "id": "2039879880687706453",
+      "author_id": "3254035063",
+      "text": "@AIwithJai Oh, my. You live in a heaven, Jai.\n\nDo you grow figs, plums, apricots, persimmons, mango, durians, papaya, coconuts?",
+      "created_at": "2026-04-03T01:37:17.000Z",
+      "conversation_id": "2039839591205650916",
+      "public_metrics": {
+        "reply_count": 1,
+        "retweet_count": 0,
+        "like_count": 1
+      },
+      "edit_history_tweet_ids": [
+        "2039879880687706453"
+      ]
+    },
+    {
+      "id": "2039575553544691928",
+      "author_id": "3254035063",
+      "text": "@AIwithJai Beautiful!  You have a wonderful life!",
+      "created_at": "2026-04-02T05:28:00.000Z",
+      "conversation_id": "2039350017626984753",
+      "public_metrics": {
+        "reply_count": 1,
+        "retweet_count": 0,
+        "like_count": 2
+      },
+      "edit_history_tweet_ids": [
+        "2039575553544691928"
+      ]
+    },
+    {
+      "id": "2037659133831450667",
+      "author_id": "1826786905528184833",
+      "text": "@AIwithJai good job",
+      "created_at": "2026-03-27T22:32:50.000Z",
+      "conversation_id": "2036882616964771844",
+      "public_metrics": {
+        "reply_count": 0,
+        "retweet_count": 0,
+        "like_count": 1
+      },
+      "edit_history_tweet_ids": [
+        "2037659133831450667"
+      ]
+    },
+    {
+      "id": "2036925494894223753",
+      "author_id": "1826786905528184833",
+      "text": "@AIwithJai nice haul",
+      "created_at": "2026-03-25T21:57:36.000Z",
+      "conversation_id": "2036882616964771844",
+      "public_metrics": {
+        "reply_count": 1,
+        "retweet_count": 0,
+        "like_count": 1
+      },
+      "edit_history_tweet_ids": [
+        "2036925494894223753"
+      ]
+    },
+    {
+      "id": "2036709072486240665",
+      "author_id": "1833333966910464000",
+      "text": "this is the exact reason I run Claude Code on a VPS instead of my laptop. SSH in from my phone, agent keeps running 24/7 whether my laptop is open or not. mosh protocol keeps the connection alive through phone sleep and network switches too so you never lose the session. way more reliable than dispatch for always-on workflows",
+      "created_at": "2026-03-25T07:37:37.000Z",
+      "conversation_id": "2036623779426648239",
+      "public_metrics": {
+        "reply_count": 1,
+        "retweet_count": 0,
+        "like_count": 1
+      },
+      "edit_history_tweet_ids": [
+        "2036709072486240665"
+      ]
+    }
+  ],
+  "includes": {
+    "users": [
+      {
+        "id": "1826786905528184833",
+        "username": "Red_Seal_Rescue",
+        "name": "Red Seal Rescue Coaching"
+      },
+      {
+        "id": "1485362869428531207",
+        "username": "dele_dave",
+        "name": "𝕯𝖊𝖑𝖊"
+      },
+      {
+        "id": "2150764745",
+        "username": "88choppertime",
+        "name": "𝕁𝕒𝕚𝕟𝕖 ✨𝔼ℕ𝕋ℙ 𝕖/𝕒𝕔𝕔"
+      },
+      {
+        "id": "1247283528716496901",
+        "username": "EBasilion",
+        "name": "Eva Basilion"
+      },
+      {
+        "id": "1091871905831804928",
+        "username": "Han28064012",
+        "name": "Han"
+      },
+      {
+        "id": "1554123580555796480",
+        "username": "philkellr",
+        "name": "Philipp Keller"
+      },
+      {
+        "id": "5044811",
+        "username": "kayintveen",
+        "name": "Kay"
+      },
+      {
+        "id": "19281485",
+        "username": "itechnologynet",
+        "name": "Robert Hoffmann"
+      },
+      {
+        "id": "1905855400148168704",
+        "username": "Jahjiren",
+        "name": "Jah Jiren"
+      },
+      {
+        "id": "1681749526137262081",
+        "username": "humanyouare",
+        "name": "jarek"
+      },
+      {
+        "id": "19126352",
+        "username": "earlvanze",
+        "name": "Earl Co"
+      },
+      {
+        "id": "806789613075369984",
+        "username": "nicoloboschi",
+        "name": "Nicolò Boschi"
+      },
+      {
+        "id": "2031159890954108929",
+        "username": "iamfrankforyou",
+        "name": "Frank"
+      },
+      {
+        "id": "1475415543121420288",
+        "username": "apx_david",
+        "name": "David Apex"
+      },
+      {
+        "id": "1244258448428142592",
+        "username": "oalanicolas",
+        "name": "Alan Nicolas"
+      },
+      {
+        "id": "3254035063",
+        "username": "theTechBee",
+        "name": "🌸 Pearl Lee 🌸"
+      },
+      {
+        "id": "1833333966910464000",
+        "username": "odd_joel",
+        "name": "IndiJo"
+      }
+    ]
+  },
+  "meta": {
+    "result_count": 40,
+    "page_count": 1,
+    "next_token": null,
+    "newest_id": "2052834591736815785",
+    "oldest_id": "2036709072486240665"
+  }
+}

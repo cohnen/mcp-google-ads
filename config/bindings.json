@@ -1,0 +1,165 @@
+{
+  "bindings": [
+    {
+      "_comment": "Main WhatsApp DMs",
+      "agentId": "main",
+      "match": {
+        "provider": "whatsapp",
+        "type": "dm"
+      }
+    },
+    {
+      "_comment": "Nomadix HR Discord",
+      "agentId": "nomadix-hr",
+      "match": {
+        "provider": "discord",
+        "channelId": "1469003295736594582",
+        "guildId": "1109630805409529916"
+      }
+    },
+    {
+      "_comment": "Nomadix Thinker Discord",
+      "agentId": "nomadix-thinker",
+      "match": {
+        "provider": "discord",
+        "channelId": "1468996419380838451",
+        "guildId": "1109630805409529916"
+      }
+    },
+    {
+      "_comment": "Teyoapa Discord",
+      "agentId": "teyoapa-orchestrator",
+      "match": {
+        "provider": "discord",
+        "channelId": "1468810228324892824",
+        "guildId": "1109630805409529916"
+      }
+    },
+    {
+      "_comment": "Nomadix WhatsApp Bridge - WhatsApp receipts",
+      "agentId": "nomadixgear-whatsapp-bridge",
+      "match": {
+        "provider": "whatsapp",
+        "type": "dm"
+      }
+    },
+    {
+      "_comment": "Nomadix WhatsApp Bridge - Discord #leads",
+      "agentId": "nomadixgear-whatsapp-bridge",
+      "match": {
+        "provider": "discord",
+        "channelId": "1112515853792059462",
+        "guildId": "1109630805409529916"
+      }
+    },
+    {
+      "_comment": "discord",
+      "agentId": "zoho-books-receipts",
+      "match": {
+        "provider": "discord",
+        "channelId": "1472942128673063104",
+        "guildId": "1109630805409529916"
+      }
+    },
+    {
+      "_comment": "whatsapp-prod",
+      "agentId": "nomadix-po",
+      "match": {
+        "provider": "whatsapp",
+        "channelId": "FTR5F32c7PBBZsztJ6k0SL@g.us"
+      }
+    },
+    {
+      "_comment": "nomadix-po discord",
+      "agentId": "nomadix-po",
+      "match": {
+        "provider": "discord",
+        "channelId": "1473493405626532036",
+        "guildId": "1109630805409529916"
+      }
+    },
+    {
+      "match": {
+        "channel": "whatsapp",
+        "peer": {
+          "kind": "group",
+          "id": "120363425722878549@g.us"
+        }
+      },
+      "agentId": "zoho-books-receipts"
+    },
+    {
+      "_comment": "gptshop",
+      "agentId": "thegptshop-ceo",
+      "match": {
+        "provider": "discord",
+        "channelId": "1469536524566663188"
+      }
+    },
+    {
+      "_comment": "rai-discord",
+      "agentId": "zoho-books-receipts",
+      "match": {
+        "provider": "discord",
+        "channelId": "1472942128673063104"
+      }
+    },
+    {
+      "_comment": "madamgroovy-discord",
+      "agentId": "madamgroovy",
+      "match": {
+        "provider": "discord",
+        "channelId": "1479303945380696305",
+        "guildId": "1109630805409529916"
+      }
+    },
+    {
+      "_comment": "madamgroovy-main",
+      "agentId": "madamgroovy",
+      "match": {
+        "provider": "discord",
+        "channelId": "1479303945380696305",
+        "guildId": "1109630805409529916"
+      }
+    },
+    {
+    "_comment": "Harper - AIwithJai content",
+    "agentId": "harper",
+    "_brand": "aiwithjai",
+    "_evergreen": "/Users/clawdbot/clawd/businesses/aiwithjai/evergreen.md",
+    "match": {
+      "provider": "discord",
+      "channelId": "1480692949825355846",
+      "guildId": "1109630805409529916"
+    }
+  },
+  {
+    "_comment": "Muse - multi-brand social & distribution",
+    "agentId": "muse",
+    "match": {
+      "provider": "discord",
+      "channelId": "1480692949825355846",
+      "guildId": "1109630805409529916"
+    }
+  },
+    {
+      "_comment": "teyoapa-channel",
+      "agentId": "teyoapa",
+      "match": {
+        "provider": "discord",
+        "channelId": "1481846036786843853"
+      }
+    },
+    {
+      "_comment": "Skye - Enchantents/Nomadixgear Sales Executive",
+      "_evergreen": "/Users/clawdbot/clawd/businesses/nomadixgear-sa/enchantents/evergreen.md",
+      "agentId": "skye",
+      "match": {
+        "provider": "discord",
+        "channelId": "1481866630454841384",
+        "guildId": "1109630805409529916"
+      }
+    }
+  ]
+}
+ 

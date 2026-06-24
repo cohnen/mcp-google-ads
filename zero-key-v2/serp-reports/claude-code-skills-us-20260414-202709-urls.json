@@ -1,0 +1,101 @@
+{
+  "seed_keyword": "claude code skills",
+  "geo": "us",
+  "location": null,
+  "timestamp": "20260414-202709",
+  "urls": [
+    "https://code.claude.com/docs/en/skills",
+    "https://github.com/anthropics/skills",
+    "https://www.reddit.com/r/AI_Agents/comments/1s51cre/the_claude_code_skills_actually_worth_installing/",
+    "https://www.youtube.com/watch?v=EJyuu6zlQCg",
+    "https://resources.anthropic.com/hubfs/The-Complete-Guide-to-Building-Skill-for-Claude.pdf",
+    "https://medium.com/@unicodeveloper/10-must-have-skills-for-claude-and-any-coding-agent-in-2026-b5451b013051",
+    "https://www.aitmpl.com/skills/",
+    "https://corpwaters.substack.com/p/the-ultimate-guide-to-claude-code",
+    "https://platform.claude.com/docs/en/agents-and-tools/agent-skills/overview",
+    "https://www.youtube.com/watch?v=zKBPwDpBfhs"
+  ],
+  "url_details": [
+    {
+      "position": 1,
+      "title": "Extend Claude with skills - Claude Code Docs",
+      "url": "https://code.claude.com/docs/en/skills",
+      "snippet": "Create, manage, and share skills to extend Claude's capabilities in Claude Code. Includes custom commands and bundled skills.",
+      "sitelinks": 3
+    },
+    {
+      "position": 2,
+      "title": "anthropics/skills: Public repository for Agent Skills - GitHub",
+      "url": "https://github.com/anthropics/skills",
+      "snippet": "Skills are folders of instructions, scripts, and resources that Claude loads dynamically to improve performance on specialized tasks. Skills teach Claude ...",
+      "sitelinks": 0
+    },
+    {
+      "position": 3,
+      "title": "The Claude Code skills actually worth installing right now (March ...",
+      "url": "https://www.reddit.com/r/AI_Agents/comments/1s51cre/the_claude_code_skills_actually_worth_installing/",
+      "snippet": "The skill forces a bold design direction before a single line of code gets written. Typography choices become intentional. Color systems get ...",
+      "sitelinks": 2
+    },
+    {
+      "position": 4,
+      "title": "5 Claude Code skills I use every single day - YouTube",
+      "url": "https://www.youtube.com/watch?v=EJyuu6zlQCg",
+      "snippet": "Learn the 5 AI agent skills I use every day to steer Claude Code and dramatically improve code quality. Master process-driven development ...",
+      "sitelinks": 0
+    },
+    {
+      "position": 5,
+      "title": "[PDF] The Complete Guide to Building Skills for Claude | Anthropic",
+      "url": "https://resources.anthropic.com/hubfs/The-Complete-Guide-to-Building-Skill-for-Claude.pdf",
+      "snippet": "A skill is a set of instructions - packaged as a simple folder - that teaches Claude how to handle specific tasks or workflows. Skills are one of the most ...",
+      "sitelinks": 0
+    },
+    {
+      "position": 6,
+      "title": "10 Must-Have Skills for Claude (and Any Coding Agent) in 2026",
+      "url": "https://medium.com/@unicodeveloper/10-must-have-skills-for-claude-and-any-coding-agent-in-2026-b5451b013051",
+      "snippet": "What Are Agent Skills for Claude Code? \u00b7 1. Frontend Design \u00b7 2. Browser Use \u00b7 3. Code Reviewer \u00b7 4. Remotion \u00b7 5. Google Workspace (GWS) Skills.",
+      "sitelinks": 0
+    },
+    {
+      "position": 7,
+      "title": "Claude Code Skills: Pre-built Templates & Configurations",
+      "url": "https://www.aitmpl.com/skills/",
+      "snippet": "Comprehensive backend development skill for building scalable backend systems using NodeJS, Express, Go, Python, Postgres, GraphQL, REST APIs. Includes API ...",
+      "sitelinks": 0
+    },
+    {
+      "position": 8,
+      "title": "The Ultimate Guide to Claude Code Skills - Corporate waters.",
+      "url": "https://corpwaters.substack.com/p/the-ultimate-guide-to-claude-code",
+      "snippet": "Skills sit in a list that Claude sees in its system prompt. When you type a request, the model decides whether to consult a skill based on ...",
+      "sitelinks": 0
+    },
+    {
+      "position": 9,
+      "title": "Agent Skills - Claude API Docs",
+      "url": "https://platform.claude.com/docs/en/agents-and-tools/agent-skills/overview",
+      "snippet": "Agent Skills are modular capabilities that extend Claude's functionality. Each Skill packages instructions, metadata, and optional resources (scripts, templates) ...",
+      "sitelinks": 0
+    },
+    {
+      "position": 10,
+      "title": "Master 95% of Claude Code Skills in 28 Minutes - YouTube",
+      "url": "https://www.youtube.com/watch?v=zKBPwDpBfhs",
+      "snippet": "Full courses + unlimited support: https://www.skool.com/ai-automation-society-plus/about?el=master-95-of-claude-code-skills-in-28-minutes ...",
+      "sitelinks": 0
+    }
+  ],
+  "people_also_ask": [],
+  "related_searches": [
+    "Claude Code skills marketplace",
+    "Claude Code skills repo",
+    "Claude skills GitHub",
+    "Claude Code skill creator",
+    "Claude Code skills for developers",
+    "Claude Code skills examples",
+    "Best Claude Code skills",
+    "Awesome-Claude skills"
+  ]
+}

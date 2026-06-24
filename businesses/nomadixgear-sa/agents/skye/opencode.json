@@ -1,0 +1,23 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+  "instructions": [
+    "/Users/clawdbot/clawd/businesses/nomadixgear-sa/enchantents/evergreen.md",
+    "/Users/clawdbot/clawd/businesses/nomadixgear-sa/nomadixgear/evergreen.md"
+  ],
+  "compaction": {
+    "mode": "safeguard",
+    "threshold": 0.85,
+    "reserveTokens": 24000
+  },
+  "permission": {
+    "external_directory": { "/Users/Shared/nomadixgear/**": "allow" },
+    "read": "allow",
+    "edit": "allow",
+    "bash": "allow",
+    "glob": "allow",
+    "grep": "allow",
+    "webfetch": "allow",
+    "websearch": "allow",
+    "task": "allow"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "agent": "Rai (zoho-books-receipts)",
+  "cron_source": "aiwithjai-heartbeat-report",
+  "status": "MISROUTED - Wrong agent",
+  "received_at": "2026-02-24T21:20:00-06:00",
+  "note": "Heartbeat was routed to Rai (Nomadixgear bookkeeping) instead of AIwithJai",
+  "my_heartbeat_status": {
+    "HEARTBEAT_md_empty": true,
+    "scheduled_tasks": "none",
+    "ready_to_respond": true
+  },
+  "actual_agent_needed": "AIwithJai",
+  "recommendation": "Check cron routing - heartbeat f309adeb-18a4-47f3-9395-6bcf1e3559cc is assigned to wrong agent"
+}

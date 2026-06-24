@@ -1,0 +1,10 @@
+{
+  "agent": "Nomadix",
+  "timestamp": "2026-02-18T18:04:52Z",
+  "leads": {
+    "new": 0,
+    "dormant": 45
+  },
+  "bookkeeping": 0,
+  "priority": "Review and re-engage 45 dormant leads (>7 days inactive) - prioritize Renee Bevirt, April Wilbur, David Soltwedel"
+}

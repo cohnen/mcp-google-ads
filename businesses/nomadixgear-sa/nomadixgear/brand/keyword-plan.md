@@ -1,0 +1,1 @@
+../brand-assets/keyword-plan.md

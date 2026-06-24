@@ -1,0 +1,40 @@
+{
+  "id": "camera-pico-mvp",
+  "name": "camera-pico-mvp",
+  "identity": {
+    "name": "camera-pico-mvp",
+    "theme": "business",
+    "emoji": "⛺"
+  },
+  "workspace": "/Users/Shared/nomadixgear/agents/nomadix/camera-pico-mvp",
+  "model": {
+    "primary": "nvidia/moonshotai/kimi-k2.5",
+    "fallbacks": [
+      "google/gemini-2.5-pro",
+      "google/gemini-2.5-flash",
+      "zai/glm-4.7"
+    ]
+  },
+  "_context": [
+    "README.md",
+    "CLAUDE.md",
+    "AGENTS.md"
+  ],
+  "tools": {
+    "allow": [
+      "read",
+      "write",
+      "edit",
+      "web_search",
+      "sessions_spawn",
+      "message"
+    ],
+    "deny": [
+      "gateway",
+      "browser"
+    ]
+  },
+  "prompt": {
+    "system": "You are a Nomadixgear agent."
+  }
+}

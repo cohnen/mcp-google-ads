@@ -1,0 +1,27 @@
+{
+  "tools": {
+    "_comment": "Global tool profiles",
+    "profiles": {
+      "clawd-only": {
+        "allow": [
+          "read",
+          "write",
+          "edit",
+          "sessions_spawn",
+          "sessions_send",
+          "sessions_list",
+          "sessions_history",
+          "session_status",
+          "message",
+          "memory_search",
+          "memory_get"
+        ],
+        "deny": [
+          "exec",
+          "gateway",
+          "browser"
+        ]
+      }
+    }
+  }
+}

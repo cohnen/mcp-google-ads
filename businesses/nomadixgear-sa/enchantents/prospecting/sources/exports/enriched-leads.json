@@ -1,0 +1,511 @@
+[
+  {
+    "business_name": "Hotel Cabañas Luxury",
+    "website_url": "https://www.luxurycabanas.com.mx/",
+    "source": "google-maps-search",
+    "language": "BOTH",
+    "business_type": "cabanas",
+    "domain": "luxurycabanas.com.mx",
+    "email": "facturacion.cabanasluxury@hotmail.com",
+    "email_source": "homepage-scrape",
+    "intent_signals": [],
+    "amenity_gaps": [
+      "no-glamping-tents"
+    ],
+    "contacted": "no",
+    "bigin_lead_id": "",
+    "location": "the Yucatan Peninsula",
+    "business_name_clean": "Unknown",
+    "template": "template-3-instagram-gap"
+  },
+  {
+    "business_name": "Cabañas Tulum Hotel",
+    "website_url": "https://www.hotelcabanastulum.com/",
+    "source": "google-maps-search",
+    "language": "BOTH",
+    "business_type": "cabanas",
+    "domain": "hotelcabanastulum.com",
+    "email": "info@hotelcabanastulum.com",
+    "email_source": "homepage-scrape",
+    "intent_signals": [],
+    "amenity_gaps": [
+      "no-glamping-tents"
+    ],
+    "contacted": "no",
+    "bigin_lead_id": "",
+    "location": "Tulum",
+    "business_name_clean": "Unknown",
+    "template": "template-3-instagram-gap"
+  },
+  {
+    "business_name": "Casa Lecanda Boutique Hotel",
+    "website_url": "https://www.casalecanda.com/en/",
+    "source": "google-maps-search",
+    "language": "BOTH",
+    "business_type": "boutique-hotel",
+    "domain": "casalecanda.com",
+    "email": "",
+    "email_source": "",
+    "intent_signals": [],
+    "amenity_gaps": [
+      "no-glamping-tents"
+    ],
+    "contacted": "no",
+    "bigin_lead_id": "",
+    "location": "the Yucatan Peninsula",
+    "business_name_clean": "Casa Lecanda Boutique",
+    "template": "template-3-instagram-gap"
+  },
+  {
+    "business_name": "Treehouse Boutique Hotel",
+    "website_url": "https://treehouseboutiquehotel.com/",
+    "source": "google-maps-search",
+    "language": "BOTH",
+    "business_type": "boutique-hotel",
+    "domain": "treehouseboutiquehotel.com",
+    "email": "reservations@treehouseboutiquehotel.com",
+    "email_source": "homepage-scrape",
+    "intent_signals": [],
+    "amenity_gaps": [
+      "no-glamping-tents"
+    ],
+    "contacted": "no",
+    "bigin_lead_id": "",
+    "location": "the Yucatan Peninsula",
+    "business_name_clean": "Treehouse Boutique",
+    "template": "template-3-instagram-gap"
+  },
+  {
+    "business_name": "Libélula Tulum Glamping",
+    "website_url": "https://www.libelulatulum.com/sea-cabana",
+    "source": "google-maps-search",
+    "language": "BOTH",
+    "business_type": "glamping-operator",
+    "domain": "libelulatulum.com",
+    "email": "info@libelulatulum.com",
+    "email_source": "homepage-scrape",
+    "intent_signals": [],
+    "amenity_gaps": [
+      "no-glamping-tents"
+    ],
+    "contacted": "no",
+    "bigin_lead_id": "",
+    "location": "Tulum",
+    "business_name_clean": "Sea Cabana - Libélula Tulum Glamping",
+    "template": "template-3-instagram-gap"
+  },
+  {
+    "business_name": "Cabañas La Luna",
+    "website_url": "https://cabanaslaluna.com/",
+    "source": "google-maps-search",
+    "language": "BOTH",
+    "business_type": "cabanas",
+    "domain": "cabanaslaluna.com",
+    "email": "events@cabanaslaluna.com",
+    "email_source": "homepage-scrape",
+    "intent_signals": [],
+    "amenity_gaps": [
+      "no-glamping-tents"
+    ],
+    "contacted": "no",
+    "bigin_lead_id": "",
+    "location": "Tulum",
+    "business_name_clean": "Unknown",
+    "template": "template-3-instagram-gap"
+  },
+  {
+    "business_name": "Mayan Glam Glamping",
+    "website_url": "https://www.mayanglam.com/",
+    "source": "google-maps-search",
+    "language": "BOTH",
+    "business_type": "glamping-operator",
+    "domain": "mayanglam.com",
+    "email": "glamping.mayan.glam@gmail.com",
+    "email_source": "homepage-scrape",
+    "intent_signals": [],
+    "amenity_gaps": [
+      "no-glamping-tents"
+    ],
+    "contacted": "no",
+    "bigin_lead_id": "",
+    "location": "the Yucatan Peninsula",
+    "business_name_clean": "Unknown",
+    "template": "template-3-instagram-gap"
+  },
+  {
+    "business_name": "Glamping Mama Loo",
+    "website_url": "https://www.mamaloomm.com/en",
+    "source": "google-maps-search",
+    "language": "BOTH",
+    "business_type": "glamping-operator",
+    "domain": "mamaloomm.com",
+    "email": "ranchomamaloomm@gmail.com",
+    "email_source": "homepage-scrape",
+    "intent_signals": [],
+    "amenity_gaps": [
+      "no-glamping-tents"
+    ],
+    "contacted": "no",
+    "bigin_lead_id": "",
+    "location": "the Yucatan Peninsula",
+    "business_name_clean": "Mayan Jungle - Glamping Mama Loo.mm",
+    "template": "template-3-instagram-gap"
+  },
+  {
+    "business_name": "Sandos Caracol Eco Resort",
+    "website_url": "https://www.sandos.com/sandos-caracol/eco-all-inclusive-resort",
+    "source": "google-maps-search",
+    "language": "BOTH",
+    "business_type": "eco-hotel",
+    "domain": "sandos.com",
+    "email": "",
+    "email_source": "",
+    "intent_signals": [],
+    "amenity_gaps": [
+      "no-glamping-tents"
+    ],
+    "contacted": "no",
+    "bigin_lead_id": "",
+    "location": "Riviera Maya",
+    "business_name_clean": "Sandos Caracol Eco",
+    "template": "template-3-instagram-gap"
+  },
+  {
+    "business_name": "Sueños Tulum Eco Resort",
+    "website_url": "https://www.suenostulum.com/",
+    "source": "google-maps-search",
+    "language": "BOTH",
+    "business_type": "eco-hotel",
+    "domain": "suenostulum.com",
+    "email": "",
+    "email_source": "",
+    "intent_signals": [],
+    "amenity_gaps": [
+      "no-glamping-tents"
+    ],
+    "contacted": "no",
+    "bigin_lead_id": "",
+    "location": "Tulum",
+    "business_name_clean": "Eco",
+    "template": "template-3-instagram-gap"
+  },
+  {
+    "business_name": "Grand Velas Riviera Maya",
+    "website_url": "https://rivieramaya.grandvelas.com/green-hotel",
+    "source": "google-maps-search",
+    "language": "BOTH",
+    "business_type": "hotel-resort",
+    "domain": "rivieramaya.grandvelas.com",
+    "email": "reservationsrm@velasresorts.com",
+    "email_source": "homepage-scrape",
+    "intent_signals": [],
+    "amenity_gaps": [
+      "no-glamping-tents"
+    ],
+    "contacted": "no",
+    "bigin_lead_id": "",
+    "location": "Riviera Maya",
+    "business_name_clean": "Green",
+    "template": "template-3-instagram-gap"
+  },
+  {
+    "business_name": "Piña Coloradas Ecolodge",
+    "website_url": "https://pinacoloradas.com/en/welcome/",
+    "source": "google-maps-search",
+    "language": "EN",
+    "business_type": "eco-hotel",
+    "domain": "pinacoloradas.com",
+    "email": "",
+    "email_source": "",
+    "intent_signals": [],
+    "amenity_gaps": [],
+    "contacted": "no",
+    "bigin_lead_id": "",
+    "location": "Yucatan",
+    "business_name_clean": "Ecolodge in Las Coloradas, Yucatán, Mexico - Pink lakes",
+    "template": "template-2-occupancy-pressure"
+  },
+  {
+    "business_name": "Playa Viva Eco Resort",
+    "website_url": "https://www.playaviva.com/",
+    "source": "google-maps-search",
+    "language": "BOTH",
+    "business_type": "eco-hotel",
+    "domain": "playaviva.com",
+    "email": "reservations@playaviva.com",
+    "email_source": "homepage-scrape",
+    "intent_signals": [],
+    "amenity_gaps": [
+      "no-glamping-tents"
+    ],
+    "contacted": "no",
+    "bigin_lead_id": "",
+    "location": "Quintana Roo",
+    "business_name_clean": "Mexico Eco",
+    "template": "template-3-instagram-gap"
+  },
+  {
+    "business_name": "Genesis Eco-Oasis",
+    "website_url": "https://genesisecooasis.com/",
+    "source": "google-maps-search",
+    "language": "BOTH",
+    "business_type": "eco-hotel",
+    "domain": "genesisecooasis.com",
+    "email": "Mexicogenesisekbalam@gmail.com",
+    "email_source": "homepage-scrape",
+    "intent_signals": [],
+    "amenity_gaps": [
+      "no-glamping-tents"
+    ],
+    "contacted": "no",
+    "bigin_lead_id": "",
+    "location": "Yucatan",
+    "business_name_clean": "Unknown",
+    "template": "template-3-instagram-gap"
+  },
+  {
+    "business_name": "The Blue Eco Lodge",
+    "website_url": "https://www.theblue.mx/",
+    "source": "google-maps-search",
+    "language": "BOTH",
+    "business_type": "eco-hotel",
+    "domain": "theblue.mx",
+    "email": "isoe@yahoo.com",
+    "email_source": "homepage-scrape",
+    "intent_signals": [],
+    "amenity_gaps": [
+      "no-glamping-tents"
+    ],
+    "contacted": "no",
+    "bigin_lead_id": "",
+    "location": "the Yucatan Peninsula",
+    "business_name_clean": "The Blue Eco Lodge",
+    "template": "template-3-instagram-gap"
+  },
+  {
+    "business_name": "AZULIK Tulum",
+    "website_url": "https://azulik.com/",
+    "source": "google-maps-search",
+    "language": "BOTH",
+    "business_type": "eco-hotel",
+    "domain": "azulik.com",
+    "email": "press@azulik.com",
+    "email_source": "homepage-scrape",
+    "intent_signals": [],
+    "amenity_gaps": [
+      "no-glamping-tents"
+    ],
+    "contacted": "no",
+    "bigin_lead_id": "",
+    "location": "Tulum",
+    "business_name_clean": "AZULIK",
+    "template": "template-3-instagram-gap"
+  },
+  {
+    "business_name": "Ahau Tulum",
+    "website_url": "https://ahaucollection.com/ahau-tulum/",
+    "source": "google-maps-search",
+    "language": "BOTH",
+    "business_type": "cabanas",
+    "domain": "ahaucollection.com",
+    "email": "reservations@ahautulum.com",
+    "email_source": "homepage-scrape",
+    "intent_signals": [],
+    "amenity_gaps": [
+      "no-glamping-tents"
+    ],
+    "contacted": "no",
+    "bigin_lead_id": "",
+    "location": "Tulum",
+    "business_name_clean": "Ahau Tulum",
+    "template": "template-3-instagram-gap"
+  },
+  {
+    "business_name": "LUV Tulum",
+    "website_url": "https://luvtulum.com/",
+    "source": "google-maps-search",
+    "language": "BOTH",
+    "business_type": "hotel-resort",
+    "domain": "luvtulum.com",
+    "email": "info@luvtulum.com",
+    "email_source": "homepage-scrape",
+    "intent_signals": [],
+    "amenity_gaps": [
+      "no-glamping-tents"
+    ],
+    "contacted": "no",
+    "bigin_lead_id": "",
+    "location": "Tulum",
+    "business_name_clean": "LUV Tulum - Where Time Slows Life Begins",
+    "template": "template-3-instagram-gap"
+  },
+  {
+    "business_name": "Amansala Yoga & Wellness Resort",
+    "website_url": "https://www.amansala.com/",
+    "source": "google-maps-search",
+    "language": "BOTH",
+    "business_type": "hotel-resort",
+    "domain": "amansala.com",
+    "email": "",
+    "email_source": "",
+    "intent_signals": [],
+    "amenity_gaps": [
+      "no-glamping-tents"
+    ],
+    "contacted": "no",
+    "bigin_lead_id": "",
+    "location": "Tulum",
+    "business_name_clean": "Amansala Yoga & Wellness",
+    "template": "template-3-instagram-gap"
+  },
+  {
+    "business_name": "Mezzanine Tulum",
+    "website_url": "https://mezzaninetulum.com/sustainability/",
+    "source": "google-maps-search",
+    "language": "BOTH",
+    "business_type": "eco-hotel",
+    "domain": "mezzaninetulum.com",
+    "email": "",
+    "email_source": "",
+    "intent_signals": [],
+    "amenity_gaps": [
+      "no-glamping-tents"
+    ],
+    "contacted": "no",
+    "bigin_lead_id": "",
+    "location": "Tulum",
+    "business_name_clean": "Mezzanine an Eco Friendly Boutique",
+    "template": "template-3-instagram-gap"
+  },
+  {
+    "business_name": "Glamping Horizonte Maya",
+    "website_url": "https://www.glampinghorizontemaya.com.mx/en",
+    "source": "google-maps-search",
+    "language": "BOTH",
+    "business_type": "glamping-operator",
+    "domain": "glampinghorizontemaya.com.mx",
+    "email": "glampinghorizontemaya@gmail.com",
+    "email_source": "homepage-scrape",
+    "intent_signals": [
+      "has-glamping"
+    ],
+    "amenity_gaps": [],
+    "contacted": "no",
+    "bigin_lead_id": "",
+    "location": "the Yucatan Peninsula",
+    "business_name_clean": "luxury in the jungle - Glamping Horizonte Maya",
+    "template": "template-2-occupancy-pressure"
+  },
+  {
+    "business_name": "Viatura Hacienda Xtojil",
+    "website_url": "https://viaturaunseen.com/",
+    "source": "google-maps-search",
+    "language": "BOTH",
+    "business_type": "glamping-operator",
+    "domain": "viaturaunseen.com",
+    "email": "",
+    "email_source": "",
+    "intent_signals": [
+      "has-glamping"
+    ],
+    "amenity_gaps": [],
+    "contacted": "no",
+    "bigin_lead_id": "",
+    "location": "the Yucatan Peninsula",
+    "business_name_clean": "Viatura Hacienda Xtojil",
+    "template": "template-2-occupancy-pressure"
+  },
+  {
+    "business_name": "IKAL Glamping Tulum",
+    "website_url": "https://www.glampikal.com/",
+    "source": "google-maps-search",
+    "language": "EN",
+    "business_type": "glamping-operator",
+    "domain": "glampikal.com",
+    "email": "",
+    "email_source": "",
+    "intent_signals": [],
+    "amenity_gaps": [],
+    "contacted": "no",
+    "bigin_lead_id": "",
+    "location": "Tulum",
+    "business_name_clean": "IKAL Glamping Tulum",
+    "template": "template-2-occupancy-pressure"
+  },
+  {
+    "business_name": "Encantada Tulum",
+    "website_url": "https://www.encantada.com/",
+    "source": "google-maps-search",
+    "language": "BOTH",
+    "business_type": "boutique-hotel",
+    "domain": "encantada.com",
+    "email": "reservations@encantada.com",
+    "email_source": "homepage-scrape",
+    "intent_signals": [],
+    "amenity_gaps": [
+      "no-glamping-tents"
+    ],
+    "contacted": "no",
+    "bigin_lead_id": "",
+    "location": "Tulum",
+    "business_name_clean": "Encantada Tulum",
+    "template": "template-3-instagram-gap"
+  },
+  {
+    "business_name": "Dune Hotel Tulum",
+    "website_url": "https://dunehoteltulum.com/",
+    "source": "google-maps-search",
+    "language": "BOTH",
+    "business_type": "boutique-hotel",
+    "domain": "dunehoteltulum.com",
+    "email": "ventas@dunetulum.com",
+    "email_source": "homepage-scrape",
+    "intent_signals": [],
+    "amenity_gaps": [
+      "no-glamping-tents"
+    ],
+    "contacted": "no",
+    "bigin_lead_id": "",
+    "location": "Tulum",
+    "business_name_clean": "Boutique",
+    "template": "template-3-instagram-gap"
+  },
+  {
+    "business_name": "La Valise Tulum",
+    "website_url": "https://www.lavalisetulum.com/",
+    "source": "google-maps-search",
+    "language": "BOTH",
+    "business_type": "hotel-resort",
+    "domain": "lavalisetulum.com",
+    "email": "tienda@lavalise.com",
+    "email_source": "homepage-scrape",
+    "intent_signals": [],
+    "amenity_gaps": [
+      "no-glamping-tents"
+    ],
+    "contacted": "no",
+    "bigin_lead_id": "",
+    "location": "Tulum",
+    "business_name_clean": "La Valise Tulum",
+    "template": "template-3-instagram-gap"
+  },
+  {
+    "business_name": "La Zebra Tulum",
+    "website_url": "https://www.lazebratulum.com/",
+    "source": "google-maps-search",
+    "language": "BOTH",
+    "business_type": "hotel-resort",
+    "domain": "lazebratulum.com",
+    "email": "reservations.lazebra@colibriboutiquehotels.com",
+    "email_source": "homepage-scrape",
+    "intent_signals": [],
+    "amenity_gaps": [
+      "no-glamping-tents"
+    ],
+    "contacted": "no",
+    "bigin_lead_id": "",
+    "location": "Tulum",
+    "business_name_clean": "La Zebra",
+    "template": "template-3-instagram-gap"
+  }
+]

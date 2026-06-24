@@ -1,0 +1,26 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+  "model": "z-ai/glm-5.1",
+  "provider": {
+    "zai": {
+      "options": {
+        "baseURL": "http://127.0.0.1:4577/api/coding/paas/v4",
+        "apiKey": "proxy"
+      }
+    },
+    "nvidia": {
+      "options": {
+        "baseURL": "http://127.0.0.1:4578/v1",
+        "apiKey": "proxy"
+      }
+    }
+  },
+  "mcp": {
+    "inkstone": {
+      "type": "local",
+      "command": ["inkstone", "mcp", "--db", "./memory/inkstone.db"],
+      "enabled": true
+    }
+  },
+  "plugin": []
+}

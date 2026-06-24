@@ -1,0 +1,527 @@
+[
+  {
+    "text": "Our",
+    "start": 0.09,
+    "end": 0.19
+  },
+  {
+    "text": "first",
+    "start": 0.19,
+    "end": 0.49
+  },
+  {
+    "text": "glamping",
+    "start": 0.57,
+    "end": 1.03
+  },
+  {
+    "text": "season.",
+    "start": 1.03,
+    "end": 1.45
+  },
+  {
+    "text": "Storm",
+    "start": 1.84,
+    "end": 2.25
+  },
+  {
+    "text": "hit",
+    "start": 2.25,
+    "end": 2.54
+  },
+  {
+    "text": "week",
+    "start": 2.54,
+    "end": 2.93
+  },
+  {
+    "text": "three.",
+    "start": 2.93,
+    "end": 3.55
+  },
+  {
+    "text": "Three",
+    "start": 3.63,
+    "end": 3.75
+  },
+  {
+    "text": "of",
+    "start": 3.75,
+    "end": 3.81
+  },
+  {
+    "text": "our",
+    "start": 3.85,
+    "end": 4.01
+  },
+  {
+    "text": "dome",
+    "start": 4.08,
+    "end": 4.33
+  },
+  {
+    "text": "tents",
+    "start": 4.33,
+    "end": 4.68
+  },
+  {
+    "text": "leaked.",
+    "start": 4.7,
+    "end": 5.36
+  },
+  {
+    "text": "We",
+    "start": 5.55,
+    "end": 5.6
+  },
+  {
+    "text": "refunded",
+    "start": 5.6,
+    "end": 6.07
+  },
+  {
+    "text": "dollar",
+    "start": 6.07,
+    "end": 6.43
+  },
+  {
+    "text": "four",
+    "start": 6.57,
+    "end": 6.69
+  },
+  {
+    "text": "200",
+    "start": 6.81,
+    "end": 7.37
+  },
+  {
+    "text": "in",
+    "start": 7.37,
+    "end": 7.5
+  },
+  {
+    "text": "bookings",
+    "start": 7.5,
+    "end": 7.93
+  },
+  {
+    "text": "that",
+    "start": 8.3,
+    "end": 8.31
+  },
+  {
+    "text": "night.",
+    "start": 8.32,
+    "end": 8.85
+  },
+  {
+    "text": "The",
+    "start": 8.85,
+    "end": 9.05
+  },
+  {
+    "text": "reviews",
+    "start": 9.05,
+    "end": 9.53
+  },
+  {
+    "text": "never",
+    "start": 9.53,
+    "end": 9.59
+  },
+  {
+    "text": "recovered.",
+    "start": 10.1,
+    "end": 10.69
+  },
+  {
+    "text": "One",
+    "start": 10.69,
+    "end": 10.87
+  },
+  {
+    "text": "guest",
+    "start": 10.92,
+    "end": 11.23
+  },
+  {
+    "text": "posted",
+    "start": 11.23,
+    "end": 11.44
+  },
+  {
+    "text": "photos",
+    "start": 12.03,
+    "end": 12.16
+  },
+  {
+    "text": "of",
+    "start": 12.16,
+    "end": 12.21
+  },
+  {
+    "text": "their",
+    "start": 12.33,
+    "end": 12.48
+  },
+  {
+    "text": "soaked",
+    "start": 12.48,
+    "end": 12.8
+  },
+  {
+    "text": "sleeping",
+    "start": 12.89,
+    "end": 13.41
+  },
+  {
+    "text": "bag.",
+    "start": 13.41,
+    "end": 13.86
+  },
+  {
+    "text": "Another",
+    "start": 13.86,
+    "end": 14.2
+  },
+  {
+    "text": "said",
+    "start": 14.62,
+    "end": 14.69
+  },
+  {
+    "text": "woke",
+    "start": 14.69,
+    "end": 14.99
+  },
+  {
+    "text": "up",
+    "start": 14.99,
+    "end": 15.08
+  },
+  {
+    "text": "in",
+    "start": 15.14,
+    "end": 15.24
+  },
+  {
+    "text": "a",
+    "start": 15.32,
+    "end": 15.36
+  },
+  {
+    "text": "puddle",
+    "start": 15.36,
+    "end": 15.81
+  },
+  {
+    "text": "at",
+    "start": 15.81,
+    "end": 15.88
+  },
+  {
+    "text": "3",
+    "start": 15.95,
+    "end": 15.97
+  },
+  {
+    "text": "a.m.",
+    "start": 16.26,
+    "end": 16.77
+  },
+  {
+    "text": "We",
+    "start": 16.77,
+    "end": 16.92
+  },
+  {
+    "text": "spent",
+    "start": 16.92,
+    "end": 17.28
+  },
+  {
+    "text": "the",
+    "start": 17.31,
+    "end": 17.53
+  },
+  {
+    "text": "rest",
+    "start": 17.53,
+    "end": 17.76
+  },
+  {
+    "text": "of",
+    "start": 17.93,
+    "end": 17.95
+  },
+  {
+    "text": "the",
+    "start": 17.95,
+    "end": 18.36
+  },
+  {
+    "text": "season",
+    "start": 18.36,
+    "end": 18.87
+  },
+  {
+    "text": "fighting",
+    "start": 18.87,
+    "end": 19.23
+  },
+  {
+    "text": "bad",
+    "start": 19.37,
+    "end": 19.48
+  },
+  {
+    "text": "reviews",
+    "start": 19.61,
+    "end": 19.98
+  },
+  {
+    "text": "instead",
+    "start": 19.98,
+    "end": 20.47
+  },
+  {
+    "text": "of",
+    "start": 20.47,
+    "end": 20.61
+  },
+  {
+    "text": "getting",
+    "start": 20.61,
+    "end": 20.72
+  },
+  {
+    "text": "new",
+    "start": 21.12,
+    "end": 21.31
+  },
+  {
+    "text": "bookings.",
+    "start": 21.31,
+    "end": 22.07
+  },
+  {
+    "text": "Cheap",
+    "start": 22.12,
+    "end": 22.38
+  },
+  {
+    "text": "structures",
+    "start": 22.88,
+    "end": 23.13
+  },
+  {
+    "text": "cost",
+    "start": 23.13,
+    "end": 23.41
+  },
+  {
+    "text": "you",
+    "start": 23.41,
+    "end": 23.62
+  },
+  {
+    "text": "twice.",
+    "start": 23.62,
+    "end": 24.18
+  },
+  {
+    "text": "Once",
+    "start": 24.18,
+    "end": 24.41
+  },
+  {
+    "text": "when",
+    "start": 24.41,
+    "end": 24.84
+  },
+  {
+    "text": "you",
+    "start": 24.84,
+    "end": 25.03
+  },
+  {
+    "text": "buy",
+    "start": 25.13,
+    "end": 25.28
+  },
+  {
+    "text": "them",
+    "start": 25.28,
+    "end": 25.52
+  },
+  {
+    "text": "and",
+    "start": 25.61,
+    "end": 25.72
+  },
+  {
+    "text": "again",
+    "start": 25.85,
+    "end": 26.01
+  },
+  {
+    "text": "when",
+    "start": 26.09,
+    "end": 26.33
+  },
+  {
+    "text": "they",
+    "start": 26.38,
+    "end": 26.62
+  },
+  {
+    "text": "fail.",
+    "start": 26.64,
+    "end": 27
+  },
+  {
+    "text": "When",
+    "start": 27.34,
+    "end": 27.41
+  },
+  {
+    "text": "we",
+    "start": 27.41,
+    "end": 27.55
+  },
+  {
+    "text": "replace",
+    "start": 27.55,
+    "end": 27.94
+  },
+  {
+    "text": "them",
+    "start": 28.03,
+    "end": 28.29
+  },
+  {
+    "text": "with",
+    "start": 28.37,
+    "end": 28.6
+  },
+  {
+    "text": "four",
+    "start": 28.6,
+    "end": 28.63
+  },
+  {
+    "text": "season",
+    "start": 29.14,
+    "end": 29.3
+  },
+  {
+    "text": "geometric",
+    "start": 29.3,
+    "end": 29.91
+  },
+  {
+    "text": "structures,",
+    "start": 29.96,
+    "end": 30.81
+  },
+  {
+    "text": "marine",
+    "start": 31.07,
+    "end": 31.2
+  },
+  {
+    "text": "grade",
+    "start": 31.29,
+    "end": 31.59
+  },
+  {
+    "text": "canvas,",
+    "start": 31.59,
+    "end": 32.19
+  },
+  {
+    "text": "five-year",
+    "start": 32.2,
+    "end": 32.68
+  },
+  {
+    "text": "warranty,",
+    "start": 33.04,
+    "end": 33.63
+  },
+  {
+    "text": "clarestree",
+    "start": 33.71,
+    "end": 34.28
+  },
+  {
+    "text": "ventilation,",
+    "start": 34.8,
+    "end": 35.42
+  },
+  {
+    "text": "our",
+    "start": 35.42,
+    "end": 35.64
+  },
+  {
+    "text": "weather",
+    "start": 35.64,
+    "end": 36.16
+  },
+  {
+    "text": "anxiety",
+    "start": 36.16,
+    "end": 36.76
+  },
+  {
+    "text": "disappeared.",
+    "start": 36.76,
+    "end": 37.68
+  },
+  {
+    "text": "Completely.",
+    "start": 37.77,
+    "end": 38.73
+  },
+  {
+    "text": "Don't",
+    "start": 38.73,
+    "end": 39.11
+  },
+  {
+    "text": "let",
+    "start": 39.11,
+    "end": 39.17
+  },
+  {
+    "text": "a",
+    "start": 39.17,
+    "end": 39.52
+  },
+  {
+    "text": "single",
+    "start": 39.52,
+    "end": 39.93
+  },
+  {
+    "text": "storm",
+    "start": 39.93,
+    "end": 40.33
+  },
+  {
+    "text": "define",
+    "start": 40.33,
+    "end": 40.76
+  },
+  {
+    "text": "your",
+    "start": 40.8,
+    "end": 40.85
+  },
+  {
+    "text": "season.",
+    "start": 41.31,
+    "end": 41.92
+  }
+]

@@ -1,0 +1,16 @@
+{
+  "body": {
+    "from": {
+      "email": "sales@enchantents.com",
+      "name": "Enchantents"
+    },
+    "to": [
+      {
+        "email": "changizin@gmail.com"
+      }
+    ],
+    "subject": "Test Email from Enchantents",
+    "content": "<p>This is a test email from the Enchantents sales system. If you receive this, the Bigin email integration is working correctly.</p>",
+    "mail_format": "html"
+  }
+}

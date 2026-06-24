@@ -1,0 +1,117 @@
+---
+title: An Open Source Agent That Rewrites Its Own Skills Just Hit #1 on GitHub
+author: Jai Rod
+date: 2026-04-24
+category: AI Agents
+tags: [hermes-agent, nousresearch, self-evolving, open-source, generic-agent, skills]
+status: draft
+kaizen-report: 2026-04-24
+---
+
+<p>Hermes-agent from NousResearch hit 114K+ GitHub stars and #1 trending last week. The headline feature: an agent that grows its own skills by rewriting and updating them based on experience. No human curation needed.</p>
+
+<p>My first reaction was skepticism. Agents that modify their own behavior sounds like a recipe for hallucinated capabilities and degraded performance over time. Then I looked at the implementation. It's not magic. It's actually well-engineered. And the companion project, GenericAgent (6.7K stars), achieves something I didn't think was possible: 6x less token consumption through a pattern they call "seed-and-grow."</p>
+
+<h2>How Self-Evolving Skills Actually Work</h2>
+
+<p>The "self-evolving skills" framing is marketing. What Hermes actually does is more practical and more interesting.</p>
+
+<p>Each skill is a markdown file (they call it a SKILL.md). The agent reads the skill, executes it, and then evaluates its own performance. If the execution revealed a gap in the skill description (a missing edge case, an unclear instruction, an outdated approach), the agent rewrites the skill file.</p>
+
+<pre><code># Example skill evolution
+# Version 1 (human-written)
+## Deploy to Production
+Run `npm run build` then `npm run deploy`.
+
+# Version 2 (agent-rewritten after failed deployment)
+## Deploy to Production
+1. Run `npm run build`
+2. If build fails with TypeScript errors, check tsconfig.json
+   for strict mode settings before retrying
+3. Run `npm run deploy`
+4. Verify deployment by checking the health endpoint:
+   `curl https://api.example.com/health`
+5. If health check fails, rollback with `npm run rollback`
+</code></pre>
+
+<p>The skill got better because the agent hit a failure mode that the original skill didn't account for. Instead of just failing and moving on, it updated the skill so the next execution avoids the same trap.</p>
+
+<p>This is not the agent rewriting its own code. It's the agent maintaining a knowledge base of operational procedures. Think of it as runbook automation that actually stays current.</p>
+
+<h2>The Seed-and-Grow Pattern</h2>
+
+<p>GenericAgent's contribution is the "seed-and-grow" pattern. And the 6x token reduction claim is real, with a caveat.</p>
+
+<p>Traditional agent approach: stuff everything into the system prompt. Every capability, every instruction, every edge case handler. Your system prompt is 20K tokens before the agent does anything useful.</p>
+
+<p>Seed-and-grow approach: start with a minimal seed prompt (~2K tokens). The agent loads skills on demand based on the task. Only the relevant skills are in context at any given time.</p>
+
+<pre><code># Traditional: all skills loaded always
+system_prompt = base_instructions + skill_1 + skill_2 +
+                skill_3 + ... + skill_20  # ~20K tokens
+
+# Seed-and-grow: load on demand
+seed_prompt = base_instructions + skill_loader  # ~2K tokens
+# Agent loads skill_5 when needed: +1K tokens
+# Agent loads skill_12 when needed: +1K tokens
+# Total for a task that uses 2 skills: ~4K tokens
+</code></pre>
+
+<p>The 6x number comes from the ratio: 20K tokens (all skills) vs 4K tokens (two skills on demand). Your actual savings depend on how many skills you have and how many any single task needs.</p>
+
+<p>In my multi-agent setup with ~15 skills, the average task uses 2-3 skills. Seed-and-grow cuts my per-task context from ~25K to ~5K tokens. That's a real 5x reduction. Close enough to their 6x claim.</p>
+
+<h2>Why This Matters for Production Agents</h2>
+
+<p>If you're running agents in production, you have two problems: context window limits and cost. Self-evolving skills address both.</p>
+
+<p><strong>Context window:</strong> As your agent gains capabilities, the skill library grows. With traditional approaches, you hit context limits fast. With on-demand loading, you can have 100 skills and still only use a fraction of your context window per task.</p>
+
+<p><strong>Cost:</strong> Every token in your system prompt is processed on every request. If 80% of your system prompt is irrelevant to the current task, you're burning money. On-demand skill loading means you only pay for what you use.</p>
+
+<p><strong>Maintenance:</strong> Skills that self-update based on real execution feedback stay accurate. Human-maintained runbooks decay. I have shell scripts from six months ago that reference deprecated APIs. The scripts didn't update themselves. Hermes skills would have.</p>
+
+<h2>The Risks Nobody Is Talking About</h2>
+
+<p>Here's where I push back on the hype.</p>
+
+<p><strong>Skill drift:</strong> If an agent rewrites a skill based on one bad experience, the rewrite might overfit to that edge case. The skill gets worse for normal cases while optimizing for the outlier. You need some mechanism to evaluate skill quality over time, not just after a single execution.</p>
+
+<p><strong>Compounding errors:</strong> A badly rewritten skill leads to bad executions, which lead to more bad rewrites. The error compounds. Without human checkpoints, a skill can drift far from its original intent.</p>
+
+<p><strong>Hidden dependencies:</strong> Skills reference each other. Rewriting skill A might break assumptions that skill B depends on. In a self-evolving system, these dependencies are implicit and untracked. Changes ripple in unpredictable ways.</p>
+
+<p>The solution isn't to abandon self-evolving skills. It's to add guardrails: version control for skills, human review of rewrites, and regression testing. NousResearch knows this. The README mentions all three. But the hype cycle doesn't mention any of them.</p>
+
+<h2>What I'm Actually Using This For</h2>
+
+<p>I've been experimenting with the seed-and-grow pattern in my own agent setup. Not the full Hermes framework, just the skill loading pattern.</p>
+
+<p>Results so far:</p>
+<ul>
+<li>Token usage dropped ~40% across my daily agent workflows</li>
+<li>Agent response quality stayed the same (no surprise, we just removed irrelevant context)</li>
+<li>Skill maintenance is easier because each skill is a self-contained file</li>
+<li>Onboarding new capabilities is faster: write a skill file, drop it in the directory, done</li>
+</ul>
+
+<p>I'm not using the self-evolving rewrite feature yet. I want to see more evidence that skill drift is manageable at scale. The pattern is sound. The execution needs more production testing.</p>
+
+<h2>The Bigger Picture</h2>
+
+<p>Hermes-agent hitting #1 on GitHub tells me something about where the AI agent ecosystem is heading. People want agents that improve themselves. They're tired of manually curating prompts and maintaining static instruction sets.</p>
+
+<p>The seed-and-grow pattern is the real innovation here, more than the self-evolving part. On-demand capability loading solves a fundamental problem with production agents: you can't fit everything in context, and you shouldn't try.</p>
+
+<p>Watch this space. The skill evolution pattern is going to show up in every major agent framework within six months. Some implementations will be good. Most will be hype. The ones that solve the drift problem without human review will win.</p>
+
+<h2>FAQ</h2>
+
+<p><strong>Is Hermes-agent production-ready?</strong></p>
+<p>The skill loading pattern is solid. The self-evolving feature is experimental. I'd use the seed-and-grow architecture in production but hold off on auto-rewrites until you have a review pipeline for skill changes.</p>
+
+<p><strong>How does this compare to Claude Code's skills system?</strong></p>
+<p>Similar concept, different execution. Claude Code loads skills from a directory on demand. Hermes adds the auto-rewrite layer. If you're already using Claude Code's skill system, the seed-and-grow pattern is basically what you already have.</p>
+
+<p><strong>Can I use seed-and-grow without Hermes?</strong></p>
+<p>Absolutely. The pattern is architecture-level, not framework-specific. Create skill files, load them on demand based on task classification, and you get most of the benefit without the framework dependency. The GenericAgent repo has a minimal implementation worth studying.</p>

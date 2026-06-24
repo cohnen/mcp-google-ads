@@ -1,0 +1,28 @@
+# Podcast Radar — NatureShares
+# Maps ICP pain language to search queries for discovering relevant podcast episodes.
+# Targets impact investors, crypto-native buyers, fractional real estate seekers.
+
+brand: natureshares
+tenant: natureshares
+language_mines_path: businesses/natureshares/brand/language-mines.md
+output_dir: businesses/natureshares/research/podcast-radar
+landing_page: https://natureshares.lat
+
+search_queries:
+  - query: "fractional real estate investment liquidity podcast 2026"
+    pain_category: "Investment Liquidity Fear"
+
+  - query: "conservation impact investing verified podcast"
+    pain_category: "Conservation Trust Gap"
+
+  - query: "tokenized real estate passive income blockchain"
+    pain_category: "Passive Income Uncertainty"
+
+  - query: "real world asset tokenization security token 2026"
+    pain_category: "Tokenization Confusion"
+
+max_episode_age_days: 90
+min_duration_seconds: 600
+max_episodes_per_run: 2
+min_channel_subscribers: 5000
+processed_file: businesses/natureshares/research/podcast-radar/processed.json

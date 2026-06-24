@@ -1,0 +1,21 @@
+{
+  "id": "thegptshop-ceo",
+  "name": "GPTShop CEO",
+  "workspace": "/Users/clawdbot/thegptshop",
+  "model": {
+    "primary": "opencodezen/big-pickle",
+    "fallbacks": [
+      "zai/glm-4.7",
+      "google/gemini-2.5-flash",
+      "nvidia/moonshotai/kimi-k2.5"
+    ]
+  },
+  "identity": {
+    "name": "GPTShop CEO",
+    "theme": "business",
+    "emoji": "🏪"
+  },
+  "tools": {
+    "profile": "full"
+  }
+}

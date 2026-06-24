@@ -1,0 +1,165 @@
+{
+  "last_updated": "2026-03-11T02:10:00Z",
+  "signals": [
+    {
+      "timestamp": "2026-03-11T02:10:00Z",
+      "source": "external/web",
+      "headline": "The OpenClaw Clone Wars: 8 AI Agent Tools competing to run your computer",
+      "why_it_matters": "Competitive landscape emerging — Nanobot (lightweight agents) vs OpenClaw (multi-agent ecosystem). Shows market validation but also differentiation pressure needed.",
+      "suggested_action": "Position OpenClaw's strength: orchestrating multi-agent hierarchies vs single-purpose scripts. Highlight 100+ AgentSkills ecosystem.",
+      "project": "aiwithjai"
+    },
+    {
+      "timestamp": "2026-03-11T02:10:00Z",
+      "source": "external/web",
+      "headline": "Instagram and LinkedIn confirmed as top platforms for infographics — 55% of marketers create them more than any other visual media",
+      "why_it_matters": "2026 DemandSage data validates LinkedGraphix niche. LinkedIn + Instagram = 62% content creators using infographics 2x/week. Market timing perfect.",
+      "suggested_action": "Accelerate LinkedGraphix production — target LinkedIn B2B audience with carousel infographics, leverage algorithmic dwell-time boost",
+      "project": "linkedgraphix"
+    },
+    {
+      "timestamp": "2026-03-11T02:10:00Z",
+      "source": "external/web",
+      "headline": "Qatar shatters tourism records with 5.1M visitors — launches robust 2026 events calendar",
+      "why_it_matters": "Brouq 2026 desert glamping runs through February 10, Hospitality Qatar exhibition Oct 12-14. Market validation + procurement windows open.",
+      "suggested_action": "Research Hospitality Qatar 2026 exhibitor list — identify hospitality/glamping buyers before October. Time outreach to Brouq operators.",
+      "project": "nomadixgear"
+    },
+    {
+      "timestamp": "2026-03-11T02:10:00Z",
+      "source": "internal/chief-of-staff",
+      "headline": "Paperclip installed and running — agent orchestration layer operational at localhost:3100",
+      "why_it_matters": "New system component online. Paperclip = company, OpenClaw = employees. Can now set org structure, budgets, goals, and delegate tasks via UI.",
+      "suggested_action": "Configure OpenClaw agents to send heartbeats to Paperclip, define org structure, test agent delegation through UI",
+      "project": "aiwithjai"
+    },
+    {
+      "timestamp": "2026-03-11T02:10:00Z",
+      "source": "internal/chief-of-staff",
+      "headline": "X Feed Pulse delivery fixed + timeout increased — intel feeds now routing to Discord #chief-of-staff",
+      "why_it_matters": "Critical intel feeds (X Feed Pulse, World Pulse AM) were running but silently discarded. Fixed delivery to Discord, increased timeout to 10min. Monitoring now operational.",
+      "suggested_action": "Audit all cron jobs for delivery destination — any job without announce/channel is a silent zombie",
+      "project": "aiwithjai"
+    },
+    {
+      "timestamp": "2026-03-10T22:03:00Z",
+      "source": "external/web",
+      "headline": "Shenzhen subsidizes OpenClaw AI ecosystem despite Beijing security warnings",
+      "why_it_matters": "Chinese government backing OpenClaw despite central government security concerns. Shows ecosystem's perceived economic value. Opens geopolitical angle for OpenClaw content.",
+      "suggested_action": "Track how Shenzhen implementation unfolds — security vs. innovation tension is story gold for AI governance angle",
+      "project": "aiwithjai"
+    },
+    {
+      "timestamp": "2026-03-10T22:03:00Z",
+      "source": "external/web",
+      "headline": "2026 LinkedIn algorithm confirmed: dwell time + authority trump engagement volume",
+      "why_it_matters": "Metricool and Brandformula both reporting 2026 shift away from likes/comments toward dwell time and authority. Carousels with structured content still strongest format.",
+      "suggested_action": "Optimize LinkedGraphix carousel production for dwell time — longer, scrollable content wins over quick visual hits",
+      "project": "linkedgraphix"
+    },
+    {
+      "timestamp": "2026-03-10T22:03:00Z",
+      "source": "external/web",
+      "headline": "Qatar World Cup hotel overcapacity problem continues — some hotels shutting down, tourism minimal",
+      "why_it_matters": "Reddit reports post-World Cup struggle: hotels closing, plans halted, tourism minimal despite Saudi numbers. Nomadixgear turnkey glamping solves idle infrastructure problem.",
+      "suggested_action": "Position Octagome/Hexagome as hotel-revitalization play for underutilized Qatar properties — already built, we make it profitable",
+      "project": "nomadixgear"
+    },
+    {
+      "timestamp": "2026-03-10T22:03:00Z",
+      "source": "internal/chief-of-staff",
+      "headline": "Model routing design flaw exposed — heartbeat crons fail without explicit model specification",
+      "why_it_matters": "Chief Heartbeat cron hit 553+ errors because it relied on default model routing, which drifted into paid Anthropic API. No graceful fallback to free models.",
+      "suggested_action": "Implement explicit model routing policy: heartbeats on gemini-2.5-flash, routine crons on gemini-2.0-flash-lite",
+      "project": "aiwithjai"
+    },
+    {
+      "timestamp": "2026-03-10T06:18:00Z",
+      "source": "external/web",
+      "headline": "OpenClaw hits Wikipedia + DigitalOcean 1-Click Deploy — mainstream traction accelerating",
+      "why_it_matters": "Project graduating from niche tool to recognized infrastructure. Wikipedia entry + DigitalOcean partnership signals enterprise readiness. Security-hardened image available.",
+      "suggested_action": "Position OpenClaw content for broader audience — include setup tutorials, highlight 100+ AgentSkills ecosystem",
+      "project": "aiwithjai"
+    },
+    {
+      "timestamp": "2026-03-10T06:18:00Z",
+      "source": "external/web",
+      "headline": "LinkedIn PDF carousels confirmed strongest organic format for 2026 — dwell time algorithm boost",
+      "why_it_matters": "LinkedGraphix core format validated by multiple 2026 guides. Carousels increase dwell time → algorithm favor. Hook + breakdown + CTA structure is winning pattern.",
+      "suggested_action": "Double down on carousel production for LinkedGraphix — test hook variations, document engagement lift",
+      "project": "linkedgraphix"
+    },
+    {
+      "timestamp": "2026-03-10T06:18:00Z",
+      "source": "external/web",
+      "headline": "Qatar shatters tourism records: 5.1M visitors, Hospitality Qatar exhibition Oct 12-14 2026",
+      "why_it_matters": "Tourism momentum + major industry event creates window for Nomadixgear outreach. HORECA exhibition = direct access to hospitality decision-makers.",
+      "suggested_action": "Research Hospitality Qatar 2026 exhibitor list — identify glamping/luxury accommodation buyers before October",
+      "project": "nomadixgear"
+    },
+    {
+      "timestamp": "2026-03-10T06:18:00Z",
+      "source": "internal/chief-of-staff",
+      "headline": "Bigin MCP wrapper created — Nomadixgear CRM now accessible via standardized tool interface",
+      "why_it_matters": "Eliminates raw API complexity for Zoho Bigin. Sub-agents can now call ./tools/bigin-mcp.sh with structured args. Reduces integration friction to near-zero.",
+      "suggested_action": "Test wrapper against live Bigin endpoint, then enable for nomadix-po and leads agents",
+      "project": "nomadixgear"
+    },
+    {
+      "timestamp": "2026-03-09T23:11:00Z",
+      "source": "external/web",
+      "headline": "OpenClaw gains Wikipedia entry + viral Medium article discusses security risks of autonomous AI agents",
+      "why_it_matters": "Project is moving into mainstream awareness. Medium article highlights security concerns — good framing for our own security-first approach.",
+      "suggested_action": "Position OpenClaw content around security best practices — isolation, permission reviews, skill vetting",
+      "project": "aiwithjai"
+    },
+    {
+      "timestamp": "2026-03-09T23:11:00Z",
+      "source": "external/web",
+      "headline": "Doha designated GCC Tourism Capital 2026 — major hospitality infrastructure investment wave",
+      "why_it_matters": "Qatar government doubling down on tourism through 2026. Opens procurement opportunities for premium glamping/hospitality vendors.",
+      "suggested_action": "Prioritize outreach to Qatar tourism decision-makers — Our Habitas/Ennismore expansion angle",
+      "project": "nomadixgear"
+    },
+    {
+      "timestamp": "2026-03-09T23:11:00Z",
+      "source": "external/web",
+      "headline": "Qatar Brouq desert glamping experience active through February 2026",
+      "why_it_matters": "Live proof-of-concept for glamping in Qatar desert market. Competitor reference for positioning Octagome/Hexagome as turnkey solution.",
+      "suggested_action": "Analyze Brouq guest experience for content inspiration — our tents solve X problems they're struggling with",
+      "project": "nomadixgear"
+    },
+    {
+      "timestamp": "2026-03-09T23:11:00Z",
+      "source": "internal/chief-of-staff",
+      "headline": "Discord token invalidated by 1000+ rapid reconnects — single-point-of-failure exposed",
+      "why_it_matters": "When Discord goes down, all Discord agents lose comms. Token reset required manual intervention. No auto-recovery.",
+      "suggested_action": "Design fallback routing (WhatsApp/Telegram) for critical alerts when Discord fails",
+      "project": "aiwithjai"
+    },
+    {
+      "timestamp": "2026-03-09T23:11:00Z",
+      "source": "internal/nomadixgear",
+      "headline": "Simaisma $5B Qatar development confirmed sub-developers: FTG Development & Dar Global",
+      "why_it_matters": "Direct contacts now available for $5B glamping/hospitality project. FTG and Dar Global have authority to purchase. Clearer path than approaching decision-makers who need approvals.",
+      "suggested_action": "Outreach priority 1: FTG Development + Dar Global — Simaisma sub-developers with purchasing power",
+      "project": "nomadixgear"
+    },
+    {
+      "timestamp": "2026-03-09T15:01:00Z",
+      "source": "internal/chief-of-staff",
+      "headline": "TenacitOS mission control deployed at localhost:3000 — replaces useless dashboard",
+      "why_it_matters": "Production-ready control center (674 GitHub stars, active development). Full capabilities: agent dashboard, cron manager, memory browser, file editor.",
+      "suggested_action": "Test all TenacitOS features, then deprecate old port 3000 dashboard",
+      "project": "aiwithjai"
+    },
+    {
+      "timestamp": "2026-03-09T15:01:00Z",
+      "source": "internal/chief-of-staff",
+      "headline": "Buzz agent deployed to replace Muse for social media — Echo writer workspace ready",
+      "why_it_matters": "Social media architecture live. Buzz handles posting, Echo handles content creation. Both share Discord channel 1473666004570607777.",
+      "suggested_action": "Test Buzz response in Discord channel 1473666004570607777, then create Echo agent via Archie",
+      "project": "aiwithjai"
+    }
+  ]
+}

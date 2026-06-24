@@ -1,0 +1,116 @@
+{
+  "steve@sylvansport.com": {
+    "email": "steve@sylvansport.com",
+    "name": "Steve Conley",
+    "first_contact": "2026-02-20",
+    "last_contact": "2026-02-24",
+    "total_emails_sent": 5,
+    "total_emails_received": 3,
+    "replies_received": 2,
+    "subjects": [
+      "SylvanSport Partnership - Fabric Sourcing",
+      "Re: SylvanSport Partnership - Fabric Sourcing",
+      "Meeting follow-up: Feb 26 call"
+    ],
+    "tags": [
+      "partner"
+    ],
+    "health_score": 96.0,
+    "recency_score": 100.0,
+    "frequency_score": 92.0,
+    "reciprocity_score": 92.0,
+    "value_score": 100,
+    "total_interactions": 8,
+    "days_since_contact": 2
+  },
+  "patrick@sylvansport.com": {
+    "email": "patrick@sylvansport.com",
+    "name": "Patrick Kennedy",
+    "first_contact": "2026-02-22",
+    "last_contact": "2026-02-21",
+    "total_emails_sent": 3,
+    "total_emails_received": 2,
+    "replies_received": 1,
+    "subjects": [
+      "Fabric specs request",
+      "Re: Fabric specs request"
+    ],
+    "tags": [
+      "team"
+    ],
+    "health_score": 87.3,
+    "recency_score": 100.0,
+    "frequency_score": 80.0,
+    "reciprocity_score": 86.7,
+    "value_score": 80,
+    "total_interactions": 5,
+    "days_since_contact": 5
+  },
+  "customer@example.com": {
+    "email": "customer@example.com",
+    "name": "John Smith",
+    "first_contact": "2026-01-15",
+    "last_contact": "2026-01-20",
+    "total_emails_sent": 2,
+    "total_emails_received": 1,
+    "replies_received": 0,
+    "subjects": [
+      "Tent order inquiry"
+    ],
+    "tags": [
+      "customer"
+    ],
+    "health_score": 59.2,
+    "recency_score": 70.7,
+    "frequency_score": 60.0,
+    "reciprocity_score": 0.0,
+    "value_score": 100,
+    "total_interactions": 3,
+    "days_since_contact": 37
+  },
+  "prospect@example.com": {
+    "email": "prospect@example.com",
+    "name": "Jane Doe",
+    "first_contact": "2026-02-01",
+    "last_contact": "2026-02-01",
+    "total_emails_sent": 1,
+    "total_emails_received": 0,
+    "replies_received": 0,
+    "subjects": [
+      "Partnership inquiry"
+    ],
+    "tags": [
+      "prospect"
+    ],
+    "health_score": 49.4,
+    "recency_score": 84.5,
+    "frequency_score": 40.0,
+    "reciprocity_score": 0.0,
+    "value_score": 60,
+    "total_interactions": 1,
+    "days_since_contact": 25
+  },
+  "friend@example.com": {
+    "email": "friend@example.com",
+    "name": "Mike Johnson",
+    "first_contact": "2026-02-10",
+    "last_contact": "2026-02-10",
+    "total_emails_sent": 2,
+    "total_emails_received": 2,
+    "replies_received": 1,
+    "subjects": [
+      "Coffee catchup?",
+      "Re: Coffee catchup?"
+    ],
+    "tags": [
+      "personal"
+    ],
+    "health_score": 78.8,
+    "recency_score": 92.7,
+    "frequency_score": 70.0,
+    "reciprocity_score": 100.0,
+    "value_score": 50,
+    "total_interactions": 4,
+    "days_since_contact": 16
+  }
+}

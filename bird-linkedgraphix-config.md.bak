@@ -1,0 +1,68 @@
+# Bird CLI Configuration for @LinkedGraphix
+**Account**: @LinkedGraphix (1597076852451037184)
+**Status**: ✅ Ready to configure
+**Updated**: 2026-02-03
+
+---
+
+## Authentication
+
+### Credentials
+```json
+{
+  "auth_token": "e71c560f75f59f115ef3ad8937b8e043d4e36713",
+  "ct0": "e8c2344f68d3851ee0e78586528e0e26354f976576d8dec8bd2ca3fc55521ff6f1cedcf2d7a4b41846f9d4718fe3b0eb93e2f14fecab2c341293c01e8e9fb6c7476e0c30b0ce40428794ea8c17ef7b51"
+}
+```
+
+### How to Use
+```bash
+# Save config file
+cat > ~/.bird-linkedgraphix.json << 'EOF'
+{
+  "auth_token": "e71c560f75f59f115ef3ad8937b8e043d4e36713",
+  "ct0": "e8c2344f68d3851ee0e78586528e0e26354f976576d8dec8bd2ca3fc55521ff6f1cedcf2d7a4b41846f9d4718fe3b0eb93e2f14fecab2c341293c01e8e9fb6c7476e0c30b0ce40428794ea8c17ef7b51"
+}
+EOF
+
+# Use for posting
+bird post "Your tweet here" --config ~/.bird-linkedgraphix.json
+```
+
+---
+
+## Test Commands
+
+### Verify Account
+```bash
+bird whoami --auth-token "e71c560f75f59f115ef3ad8937b8e043d4e36713" --ct0 "e8c2344f68d3851ee0e78586528e0e26354f976576d8dec8bd2ca3fc55521ff6f1cedcf2d7a4b41846f9d4718fe3b0eb93e2f14fecab2c341293c01e8e9fb6c7476e0c30b0ce40428794ea8c17ef7b51"
+```
+
+### Post First Tweet
+```bash
+bird post "Tired of spending 2 hours on Canva? Turn your next LinkedIn post into a professional infographic in seconds with LinkedGraphix. #LinkedIn #Infographic #AI #Productivity #Marketing #SaaS" --config ~/.bird-linkedgraphix.json
+```
+
+### Post Thread
+```bash
+bird post "First tweet..." --config ~/.bird-linkedgraphix.json
+bird post "Second tweet..." --config ~/.bird-linkedgraphix.json
+bird post "Third tweet..." --config ~/.bird-linkedgraphix.json
+```
+
+---
+
+## Notes
+
+**Credentials source**: TOOLS.md in clawd workspace
+**Account verified**: @LinkedGraphix (1597076852451037184)
+
+**Next steps**:
+1. I'll set up this config file when you return
+2. Test posting with first tweet from batch
+3. Configure automatic posting (if needed)
+
+---
+
+*Config created: 2026-02-03*
+*Status: Ready to activate*

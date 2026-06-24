@@ -1,0 +1,5 @@
+{
+  "type": "error",
+  "message": "mktg-x fetch failed: Both authToken and ct0 cookies are required",
+  "suggestion": "check MKTG_X_AUTH_TOKEN via `mktg doctor`, or paste the tweet text directly"
+}

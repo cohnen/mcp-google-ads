@@ -1,0 +1,63 @@
+{
+  "agent": "Nomadix",
+  "timestamp": "2026-02-19T03:44:05Z",
+  "leads": {
+    "new": 0,
+    "dormant": 45,
+    "total_clients": 58
+  },
+  "bookkeeping": {
+    "latest_transaction": "2026-02-17",
+    "amount": "MXN 5,776.00",
+    "vendor": "Distribuidora ACEROS COATEPEC",
+    "description": "Steel materials for tent manufacturing (30 pieces)",
+    "paid": true,
+    "days_since_last": 1
+  },
+  "subtasks": {
+    "stalled": 1,
+    "stalled_task": "Create PO from supplier message - PARSING since 2026-02-17",
+    "owner": "manufacturing-supervisor",
+    "pending": "Await Jairo confirmation on PO structure"
+  },
+  "active_projects": [
+    "manufacturing-po",
+    "zoho-books-receipts",
+    "bookkeeper",
+    "inventory"
+  ],
+  "priority": "Follow up on Steve Conley (SylvanSport) OEM inquiry - draft response ready, send to sconley@sylvansport.com",
+  "recent_leads": [
+    {
+      "name": "Steve Conley",
+      "company": "SylvanSport",
+      "stage": "Primer contacto",
+      "contact_id": "5384248000001226036",
+      "deal_id": "5384248000001228014",
+      "last_updated": "2026-01-28",
+      "opportunity": "OEM manufacturing partnership - USD revenue potential",
+      "status": "Awaiting response to initial inquiry"
+    },
+    {
+      "name": "LJS Chichikan",
+      "last_updated": "2026-01-28",
+      "days_inactive": 21
+    },
+    {
+      "name": "Shannon Gongora",
+      "last_updated": "2026-12-15",
+      "days_inactive": 65
+    }
+  ],
+  "dormant_lead_breakdown": {
+    ">7 days": 45,
+    ">30 days": 41,
+    ">60 days": 20
+  },
+  "recommendations": [
+    "Re-engage 45 dormant leads with targeted follow-up campaign",
+    "Send Steve Conley response draft - high-priority OEM opportunity",
+    "Resolve stalled PO task with manufacturing-supervisor",
+    "Review bookkeeping - only 1 transaction in last 3 days (normal for Feb)"
+  ]
+}

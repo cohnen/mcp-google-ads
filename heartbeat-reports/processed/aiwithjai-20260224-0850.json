@@ -1,0 +1,40 @@
+{
+  "agent": "AIwithJai",
+  "timestamp": "2026-02-24T08:50:00-06:00",
+  "status": "No urgent items",
+  "day": "Tuesday",
+  "checks": {
+    "memory_flush": {
+      "status": "completed",
+      "output": "Indexed 11 chunks, 78 nodes, 67 edges"
+    },
+    "tasks": {
+      "content_calendar": "IN_PROGRESS",
+      "newsletter_draft": "PENDING",
+      "youtube_ideas": "PENDING",
+      "engagement_check": "PENDING"
+    },
+    "newsletter": {
+      "is_thursday": false,
+      "due": false,
+      "note": "Newsletter due Thursday, not today"
+    },
+    "content_drafts": {
+      "stale_draft_found": true,
+      "path": "/Users/clawdbot/aiwithjai/content/04-ready/2026-02-20-rise-of-orchestrator.md",
+      "age_days": 4,
+      "recommendation": "Archive or delete stale draft from Feb 20"
+    },
+    "twitter_bookmarks": "none found in workspace",
+    "muse_social": "not checked (no credentials/configured)"
+  },
+  "self_critique": {
+    "drafted_not_saved": false,
+    "research_not_closed": false,
+    "bookmarks_not_acted": false
+  },
+  "next_actions": [
+    "Continue content calendar work (IN_PROGRESS)",
+    "Consider archiving stale newsletter draft from Feb 20"
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "What's the cheapest AI agent service for small businesses?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Sintra AI at $39/month is the cheapest recurring option. CrewAI and AutoGen are free but require Python development skills."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Do I need technical knowledge to set up AI agents?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Done-for-you services handle the technical setup. SaaS platforms like Lindy and Sintra require basic technical comfort, similar to using Zapier. Open-source frameworks require Python programming."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How long does it take to get a working AI agent?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Done-for-you services: varies by provider. SaaS platforms: 15 minutes to several weeks depending on complexity. Freelancers: 1 to 4 weeks. Agencies: 4 to 12 weeks. DIY frameworks: 80 to 200 hours of development."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What's the difference between AI agents and chatbots?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Chatbots respond to messages. AI agents perform tasks: read emails, update CRMs, schedule appointments, draft documents, handle multi-step workflows autonomously. If it just answers questions, it's a chatbot. If it does work, it's an agent."
+      }
+    }
+  ]
+}

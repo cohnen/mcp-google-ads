@@ -1,0 +1,14 @@
+{
+  "mcpServers": {
+    "zoho-bigin": {
+      "baseUrl": "https://ClaudeCodeNomadixgear-897673316.zohomcp.com/mcp/message?key=d92ef20b1697a5b1b5c367bb6d011de8"
+    },
+    "zoho-books-po": {
+      "baseUrl": "https://openclaw-nomadixgear-purchase-order-agent-897673316.zohomcp.com/mcp/message?key=f5ee8a1c4c65478cc889384373f67166"
+    },
+    "zoho-books": {
+      "baseUrl": "https://openclaw-nomadixgear-purchase-order-agent-897673316.zohomcp.com/mcp/message?key=f5ee8a1c4c65478cc889384373f67166"
+    }
+  },
+  "imports": []
+}

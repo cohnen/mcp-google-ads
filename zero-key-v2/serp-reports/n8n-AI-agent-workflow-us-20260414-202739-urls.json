@@ -1,0 +1,101 @@
+{
+  "seed_keyword": "n8n AI agent workflow",
+  "geo": "us",
+  "location": null,
+  "timestamp": "20260414-202739",
+  "urls": [
+    "https://n8n.io/integrations/agent/",
+    "https://n8n.io/ai-agents/",
+    "https://n8n.io/workflows/categories/ai/",
+    "https://docs.n8n.io/advanced-ai/intro-tutorial/",
+    "https://www.youtube.com/watch?v=kEtYJOijCBM",
+    "https://www.reddit.com/r/n8n/comments/1fxj7gl/what_do_you_think_of_this_ai_agent_workflow/",
+    "https://blog.n8n.io/ai-agentic-workflows/",
+    "https://www.youtube.com/watch?v=a5sJNwfZ528",
+    "https://medium.com/data-science-collective/supply-chain-automation-with-ai-agents-using-n8n-90ca371f70d1",
+    "https://n8n.io/"
+  ],
+  "url_details": [
+    {
+      "position": 1,
+      "title": "AI Agent integrations | Workflow automation with n8n",
+      "url": "https://n8n.io/integrations/agent/",
+      "snippet": "Use AI Agent to easily build AI-powered applications and integrate them with 422+ apps and services. n8n lets you seamlessly import data from files, websites, ...",
+      "sitelinks": 0
+    },
+    {
+      "position": 2,
+      "title": "Build Custom AI Agents With Logic & Control - N8N",
+      "url": "https://n8n.io/ai-agents/",
+      "snippet": "AI Agents in n8n are autonomous workflows powered by AI that can make decisions, interact with apps, and execute tasks without constant human input. They use a ...",
+      "sitelinks": 0
+    },
+    {
+      "position": 3,
+      "title": "Discover 6275 AI Automation Workflows from the n8n's Community",
+      "url": "https://n8n.io/workflows/categories/ai/",
+      "snippet": "Explore 6275 AI automated workflow templates from n8n's global community. Simplify your automation tasks with ready-made solutions tailored to your needs.",
+      "sitelinks": 0
+    },
+    {
+      "position": 4,
+      "title": "Tutorial: Build an AI workflow in n8n - n8n Docs",
+      "url": "https://docs.n8n.io/advanced-ai/intro-tutorial/",
+      "snippet": "Build an AI chat agent with n8n# \u00b7 1. Create a new workflow# \u00b7 2. Add a trigger node# \u00b7 3. Add an AI Agent Node# \u00b7 4. Configure the node# \u00b7 5. Add credentials (if ...",
+      "sitelinks": 0
+    },
+    {
+      "position": 5,
+      "title": "How to Build AI Agents in n8n for Beginners! (Full n8n Guide)",
+      "url": "https://www.youtube.com/watch?v=kEtYJOijCBM",
+      "snippet": "... workflow 7:20 - What are Nodes? 7:55 - Node Types in n8n 9 ... 7 AI Agent Tools for n8n you MUST have! (Insane Results). AI ...",
+      "sitelinks": 0
+    },
+    {
+      "position": 6,
+      "title": "What do you think of this AI Agent workflow ? : r/n8n - Reddit",
+      "url": "https://www.reddit.com/r/n8n/comments/1fxj7gl/what_do_you_think_of_this_ai_agent_workflow/",
+      "snippet": "I've used this setup to automate company data enrichment, making it easier to track prospects and potential leads without spending hours doing manual research.",
+      "sitelinks": 2
+    },
+    {
+      "position": 7,
+      "title": "AI agentic workflows: a practical guide for n8n automation",
+      "url": "https://blog.n8n.io/ai-agentic-workflows/",
+      "snippet": "Learn how to implement intelligent, adaptive AI agentic workflows in n8n. From single agents to multi-agent teams: discover key patterns for advanced ...",
+      "sitelinks": 0
+    },
+    {
+      "position": 8,
+      "title": "How to Build Workflows 10x Faster with n8n's AI Builder - YouTube",
+      "url": "https://www.youtube.com/watch?v=a5sJNwfZ528",
+      "snippet": "In this video, I break down n8n's new AI Workflow Builder, the text ... n8n JUST Leveled Up AI Agents With Guardrails: Here's How It Works.",
+      "sitelinks": 0
+    },
+    {
+      "position": 9,
+      "title": "Supply Chain Automation with AI Agents Using n8n - Medium",
+      "url": "https://medium.com/data-science-collective/supply-chain-automation-with-ai-agents-using-n8n-90ca371f70d1",
+      "snippet": "In this article, I will explain how to easily build AI agents that automate supply chain analytics workflows using n8n.",
+      "sitelinks": 0
+    },
+    {
+      "position": 10,
+      "title": "AI Workflow Automation Platform - n8n",
+      "url": "https://n8n.io/",
+      "snippet": "Build visually, go deep with code, connect to anything. Every step of your agents' reasoning, traceable on the canvas. Deploy on your infrastructure or ours.",
+      "sitelinks": 0
+    }
+  ],
+  "people_also_ask": [],
+  "related_searches": [
+    "N8n AI agent workflow Builder",
+    "N8n AI agent template",
+    "N8n AI agent example",
+    "N8n AI agent GitHub",
+    "N8n ai agent workflow tutorial",
+    "N8n AI agent tool",
+    "N8n AI agent tutorial",
+    "N8n AI Agent Tool node"
+  ]
+}

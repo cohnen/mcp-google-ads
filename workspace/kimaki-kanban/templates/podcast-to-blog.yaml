@@ -1,0 +1,320 @@
+name: Podcast to Blog
+description: Full podcast-to-published-article pipeline with NLM-powered briefs and social amplification. Discovers ICP-aligned episodes, transcribes, classifies, generates NLM brief, writes, validates, publishes, and amplifies. Requires dispatcher running on harper channel. After finishing each task, the agent MUST call `kanban complete` via: `bun /Users/clawdbot/clawd/workspace/kimaki-kanban/src/cli.mjs complete TASK_ID --summary "what was done"`.
+
+variables:
+  - name: brand
+    required: true
+    description: Brand directory slug (e.g. madamgroovy, madamgroovy.com)
+  - name: podcast_slug
+    required: true
+    description: Slug for the podcast topic directory (e.g. stop-chasing-unavailable-guys)
+  - name: tenant
+    description: Tenant filter for dispatcher (defaults to brand if not set)
+  - name: episode_limit
+    default: "3"
+    description: Max episodes to process per run
+  - name: mode
+    default: hybrid
+    description: Content mode — seo-first, aeo-first, or hybrid
+  - name: status
+    default: draft
+    description: Publish status — draft or publish
+  - name: funnel_id
+    required: false
+    description: Funnel ID (A-M) from the brand's funnels/ directory. If set, all content assets must specify funnel_id, buyer_stage, cta, and icp_segment.
+
+tasks:
+  - id: discover
+    title: "Kanban: Discover ICP episodes: {{podcast_slug}}"
+    assignee: harper
+    priority: 3
+    skills: [nlm-cli]
+    body: |
+      Find podcast episodes matching ICP pain points for brand {{brand}}.
+
+      **0. Duplicate check**
+      If `/Users/Shared/clawd/newsletter/brands/{{brand}}/content/03-production/blog/{{podcast_slug}}/ARTICLE-DRAFT.md` already exists, this pipeline already ran for this slug. Complete immediately with the existing output path.
+
+      Also check `/Users/Shared/clawd/newsletter/brands/{{brand}}/content/01-research/podcast/{{podcast_slug}}/` for existing transcripts. If transcripts already exist with `**Transcribed:**` headers, skip to step 4 (just record them as discovered sources).
+
+      **1. Read ICP profile**
+      Load `/Users/Shared/clawd/newsletter/brands/{{brand}}/content/00-assets/icp-profiles.md`. Extract:
+      - Core pain points (e.g. energetic overgiving, waiting mode, mixed signals)
+      - Key topics and search terms
+      - Target audience demographics and psychographics
+
+      **2. Search Podscan**
+      Use Podscan API (key in `/Users/Shared/clawd/newsletter/.env` as `PODSCAN_API_KEY`):
+      ```
+      curl -s "https://podscan.fm/api/v1/episodes/search?query=<ICP+query>&per_page={{episode_limit}}&order_by=posted_at&order_dir=desc&show_only_fully_processed=true" \
+        -H "Authorization: Bearer $PODSCAN_API_KEY"
+      ```
+      Run 3-5 searches with different pain point keywords. Also try:
+      ```
+      node /Users/Shared/clawd/newsletter/scripts/research/podscan-icp-search.js {{brand}} {{episode_limit}}
+      ```
+
+      **3. Score episodes for ICP alignment**
+      Evaluate each episode:
+      - Title/description keyword match vs ICP pain points (0-40 pts)
+      - Recency — prefer last 12 weeks (0-25 pts)
+      - Duration — 20-60 min sweet spot (0-20 pts)
+      - Guest quality — named experts preferred (0-15 pts)
+      - Total: 100 pts possible. Skip below 50.
+
+      **4. Select top episodes**
+      Pick the highest-scoring {{episode_limit}}. Record title, audio URL, podcast name, RSS URL, posted date.
+
+      **5. Setup**
+      Create directory: `/Users/Shared/clawd/newsletter/brands/{{brand}}/content/01-research/podcast/{{podcast_slug}}/`
+      Save `_sources.json` with episode metadata. Pass audio URLs + dates to transcribe task.
+
+      **6. Complete**
+      ```bash
+      bun /Users/clawdbot/clawd/workspace/kimaki-kanban/src/cli.mjs complete {{task_id}} --summary "discovered N episodes from [shows]"
+      ```
+
+  - id: transcribe
+    title: "Kanban: Transcribe: {{podcast_slug}}"
+    assignee: harper
+    parents: [discover]
+    priority: 3
+    body: |
+      Download and transcribe each selected podcast episode for **{{brand}}**, topic **{{podcast_slug}}**.
+
+      Read `_sources.json` from `/Users/Shared/clawd/newsletter/brands/{{brand}}/content/01-research/podcast/{{podcast_slug}}/`. For each episode:
+      ```
+      node /Users/Shared/clawd/newsletter/scripts/transcripts/download-transcripts-whisper-mp3.js \
+        "<audio_url>" \
+        --brand {{brand}} \
+        --podcast-slug {{podcast_slug}} \
+        --publish-date <episode_posted_date>
+      ```
+      Wait for each to finish (2-5 min each). Output: transcript markdown files in the podcast directory.
+      Verify each has `**Transcribed:**` timestamp header. Skip failures, continue with rest.
+
+      **Complete**
+      ```bash
+      bun /Users/clawdbot/clawd/workspace/kimaki-kanban/src/cli.mjs complete {{task_id}} --summary "transcribed N episodes"
+      ```
+
+  - id: classify
+    title: "Kanban: Classify transcripts: {{podcast_slug}}"
+    assignee: harper
+    parents: [transcribe]
+    priority: 3
+    body: |
+      Classify all transcripts for **{{brand}}**, topic **{{podcast_slug}}**.
+
+      ```
+      node /Users/Shared/clawd/newsletter/scripts/transcripts/classify-transcript-gemini.js \
+        --brand {{brand}} \
+        --slug {{podcast_slug}} \
+        --limit 20
+      ```
+      This appends a `**Classification:**` JSON block to each transcript with: bigIdea, subtopics, keywords, keyInsights, actionabilityScore, systemsScore.
+
+      Verify each transcript has the Classification block.
+      Report Big Ideas and scores to the `brief` task.
+
+      **Complete**
+      ```bash
+      bun /Users/clawdbot/clawd/workspace/kimaki-kanban/src/cli.mjs complete {{task_id}} --summary "classified N transcripts, extracted big ideas"
+      ```
+
+  - id: brief
+    title: "Kanban: NLM brief + keyword validation: {{podcast_slug}}"
+    assignee: harper
+    parents: [classify]
+    priority: 2
+    skills: [nlm-cli]
+    body: |
+      Generate NLM-powered SEO brief and validate keyword demand for **{{brand}}**, topic **{{podcast_slug}}**.
+
+      **1. Create or reuse NLM notebook**
+      Load the `nlm-cli` skill first. Then:
+      - Check if a notebook already exists for this brand+slug in `/Users/Shared/clawd/newsletter/brands/{{brand}}/content/03-production/seo/06-article-briefs/{{podcast_slug}}/nlm-notebook.json`
+      - If not, create one: `nlm create "MG: {{podcast_slug}}"` and save the notebook ID to that file
+      - Add all classified transcripts as sources: `nlm add-source <notebook_id> <transcript_file_path>` for each transcript in `/Users/Shared/clawd/newsletter/brands/{{brand}}/content/01-research/podcast/{{podcast_slug}}/`
+
+      **2. Generate NLM mindmap (topic clusters)**
+      Run: `nlm mindmap <notebook_id> --query "What are the key psychological patterns, coping mechanisms, and actionable strategies discussed in these episodes?"`
+      Save the mindmap output to `nlm-topic-cluster.json` in the brief directory. This gives you hub topics (pillars) and spoke topics for future content.
+
+      **3. Generate NLM brief**
+      Construct a query using this prompt structure (adapted from buildBriefMd):
+      ```
+      Generate a comprehensive article brief about "[extract bigIdea from classification]".
+      The brief must include:
+      - Primary keyword and 5 secondary keywords
+      - SEO metadata (search intent, content format, recommended word count)
+      - 6 H2 sections with H3 subsections, each with specific word count targets
+      - Key insights cited from specific sources (with source numbers)
+      - Named frameworks and psychological concepts (e.g. "approach-avoidance bias", "Phantom Ex phenomenon")
+      - 5 FAQ questions with research-backed answers
+      - Target audience persona from brand ICP
+      - Content angle and unique hook
+      ```
+
+      Run: `nlm query <notebook_id> --query "<the prompt above>"`
+      Save the output as `nlm-brief.md` in `/Users/Shared/clawd/newsletter/brands/{{brand}}/content/03-production/seo/06-article-briefs/{{podcast_slug}}/`
+
+      **4. Keyword validation gate**
+      Cross-reference NLM brief keywords with search data:
+      ```
+      node /Users/Shared/clawd/newsletter/scripts/seo/generate-all-article-briefs.js \
+        --brand {{brand}} \
+        --concept "<extract bigIdea from classified transcript>"
+      ```
+      Read the resulting `keyword-data.json` and check:
+      - Keyword Difficulty (KD): skip if >50 (too competitive unless a unique angle exists)
+      - Search Volume: skip if <50/mo (insufficient demand)
+      - Content gap: verify SERP competitors aren't already dominating
+      - If KD is high, find a lower-competition long-tail variant from the NLM brief
+
+      **5. Merge into final brief**
+      Combine NLM brief insights with keyword data into the final `brief.md`:
+      - Use NLM's outline, insights, and FAQ structure
+      - Add keyword volume/KD data from the script
+      - Add URL slug, meta description, and alt text from keyword data
+
+      **6. Decision**
+      - If keyword passes: mark brief as ready. Pass brief path + transcript path to `write` task.
+      - If keyword fails: block the task with reason and suggested alternative.
+
+      **Complete**
+      ```bash
+      bun /Users/clawdbot/clawd/workspace/kimaki-kanban/src/cli.mjs complete {{task_id}} --summary "generated NLM brief for {{podcast_slug}}, keywords passed/failed"
+      ```
+
+  - id: write
+    title: "Kanban: Write article: {{podcast_slug}}"
+    assignee: harper
+    parents: [brief]
+    priority: 2
+    skills: [article-generator]
+    body: |
+      Write a polished article from classified transcript and SEO brief for {{brand}}, topic {{podcast_slug}}.{{#funnel_id}}
+
+      FUNNEL: This article serves funnel {{funnel_id}}. Read the brand's funnels/{{funnel_id}}-*.md file before writing.
+      Every output asset MUST include: funnel_id={{funnel_id}}, buyer_stage, cta, icp_segment.
+      Use the funnel's CTA — not a generic one.{{/funnel_id}}
+
+      STEP 1 - Load research:
+      Read classified transcripts in: /Users/Shared/clawd/newsletter/brands/{{brand}}/content/01-research/podcast/{{podcast_slug}}/
+      Read the SEO brief in: /Users/Shared/clawd/newsletter/brands/{{brand}}/content/03-production/seo/06-article-briefs/{{podcast_slug}}/brief.md
+      Read the NLM brief for deeper insights: /Users/Shared/clawd/newsletter/brands/{{brand}}/content/03-production/seo/06-article-briefs/{{podcast_slug}}/nlm-brief.md
+
+      STEP 2 - Load brand voice:
+      Read /Users/Shared/clawd/newsletter/brands/{{brand}}/content/00-assets/voice-guide.md for tone and style rules.
+
+      STEP 3 - Write the article using article-generator skill:
+      - Lead with the strongest insight from NLM brief
+      - Use named frameworks from NLM brief (e.g. "approach-avoidance bias", "Phantom Ex phenomenon")
+      - Cite specific sources when referencing insights
+      - Use keyword data from keyword-data.json as SEO targets
+      - Follow the outline in brief.md
+      - Be 1500-2500 words
+      - Include H2/H3 structure matching brief outline
+      - Include FAQ section with 5 questions from NLM brief (for FAQPage schema)
+      - Match brand voice from voice-guide.md
+
+      STEP 4 - Output files:
+      Write finished article to: /Users/Shared/clawd/newsletter/brands/{{brand}}/content/03-production/blog/{{podcast_slug}}/ARTICLE-DRAFT.md
+      Write WORDPRESS-PUBLISHING-PACKAGE.md with: slug, title, meta description, categories, tags, FAQ schema JSON.
+
+      When done: bun /Users/clawdbot/clawd/workspace/kimaki-kanban/src/cli.mjs complete {{task_id}} --summary "wrote article"
+      If blocked: bun /Users/clawdbot/clawd/workspace/kimaki-kanban/src/cli.mjs block {{task_id}} --reason "..."
+
+  - id: validate
+    title: "Kanban: Validate article: {{podcast_slug}}"
+    assignee: harper
+    parents: [write]
+    priority: 1
+    skills: [humanizer]
+    body: |
+      Run quality gates on the article for **{{brand}}**, topic **{{podcast_slug}}**.
+      **Tournament mode for headline**: Generate 3-5 headline variants, run through 5 parallel quality-gate
+      judge personas (skeptic, scanner, buyer, expert, outsider). Winner proceeds to standard quality-gate.
+      See: Skill quality-gate tournament mode.
+
+      1. **Concreteness check** — scan for vague phrases, auto-fix if >30 found
+      2. **Humanizer pass** — strip AI patterns per voice-guide.md banned phrases
+      3. **AEO validation** — check FAQ schema formatting, question-based H2s
+      4. **Schema check** — verify Article + FAQ schema in the output
+      5. **WordPress packaging** — generate metadata block with slug, categories, tags, featured image spec
+
+      Output: `WORDPRESS-PUBLISHING-PACKAGE.md` + `ARTICLE-DRAFT.md`
+
+      **Complete**
+      ```bash
+      bun /Users/clawdbot/clawd/workspace/kimaki-kanban/src/cli.mjs complete {{task_id}} --summary "validated and packaged article"
+      ```
+
+  - id: publish
+    title: "Kanban: Publish: {{podcast_slug}}"
+    assignee: harper
+    parents: [validate]
+    priority: 1
+    body: |
+      Publish the article to WordPress for {{brand}}, topic {{podcast_slug}}, with status {{status}}.
+
+      **1. Check for duplicates**
+      Before publishing, verify no existing post with this slug exists on the WordPress site.
+      If one exists, skip publishing and complete with the existing post URL.
+
+      **2. Publish**
+      ```
+      node /Users/Shared/clawd/newsletter/scripts/content/wp-publish.js \
+        --article "/Users/Shared/clawd/newsletter/brands/{{brand}}/content/03-production/blog/{{podcast_slug}}/ARTICLE-DRAFT.md" \
+        --brand {{brand}} \
+        --status {{status}}
+      ```
+      If wp-publish.js doesn't support this brand, use the WordPress REST API directly with credentials from .env (WORDPRESS_URL_<BRAND_KEY>, WORDPRESS_USERNAME_<BRAND_KEY>, WORDPRESS_APPLICATION_PASSWORD_<BRAND_KEY>).
+
+      **3. Verify**
+      Confirm post is {{status}} on the brand's WordPress site. Share the post URL.
+
+      When done: bun /Users/clawdbot/clawd/workspace/kimaki-kanban/src/cli.mjs complete {{task_id}} --summary "published as {{status}}"
+      If blocked: bun /Users/clawdbot/clawd/workspace/kimaki-kanban/src/cli.mjs block {{task_id}} --reason "..."
+
+  - id: amplify
+    title: "Kanban: Social amplify: {{podcast_slug}}"
+    assignee: harper
+    parents: [publish]
+    priority: 1
+    skills: [content-atomizer]
+    body: |
+      Amplify the published article across social platforms for {{brand}}, topic {{podcast_slug}}.{{#funnel_id}}
+
+      FUNNEL: All social posts serve funnel {{funnel_id}}. Use the funnel's CTA in every post.
+      Each atomized post must include: funnel_id={{funnel_id}}, buyer_stage, cta, icp_segment.{{/funnel_id}}
+
+      **1. Load content**
+      Read the published article from: /Users/Shared/clawd/newsletter/brands/{{brand}}/content/03-production/blog/{{podcast_slug}}/ARTICLE-DRAFT.md
+      Get the published post URL from the publish task's result.
+
+      **2. Generate social content**
+      Load the `content-atomizer` skill. Use it to create platform-native posts from the article:
+      - **X/Twitter**: Thread (3-5 tweets) with hook tweet + key insight + CTA to article. Target TOFU audience.
+      - **LinkedIn**: Professional insight post (1 post) with article link. Target MOFU audience.
+      - **Medium**: Cross-post or summary article linking to original. Target BOFU audience.
+
+      Each post must include:
+      - A compelling hook from the article's strongest insight
+      - A named framework or concept (e.g. "Phantom Ex phenomenon") for shareability
+      - CTA with the published article URL
+      - Funnel stage tag (TOFU/MOFU/BOFU) in metadata
+
+      **3. Enqueue posts**
+      For each platform, use the brand's internal posting queue:
+      - X: `node /Users/clawdbot/clawd/businesses/{{brand}}/smm-automation/x-posting-queue/enqueue.mjs --tweet "..." --thread`
+      - LinkedIn: `node /Users/clawdbot/clawd/businesses/{{brand}}/smm-automation/linkedin-posting-queue/enqueue.mjs --post "..." --url "<article_url>"`
+      - Medium: `node /Users/clawdbot/clawd/businesses/{{brand}}/smm-automation/medium-posting-queue/enqueue.mjs --title "..." --body "..." --url "<article_url>"`
+
+      If a platform's queue directory doesn't exist for this brand, skip that platform and note it in the summary.
+
+      **4. Complete**
+      ```bash
+      bun /Users/clawdbot/clawd/workspace/kimaki-kanban/src/cli.mjs complete {{task_id}} --summary "enqueued social posts for X, LinkedIn, Medium"
+      ```

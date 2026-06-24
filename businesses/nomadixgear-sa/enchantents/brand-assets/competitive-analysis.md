@@ -1,0 +1,1 @@
+/Users/Shared/nomadixgear/business-knowledge/competitive-analysis.md

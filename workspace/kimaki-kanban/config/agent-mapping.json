@@ -1,0 +1,32 @@
+{
+  "build": [
+    "auditor",
+    "brand-strategist",
+    "build",
+    "builder",
+    "copywriter",
+    "creative",
+    "cro-auditor",
+    "cro-designer",
+    "cro-strategist",
+    "designer",
+    "distributor",
+    "email-strategist",
+    "general",
+    "harper",
+    "launcher",
+    "linker",
+    "operator",
+    "optimizer",
+    "researcher",
+    "reviewer",
+    "sales",
+    "scraper",
+    "sender",
+    "seo-strategist",
+    "social",
+    "strategist",
+    "tracker",
+    "writer"
+  ]
+}

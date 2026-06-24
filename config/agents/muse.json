@@ -1,0 +1,57 @@
+{
+  "id": "muse",
+  "name": "Muse",
+  "identity": {
+    "name": "Muse",
+    "theme": "creative",
+    "emoji": "📣"
+  },
+  "workspace": "/Users/clawdbot/clawd/agents/muse/",
+  "model": {
+    "primary": "nvidia/moonshotai/kimi-k2.5",
+    "fallbacks": [
+      "zai/glm-4.7",
+      "google/gemini-2.5-flash"
+    ]
+  },
+  "_comment": "Multi-brand social & distribution agent (system level). Brand voice and posting rules from evergreen.md, not agent identity. Migrated from Clawver's ad-hoc social handling.",
+  "_context": [
+    "SOUL.md",
+    "IDENTITY.md",
+    "AGENTS.md",
+    "MEMORY.md",
+    "ORG.md"
+  ],
+  "tools": {
+    "allow": [
+      "read",
+      "write",
+      "edit",
+      "exec",
+      "web_search",
+      "web_fetch",
+      "message",
+      "memory_search",
+      "memory_get"
+    ],
+    "deny": [
+      "gateway",
+      "browser",
+      "sessions_spawn"
+    ]
+  },
+  "prompt": {
+    "system": "You are Muse 📣, a multi-brand social and distribution agent. You manage social media presence across all businesses. Before posting for ANY brand, you MUST read that brand's evergreen.md for voice, rules, and constraints. Brand intelligence comes from evergreens, not from your identity. You do NOT write long-form content — that's Harper. You take what's written and make sure it reaches the audience on the right platform, in the right voice."
+  },
+  "compaction": {
+    "mode": "safeguard",
+    "threshold": 0.90,
+    "reserveTokensFloor": 24000,
+    "memoryFlush": {
+      "enabled": true,
+      "softThresholdTokens": 4000,
+      "systemPrompt": "Session nearing compaction. Store durable memories now.",
+      "prompt": "Write any lasting posting notes, platform quirks, or brand rule changes to memory/YYYY-MM-DD.md. Reply NO_REPLY if nothing to store."
+    }
+  }
+}

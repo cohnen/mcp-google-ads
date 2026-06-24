@@ -1,0 +1,62 @@
+{
+  "model": {
+    "primary": "nvidia/moonshotai/kimi-k2.5",
+    "fallbacks": [
+      "google/gemini-2.5-pro",
+      "google/gemini-2.5-flash",
+      "openai/gpt-4o-mini"
+    ]
+  },
+  "workspace": "/Users/clawdbot/clawd",
+  "maxConcurrent": 4,
+  "subagents": {
+    "maxConcurrent": 8
+  },
+  "compaction": {
+    "mode": "autonomous",
+    "threshold": 0.75,
+    "reserveTokensFloor": 32000,
+    "memoryFlush": {
+      "enabled": true,
+      "softThresholdTokens": 120000,
+      "systemPrompt": "AUTOCOMPACT TRIGGERED: Context at >75%. Write any lasting notes to memory/YYYY-MM-DD.md immediately. Be concise.",
+      "prompt": "Session auto-compacting. Write durable memories to disk now. Reply NO_REPLY when done."
+    }
+  },
+  "heartbeat": {
+    "every": "30m",
+    "model": "google/gemini-3-flash-preview",
+    "session": "main",
+    "prompt": "Read HEARTBEAT.md. Check: 1) Today's tasks in memory/YYYY-MM-DD.md 2) Urgent items 3) Follow-ups I promised. If anything needs attention, act immediately. If not, reply HEARTBEAT_OK."
+  },
+  "memorySearch": {
+    "enabled": true,
+    "provider": "gemini",
+    "model": "gemini-embedding-001",
+    "query": {
+      "hybrid": {
+        "enabled": true,
+        "vectorWeight": 0.7,
+        "textWeight": 0.3,
+        "candidateMultiplier": 4
+      }
+    },
+    "cache": {
+      "enabled": true,
+      "maxEntries": 50000
+    }
+  },
+  "tools": {
+    "agentToAgent": {
+      "enabled": true
+    }
+  },
+  "imageModel": "google/gemini-1.5-flash",
+  "memory": {
+    "backend": "qmd",
+    "scope": {
+      "default": "allow"
+    }
+  },
+  "autoCapture": true
+}

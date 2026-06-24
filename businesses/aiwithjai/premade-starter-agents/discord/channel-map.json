@@ -1,0 +1,36 @@
+{
+  "category": "AI Employees",
+  "channels": [
+    {
+      "name": "ai-sales-followup",
+      "agent": "sales-followup",
+      "purpose": "Lead follow-ups, outreach drafts, CRM next actions"
+    },
+    {
+      "name": "ai-inbox-triage",
+      "agent": "inbox-triage",
+      "purpose": "Inbound triage, priority queue, reply drafts"
+    },
+    {
+      "name": "ai-research-briefs",
+      "agent": "research-brief",
+      "purpose": "Sourced decision briefs and market/customer research"
+    },
+    {
+      "name": "ai-content-repurpose",
+      "agent": "content-repurpose",
+      "purpose": "Turn notes/proof into posts, newsletters, pages"
+    },
+    {
+      "name": "ai-ops-coordinator",
+      "agent": "ops-coordinator",
+      "purpose": "Task board, handoffs, recurring ops loops"
+    }
+  ],
+  "kimaki_setup_notes": [
+    "Use Kimaki remote gateway mode: kimaki --gateway",
+    "After onboarding, set project directory for the category/channels to the installed workspace.",
+    "Use /agent in each channel to select the mapped agent.",
+    "Enable worktrees only for implementation/build channels, not for every business ops channel."
+  ]
+}

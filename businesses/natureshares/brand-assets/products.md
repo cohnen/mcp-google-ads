@@ -1,0 +1,1 @@
+/Users/Shared/clawd/newsletter/brands/natureshares.lat/content/00-assets/products.md

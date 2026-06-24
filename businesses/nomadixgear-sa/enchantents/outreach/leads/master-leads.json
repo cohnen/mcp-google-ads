@@ -1,0 +1,689 @@
+[
+  {
+    "name": "Jon Staff",
+    "email": "jon@getaway.house",
+    "company": "Postcard Cabins (formerly Getaway)",
+    "project": "30-location outdoor hospitality platform, tent room expansion",
+    "type": "tier-1-resort-developer",
+    "source": "Recovered outreach plan; SMTP verification via getaway.house Google Workspace MX",
+    "angle": "30 locations system fit + staged rollout",
+    "location": "New York, NY",
+    "status": "sent-2026-05-17",
+    "last_touch": "2026-05-18T01:16:58+00:00Z",
+    "last_template": "enc-007-postcard-cabins-touch1",
+    "last_message_id": "<177906461733.11097.8422934588347733389@enchantents.com>",
+  "email_confidence": "SMTP-verified (250 OK via Google Workspace MX)",
+  "form_submission": "https://www.hotel-development.marriott.com/contact-us (filled, reCAPTCHA blocked)",
+  "reply_monitor": "jairo@enchantents.com inbox cron — checked 2026-05-20, no reply",
+  "reply_checked": "2026-05-20T00:00:00Z",
+  "reply_status": "no-reply-as-of-2026-05-20",
+  "touch2_draft": "enc-007-postcard-cabins-touch2 (drafted 2026-05-20, pending Jai approval)",
+    "bigin_contact_id": "5384248000001559024",
+    "bigin_deal_id": "5384248000001559028",
+    "bigin_status": "contact:existing; deal:created"
+  },
+  {
+    "name": "Margaux Bossanne",
+    "email": "mbossanne@huttopia.com",
+    "company": "Huttopia",
+    "project": "North America expansion, regional manufacturing",
+    "type": "tier-1-resort-developer",
+    "source": "Recovered outreach plan; The Org profile; American Glamping Association",
+    "angle": "NA expansion supplier fit plus official contact form supplier angle",
+    "location": "Marseille, France / North America",
+    "status": "sent-2026-05-17",
+    "last_touch": "2026-05-18T00:28:31Z",
+    "last_template": "enc-006-huttopia-touch1 + huttopia-na-contact-form",
+    "last_message_id": "<177906330878.5481.10286955365360944459@enchantents.com>",
+    "email_confidence": "inferred (mbossanne pattern); catch-all MX so unverifyable",
+    "form_submission": "https://checkout-americas.huttopia.com/en/contact",
+    "form_hash": "e065e9891df078ed7f667c533f384fc5",
+    "reply_monitor": "jairo@enchantents.com inbox cron pending",
+    "bigin_contact_id": "5384248000001558027",
+    "bigin_deal_id": "5384248000001558031",
+    "bigin_status": "contact:created; deal:created"
+  },
+  {
+  "name": "Tim Trauth / AutoCamp Development Team",
+  "email": "ttrauth@autocamp.com",
+  "company": "AutoCamp",
+  "project": "Multi-location design-forward outdoor hospitality brand",
+  "type": "tier-1-resort-developer",
+  "source": "Recovered resort developer outreach plan; AutoCamp development form; public profiles for Tim Trauth",
+  "angle": "design-forward supplier fit plus official development form supplier angle",
+  "location": "United States",
+  "status": "ooo-reply-received-2026-05-18",
+  "last_touch": "2026-05-18 (Antoinette OOO reply)",
+  "last_template": "enc-005-autocamp-touch1 + autocamp-real-estate-form",
+  "last_message_id": "<177905958388.86402.8039520703141426023@enchantents.com>",
+  "email_confidence": "inferred; SMTP accepted but not recipient-verified because Google Workspace accepts fake recipients",
+  "form_submission": "https://www.autocamp.com/real-estate-opportunities/",
+  "form_hash": "4eecb8c3af096026ac53e203e894aa4a",
+  "reply_monitor": "jairo@enchantents.com inbox cron — checked 2026-05-20",
+  "reply_details": {
+    "from": "Antoinette Haggard <antoinette@autocamp.com>",
+    "date": "2026-05-18",
+    "type": "ooo-autoreply",
+    "summary": "Antoinette is away, returning Wednesday May 20th. She looks forward to supporting upon return.",
+    "role": "Executive Partner to Neil Dipaola (CEO)"
+  },
+  "bounced_emails": {
+    "development@autocamp.com": "550 MailChannels block on enchantents.com sender domain (2026-05-19). Do NOT re-send from jairo@enchantents.com until resolved."
+  },
+  "touch2_draft": "enc-005-autocamp-touch2 (drafted 2026-05-20, pending Jairo approval)",
+  "bigin_contact_id": "5384248000001560024",
+  "bigin_deal_id": "5384248000001558022",
+  "bigin_status": "contact:created; deal:created"
+ },
+  {
+    "name": "Trailborn partnerships team / Ben Weinberg context",
+    "email": "partnerships@trailborn.com",
+    "company": "Trailborn",
+    "project": "Multi-location boutique outdoor hotel brand",
+    "type": "tier-1-resort-developer",
+    "source": "Trailborn site footer/contact links and recovered-resort-developer-outreach-plan",
+    "angle": "fast-expanding outdoor hotel brand, varied climate requirements",
+    "location": "United States",
+    "status": "sent-2026-05-17",
+    "last_touch": "2026-05-17T23:04:41Z",
+    "last_template": "enc-004-trailborn-touch1",
+    "last_message_id": "<177905901867.83703.16677909466496487619@enchantents.com>",
+    "alternate_email": "development@castlepeakholdings.com",
+    "reply_monitor": "jairo@enchantents.com inbox cron 53a874e9383e",
+    "bigin_contact_id": "5384248000001559016",
+    "bigin_deal_id": "5384248000001559020",
+    "bigin_status": "contact:created; deal:created"
+  },
+  {
+    "name": "Collective Retreats Development team",
+    "email": "hello@collective-retreats.com",
+    "company": "Collective Retreats",
+    "project": "Three new properties in development",
+    "type": "tier-1-resort-developer",
+    "source": "development-form-and-recovered-resort-developer-outreach-plan",
+    "angle": "new properties, premium guest experience, supplier reliability",
+    "location": "United States",
+ "status": "form-sent-2026-05-17_no-reply-as-of-2026-05-20",
+ "last_touch": "2026-05-17T17:03:01Z",
+ "reply_checked": "2026-05-20T00:00:00Z",
+ "last_template": "enc-003-collective-retreats-touch1",
+ "touch2_status": "draft_pending_approval",
+    "last_form_url": "https://collectiveretreats.com/development-2/",
+    "last_form_hash": "cdd71d987ef864ba87a5406ea20ec250",
+    "reply_monitor": "jairo@enchantents.com inbox cron 53a874e9383e",
+    "bigin_contact_id": "5384248000001560015",
+    "bigin_deal_id": "5384248000001560019",
+    "bigin_status": "contact:created; deal:created"
+  },
+  {
+    "name": "Dirk Bekkering / Under Canvas team",
+    "email": "info@undercanvas.com",
+    "company": "Under Canvas",
+    "project": "Yosemite, White Mountains, Michigan expansion sites",
+    "type": "tier-1-resort-developer",
+    "source": "recovered-resort-developer-outreach-plan",
+    "angle": "multi-site procurement, design consistency, Americas manufacturing",
+    "location": "United States",
+    "status": "sent-2026-05-17",
+    "last_touch": "2026-05-17T16:50:04Z",
+    "last_template": "enc-002-undercanvas-touch1",
+    "last_message_id": "<177903654344.68824.10018083676524681706@enchantents.com>",
+    "reply_monitor": "jairo@enchantents.com inbox cron 53a874e9383e",
+    "bigin_contact_id": "5384248000001560011",
+    "bigin_deal_id": "5384248000001559011",
+    "bigin_status": "contact:created; deal:created"
+  },
+  {
+    "name": "GatherGrounds Resorts team",
+    "email": "whinfo@gathergroundsresorts.com",
+    "company": "GatherGrounds Resorts",
+    "project": "80-tent expansion across Walnut Hills, Ridge Ranch, and The Oaks",
+    "type": "tier-1-resort-developer",
+    "source": "recovered-resort-developer-outreach-plan",
+    "angle": "active 80-tent expansion, staged delivery, Americas manufacturing",
+    "location": "Michigan / Ohio",
+    "status": "sent-2026-05-17",
+    "last_touch": "2026-05-17T16:44:06Z",
+    "last_template": "enc-001-gathergrounds-touch1",
+    "last_message_id": "<177903621054.67284.7450123100678009831@enchantents.com>",
+    "reply_monitor": "jairo@enchantents.com inbox cron 53a874e9383e",
+    "bigin_contact_id": "5384248000001560007",
+    "bigin_deal_id": "5384248000001559007",
+    "bigin_status": "contact:created; deal:created"
+  },
+  {
+    "name": "Aaron Chan",
+    "email": "aaron@lokainc.com",
+    "company": "Loka Properties / Riant Capital",
+    "project": "Capella Kenting Taiwan resort",
+    "type": "hot-prospect-verified",
+    "source": "deep-research",
+    "angle": "luxury+sustainability",
+    "location": "Salinas, CA",
+    "smtp_status": "verified",
+    "mx_type": "google-non-catch-all"
+  },
+  {
+    "name": "Ashley Fredrickson",
+    "email": "ashley.fredrickson@hipcamp.com",
+    "company": "Hipcamp",
+    "project": "Supply Acquisition partnership",
+    "type": "hot-prospect-verified",
+    "source": "deep-research",
+    "angle": "partnership-b2b",
+    "location": "Thompson Falls, MT",
+    "smtp_status": "verified",
+    "mx_type": "google-non-catch-all"
+  },
+  {
+    "name": "Barry Mantooth",
+    "email": "b.mantooth@comcast.net",
+    "company": "BLM Development",
+    "project": "design/build firm",
+    "type": "hot-prospect",
+    "source": "deep-research",
+    "angle": "partner-referral",
+    "location": "Highlands Ranch, CO"
+  },
+  {
+    "name": "Camilo Giraldo",
+    "email": "camilo@se-ind.com",
+    "company": "SEI",
+    "project": "LATAM market consultant",
+    "type": "hot-prospect-verified",
+    "source": "deep-research",
+    "angle": "latam-expansion",
+    "location": "Santa Rosa Beach, FL",
+    "smtp_status": "verified",
+    "mx_type": "google-non-catch-all"
+  },
+  {
+    "name": "Kevin X",
+    "email": "kfizzle98@protonmail.com",
+    "type": "re-engage",
+    "source": "client-comms",
+    "status": "draft-awaiting-review",
+    "last_touch": "2025-10"
+  },
+  {
+    "name": "Miguel Breton Lares",
+    "email": "bretonlares@gmail.com",
+    "type": "re-engage",
+    "source": "client-comms",
+    "status": "sent-2026-05-05",
+    "last_touch": "2026-05-05"
+  },
+  {
+    "name": "Grecia Vazquez (Omer)",
+    "email": "o2me2r@gmail.com",
+    "type": "re-engage",
+    "source": "client-comms",
+    "status": "draft-awaiting-review",
+    "last_touch": "unknown"
+  },
+  {
+    "name": "Lourdes Colin",
+    "email": "lourdesch@gmail.com",
+    "type": "re-engage",
+    "source": "client-comms",
+    "status": "sent-2026-05-05",
+    "last_touch": "2026-05-05"
+  },
+  {
+    "name": "Juan Pablo Mondragon",
+    "email": "jmondragon@originamx.com",
+    "type": "re-engage",
+    "source": "client-comms",
+    "status": "sent-2026-05-05",
+    "last_touch": "2026-05-05"
+  },
+  {
+    "name": "Nelly Castillo",
+    "email": "nellycastillo1825@gmail.com.mx",
+    "type": "re-engage",
+    "source": "client-comms",
+    "status": "draft-awaiting-review",
+    "last_touch": "unknown"
+  },
+  {
+    "name": "Glamping Horizonte Maya",
+    "email": "glampinghorizontemaya@gmail.com",
+    "bigin_id": "5384248000001558008",
+    "source": "bigin-crm",
+    "type": "existing-contact"
+  },
+  {
+    "name": "Jos\u00e9 Mar\u00eda Macazaga",
+    "email": "chepmaruch@gmail.com",
+    "bigin_id": "5384248000001558003",
+    "source": "bigin-crm",
+    "type": "existing-contact"
+  },
+  {
+    "name": "Gerardo Monsreal Torres",
+    "email": "gerardo.monsreal@fortaingenieria.com",
+    "bigin_id": "5384248000001507167",
+    "source": "bigin-crm",
+    "type": "existing-contact"
+  },
+  {
+    "name": "Aron Hoffman",
+    "email": "aronhoffman@gmail.com",
+    "bigin_id": "5384248000001461002",
+    "source": "bigin-crm",
+    "type": "existing-contact"
+  },
+  {
+    "name": "William Scott",
+    "email": "william@bajasmart.com",
+    "bigin_id": "5384248000001441004",
+    "source": "bigin-crm",
+    "type": "existing-contact"
+  },
+  {
+    "name": "Lelah Campo",
+    "email": "lcampo@cozyhills.com",
+    "bigin_id": "5384248000001394023",
+    "source": "bigin-crm",
+    "type": "existing-contact"
+  },
+  {
+    "name": "Matteo Marro",
+    "email": "matteomurro@gmail.com",
+    "bigin_id": "5384248000001384148",
+    "source": "bigin-crm",
+    "type": "existing-contact"
+  },
+  {
+    "name": "Cristian Perez",
+    "email": "Herb940415@hotmail.com",
+    "bigin_id": "5384248000001282048",
+    "source": "bigin-crm",
+    "type": "existing-contact"
+  },
+  {
+    "name": "Ricardo V\u00e9lez",
+    "email": "ricardovelezdm@gmail.com",
+    "bigin_id": "5384248000001228003",
+    "source": "bigin-crm",
+    "type": "existing-contact"
+  },
+  {
+    "name": "Steve Conley",
+    "email": "sconley@sylvansport.com",
+    "bigin_id": "5384248000001226036",
+    "source": "bigin-crm",
+    "type": "existing-contact"
+  },
+  {
+    "name": "Joseph Grant",
+    "email": "joseph.grant@redwoodsrealestate.co",
+    "bigin_id": "5384248000001226013",
+    "source": "bigin-crm",
+    "type": "existing-contact"
+  },
+  {
+    "name": "Emily King",
+    "email": "Bramble.cary@gmail.com",
+    "bigin_id": "5384248000001226002",
+    "source": "bigin-crm",
+    "type": "existing-contact"
+  },
+  {
+    "name": "grecia vazquez",
+    "email": "greciavajim@gmail.com",
+    "bigin_id": "5384248000001039002",
+    "source": "bigin-crm",
+    "type": "existing-contact"
+  },
+  {
+    "name": "None chichikan",
+    "email": "finanzas@ljsmx.com",
+    "bigin_id": "5384248000000928022",
+    "source": "bigin-crm",
+    "type": "existing-contact"
+  },
+  {
+    "name": "Jorge Velez Trejo",
+    "email": "jorgeveleztrejo@hotmail.com",
+    "bigin_id": "5384248000000897266",
+    "source": "bigin-crm",
+    "type": "existing-contact"
+  },
+  {
+    "name": "Hotel Caba\u00f1as Luxury",
+    "email": "facturacion.cabanasluxury@hotmail.com",
+    "business_type": "cabanas",
+    "location": "the Yucatan Peninsula",
+    "language": "BOTH",
+    "website": "https://www.luxurycabanas.com.mx/",
+    "domain": "luxurycabanas.com.mx",
+    "amenity_gaps": [
+      "no-glamping-tents"
+    ],
+    "intent_signals": [],
+    "assigned_template": "template-3-instagram-gap",
+    "source": "google-maps-scrape",
+    "type": "cold-prospect-yucatan-qr"
+  },
+  {
+    "name": "Caba\u00f1as Tulum Hotel",
+    "email": "info@hotelcabanastulum.com",
+    "business_type": "cabanas",
+    "location": "Tulum",
+    "language": "BOTH",
+    "website": "https://www.hotelcabanastulum.com/",
+    "domain": "hotelcabanastulum.com",
+    "amenity_gaps": [
+      "no-glamping-tents"
+    ],
+    "intent_signals": [],
+    "assigned_template": "template-3-instagram-gap",
+    "source": "google-maps-scrape",
+    "type": "cold-prospect-yucatan-qr"
+  },
+  {
+    "name": "Treehouse Boutique Hotel",
+    "email": "reservations@treehouseboutiquehotel.com",
+    "business_type": "boutique-hotel",
+    "location": "the Yucatan Peninsula",
+    "language": "BOTH",
+    "website": "https://treehouseboutiquehotel.com/",
+    "domain": "treehouseboutiquehotel.com",
+    "amenity_gaps": [
+      "no-glamping-tents"
+    ],
+    "intent_signals": [],
+    "assigned_template": "template-3-instagram-gap",
+    "source": "google-maps-scrape",
+    "type": "cold-prospect-yucatan-qr"
+  },
+  {
+    "name": "Lib\u00e9lula Tulum Glamping",
+    "email": "info@libelulatulum.com",
+    "business_type": "glamping-operator",
+    "location": "Tulum",
+    "language": "BOTH",
+    "website": "https://www.libelulatulum.com/sea-cabana",
+    "domain": "libelulatulum.com",
+    "amenity_gaps": [
+      "no-glamping-tents"
+    ],
+    "intent_signals": [],
+    "assigned_template": "template-3-instagram-gap",
+    "source": "google-maps-scrape",
+    "type": "cold-prospect-yucatan-qr"
+  },
+  {
+    "name": "Caba\u00f1as La Luna",
+    "email": "events@cabanaslaluna.com",
+    "business_type": "cabanas",
+    "location": "Tulum",
+    "language": "BOTH",
+    "website": "https://cabanaslaluna.com/",
+    "domain": "cabanaslaluna.com",
+    "amenity_gaps": [
+      "no-glamping-tents"
+    ],
+    "intent_signals": [],
+    "assigned_template": "template-3-instagram-gap",
+    "source": "google-maps-scrape",
+    "type": "cold-prospect-yucatan-qr"
+  },
+  {
+    "name": "Mayan Glam Glamping",
+    "email": "glamping.mayan.glam@gmail.com",
+    "business_type": "glamping-operator",
+    "location": "the Yucatan Peninsula",
+    "language": "BOTH",
+    "website": "https://www.mayanglam.com/",
+    "domain": "mayanglam.com",
+    "amenity_gaps": [
+      "no-glamping-tents"
+    ],
+    "intent_signals": [],
+    "assigned_template": "template-3-instagram-gap",
+    "source": "google-maps-scrape",
+    "type": "cold-prospect-yucatan-qr"
+  },
+  {
+    "name": "Glamping Mama Loo",
+    "email": "ranchomamaloomm@gmail.com",
+    "business_type": "glamping-operator",
+    "location": "the Yucatan Peninsula",
+    "language": "BOTH",
+    "website": "https://www.mamaloomm.com/en",
+    "domain": "mamaloomm.com",
+    "amenity_gaps": [
+      "no-glamping-tents"
+    ],
+    "intent_signals": [],
+    "assigned_template": "template-3-instagram-gap",
+    "source": "google-maps-scrape",
+    "type": "cold-prospect-yucatan-qr"
+  },
+  {
+    "name": "Grand Velas Riviera Maya",
+    "email": "reservationsrm@velasresorts.com",
+    "business_type": "hotel-resort",
+    "location": "Riviera Maya",
+    "language": "BOTH",
+    "website": "https://rivieramaya.grandvelas.com/green-hotel",
+    "domain": "rivieramaya.grandvelas.com",
+    "amenity_gaps": [
+      "no-glamping-tents"
+    ],
+    "intent_signals": [],
+    "assigned_template": "template-3-instagram-gap",
+    "source": "google-maps-scrape",
+    "type": "cold-prospect-yucatan-qr"
+  },
+  {
+    "name": "Playa Viva Eco Resort",
+    "email": "reservations@playaviva.com",
+    "business_type": "eco-hotel",
+    "location": "Quintana Roo",
+    "language": "BOTH",
+    "website": "https://www.playaviva.com/",
+    "domain": "playaviva.com",
+    "amenity_gaps": [
+      "no-glamping-tents"
+    ],
+    "intent_signals": [],
+    "assigned_template": "template-3-instagram-gap",
+    "source": "google-maps-scrape",
+    "type": "cold-prospect-yucatan-qr"
+  },
+  {
+    "name": "Genesis Eco-Oasis",
+    "email": "Mexicogenesisekbalam@gmail.com",
+    "business_type": "eco-hotel",
+    "location": "Yucatan",
+    "language": "BOTH",
+    "website": "https://genesisecooasis.com/",
+    "domain": "genesisecooasis.com",
+    "amenity_gaps": [
+      "no-glamping-tents"
+    ],
+    "intent_signals": [],
+    "assigned_template": "template-3-instagram-gap",
+    "source": "google-maps-scrape",
+    "type": "cold-prospect-yucatan-qr"
+  },
+  {
+    "name": "The Blue Eco Lodge",
+    "email": "isoe@yahoo.com",
+    "business_type": "eco-hotel",
+    "location": "the Yucatan Peninsula",
+    "language": "BOTH",
+    "website": "https://www.theblue.mx/",
+    "domain": "theblue.mx",
+    "amenity_gaps": [
+      "no-glamping-tents"
+    ],
+    "intent_signals": [],
+    "assigned_template": "template-3-instagram-gap",
+    "source": "google-maps-scrape",
+    "type": "cold-prospect-yucatan-qr"
+  },
+  {
+    "name": "AZULIK Tulum",
+    "email": "press@azulik.com",
+    "business_type": "eco-hotel",
+    "location": "Tulum",
+    "language": "BOTH",
+    "website": "https://azulik.com/",
+    "domain": "azulik.com",
+    "amenity_gaps": [
+      "no-glamping-tents"
+    ],
+    "intent_signals": [],
+    "assigned_template": "template-3-instagram-gap",
+    "source": "google-maps-scrape",
+    "type": "cold-prospect-yucatan-qr"
+  },
+  {
+    "name": "Ahau Tulum",
+    "email": "reservations@ahautulum.com",
+    "business_type": "cabanas",
+    "location": "Tulum",
+    "language": "BOTH",
+    "website": "https://ahaucollection.com/ahau-tulum/",
+    "domain": "ahaucollection.com",
+    "amenity_gaps": [
+      "no-glamping-tents"
+    ],
+    "intent_signals": [],
+    "assigned_template": "template-3-instagram-gap",
+    "source": "google-maps-scrape",
+    "type": "cold-prospect-yucatan-qr"
+  },
+  {
+    "name": "LUV Tulum",
+    "email": "info@luvtulum.com",
+    "business_type": "hotel-resort",
+    "location": "Tulum",
+    "language": "BOTH",
+    "website": "https://luvtulum.com/",
+    "domain": "luvtulum.com",
+    "amenity_gaps": [
+      "no-glamping-tents"
+    ],
+    "intent_signals": [],
+    "assigned_template": "template-3-instagram-gap",
+    "source": "google-maps-scrape",
+    "type": "cold-prospect-yucatan-qr"
+  },
+  {
+    "name": "Encantada Tulum",
+    "email": "reservations@encantada.com",
+    "business_type": "boutique-hotel",
+    "location": "Tulum",
+    "language": "BOTH",
+    "website": "https://www.encantada.com/",
+    "domain": "encantada.com",
+    "amenity_gaps": [
+      "no-glamping-tents"
+    ],
+    "intent_signals": [],
+    "assigned_template": "template-3-instagram-gap",
+    "source": "google-maps-scrape",
+    "type": "cold-prospect-yucatan-qr"
+  },
+  {
+    "name": "Dune Hotel Tulum",
+    "email": "ventas@dunetulum.com",
+    "business_type": "boutique-hotel",
+    "location": "Tulum",
+    "language": "BOTH",
+    "website": "https://dunehoteltulum.com/",
+    "domain": "dunehoteltulum.com",
+    "amenity_gaps": [
+      "no-glamping-tents"
+    ],
+    "intent_signals": [],
+    "assigned_template": "template-3-instagram-gap",
+    "source": "google-maps-scrape",
+    "type": "cold-prospect-yucatan-qr"
+  },
+  {
+    "name": "La Valise Tulum",
+    "email": "tienda@lavalise.com",
+    "business_type": "hotel-resort",
+    "location": "Tulum",
+    "language": "BOTH",
+    "website": "https://www.lavalisetulum.com/",
+    "domain": "lavalisetulum.com",
+    "amenity_gaps": [
+      "no-glamping-tents"
+    ],
+    "intent_signals": [],
+    "assigned_template": "template-3-instagram-gap",
+    "source": "google-maps-scrape",
+    "type": "cold-prospect-yucatan-qr"
+  },
+  {
+    "name": "La Zebra Tulum",
+    "email": "reservations.lazebra@colibriboutiquehotels.com",
+    "business_type": "hotel-resort",
+    "location": "Tulum",
+    "language": "BOTH",
+    "website": "https://www.lazebratulum.com/",
+    "domain": "lazebratulum.com",
+    "amenity_gaps": [
+      "no-glamping-tents"
+    ],
+    "intent_signals": [],
+    "assigned_template": "template-3-instagram-gap",
+    "source": "google-maps-scrape",
+    "type": "cold-prospect-yucatan-qr"
+  },
+  {
+    "name": "Oliver Ripley",
+    "email": "oliver@ourhabitas.com",
+    "company": "Our Habitas",
+    "project": "8+ location tented resort group",
+    "type": "verified-new",
+    "source": "email-discovery-2026-05-17",
+    "angle": "existing-bacalar-relationship",
+    "location": "Tulum / Bacalar / Global",
+    "smtp_status": "verified",
+    "mx_type": "google-non-catch-all"
+  },
+  {
+    "name": "Christoph Henkel",
+    "email": "christoph@duntonhotsprings.com",
+    "company": "Dunton Hot Springs",
+    "project": "Luxury hot springs resort, Colorado",
+    "type": "verified-new",
+    "source": "email-discovery-2026-05-17",
+    "angle": "remote-luxury-expansion",
+    "location": "Dolores, CO",
+    "smtp_status": "verified",
+    "mx_type": "google-non-catch-all"
+  },
+  {
+    "name": "",
+    "email": "info@sacredsands.com",
+    "company": "Sacred Sands",
+    "project": "Joshua Tree glamping, desert eco-luxury",
+    "type": "verified-new",
+    "source": "email-discovery-2026-05-17",
+    "angle": "desert-uv-wind-durability",
+    "location": "Joshua Tree, CA",
+    "smtp_status": "verified",
+    "mx_type": "google-non-catch-all"
+  },
+  {
+    "name": "",
+    "email": "info@basecampterlingua.com",
+    "company": "Base Camp Terlingua",
+    "project": "Desert glamping, Big Bend TX",
+    "type": "verified-new",
+    "source": "email-discovery-2026-05-17",
+    "angle": "desert-wind-durability",
+    "location": "Terlingua, TX",
+    "smtp_status": "verified",
+    "mx_type": "google-non-catch-all"
+  }
+]

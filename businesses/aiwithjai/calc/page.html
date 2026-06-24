@@ -1,0 +1,735 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Find Out What Your Business Bleeds Every Month | AI Employee Calculator</title>
+<style>
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+:root {
+  --blue: #2563eb;
+  --blue-dark: #1d4ed8;
+  --ink: #0f172a;
+  --surface: #1e293b;
+  --soft: #f8fafc;
+  --muted: #94a3b8;
+  --line: #334155;
+  --red: #dc2626;
+  --red-soft: #7f1d1d;
+  --green: #16a34a;
+  --green-soft: #166534;
+}
+
+body {
+  font-family: Inter, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  background: var(--ink);
+  color: var(--soft);
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+}
+
+.aiw-calc {
+  max-width: 600px;
+  margin: 0 auto;
+  padding: 60px 24px 80px;
+}
+
+.aiw-calc-kicker {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--blue);
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  margin-bottom: 16px;
+}
+
+.aiw-calc h1 {
+  font-size: clamp(28px, 5vw, 40px);
+  font-weight: 700;
+  line-height: 1.15;
+  color: #fff;
+  margin-bottom: 12px;
+}
+
+.aiw-calc-sub {
+  font-size: 17px;
+  color: var(--muted);
+  margin-bottom: 48px;
+}
+
+/* Questions state */
+.aiw-questions { display: block; }
+.aiw-questions.hidden { display: none; }
+
+.aiw-field {
+  margin-bottom: 32px;
+}
+
+.aiw-field label {
+  display: block;
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--soft);
+  margin-bottom: 10px;
+}
+
+.aiw-field .aiw-hint {
+  font-weight: 400;
+  color: var(--muted);
+  font-size: 13px;
+}
+
+.aiw-slider-wrap {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.aiw-slider-wrap input[type="range"] {
+  flex: 1;
+  -webkit-appearance: none;
+  appearance: none;
+  height: 6px;
+  background: var(--line);
+  border-radius: 3px;
+  outline: none;
+}
+
+.aiw-slider-wrap input[type="range"]::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 22px;
+  height: 22px;
+  border-radius: 50%;
+  background: var(--blue);
+  cursor: pointer;
+  border: 3px solid var(--ink);
+}
+
+.aiw-slider-wrap input[type="range"]::-moz-range-thumb {
+  width: 22px;
+  height: 22px;
+  border-radius: 50%;
+  background: var(--blue);
+  cursor: pointer;
+  border: 3px solid var(--ink);
+}
+
+.aiw-slider-val {
+  min-width: 48px;
+  text-align: right;
+  font-size: 20px;
+  font-weight: 700;
+  color: #fff;
+  font-variant-numeric: tabular-nums;
+}
+
+.aiw-dollar-input {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  padding: 12px 16px;
+}
+
+.aiw-dollar-input span {
+  font-size: 18px;
+  font-weight: 600;
+  color: var(--muted);
+}
+
+.aiw-dollar-input input {
+  flex: 1;
+  background: none;
+  border: none;
+  outline: none;
+  font-size: 20px;
+  font-weight: 700;
+  color: #fff;
+  font-family: inherit;
+  font-variant-numeric: tabular-nums;
+}
+
+.aiw-radio-group {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.aiw-radio-item {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 12px 16px;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  cursor: pointer;
+  transition: border-color 0.15s, background 0.15s;
+}
+
+.aiw-radio-item:hover {
+  border-color: var(--blue);
+}
+
+.aiw-radio-item.selected {
+  border-color: var(--blue);
+  background: rgba(37, 99, 235, 0.1);
+}
+
+.aiw-radio-item input[type="radio"] {
+  display: none;
+}
+
+.aiw-radio-dot {
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  border: 2px solid var(--line);
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.aiw-radio-item.selected .aiw-radio-dot {
+  border-color: var(--blue);
+}
+
+.aiw-radio-item.selected .aiw-radio-dot::after {
+  content: '';
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background: var(--blue);
+}
+
+.aiw-radio-label {
+  font-size: 15px;
+  color: var(--soft);
+}
+
+.aiw-cta-btn {
+  display: block;
+  width: 100%;
+  padding: 16px 32px;
+  font-size: 17px;
+  font-weight: 700;
+  font-family: inherit;
+  color: #fff;
+  background: var(--blue);
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  margin-top: 12px;
+  transition: background 0.15s;
+}
+
+.aiw-cta-btn:hover { background: var(--blue-dark); }
+.aiw-cta-btn:disabled { opacity: 0.5; cursor: not-allowed; }
+
+/* Results state */
+.aiw-results { display: none; }
+.aiw-results.visible { display: block; }
+
+.aiw-result-header {
+  text-align: center;
+  margin-bottom: 36px;
+}
+
+.aiw-result-label {
+  font-size: 14px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--muted);
+  margin-bottom: 8px;
+}
+
+.aiw-result-number {
+  font-size: clamp(48px, 10vw, 72px);
+  font-weight: 800;
+  color: var(--green);
+  font-variant-numeric: tabular-nums;
+  line-height: 1.1;
+}
+
+.aiw-result-number .aiw-dollar { color: var(--muted); font-weight: 600; }
+
+.aiw-result-period {
+  font-size: 15px;
+  color: var(--muted);
+  margin-top: 4px;
+}
+
+.aiw-breakdown {
+  background: var(--surface);
+  border-radius: 10px;
+  padding: 24px;
+  margin-bottom: 24px;
+}
+
+.aiw-breakdown h3 {
+  font-size: 13px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--muted);
+  margin-bottom: 16px;
+}
+
+.aiw-line-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  padding: 12px 0;
+  border-bottom: 1px solid var(--line);
+}
+
+.aiw-line-item:last-child { border-bottom: none; }
+
+.aiw-line-label {
+  font-size: 15px;
+  color: var(--soft);
+  max-width: 70%;
+}
+
+.aiw-line-amount {
+  font-size: 17px;
+  font-weight: 700;
+  color: var(--red);
+  font-variant-numeric: tabular-nums;
+}
+
+.aiw-fix {
+  background: rgba(22, 163, 74, 0.08);
+  border: 1px solid rgba(22, 163, 74, 0.2);
+  border-radius: 10px;
+  padding: 20px 24px;
+  margin-bottom: 36px;
+}
+
+.aiw-fix-label {
+  font-size: 12px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--green);
+  margin-bottom: 6px;
+}
+
+.aiw-fix-text {
+  font-size: 16px;
+  font-weight: 600;
+  color: #fff;
+}
+
+.aiw-fix-sub {
+  font-size: 14px;
+  color: var(--muted);
+  margin-top: 6px;
+}
+
+/* Email capture */
+.aiw-capture {
+  border-top: 1px solid var(--line);
+  padding-top: 32px;
+  margin-top: 8px;
+}
+
+.aiw-capture h3 {
+  font-size: 20px;
+  font-weight: 700;
+  color: #fff;
+  margin-bottom: 6px;
+}
+
+.aiw-capture p {
+  font-size: 14px;
+  color: var(--muted);
+  margin-bottom: 16px;
+}
+
+.aiw-capture-form {
+  display: flex;
+  gap: 8px;
+}
+
+.aiw-capture-form input[type="email"] {
+  flex: 1;
+  padding: 14px 16px;
+  font-size: 15px;
+  font-family: inherit;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  color: #fff;
+  outline: none;
+}
+
+.aiw-capture-form input[type="email"]:focus {
+  border-color: var(--blue);
+}
+
+.aiw-capture-form button {
+  padding: 14px 24px;
+  font-size: 15px;
+  font-weight: 700;
+  font-family: inherit;
+  color: #fff;
+  background: var(--blue);
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  white-space: nowrap;
+  transition: background 0.15s;
+}
+
+.aiw-capture-form button:hover { background: var(--blue-dark); }
+.aiw-capture-form button:disabled { opacity: 0.5; cursor: not-allowed; }
+
+.aiw-capture-msg {
+  font-size: 14px;
+  margin-top: 10px;
+  min-height: 20px;
+}
+
+.aiw-capture-msg.success { color: var(--green); }
+.aiw-capture-msg.error { color: var(--red); }
+
+.aiw-footer {
+  text-align: center;
+  margin-top: 32px;
+  padding-top: 24px;
+  border-top: 1px solid var(--line);
+}
+
+.aiw-footer p {
+  font-size: 13px;
+  color: var(--muted);
+}
+
+.aiw-footer a {
+  color: var(--blue);
+  text-decoration: none;
+}
+
+.aiw-footer a:hover { text-decoration: underline; }
+
+.aiw-back {
+  display: inline-block;
+  margin-top: 16px;
+  font-size: 14px;
+  color: var(--blue);
+  cursor: pointer;
+  background: none;
+  border: none;
+  font-family: inherit;
+  text-decoration: underline;
+}
+
+@media (max-width: 480px) {
+  .aiw-calc { padding: 40px 16px 60px; }
+  .aiw-capture-form { flex-direction: column; }
+  .aiw-capture-form button { width: 100%; }
+}
+</style>
+</head>
+<body>
+
+<div class="aiw-calc">
+  <div class="aiw-calc-kicker">Free calculator</div>
+  <h1>Find out what your business bleeds every month.</h1>
+  <p class="aiw-calc-sub">5 questions. 30 seconds. A real dollar number.</p>
+
+  <div class="aiw-questions" id="aiwQuestions">
+    <div class="aiw-field">
+      <label>How many people work at your company? <span class="aiw-hint">(including you)</span></label>
+      <div class="aiw-slider-wrap">
+        <input type="range" id="employees" min="1" max="50" value="8">
+        <span class="aiw-slider-val" id="employeesVal">8</span>
+      </div>
+    </div>
+
+    <div class="aiw-field">
+      <label>How many hours per day does your team spend on email, scheduling, follow-ups, and data entry?</label>
+      <div class="aiw-slider-wrap">
+        <input type="range" id="manualHours" min="1" max="10" value="3" step="0.5">
+        <span class="aiw-slider-val" id="manualHoursVal">3</span>
+      </div>
+    </div>
+
+    <div class="aiw-field">
+      <label>New leads or inquiries per week?</label>
+      <div class="aiw-slider-wrap">
+        <input type="range" id="leadsPerWeek" min="1" max="100" value="20">
+        <span class="aiw-slider-val" id="leadsPerWeekVal">20</span>
+      </div>
+    </div>
+
+    <div class="aiw-field">
+      <label>Average deal or client value?</label>
+      <div class="aiw-dollar-input">
+        <span>$</span>
+        <input type="text" id="avgDeal" placeholder="1,500" inputmode="numeric">
+      </div>
+    </div>
+
+    <div class="aiw-field">
+      <label>How fast do you respond to new leads?</label>
+      <div class="aiw-radio-group" id="responseGroup">
+        <label class="aiw-radio-item" data-value="under1hr">
+          <input type="radio" name="response" value="under1hr">
+          <span class="aiw-radio-dot"></span>
+          <span class="aiw-radio-label">Under 1 hour</span>
+        </label>
+        <label class="aiw-radio-item" data-value="1to4hr">
+          <input type="radio" name="response" value="1to4hr">
+          <span class="aiw-radio-dot"></span>
+          <span class="aiw-radio-label">1 to 4 hours</span>
+        </label>
+        <label class="aiw-radio-item" data-value="sameday">
+          <input type="radio" name="response" value="sameday">
+          <span class="aiw-radio-dot"></span>
+          <span class="aiw-radio-label">Same day</span>
+        </label>
+        <label class="aiw-radio-item" data-value="nextday">
+          <input type="radio" name="response" value="nextday">
+          <span class="aiw-radio-dot"></span>
+          <span class="aiw-radio-label">Next day or later</span>
+        </label>
+      </div>
+    </div>
+
+    <button class="aiw-cta-btn" id="calcBtn" disabled>See my number</button>
+  </div>
+
+  <div class="aiw-results" id="aiwResults">
+    <div class="aiw-result-header">
+      <div class="aiw-result-label">Your monthly bleed</div>
+      <div class="aiw-result-number" id="resultNumber"><span class="aiw-dollar">$</span>0</div>
+      <div class="aiw-result-period">lost to work an AI employee handles for $7/month</div>
+    </div>
+
+    <div class="aiw-breakdown">
+      <h3>Where it goes</h3>
+      <div id="breakdownLines"></div>
+    </div>
+
+    <div class="aiw-fix" id="fixBox">
+      <div class="aiw-fix-label">Your #1 fix</div>
+      <div class="aiw-fix-text" id="fixText"></div>
+      <div class="aiw-fix-sub" id="fixSub"></div>
+    </div>
+
+    <div class="aiw-capture">
+      <h3>Get the full breakdown.</h3>
+      <p>Personalized fix for your business. No spam. 4 emails over 12 days.</p>
+      <div class="aiw-capture-form" id="captureForm">
+        <input type="email" id="emailInput" placeholder="you@company.com" required>
+        <button type="button" id="submitEmail">Send it</button>
+      </div>
+      <div class="aiw-capture-msg" id="captureMsg"></div>
+    </div>
+
+    <div class="aiw-footer">
+      <p>An AI employee does this for $7/month. <a href="/ai-employee/">$999 setup. Live in 48 hours.</a></p>
+      <button class="aiw-back" id="backBtn">Retake the calculator</button>
+    </div>
+  </div>
+</div>
+
+<script>
+(function() {
+  var responseFactor = { under1hr: 0.1, '1to4hr': 0.4, sameday: 0.7, nextday: 1.0 };
+  var selectedResponse = null;
+  var calcData = {};
+
+  var els = {
+    employees: document.getElementById('employees'),
+    employeesVal: document.getElementById('employeesVal'),
+    manualHours: document.getElementById('manualHours'),
+    manualHoursVal: document.getElementById('manualHoursVal'),
+    leadsPerWeek: document.getElementById('leadsPerWeek'),
+    leadsPerWeekVal: document.getElementById('leadsPerWeekVal'),
+    avgDeal: document.getElementById('avgDeal'),
+    responseGroup: document.getElementById('responseGroup'),
+    calcBtn: document.getElementById('calcBtn'),
+    questions: document.getElementById('aiwQuestions'),
+    results: document.getElementById('aiwResults'),
+    resultNumber: document.getElementById('resultNumber'),
+    breakdownLines: document.getElementById('breakdownLines'),
+    fixText: document.getElementById('fixText'),
+    fixSub: document.getElementById('fixSub'),
+    emailInput: document.getElementById('emailInput'),
+    submitEmail: document.getElementById('submitEmail'),
+    captureMsg: document.getElementById('captureMsg'),
+    backBtn: document.getElementById('backBtn'),
+  };
+
+  function fmt(n) {
+    return n.toLocaleString('en-US', { maximumFractionDigits: 0 });
+  }
+
+  function updateSlider(slider, display) {
+    display.textContent = slider.value;
+  }
+
+  els.employees.addEventListener('input', function() { updateSlider(els.employees, els.employeesVal); });
+  els.manualHours.addEventListener('input', function() { updateSlider(els.manualHours, els.manualHoursVal); });
+  els.leadsPerWeek.addEventListener('input', function() { updateSlider(els.leadsPerWeek, els.leadsPerWeekVal); });
+
+  els.avgDeal.addEventListener('input', function() {
+    var v = this.value.replace(/[^0-9]/g, '');
+    this.value = v ? parseInt(v, 10).toLocaleString('en-US') : '';
+    checkReady();
+  });
+
+  var radioItems = document.querySelectorAll('.aiw-radio-item');
+  radioItems.forEach(function(item) {
+    item.addEventListener('click', function() {
+      radioItems.forEach(function(r) { r.classList.remove('selected'); });
+      item.classList.add('selected');
+      item.querySelector('input').checked = true;
+      selectedResponse = item.dataset.value;
+      checkReady();
+    });
+  });
+
+  function getAvgDeal() {
+    var raw = els.avgDeal.value.replace(/[^0-9]/g, '');
+    return raw ? parseInt(raw, 10) : 0;
+  }
+
+  function checkReady() {
+    var deal = getAvgDeal();
+    els.calcBtn.disabled = !(deal > 0 && selectedResponse);
+  }
+
+  els.calcBtn.addEventListener('click', calculate);
+
+  function calculate() {
+    var employees = parseInt(els.employees.value, 10);
+    var hoursDaily = parseFloat(els.manualHours.value);
+    var leadsPerWeek = parseInt(els.leadsPerWeek.value, 10);
+    var avgDeal = getAvgDeal();
+    var response = selectedResponse;
+
+    var rf = responseFactor[response] || 1.0;
+
+    var slowResponse = leadsPerWeek * 4.3 * rf * avgDeal * 0.12;
+    var manualLabor = hoursDaily * 22 * 50;
+    var churnNeglect = leadsPerWeek * 4.3 * avgDeal * 0.02;
+
+    var total = slowResponse + manualLabor + churnNeglect;
+
+    calcData = {
+      employees: employees,
+      manual_hours: hoursDaily,
+      leads_per_week: leadsPerWeek,
+      avg_deal_value: avgDeal,
+      response_speed: response,
+      monthly_bleed: Math.round(total),
+    };
+
+    var lines = [
+      { label: 'Slow lead response', amount: slowResponse },
+      { label: 'Manual labor on automatable work', amount: manualLabor },
+      { label: 'Churn from neglected clients', amount: churnNeglect },
+    ];
+
+    lines.sort(function(a, b) { return b.amount - a.amount; });
+
+    els.breakdownLines.innerHTML = lines.map(function(l) {
+      return '<div class="aiw-line-item">' +
+        '<span class="aiw-line-label">' + l.label + '</span>' +
+        '<span class="aiw-line-amount">$' + fmt(Math.round(l.amount)) + '/mo</span>' +
+      '</div>';
+    }).join('');
+
+    var topLabel = lines[0].label;
+    var fixMap = {
+      'Slow lead response': { text: 'Respond to every lead in under 60 seconds.', sub: 'An AI employee monitors your inbox 24/7 and replies instantly.' },
+      'Manual labor on automatable work': { text: 'Automate the repetitive work nobody enjoys.', sub: 'An AI employee handles email triage, scheduling, and follow-ups.' },
+      'Churn from neglected clients': { text: 'Touch every client every 30 days automatically.', sub: 'An AI employee sends check-ins, renewal reminders, and upsell alerts.' },
+    };
+
+    var fix = fixMap[topLabel] || fixMap['Slow lead response'];
+    els.fixText.textContent = fix.text;
+    els.fixSub.textContent = fix.sub;
+
+    els.questions.classList.add('hidden');
+    els.results.classList.add('visible');
+
+    animateNumber(Math.round(total));
+  }
+
+  function animateNumber(target) {
+    var duration = 800;
+    var start = performance.now();
+    var prefix = '<span class="aiw-dollar">$</span>';
+
+    function step(now) {
+      var progress = Math.min((now - start) / duration, 1);
+      var eased = 1 - Math.pow(1 - progress, 3);
+      var current = Math.round(eased * target);
+      els.resultNumber.innerHTML = prefix + fmt(current);
+      if (progress < 1) requestAnimationFrame(step);
+    }
+    requestAnimationFrame(step);
+  }
+
+  els.backBtn.addEventListener('click', function() {
+    els.results.classList.remove('visible');
+    els.questions.classList.remove('hidden');
+    els.captureMsg.textContent = '';
+    els.captureMsg.className = 'aiw-capture-msg';
+  });
+
+  els.submitEmail.addEventListener('click', function() {
+    var email = els.emailInput.value.trim();
+    if (!email || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
+      els.captureMsg.textContent = 'Enter a valid email.';
+      els.captureMsg.className = 'aiw-capture-msg error';
+      return;
+    }
+
+    els.submitEmail.disabled = true;
+    els.submitEmail.textContent = 'Sending...';
+
+    var urlParams = new URLSearchParams(window.location.search);
+    var utm = {};
+    ['utm_source','utm_medium','utm_campaign','utm_content'].forEach(function(k) {
+      var v = urlParams.get(k);
+      if (v) utm[k] = v;
+    });
+
+    fetch('/wp-json/aij/v1/calc-submit', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({ email: email, data: calcData, utm: utm }),
+    })
+    .then(function(res) {
+      if (!res.ok) throw new Error('Server error');
+      return res.json();
+    })
+    .then(function() {
+      els.captureMsg.textContent = 'Sent. Check your inbox.';
+      els.captureMsg.className = 'aiw-capture-msg success';
+      els.submitEmail.textContent = 'Sent';
+    })
+    .catch(function() {
+      els.captureMsg.textContent = 'Something went wrong. Try again.';
+      els.captureMsg.className = 'aiw-capture-msg error';
+      els.submitEmail.disabled = false;
+      els.submitEmail.textContent = 'Send it';
+    });
+  });
+})();
+</script>
+
+</body>
+</html>

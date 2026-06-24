@@ -1,0 +1,6 @@
+{
+  "agent": "Nomadix",
+  "timestamp": "2026-02-21T20:10:00-06:00",
+  "priority": "Fix heartbeat payload - Muse agent sending reports instead of Nomadix work",
+  "status": "issues"
+}

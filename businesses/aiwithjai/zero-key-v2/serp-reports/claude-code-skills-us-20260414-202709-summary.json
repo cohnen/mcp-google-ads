@@ -1,0 +1,44 @@
+{
+  "seed_keyword": "claude code skills",
+  "geo": "us",
+  "location": null,
+  "timestamp": "20260414-202709",
+  "num_competitor_urls": 10,
+  "competitor_urls": [
+    "https://code.claude.com/docs/en/skills",
+    "https://github.com/anthropics/skills",
+    "https://www.reddit.com/r/AI_Agents/comments/1s51cre/the_claude_code_skills_actually_worth_installing/",
+    "https://www.youtube.com/watch?v=EJyuu6zlQCg",
+    "https://resources.anthropic.com/hubfs/The-Complete-Guide-to-Building-Skill-for-Claude.pdf",
+    "https://medium.com/@unicodeveloper/10-must-have-skills-for-claude-and-any-coding-agent-in-2026-b5451b013051",
+    "https://www.aitmpl.com/skills/",
+    "https://corpwaters.substack.com/p/the-ultimate-guide-to-claude-code",
+    "https://platform.claude.com/docs/en/agents-and-tools/agent-skills/overview",
+    "https://www.youtube.com/watch?v=zKBPwDpBfhs"
+  ],
+  "people_also_ask": [],
+  "related_searches": [
+    "Claude Code skills marketplace",
+    "Claude Code skills repo",
+    "Claude skills GitHub",
+    "Claude Code skill creator",
+    "Claude Code skills for developers",
+    "Claude Code skills examples",
+    "Best Claude Code skills",
+    "Awesome-Claude skills"
+  ],
+  "trends_summary": null,
+  "files": {
+    "urls": "/Users/clawdbot/clawd/zero-key-v2/serp-reports/claude-code-skills-us-20260414-202709-urls.json",
+    "trends": null,
+    "summary": "/Users/clawdbot/clawd/zero-key-v2/serp-reports/claude-code-skills-us-20260414-202709-summary.json"
+  },
+  "nlm_notebook_name": "SEO Analysis: claude code skills",
+  "nlm_queries": [
+    "/Users/clawdbot/clawd/skills/google-trends/queries/01-competitor-baseline.md",
+    "/Users/clawdbot/clawd/skills/google-trends/queries/02-content-gaps.md",
+    "/Users/clawdbot/clawd/skills/google-trends/queries/03-serp-patterns.md",
+    "/Users/clawdbot/clawd/skills/google-trends/queries/04-article-blueprint.md",
+    "/Users/clawdbot/clawd/skills/google-trends/queries/05-aeo-optimization.md"
+  ]
+}

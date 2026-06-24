@@ -1,0 +1,81 @@
+{
+  "claims": [
+    {
+      "id": "claim_natureshares_goal",
+      "text": "Make $500,000+ to buy neighboring property and expand cloud forest.",
+      "status": "supported",
+      "updatedAt": "2026-04-08",
+      "freshness": "fresh",
+      "isContradicted": false,
+      "paths": [
+        "MEMORY.md"
+      ]
+    },
+    {
+      "id": "claim_glamping_tents",
+      "text": "Always say \"glamping tents\", NEVER \"geodesic domes\".",
+      "status": "supported",
+      "updatedAt": "2026-04-08",
+      "freshness": "fresh",
+      "isContradicted": false,
+      "paths": [
+        "MEMORY.md"
+      ]
+    },
+    {
+      "id": "claim_vault_exists",
+      "text": "Kimaki Memory Vault GitHub repo exists with 6-hour auto-sync.",
+      "status": "supported",
+      "updatedAt": "2026-04-14",
+      "freshness": "fresh",
+      "isContradicted": false,
+      "paths": [
+        "MEMORY.md"
+      ]
+    },
+    {
+      "id": "claim_hippocampus_active",
+      "text": "Hippocampus plugin active with Ollama nomic-embed-text + FTS5.",
+      "status": "supported",
+      "updatedAt": "2026-04-14",
+      "freshness": "fresh",
+      "isContradicted": false,
+      "paths": [
+        "MEMORY.md"
+      ]
+    },
+    {
+      "id": "claim_wiki_exists",
+      "text": "Karpathy Wiki at /wiki/ with 46 pages (37 entities, 9 concepts).",
+      "status": "supported",
+      "updatedAt": "2026-04-14",
+      "freshness": "fresh",
+      "isContradicted": false,
+      "paths": [
+        "MEMORY.md"
+      ]
+    },
+    {
+      "id": "claim_mempalace_deep_archive",
+      "text": "MemPalace is a deep archive with historical data.",
+      "status": "partial",
+      "updatedAt": "2026-04-14",
+      "freshness": "fresh",
+      "isContradicted": false,
+      "paths": [
+        "MEMORY.md"
+      ]
+    },
+    {
+      "id": "claim_graph_db",
+      "text": "Graph relations exist in hippocampus plugin via memory_relations table.",
+      "status": "supported",
+      "updatedAt": "2026-04-14",
+      "freshness": "fresh",
+      "isContradicted": false,
+      "paths": [
+        "MEMORY.md"
+      ]
+    }
+  ]
+}

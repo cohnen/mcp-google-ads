@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Your First AI Employee Starts Monday | AIwithJai</title>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body { font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; background: #0a0a0a; color: #f5f5f5; line-height: 1.7; font-size: 18px; }
+  a { color: #3b82f6; text-decoration: none; }
+  a:hover { color: #60a5fa; }
+  .container { max-width: 800px; margin: 0 auto; padding: 0 24px; }
+
+  .section { padding: 80px 0; }
+  .section-dark { background: #0a0a0a; }
+  .section-darker { background: #050505; }
+  .section-accent { background: #0a0a0a; border-top: 1px solid #1a1a2e; border-bottom: 1px solid #1a1a2e; }
+
+  h1 { font-size: clamp(2.2rem, 5vw, 3.5rem); font-weight: 800; line-height: 1.1; margin-bottom: 24px; letter-spacing: -0.02em; }
+  h2 { font-size: clamp(1.8rem, 4vw, 2.5rem); font-weight: 700; line-height: 1.15; margin-bottom: 24px; letter-spacing: -0.01em; }
+  h3 { font-size: 1.3rem; font-weight: 600; margin-bottom: 12px; color: #e5e5e5; }
+  p { margin-bottom: 20px; color: #d4d4d4; }
+
+  .subheadline { font-size: 1.25rem; color: #a3a3a3; margin-bottom: 32px; }
+  .price-tag { color: #3b82f6; font-weight: 700; }
+
+  .cta-button { display: inline-block; background: #3b82f6; color: #fff; font-size: 1.15rem; font-weight: 700; padding: 18px 48px; border-radius: 8px; text-decoration: none; transition: all 0.2s; cursor: pointer; border: none; }
+  .cta-button:hover { background: #2563eb; color: #fff; box-shadow: 0 0 30px rgba(59,130,246,0.4); transform: translateY(-1px); }
+
+  .supporting-text { font-size: 0.95rem; color: #737373; margin-top: 16px; }
+
+  .pain-quote { border-left: 3px solid #3b82f6; padding: 12px 20px; margin: 16px 0; background: #0f0f0f; font-style: italic; color: #a3a3a3; }
+  .pain-quote cite { display: block; font-style: normal; font-size: 0.85rem; color: #737373; margin-top: 6px; }
+
+  .bullet { display: flex; gap: 12px; margin-bottom: 16px; }
+  .bullet strong { color: #f5f5f5; min-width: fit-content; }
+  .bullet span { color: #a3a3a3; }
+
+  .comparison-table { width: 100%; border-collapse: collapse; margin: 24px 0; }
+  .comparison-table th { text-align: left; padding: 12px 16px; border-bottom: 2px solid #1a1a2e; color: #737373; font-size: 0.85rem; text-transform: uppercase; letter-spacing: 0.05em; }
+  .comparison-table td { padding: 12px 16px; border-bottom: 1px solid #111; }
+  .comparison-table td:first-child { color: #a3a3a3; }
+  .comparison-table td:last-child { color: #3b82f6; font-weight: 600; }
+
+  .task-group { margin-bottom: 32px; }
+  .task-group h3 { color: #3b82f6; font-size: 1rem; text-transform: uppercase; letter-spacing: 0.08em; margin-bottom: 16px; }
+  .task-item { display: flex; gap: 16px; margin-bottom: 14px; padding: 12px 16px; background: #0f0f0f; border-radius: 6px; }
+  .task-num { color: #3b82f6; font-weight: 700; font-size: 0.9rem; min-width: 24px; padding-top: 2px; }
+  .task-content strong { color: #f5f5f5; display: block; margin-bottom: 4px; }
+  .task-content span { color: #a3a3a3; font-size: 0.95rem; }
+
+  .value-anchor { text-align: center; padding: 40px 24px; background: #0f0f0f; border-radius: 8px; margin-top: 40px; }
+  .value-anchor .old-price { color: #737373; text-decoration: line-through; font-size: 1.1rem; }
+  .value-anchor .new-price { font-size: 2rem; font-weight: 800; color: #3b82f6; }
+
+  .vertical-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin: 24px 0; }
+  .vertical-card { background: #0f0f0f; padding: 20px; border-radius: 6px; }
+  .vertical-card h4 { color: #f5f5f5; margin-bottom: 8px; }
+  .vertical-card p { color: #a3a3a3; font-size: 0.9rem; margin: 0; }
+
+  .trust-signals { display: flex; flex-wrap: wrap; gap: 16px; margin: 24px 0; }
+  .trust-signal { background: #0f0f0f; padding: 12px 20px; border-radius: 6px; font-size: 0.9rem; color: #a3a3a3; }
+
+  .steps { margin: 32px 0; }
+  .step { display: flex; gap: 24px; margin-bottom: 32px; }
+  .step-num { background: #3b82f6; color: #fff; width: 48px; height: 48px; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-weight: 700; font-size: 1.2rem; flex-shrink: 0; }
+  .step-content h3 { margin-bottom: 8px; }
+  .step-content p { color: #a3a3a3; }
+
+  .timeline { display: flex; justify-content: space-between; margin: 32px 0; padding: 20px 0; border-top: 2px solid #1a1a2e; border-bottom: 2px solid #1a1a2e; }
+  .timeline-item { text-align: center; flex: 1; }
+  .timeline-day { font-weight: 700; color: #f5f5f5; margin-bottom: 4px; }
+  .timeline-action { font-size: 0.85rem; color: #3b82f6; }
+
+  .guarantee { text-align: center; padding: 32px; background: #0f0f0f; border-radius: 8px; border: 1px solid #1a1a2e; margin-top: 32px; }
+  .guarantee p { color: #a3a3a3; margin: 0; }
+
+  .footer { text-align: center; padding: 48px 0; border-top: 1px solid #1a1a2e; }
+  .footer p { color: #737373; font-size: 0.9rem; }
+  .footer-links { margin-top: 16px; display: flex; gap: 24px; justify-content: center; font-size: 0.85rem; }
+
+  @media (max-width: 640px) {
+    .section { padding: 56px 0; }
+    .vertical-grid { grid-template-columns: 1fr; }
+    .timeline { flex-direction: column; gap: 16px; }
+    .cta-button { width: 100%; text-align: center; }
+    .trust-signals { flex-direction: column; }
+  }
+</style>
+</head>
+<body>
+
+<!-- SECTION 1: HERO -->
+<div class="section section-dark">
+<div class="container" style="text-align: center; padding-top: 100px; padding-bottom: 100px;">
+  <h1>Your first AI employee<br>starts Monday.</h1>
+  <p class="subheadline"><span class="price-tag">$999</span> setup. Live in 48 hours.<br>14 days of support included.</p>
+  <a href="#" class="cta-button">Book Your Call</a>
+  <p class="supporting-text">45-minute call. No pitch deck. No "discovery phase."<br>You tell me what's broken. I build your AI employee.</p>
+</div>
+</div>
+
+<!-- SECTION 2: SUCCESS (Post-Conversion Vision) -->
+<div class="section section-darker">
+<div class="container">
+  <h2>Monday morning, 9:02 AM.</h2>
+  <p>Your inbox is sorted. Three follow-ups went out overnight. A proposal you forgot about got drafted and is sitting in your drafts, ready to review. Your calendar blocked time for deep work because the next three days had no meetings worth having.</p>
+  <p><strong style="color:#f5f5f5">That's not you waking up early. That's your AI employee.</strong></p>
+  <p>You didn't check five apps. You didn't send a single "just checking in" email. You opened your laptop, reviewed what your AI employee handled while you slept, and got on with the work that actually moves revenue.</p>
+</div>
+</div>
+
+<!-- SECTION 3: PROBLEM-AGITATE -->
+<div class="section section-dark">
+<div class="container">
+  <h2>The work is eating<br>your business alive.</h2>
+  <p>You didn't start this to spend Monday morning answering the same email for the 40th time. But here you are.</p>
+  <p>A lead came in at 10 PM last night. You saw it at 8 AM. By then they'd already called three other firms. That deal was leaving cash on the table every single day and you didn't even know it.</p>
+  <p>Your follow-ups? They happen three days later if you remember. Your CRM hasn't been updated since last month. That renewal sequence you meant to build for your 400 policies? You got to 60 of them. The rest auto-renewed. Or worse, got poached by a competitor who sent one email at the right time.</p>
+  <p>And the reports. Every last Thursday is hell. Someone logs into Google Analytics, pulls the Meta numbers, formats it into a deck, writes the commentary. That's a full day for two people. Every month.</p>
+
+  <div style="margin: 32px 0;">
+    <div class="bullet"><strong>Leads go cold in 5 minutes.</strong> <span>Your response time is 10 hours.</span></div>
+    <div class="bullet"><strong>Follow-ups don't happen.</strong> <span>Not because you forgot, because you were putting out a fire.</span></div>
+    <div class="bullet"><strong>Revenue walks out the door.</strong> <span>Every missed renewal, every unanswered inquiry.</span></div>
+    <div class="bullet"><strong>You're the bottleneck.</strong> <span>Every decision, every email, every client touch runs through you.</span></div>
+  </div>
+
+  <div class="pain-quote">
+    "I'm drowning in repetitive tasks."
+    <cite>solo business owner</cite>
+  </div>
+  <div class="pain-quote">
+    "Losing warm leads because follow-ups took 2-3 days."
+    <cite>events company</cite>
+  </div>
+  <div class="pain-quote">
+    "Busier than ever, business not growing."
+    <cite>small business owner</cite>
+  </div>
+  <div class="pain-quote">
+    "None of these founders asked for AI. They asked for help with the stuff that eats their day."
+    <cite>AI practitioner after deploying to 5 businesses</cite>
+  </div>
+
+  <p style="margin-top: 32px; font-size: 1.15rem; color: #f5f5f5;"><strong>You don't need another tool. You need someone to do the work.</strong></p>
+</div>
+</div>
+
+<!-- SECTION 4: SOLUTION -->
+<div class="section section-darker">
+<div class="container">
+  <h2>Meet your AI employee.</h2>
+  <p>Not a chatbot. Not an "automation workflow." Not another SaaS dashboard you'll forget to check.</p>
+  <p>An AI employee is a custom-built digital worker that handles the tasks eating your day. It works 24/7. It never forgets a follow-up. It never calls in sick. And it costs less than a part-time receptionist.</p>
+  <p><strong style="color:#f5f5f5">I build it for your specific business. Your tools. Your industry. Your workflows.</strong></p>
+  <p><strong style="color:#3b82f6; font-size: 1.2rem;">48 hours after our call, it's live.</strong></p>
+
+  <table class="comparison-table">
+    <tr><th>Others</th><th>AIwithJai</th></tr>
+    <tr><td>"AI audit" with a PDF report</td><td>A working AI employee, running in your business</td></tr>
+    <tr><td>$10,000+ enterprise pricing</td><td>$999 setup</td></tr>
+    <tr><td>2-4 week implementation</td><td>Live in 48 hours</td></tr>
+    <tr><td>Token limits, credit systems</td><td>Unlimited usage</td></tr>
+    <tr><td>Build it and disappear</td><td>14 days of support included</td></tr>
+    <tr><td>Generic "AI consulting"</td><td>Built for your industry</td></tr>
+  </table>
+</div>
+</div>
+
+<!-- SECTION 5: VALUE STACK -->
+<div class="section section-dark">
+<div class="container">
+  <h2>What your AI employee<br>handles this week.</h2>
+
+  <div class="task-group">
+    <h3>Sales & Follow-Up</h3>
+    <div class="task-item"><div class="task-num">1</div><div class="task-content"><strong>Lead response: under 60 seconds, every time</strong><span>Monitors every inbound channel. Responds immediately. Qualifies before you see the notification.</span></div></div>
+    <div class="task-item"><div class="task-num">2</div><div class="task-content"><strong>Follow-up sequences: no lead goes cold</strong><span>3, 5, or 7 touches over 14 days by email, SMS, or both.</span></div></div>
+    <div class="task-item"><div class="task-num">3</div><div class="task-content"><strong>Proposal drafting: from call notes to sent</strong><span>Transcribes conversations, extracts action items, drafts the proposal. You review and send.</span></div></div>
+    <div class="task-item"><div class="task-num">4</div><div class="task-content"><strong>CRM updates: zero manual entry</strong><span>Every call, email, and interaction logged automatically.</span></div></div>
+  </div>
+
+  <div class="task-group">
+    <h3>Operations</h3>
+    <div class="task-item"><div class="task-num">5</div><div class="task-content"><strong>Email triage: inbox zero by 9 AM</strong><span>Categorizes, drafts responses, archives the noise.</span></div></div>
+    <div class="task-item"><div class="task-num">6</div><div class="task-content"><strong>Calendar management: no more scheduling tennis</strong><span>Checks availability, proposes times, sends invites, handles reschedules.</span></div></div>
+    <div class="task-item"><div class="task-num">7</div><div class="task-content"><strong>Document generation</strong><span>Contracts, invoices, reports from your templates.</span></div></div>
+    <div class="task-item"><div class="task-num">8</div><div class="task-content"><strong>Vendor coordination</strong><span>Orders, quotes, shipping, payment confirmations tracked and followed up.</span></div></div>
+  </div>
+
+  <div class="task-group">
+    <h3>Customer Retention</h3>
+    <div class="task-item"><div class="task-num">9</div><div class="task-content"><strong>Onboarding: day 1 to day 30</strong><span>Welcome email, intake form, account setup, check-ins.</span></div></div>
+    <div class="task-item"><div class="task-num">10</div><div class="task-content"><strong>Renewal and upsell tracking</strong><span>Monitors contract dates, usage patterns, engagement signals.</span></div></div>
+    <div class="task-item"><div class="task-num">11</div><div class="task-content"><strong>Review collection</strong><span>Sends review requests, follows up twice if no response.</span></div></div>
+  </div>
+
+  <div class="task-group">
+    <h3>Marketing</h3>
+    <div class="task-item"><div class="task-num">12</div><div class="task-content"><strong>Social media posting</strong><span>Drafts and schedules posts in your voice.</span></div></div>
+    <div class="task-item"><div class="task-num">13</div><div class="task-content"><strong>Competitor monitoring</strong><span>Weekly 1-page intelligence brief.</span></div></div>
+    <div class="task-item"><div class="task-num">14</div><div class="task-content"><strong>Content repurposing</strong><span>One piece, five formats. Zero extra effort.</span></div></div>
+  </div>
+
+  <div class="task-group">
+    <h3>Finance & Reporting</h3>
+    <div class="task-item"><div class="task-num">15</div><div class="task-content"><strong>Weekly KPI dashboard</strong><span>Revenue, pipeline, conversion rate, response time. Every Friday at 4 PM.</span></div></div>
+  </div>
+
+  <div class="value-anchor">
+    <p class="old-price">Hire someone for all 15 tasks: $45,000 - $65,000/year</p>
+    <p style="margin: 16px 0 8px; font-size: 1.1rem; color: #737373;">Your AI employee</p>
+    <p class="new-price">$999 to start.</p>
+  </div>
+</div>
+</div>
+
+<!-- SECTION 6: SOCIAL PROOF -->
+<div class="section section-darker">
+<div class="container">
+  <h2>Don't take my word for it.</h2>
+
+  <h3 style="margin-top: 32px;">Real-world deployment.</h3>
+  <p>I run AI employees across 3 businesses right now. Not theory. Not a course. Living, working systems that handle lead follow-up, content publishing, client onboarding, and reporting every day.</p>
+
+  <h3 style="margin-top: 32px;">Built for your industry.</h3>
+  <div class="vertical-grid">
+    <div class="vertical-card"><h4>Law Firms</h4><p>Case intake, client follow-ups, deadline reminders, demand letter drafts</p></div>
+    <div class="vertical-card"><h4>Real Estate</h4><p>Lead response, showing coordination, open house follow-up, comparable listings</p></div>
+    <div class="vertical-card"><h4>Marketing Agencies</h4><p>Client reports, campaign monitoring, competitor tracking, content repurposing</p></div>
+    <div class="vertical-card"><h4>Insurance</h4><p>Renewal sequences, cross-sell identification, claims follow-up, policy reviews</p></div>
+  </div>
+
+  <h3 style="margin-top: 32px;">Price advantage.</h3>
+  <p>The nearest competitor starts at $10,000. I start at $999 because I work with small businesses, not enterprise IT departments.</p>
+
+  <div class="trust-signals">
+    <div class="trust-signal">48-hour delivery guarantee</div>
+    <div class="trust-signal">14 days of support included</div>
+    <div class="trust-signal">No contracts, no tokens, no credits</div>
+    <div class="trust-signal">Unlimited means unlimited</div>
+  </div>
+</div>
+</div>
+
+<!-- SECTION 7: TRANSFORMATION ROADMAP -->
+<div class="section section-dark">
+<div class="container">
+  <h2>From overwhelmed to<br>delegated in 3 steps.</h2>
+
+  <div class="steps">
+    <div class="step">
+      <div class="step-num">1</div>
+      <div class="step-content">
+        <h3>Book a 45-minute call</h3>
+        <p>Tell me about your business, your bottlenecks, and what you'd automate first. No pitch deck. No discovery phase. Just an honest conversation about where your revenue is leaking.</p>
+      </div>
+    </div>
+    <div class="step">
+      <div class="step-num">2</div>
+      <div class="step-content">
+        <h3>I build your AI employee</h3>
+        <p>Custom to your workflows, your tools, your industry. Every AI employee is different because every business is different. I don't hand you a template and wish you luck.</p>
+      </div>
+    </div>
+    <div class="step">
+      <div class="step-num">3</div>
+      <div class="step-content">
+        <h3>You start delegating</h3>
+        <p>Day 1 your AI employee is working. By day 14, you'll wonder how you ran without it. Your leads get responded to. Your follow-ups go out on time. Your inbox is sorted before you open it.</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="timeline">
+    <div class="timeline-item"><div class="timeline-day">Monday</div><div class="timeline-action">Call</div></div>
+    <div class="timeline-item"><div class="timeline-day">Tuesday</div><div class="timeline-action">Building</div></div>
+    <div class="timeline-item"><div class="timeline-day">Wednesday</div><div class="timeline-action">Testing</div></div>
+    <div class="timeline-item"><div class="timeline-day">Thursday</div><div class="timeline-action">LIVE</div></div>
+  </div>
+
+  <div class="guarantee">
+    <p><strong style="color:#f5f5f5">Guarantee:</strong> If your AI employee isn't live within 48 hours of our call, I keep building until it is. No extra charge.</p>
+  </div>
+</div>
+</div>
+
+<!-- SECTION 8: SECONDARY CTA -->
+<div class="section section-darker">
+<div class="container" style="text-align: center; padding-top: 100px; padding-bottom: 100px;">
+  <h2>Your first AI employee<br>starts Monday.</h2>
+  <p class="subheadline"><span class="price-tag">$999</span> setup. Live in 48 hours.<br>14 days of support included.</p>
+  <a href="#" class="cta-button">Book Your Call</a>
+  <p class="supporting-text" style="margin-top: 24px;">The businesses that respond fastest to leads win.<br>Every day without an AI employee is another day of missed follow-ups,<br>cold leads, and revenue walking out the door.</p>
+</div>
+</div>
+
+<!-- FOOTER -->
+<div class="footer">
+  <p><strong style="color:#f5f5f5; font-size: 1.1rem;">Jai Builds AI Employees.</strong></p>
+  <p style="margin-top: 8px;">Your first one starts Monday.</p>
+  <div class="footer-links">
+    <a href="#">AI Employee Checklist (Free)</a>
+    <a href="https://x.com/AIwithJai">Follow on X</a>
+  </div>
+</div>
+
+</body>
+</html>

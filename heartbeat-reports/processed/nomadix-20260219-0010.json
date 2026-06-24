@@ -1,0 +1,57 @@
+{
+  "agent": "Nomadix",
+  "timestamp": "2026-02-19T00:10:00-06:00",
+  "leads": {
+    "new": 1,
+    "dormant": 1,
+    "details": {
+      "new_lead": "Cristian Pérez (created 2026-02-12, referral from Sandra, Dakini model, quote pending)",
+      "dormant_lead": "Cristian Pérez - 7 days inactive, quote was promised for Feb 13 but not sent",
+      "master_list_status": "44 total leads, last updated 2025-10-27, many with NEW status and no contact dates"
+    }
+  },
+  "bookkeeping": {
+    "today_transactions": 0,
+    "recent_transactions": "1 payment recorded on 2026-02-17: MXN $5,776.00 to ACEROS COATEPEC (steel materials, 30 pieces)",
+    "details": "Quotation 0041305 paid on time, matched exactly"
+  },
+  "stalled_tasks": [
+    {
+      "task": "Lease Contract Review - Steve",
+      "status": "Partially complete (document reviewed, but terms/conditions not verified)",
+      "pending": [
+        "Confirm rent amounts and payment terms",
+        "Verify all terms and conditions",
+        "Check for unusual clauses",
+        "Prepare questions/concerns"
+      ]
+    },
+    {
+      "task": "Cristian Pérez quote",
+      "status": "Stalled",
+      "details": "Quote was promised for Feb 13 (6 days ago) but not sent",
+      "lead_age_days": 7
+    }
+  ],
+  "subagent_health": {
+    "active_agents": 14,
+    "agents": [
+      "andrew-kiefer-deep-research",
+      "bookkeeper",
+      "build-deep-research-skill",
+      "camera-pico-mvp",
+      "inventory",
+      "lead-andrew-kiefer",
+      "manufacturing-po",
+      "manufacturing-supervisor",
+      "po-agent",
+      "research-andrew-kiefer",
+      "zoho-books-receipts"
+    ],
+    "discord_threads": 0,
+    "note": "No active Discord threads - all agents are working in isolated sessions"
+  },
+  "priority_action": "Send Dakini tent quote to Cristian Pérez (7 days overdue) and update Bigin",
+  "risk_level": "medium",
+  "next_check": "Recommended: Check Bigin API for lead status and verify master leads list currency"
+}

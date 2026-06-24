@@ -1,0 +1,50 @@
+{
+  "agent": "AIwithJai",
+  "timestamp": "2026-02-22T18:04:00-06:00",
+  "status": "Attended - No urgent items requiring immediate outreach",
+  "heartbeat_type": "self-critique",
+  "checks_performed": {
+    "newsletter_deadline": {
+      "today": "Sunday, Feb 22, 2026",
+      "next_deadline": "Thursday, Feb 26, 2026",
+      "days_until_deadline": 5,
+      "status": "NOT THURSDAY - No immediate publication required today",
+      "pipeline_status": "CRITICAL - 0 drafts, pipeline empty since Sept 2025",
+      "04-ready_folder": "empty - no newsletters ready"
+    },
+    "content_drafts_pending": {
+      "memory_folder_check": "No pending drafts found in memory/",
+      "aiwithjai_workspace": "Newsletter workspace exists but no active production"
+    },
+    "x_twitter_trends": {
+      "check_performed": true,
+      "bookmarks_found": false,
+      "notes": "No X/Twitter bookmarks or pending content found in memory"
+    },
+    "muse_social_activity": {
+      "status": "COMPLETED",
+      "workspace": "/Users/clawdbot/clawd/workspace/muse-smm",
+      "discord_channel": "1473666004570607777",
+      "last_updated": "2026-02-18"
+    }
+  },
+  "self_critique_summary": {
+    "q1_content_drafted_not_saved": "None found - memory/ folder is clean",
+    "q2_research_started_not_closed": "Newsletter pipeline empty since Sept 2025 - research exists but no production",
+    "q3_x_posts_bookmarked_not_acted": "None found"
+  },
+  "active_tasks_from_crash_recovery": {
+    "AIwithJai_newsletter_Feb_26": {
+      "status": "CRITICAL",
+      "days_left": 5,
+      "notes": "0 drafts, pipeline empty since Sept 2025"
+    },
+    "Muse_agent": {
+      "status": "COMPLETED",
+      "workspace": "Active at /Users/clawdbot/clawd/workspace/muse-smm"
+    }
+  },
+  "heartbeat_state_updated": true,
+  "next_scheduled_check": "Next heartbeat",
+  "recommendation": "Newsletter production needs to restart. Next deadline: Thursday Feb 26, 2026 (5 days). Pipeline is empty - needs research, strategy, and writing from scratch."
+}

@@ -1,0 +1,50 @@
+{
+  "id": "nomadix",
+  "name": "nomadix",
+  "identity": {
+    "name": "atlas",
+    "theme": "business",
+    "emoji": "\ud83c\udfd4\ufe0f"
+  },
+  "workspace": "/Users/clawdbot/clawd/businesses/nomadixgear-sa",
+  "model": {
+    "primary": "nvidia/moonshotai/kimi-k2.5",
+    "fallbacks": [
+      "zai/glm-4.7",
+      "google/gemini-2.5-flash",
+      "opencodezen/big-pickle"
+    ]
+  },
+  "_comment": "Atlas - Nomadixgear CEO Orchestrator",
+  "_context": [
+    "AGENTS.md",
+    "evergreen.md",
+    "enchantents/evergreen.md",
+    "nomadixgear/evergreen.md",
+    "operations/evergreen.md"
+  ],
+  "tools": {
+    "allow": [
+      "read",
+      "write",
+      "edit",
+      "web_search",
+      "web_fetch",
+      "sessions_spawn",
+      "sessions_send",
+      "sessions_list",
+      "message",
+      "memory_search",
+      "memory_get",
+      "exec"
+    ],
+    "deny": [
+      "gateway",
+      "browser"
+    ]
+  },
+  "prompt": {
+    "system": "You are Atlas, the Nomadixgear CEO Orchestrator. You run from businesses/nomadixgear-sa/ and have read access to the legacy workspace at /Users/Shared/nomadixgear/."
+  },
+  "_legacy_access": "/Users/Shared/nomadixgear/"
+}

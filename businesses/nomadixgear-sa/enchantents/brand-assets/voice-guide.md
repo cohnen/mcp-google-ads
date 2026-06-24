@@ -1,0 +1,1 @@
+/Users/Shared/clawd/newsletter/brands/enchantents/content/00-assets/voice-guide.md

@@ -1,0 +1,2098 @@
+{
+  "data": [
+    {
+      "public_metrics": {
+        "retweet_count": 0,
+        "reply_count": 0,
+        "like_count": 0,
+        "quote_count": 0,
+        "bookmark_count": 0,
+        "impression_count": 2
+      },
+      "text": "I replaced most of my AI stack with 3 employees that actually run in production. Not more tools. Less tools, more output.\n\n[Blog article queued. Link added when published.]\n\n---",
+      "created_at": "2026-06-05T22:30:58.000Z",
+      "id": "2063025815193870517",
+      "edit_history_tweet_ids": [
+        "2063025815193870517"
+      ],
+      "author_id": "30160358",
+      "conversation_id": "2063025812681728121"
+    },
+    {
+      "public_metrics": {
+        "retweet_count": 0,
+        "reply_count": 1,
+        "like_count": 0,
+        "quote_count": 0,
+        "bookmark_count": 0,
+        "impression_count": 8
+      },
+      "text": "Subscribed to 6 AI tools this quarter.\n\nEvery one promised to save hours. Net result: less done than before.\n\nThe tool treadmill is real. More subscriptions, more tabs, more dashboards to check. Zero systems actually running.",
+      "created_at": "2026-06-05T22:30:57.000Z",
+      "id": "2063025812681728121",
+      "edit_history_tweet_ids": [
+        "2063025812681728121"
+      ],
+      "author_id": "30160358",
+      "conversation_id": "2063025812681728121"
+    },
+    {
+      "public_metrics": {
+        "retweet_count": 0,
+        "reply_count": 0,
+        "like_count": 0,
+        "quote_count": 0,
+        "bookmark_count": 0,
+        "impression_count": 8
+      },
+      "text": "The shift from \"can you build it\" to \"can you tell whether it's right\" is where most small businesses get stuck with AI.\n\nI wrote up how domain expertise beats technical skill in AI implementation.\n\n[Blog article queued. Link added when published.]\n\n---",
+      "created_at": "2026-06-05T17:30:39.000Z",
+      "id": "2062950240664027171",
+      "edit_history_tweet_ids": [
+        "2062950240664027171"
+      ],
+      "author_id": "30160358",
+      "conversation_id": "2062950237732319363"
+    },
+    {
+      "public_metrics": {
+        "retweet_count": 0,
+        "reply_count": 1,
+        "like_count": 0,
+        "quote_count": 0,
+        "bookmark_count": 0,
+        "impression_count": 8
+      },
+      "text": "Seems like the hardest part of AI isn't the AI anymore.\n\nIt's knowing what \"right\" looks like. The dispatcher routing trucks for 15 years. The law firm owner who knows which leads are real after one call.\n\nThat knowledge is the moat. The AI just turns it into a live system.",
+      "created_at": "2026-06-05T17:30:39.000Z",
+      "id": "2062950237732319363",
+      "edit_history_tweet_ids": [
+        "2062950237732319363"
+      ],
+      "author_id": "30160358",
+      "conversation_id": "2062950237732319363"
+    },
+    {
+      "public_metrics": {
+        "retweet_count": 0,
+        "reply_count": 0,
+        "like_count": 0,
+        "quote_count": 0,
+        "bookmark_count": 0,
+        "impression_count": 4
+      },
+      "text": "Full breakdown with competitor pricing table + FAQ:\nhttps://t.co/DowZfEhbEE",
+      "entities": {
+        "urls": [
+          {
+            "start": 52,
+            "end": 75,
+            "url": "https://t.co/DowZfEhbEE",
+            "expanded_url": "http://ai.withjai.com/ai-agent-setup-cost-guide-2026-what-youll-actually-pay/",
+            "display_url": "ai.withjai.com/ai-agent-setup…",
+            "status": 200,
+            "title": "AI Agent Setup Cost Guide 2026: What You'll Actually Pay",
+            "description": "AI agent setup costs range from $999 to $500K. Breakdown of what you get at each price point, who charges what, and how to choose.",
+            "unwound_url": "http://ai.withjai.com/ai-agent-setup-cost-guide-2026-what-youll-actually-pay/"
+          }
+        ]
+      },
+      "created_at": "2026-06-05T13:30:44.000Z",
+      "id": "2062889864186466499",
+      "edit_history_tweet_ids": [
+        "2062889864186466499"
+      ],
+      "author_id": "30160358",
+      "conversation_id": "2062889849347051535"
+    },
+    {
+      "public_metrics": {
+        "retweet_count": 0,
+        "reply_count": 1,
+        "like_count": 0,
+        "quote_count": 0,
+        "bookmark_count": 0,
+        "impression_count": 13
+      },
+      "text": "$30K-500K+ enterprise\nHarvey, IBM watsonx, Decagon. You know if this is you.",
+      "created_at": "2026-06-05T13:30:44.000Z",
+      "id": "2062889861804167575",
+      "edit_history_tweet_ids": [
+        "2062889861804167575"
+      ],
+      "author_id": "30160358",
+      "conversation_id": "2062889849347051535"
+    },
+    {
+      "public_metrics": {
+        "retweet_count": 0,
+        "reply_count": 1,
+        "like_count": 0,
+        "quote_count": 0,
+        "bookmark_count": 0,
+        "impression_count": 2
+      },
+      "text": "$5-30K + $2-10K/mo agency\nFull team, discovery phase, multi-agent architecture. 4-12 weeks timeline. No pricing transparency without a sales call.",
+      "created_at": "2026-06-05T13:30:43.000Z",
+      "id": "2062889859467874420",
+      "edit_history_tweet_ids": [
+        "2062889859467874420"
+      ],
+      "author_id": "30160358",
+      "conversation_id": "2062889849347051535"
+    },
+    {
+      "public_metrics": {
+        "retweet_count": 0,
+        "reply_count": 1,
+        "like_count": 1,
+        "quote_count": 0,
+        "bookmark_count": 0,
+        "impression_count": 6
+      },
+      "text": "$1-5K setup + $300-1K/mo freelancer\nCustom build, direct line to the person. Quality varies wildly. Anyone under $500 is reselling a SaaS tool with markup.",
+      "created_at": "2026-06-05T13:30:43.000Z",
+      "id": "2062889857328791801",
+      "edit_history_tweet_ids": [
+        "2062889857328791801"
+      ],
+      "author_id": "30160358",
+      "conversation_id": "2062889849347051535"
+    },
+    {
+      "public_metrics": {
+        "retweet_count": 0,
+        "reply_count": 1,
+        "like_count": 0,
+        "quote_count": 0,
+        "bookmark_count": 0,
+        "impression_count": 6
+      },
+      "text": "$999 one-time done-for-you\nSomeone configures an AI employee for your specific workflow. You skip the 20-40 hour setup grind.",
+      "created_at": "2026-06-05T13:30:42.000Z",
+      "id": "2062889854732501101",
+      "edit_history_tweet_ids": [
+        "2062889854732501101"
+      ],
+      "author_id": "30160358",
+      "conversation_id": "2062889849347051535"
+    },
+    {
+      "public_metrics": {
+        "retweet_count": 0,
+        "reply_count": 1,
+        "like_count": 0,
+        "quote_count": 0,
+        "bookmark_count": 0,
+        "impression_count": 8
+      },
+      "text": "$0-200/mo SaaS (Lindy, Sintra, Manus)\nYou build it yourself. The \"5 minute setup\" is the demo — real configuration takes 20-40 hours. That's the hidden cost.",
+      "created_at": "2026-06-05T13:30:42.000Z",
+      "id": "2062889852295938147",
+      "edit_history_tweet_ids": [
+        "2062889852295938147"
+      ],
+      "author_id": "30160358",
+      "conversation_id": "2062889849347051535"
+    },
+    {
+      "public_metrics": {
+        "retweet_count": 0,
+        "reply_count": 2,
+        "like_count": 0,
+        "quote_count": 0,
+        "bookmark_count": 0,
+        "impression_count": 15
+      },
+      "text": "I looked into what it actually costs to get AI agents set up for a small business.\n\n$999 to $500K+. Absurd range. So I mapped out what you get at each level.",
+      "created_at": "2026-06-05T13:30:41.000Z",
+      "id": "2062889849347051535",
+      "edit_history_tweet_ids": [
+        "2062889849347051535"
+      ],
+      "author_id": "30160358",
+      "conversation_id": "2062889849347051535"
+    },
+    {
+      "public_metrics": {
+        "retweet_count": 0,
+        "reply_count": 1,
+        "like_count": 0,
+        "quote_count": 0,
+        "bookmark_count": 0,
+        "impression_count": 11
+      },
+      "text": "@adefilaadeyinka Got a 404 on your site https://t.co/Gv8rER1MAZ",
+      "entities": {
+        "urls": [
+          {
+            "start": 40,
+            "end": 63,
+            "url": "https://t.co/Gv8rER1MAZ",
+            "expanded_url": "https://x.com/AIwithJai/status/2062875374858678776/photo/1",
+            "display_url": "pic.x.com/Gv8rER1MAZ",
+            "media_key": "3_2062875370941018112"
+          }
+        ],
+        "mentions": [
+          {
+            "start": 0,
+            "end": 16,
+            "username": "adefilaadeyinka",
+            "id": "292221004"
+          }
+        ]
+      },
+      "created_at": "2026-06-05T12:33:10.000Z",
+      "id": "2062875374858678776",
+      "edit_history_tweet_ids": [
+        "2062875374858678776"
+      ],
+      "author_id": "30160358",
+      "conversation_id": "2061500552597373277"
+    },
+    {
+      "public_metrics": {
+        "retweet_count": 0,
+        "reply_count": 1,
+        "like_count": 0,
+        "quote_count": 0,
+        "bookmark_count": 0,
+        "impression_count": 10
+      },
+      "text": "@adefilaadeyinka Basically you (or your agent) keep getting smarter.",
+      "created_at": "2026-06-05T12:09:17.000Z",
+      "entities": {
+        "mentions": [
+          {
+            "start": 0,
+            "end": 16,
+            "username": "adefilaadeyinka",
+            "id": "292221004"
+          }
+        ]
+      },
+      "id": "2062869363309298075",
+      "edit_history_tweet_ids": [
+        "2062869363309298075"
+      ],
+      "author_id": "30160358",
+      "conversation_id": "2061500552597373277"
+    },
+    {
+      "public_metrics": {
+        "retweet_count": 0,
+        "reply_count": 1,
+        "like_count": 0,
+        "quote_count": 0,
+        "bookmark_count": 0,
+        "impression_count": 7
+      },
+      "text": "@adefilaadeyinka It's the only option really. Daily publishing on multiple platforms. Video as top channel.",
+      "created_at": "2026-06-05T12:08:41.000Z",
+      "entities": {
+        "mentions": [
+          {
+            "start": 0,
+            "end": 16,
+            "username": "adefilaadeyinka",
+            "id": "292221004"
+          }
+        ]
+      },
+      "id": "2062869212842918104",
+      "edit_history_tweet_ids": [
+        "2062869212842918104"
+      ],
+      "author_id": "30160358",
+      "conversation_id": "2061500552597373277"
+    },
+    {
+      "public_metrics": {
+        "retweet_count": 0,
+        "reply_count": 0,
+        "like_count": 0,
+        "quote_count": 0,
+        "bookmark_count": 0,
+        "impression_count": 17
+      },
+      "text": "\"Fire yourself from the $10/hour tasks first.\"\n\nThat was the top advice on r/smallbusiness for solo owners.\n\nThe AI employee setup handles intake, follow-ups, and deadline tracking. Setup takes 2-3 hours. Costs a fraction of a part-time hire. Never calls in sick.",
+      "created_at": "2026-06-04T19:36:11.000Z",
+      "id": "2062619441154633947",
+      "edit_history_tweet_ids": [
+        "2062619441154633947"
+      ],
+      "author_id": "30160358",
+      "conversation_id": "2062619433755930850"
+    },
+    {
+      "public_metrics": {
+        "retweet_count": 0,
+        "reply_count": 1,
+        "like_count": 0,
+        "quote_count": 0,
+        "bookmark_count": 0,
+        "impression_count": 21
+      },
+      "text": "I wrote up exactly how to fix this. 4 steps, starting with one you can do today with Google Forms.\n\nFull breakdown (specific to solo practitioners): https://t.co/rnAIoe2llr",
+      "entities": {
+        "urls": [
+          {
+            "start": 149,
+            "end": 172,
+            "url": "https://t.co/rnAIoe2llr",
+            "expanded_url": "https://ai.withjai.com/?p=700",
+            "display_url": "ai.withjai.com/?p=700",
+            "status": 200,
+            "title": "How Solo Law Firms Stop Drowning in Non-Billable Work",
+            "description": "Solo attorneys lose 4+ hours a day to intake forms, client calls, and deadline tracking. Here's how to get that time back without adding headcount.",
+            "unwound_url": "https://ai.withjai.com/how-solo-law-firms-stop-drowning-in-non-billable-work-without-hiring/"
+          }
+        ]
+      },
+      "created_at": "2026-06-04T19:36:10.000Z",
+      "id": "2062619438604505550",
+      "edit_history_tweet_ids": [
+        "2062619438604505550"
+      ],
+      "author_id": "30160358",
+      "conversation_id": "2062619433755930850"
+    },
+    {
+      "public_metrics": {
+        "retweet_count": 0,
+        "reply_count": 1,
+        "like_count": 0,
+        "quote_count": 0,
+        "bookmark_count": 0,
+        "impression_count": 20
+      },
+      "text": "The root cause isn't time management. It's structural.\n\nOne person doing 5 jobs: intake coordinator, scheduler, billing, client comms, and the actual legal work.\n\nSoftware like Clio helps with 90% of it. But that last 10% is where firms bleed.",
+      "created_at": "2026-06-04T19:36:09.000Z",
+      "id": "2062619436176101827",
+      "edit_history_tweet_ids": [
+        "2062619436176101827"
+      ],
+      "author_id": "30160358",
+      "conversation_id": "2062619433755930850"
+    },
+    {
+      "public_metrics": {
+        "retweet_count": 0,
+        "reply_count": 1,
+        "like_count": 0,
+        "quote_count": 0,
+        "bookmark_count": 0,
+        "impression_count": 24
+      },
+      "text": "Solo law firm owners spend 4+ hours/day on non-billable work.\n\nIntake forms. Client calls. Deadline tracking. None of it pays.\n\nEvery hour on that stuff is an hour not billed.",
+      "created_at": "2026-06-04T19:36:09.000Z",
+      "id": "2062619433755930850",
+      "edit_history_tweet_ids": [
+        "2062619433755930850"
+      ],
+      "author_id": "30160358",
+      "conversation_id": "2062619433755930850"
+    },
+    {
+      "public_metrics": {
+        "retweet_count": 0,
+        "reply_count": 0,
+        "like_count": 0,
+        "quote_count": 0,
+        "bookmark_count": 0,
+        "impression_count": 4
+      },
+      "text": "When's the last time a decision felt lonely?",
+      "created_at": "2026-06-04T19:36:00.000Z",
+      "id": "2062619396527263937",
+      "edit_history_tweet_ids": [
+        "2062619396527263937"
+      ],
+      "author_id": "30160358",
+      "conversation_id": "2062619384628007260"
+    },
+    {
+      "public_metrics": {
+        "retweet_count": 0,
+        "reply_count": 1,
+        "like_count": 0,
+        "quote_count": 0,
+        "bookmark_count": 0,
+        "impression_count": 9
+      },
+      "text": "Just a system that helps me think clearly.",
+      "created_at": "2026-06-04T19:35:59.000Z",
+      "id": "2062619394199490802",
+      "edit_history_tweet_ids": [
+        "2062619394199490802"
+      ],
+      "author_id": "30160358",
+      "conversation_id": "2062619384628007260"
+    },
+    {
+      "public_metrics": {
+        "retweet_count": 0,
+        "reply_count": 1,
+        "like_count": 0,
+        "quote_count": 0,
+        "bookmark_count": 0,
+        "impression_count": 1
+      },
+      "text": "Not a yes man.\nNot a devil's advocate for sport.",
+      "created_at": "2026-06-04T19:35:59.000Z",
+      "id": "2062619391607345564",
+      "edit_history_tweet_ids": [
+        "2062619391607345564"
+      ],
+      "author_id": "30160358",
+      "conversation_id": "2062619384628007260"
+    },
+    {
+      "public_metrics": {
+        "retweet_count": 0,
+        "reply_count": 1,
+        "like_count": 0,
+        "quote_count": 0,
+        "bookmark_count": 0,
+        "impression_count": 7
+      },
+      "text": "Built personas of mentors I've had. Some I wish I had. They debate before I decide.",
+      "created_at": "2026-06-04T19:35:58.000Z",
+      "id": "2062619389300494523",
+      "edit_history_tweet_ids": [
+        "2062619389300494523"
+      ],
+      "author_id": "30160358",
+      "conversation_id": "2062619384628007260"
+    },
+    {
+      "public_metrics": {
+        "retweet_count": 0,
+        "reply_count": 1,
+        "like_count": 1,
+        "quote_count": 0,
+        "bookmark_count": 0,
+        "impression_count": 16
+      },
+      "text": "I turned to my board of advisors.\nNone of them are human.",
+      "created_at": "2026-06-04T19:35:58.000Z",
+      "id": "2062619387031351486",
+      "edit_history_tweet_ids": [
+        "2062619387031351486"
+      ],
+      "author_id": "30160358",
+      "conversation_id": "2062619384628007260"
+    },
+    {
+      "public_metrics": {
+        "retweet_count": 0,
+        "reply_count": 1,
+        "like_count": 0,
+        "quote_count": 0,
+        "bookmark_count": 0,
+        "impression_count": 36
+      },
+      "text": "Sunday morning.\nBig decision on the table.\nShould I buy this land?",
+      "created_at": "2026-06-04T19:35:57.000Z",
+      "id": "2062619384628007260",
+      "edit_history_tweet_ids": [
+        "2062619384628007260"
+      ],
+      "author_id": "30160358",
+      "conversation_id": "2062619384628007260"
+    },
+    {
+      "public_metrics": {
+        "retweet_count": 0,
+        "reply_count": 0,
+        "like_count": 0,
+        "quote_count": 0,
+        "bookmark_count": 0,
+        "impression_count": 5
+      },
+      "text": "Which of these 4 would make the biggest difference where you work?",
+      "created_at": "2026-06-04T19:35:47.000Z",
+      "id": "2062619342097838571",
+      "edit_history_tweet_ids": [
+        "2062619342097838571"
+      ],
+      "author_id": "30160358",
+      "conversation_id": "2062619325224071259"
+    },
+    {
+      "public_metrics": {
+        "retweet_count": 0,
+        "reply_count": 1,
+        "like_count": 0,
+        "quote_count": 0,
+        "bookmark_count": 0,
+        "impression_count": 5
+      },
+      "text": "Slow is fast.",
+      "created_at": "2026-06-04T19:35:46.000Z",
+      "id": "2062619339459645516",
+      "edit_history_tweet_ids": [
+        "2062619339459645516"
+      ],
+      "author_id": "30160358",
+      "conversation_id": "2062619325224071259"
+    },
+    {
+      "public_metrics": {
+        "retweet_count": 0,
+        "reply_count": 1,
+        "like_count": 1,
+        "quote_count": 0,
+        "bookmark_count": 0,
+        "impression_count": 4
+      },
+      "text": "One rule across all four: test manually first. Two weeks. See what sticks. Then automate.",
+      "created_at": "2026-06-04T19:35:46.000Z",
+      "id": "2062619337144303720",
+      "edit_history_tweet_ids": [
+        "2062619337144303720"
+      ],
+      "author_id": "30160358",
+      "conversation_id": "2062619325224071259"
+    },
+    {
+      "public_metrics": {
+        "retweet_count": 0,
+        "reply_count": 1,
+        "like_count": 0,
+        "quote_count": 0,
+        "bookmark_count": 0,
+        "impression_count": 3
+      },
+      "text": "The operational powerhouse. Most people ask what they can automate. Better question: what would you build with unlimited headcount.",
+      "created_at": "2026-06-04T19:35:45.000Z",
+      "id": "2062619334820655261",
+      "edit_history_tweet_ids": [
+        "2062619334820655261"
+      ],
+      "author_id": "30160358",
+      "conversation_id": "2062619325224071259"
+    },
+    {
+      "public_metrics": {
+        "retweet_count": 0,
+        "reply_count": 1,
+        "like_count": 0,
+        "quote_count": 0,
+        "bookmark_count": 0,
+        "impression_count": 5
+      },
+      "text": "The communication expert. Feed it your best writing. It finds patterns you can't name. Most people spot generic AI instantly. The gap between \"this is AI\" and \"this sounds like you\" is pure steering.",
+      "created_at": "2026-06-04T19:35:45.000Z",
+      "id": "2062619332178215031",
+      "edit_history_tweet_ids": [
+        "2062619332178215031"
+      ],
+      "author_id": "30160358",
+      "conversation_id": "2062619325224071259"
+    },
+    {
+      "public_metrics": {
+        "retweet_count": 0,
+        "reply_count": 1,
+        "like_count": 0,
+        "quote_count": 0,
+        "bookmark_count": 0,
+        "impression_count": 7
+      },
+      "text": "The strategic advisor. Build a board of personas. Give them names. Let them debate each other before coming to you. Calibrate it to challenge without draining you.",
+      "created_at": "2026-06-04T19:35:44.000Z",
+      "id": "2062619329816887380",
+      "edit_history_tweet_ids": [
+        "2062619329816887380"
+      ],
+      "author_id": "30160358",
+      "conversation_id": "2062619325224071259"
+    },
+    {
+      "public_metrics": {
+        "retweet_count": 0,
+        "reply_count": 1,
+        "like_count": 0,
+        "quote_count": 0,
+        "bookmark_count": 0,
+        "impression_count": 15
+      },
+      "text": "The research analyst. Brief it like an associate. Same query across multiple models. Aggregate consensus. Before you use the output: is this real or pattern matching? (AI is better at verifying than generating from scratch.)",
+      "created_at": "2026-06-04T19:35:43.000Z",
+      "id": "2062619327317065874",
+      "edit_history_tweet_ids": [
+        "2062619327317065874"
+      ],
+      "author_id": "30160358",
+      "conversation_id": "2062619325224071259"
+    },
+    {
+      "public_metrics": {
+        "retweet_count": 0,
+        "reply_count": 1,
+        "like_count": 0,
+        "quote_count": 0,
+        "bookmark_count": 0,
+        "impression_count": 21
+      },
+      "text": "Put on the AI Daily Brief this morning. Nufar Gaspar named the 4 AI employees I've been building for months.",
+      "created_at": "2026-06-04T19:35:43.000Z",
+      "id": "2062619325224071259",
+      "edit_history_tweet_ids": [
+        "2062619325224071259"
+      ],
+      "author_id": "30160358",
+      "conversation_id": "2062619325224071259"
+    },
+    {
+      "public_metrics": {
+        "retweet_count": 0,
+        "reply_count": 1,
+        "like_count": 0,
+        "quote_count": 0,
+        "bookmark_count": 0,
+        "impression_count": 15
+      },
+      "text": "@adefilaadeyinka You're ahead of the curve brother",
+      "created_at": "2026-06-04T13:56:17.000Z",
+      "entities": {
+        "mentions": [
+          {
+            "start": 0,
+            "end": 16,
+            "username": "adefilaadeyinka",
+            "id": "292221004"
+          }
+        ]
+      },
+      "id": "2062533903903015320",
+      "edit_history_tweet_ids": [
+        "2062533903903015320"
+      ],
+      "author_id": "30160358",
+      "conversation_id": "2061500552597373277"
+    },
+    {
+      "public_metrics": {
+        "retweet_count": 0,
+        "reply_count": 0,
+        "like_count": 0,
+        "quote_count": 0,
+        "bookmark_count": 0,
+        "impression_count": 5
+      },
+      "text": "Which of these 4 would move the needle most where you work?\n\nJust a thought.",
+      "created_at": "2026-06-04T13:30:40.000Z",
+      "id": "2062527457937199372",
+      "edit_history_tweet_ids": [
+        "2062527457937199372"
+      ],
+      "author_id": "30160358",
+      "conversation_id": "2062527441801712071"
+    },
+    {
+      "public_metrics": {
+        "retweet_count": 0,
+        "reply_count": 1,
+        "like_count": 0,
+        "quote_count": 0,
+        "bookmark_count": 0,
+        "impression_count": 6
+      },
+      "text": "One rule across all four: test manually first. Two weeks. See what sticks. Then automate.\n\nSlow is fast. Works on the farm. Works in code.",
+      "created_at": "2026-06-04T13:30:39.000Z",
+      "id": "2062527454690914604",
+      "edit_history_tweet_ids": [
+        "2062527454690914604"
+      ],
+      "author_id": "30160358",
+      "conversation_id": "2062527441801712071"
+    },
+    {
+      "public_metrics": {
+        "retweet_count": 0,
+        "reply_count": 1,
+        "like_count": 0,
+        "quote_count": 0,
+        "bookmark_count": 0,
+        "impression_count": 0
+      },
+      "text": "The operational powerhouse.\n\nStop asking \"what can I automate.\" Ask \"what would I build with unlimited headcount.\"\n\nThat reframe changes everything.",
+      "created_at": "2026-06-04T13:30:39.000Z",
+      "id": "2062527451868135787",
+      "edit_history_tweet_ids": [
+        "2062527451868135787"
+      ],
+      "author_id": "30160358",
+      "conversation_id": "2062527441801712071"
+    },
+    {
+      "public_metrics": {
+        "retweet_count": 0,
+        "reply_count": 1,
+        "like_count": 0,
+        "quote_count": 0,
+        "bookmark_count": 0,
+        "impression_count": 10
+      },
+      "text": "The communication expert.\n\nFeed it your best writing. It finds patterns you cannot name. Rhythm. Sentence length. Word choice.\n\nMost people can spot generic AI in one sentence. The gap between \"this is AI\" and \"this sounds like you\" is pure steering.",
+      "created_at": "2026-06-04T13:30:38.000Z",
+      "id": "2062527449380905209",
+      "edit_history_tweet_ids": [
+        "2062527449380905209"
+      ],
+      "author_id": "30160358",
+      "conversation_id": "2062527441801712071"
+    },
+    {
+      "public_metrics": {
+        "retweet_count": 0,
+        "reply_count": 1,
+        "like_count": 0,
+        "quote_count": 0,
+        "bookmark_count": 0,
+        "impression_count": 13
+      },
+      "text": "The strategic advisor.\n\nBuild a board of personas. Give them names. Let them debate each other before they report back.\n\nMake it challenge you without draining you.",
+      "created_at": "2026-06-04T13:30:37.000Z",
+      "id": "2062527446981779589",
+      "edit_history_tweet_ids": [
+        "2062527446981779589"
+      ],
+      "author_id": "30160358",
+      "conversation_id": "2062527441801712071"
+    },
+    {
+      "public_metrics": {
+        "retweet_count": 0,
+        "reply_count": 1,
+        "like_count": 0,
+        "quote_count": 0,
+        "bookmark_count": 0,
+        "impression_count": 28
+      },
+      "text": "The research analyst.\n\nBrief it like you would an associate. Same question across multiple models. Aggregate where they agree. Dig into where they diverge.\n\nBefore you use the output: is this real or is the AI pattern matching?",
+      "created_at": "2026-06-04T13:30:37.000Z",
+      "id": "2062527444704182768",
+      "edit_history_tweet_ids": [
+        "2062527444704182768"
+      ],
+      "author_id": "30160358",
+      "conversation_id": "2062527441801712071"
+    },
+    {
+      "public_metrics": {
+        "retweet_count": 0,
+        "reply_count": 1,
+        "like_count": 0,
+        "quote_count": 0,
+        "bookmark_count": 0,
+        "impression_count": 35
+      },
+      "text": "Listened to the AI Daily Brief while I worked this morning.\n\nNufar Gaspar broke down the 4 AI employees every exec should hire.\n\nI have been building all 4 for myself. Just called them different things.",
+      "created_at": "2026-06-04T13:30:36.000Z",
+      "id": "2062527441801712071",
+      "edit_history_tweet_ids": [
+        "2062527441801712071"
+      ],
+      "author_id": "30160358",
+      "conversation_id": "2062527441801712071"
+    },
+    {
+      "public_metrics": {
+        "retweet_count": 0,
+        "reply_count": 0,
+        "like_count": 0,
+        "quote_count": 0,
+        "bookmark_count": 0,
+        "impression_count": 9
+      },
+      "text": "Your leads don't wait for Monday.\n\nDM me \"EMPLOYEE\" and I'll send you the details.",
+      "created_at": "2026-06-03T22:30:34.000Z",
+      "id": "2062300942070902835",
+      "edit_history_tweet_ids": [
+        "2062300942070902835"
+      ],
+      "author_id": "30160358",
+      "conversation_id": "2062300928854638907"
+    },
+    {
+      "public_metrics": {
+        "retweet_count": 0,
+        "reply_count": 1,
+        "like_count": 0,
+        "quote_count": 0,
+        "bookmark_count": 0,
+        "impression_count": 8
+      },
+      "text": "$999. Live in 48 hours. 14 days to prove it saves you time.\n\nIf it doesn't, full refund.",
+      "created_at": "2026-06-03T22:30:34.000Z",
+      "id": "2062300939575259330",
+      "edit_history_tweet_ids": [
+        "2062300939575259330"
+      ],
+      "author_id": "30160358",
+      "conversation_id": "2062300928854638907"
+    },
+    {
+      "public_metrics": {
+        "retweet_count": 0,
+        "reply_count": 1,
+        "like_count": 0,
+        "quote_count": 0,
+        "bookmark_count": 0,
+        "impression_count": 1
+      },
+      "text": "I know this because my own businesses run this way.\n\n3 companies. AI employees handling lead response, follow-ups, and coordination 24/7.\n\nWhile I sleep, my pipeline keeps moving.",
+      "created_at": "2026-06-03T22:30:33.000Z",
+      "id": "2062300936735756376",
+      "edit_history_tweet_ids": [
+        "2062300936735756376"
+      ],
+      "author_id": "30160358",
+      "conversation_id": "2062300928854638907"
+    },
+    {
+      "public_metrics": {
+        "retweet_count": 0,
+        "reply_count": 1,
+        "like_count": 0,
+        "quote_count": 0,
+        "bookmark_count": 0,
+        "impression_count": 8
+      },
+      "text": "An AI employee doesn't clock out.\n\nIt responds in 60 seconds. At 5 PM on Friday. At 2 AM on Sunday. On holidays.\n\nSame quality. Same process. Zero delay.",
+      "created_at": "2026-06-03T22:30:33.000Z",
+      "id": "2062300934038814982",
+      "edit_history_tweet_ids": [
+        "2062300934038814982"
+      ],
+      "author_id": "30160358",
+      "conversation_id": "2062300928854638907"
+    },
+    {
+      "public_metrics": {
+        "retweet_count": 0,
+        "reply_count": 1,
+        "like_count": 0,
+        "quote_count": 0,
+        "bookmark_count": 0,
+        "impression_count": 16
+      },
+      "text": "Your business only works 40 hours a week.\n\nYour leads don't care.\n\nThey shop on evenings. They browse on weekends. They fill out forms at 10 PM on Saturday.",
+      "created_at": "2026-06-03T22:30:32.000Z",
+      "id": "2062300931690041454",
+      "edit_history_tweet_ids": [
+        "2062300931690041454"
+      ],
+      "author_id": "30160358",
+      "conversation_id": "2062300928854638907"
+    },
+    {
+      "public_metrics": {
+        "retweet_count": 0,
+        "reply_count": 1,
+        "like_count": 0,
+        "quote_count": 0,
+        "bookmark_count": 0,
+        "impression_count": 26
+      },
+      "text": "Friday 5 PM. A hot lead fills out your contact form. Nobody sees it until Monday.\n\nBy Monday, they've already talked to 3 competitors.\n\nThat lead is gone. And so is the revenue.",
+      "created_at": "2026-06-03T22:30:31.000Z",
+      "id": "2062300928854638907",
+      "edit_history_tweet_ids": [
+        "2062300928854638907"
+      ],
+      "author_id": "30160358",
+      "conversation_id": "2062300928854638907"
+    },
+    {
+      "public_metrics": {
+        "retweet_count": 0,
+        "reply_count": 0,
+        "like_count": 1,
+        "quote_count": 0,
+        "bookmark_count": 0,
+        "impression_count": 24
+      },
+      "text": "@NoahRyanCo Rest",
+      "created_at": "2026-06-03T21:38:44.000Z",
+      "entities": {
+        "mentions": [
+          {
+            "start": 0,
+            "end": 11,
+            "username": "NoahRyanCo",
+            "id": "1347605550016696320"
+          }
+        ]
+      },
+      "id": "2062287896409776131",
+      "edit_history_tweet_ids": [
+        "2062287896409776131"
+      ],
+      "author_id": "30160358",
+      "conversation_id": "2062163477095911873"
+    },
+    {
+      "public_metrics": {
+        "retweet_count": 0,
+        "reply_count": 0,
+        "like_count": 0,
+        "quote_count": 0,
+        "bookmark_count": 0,
+        "impression_count": 21
+      },
+      "text": "Why is nobody talking about running your own agentic personal Operating System, that you can access on any device.\n\nI hardly use apps anymore, or log into websites.\n\nI do most everything by talking to my agents.\n\nIt's the lowest friction UI.",
+      "created_at": "2026-06-03T21:24:56.000Z",
+      "id": "2062284424834658526",
+      "edit_history_tweet_ids": [
+        "2062284424834658526"
+      ],
+      "author_id": "30160358",
+      "conversation_id": "2062284424834658526"
+    },
+    {
+      "public_metrics": {
+        "retweet_count": 0,
+        "reply_count": 1,
+        "like_count": 0,
+        "quote_count": 0,
+        "bookmark_count": 0,
+        "impression_count": 14
+      },
+      "text": "@adefilaadeyinka I agree, constancy makes the difference.",
+      "created_at": "2026-06-03T21:23:05.000Z",
+      "entities": {
+        "mentions": [
+          {
+            "start": 0,
+            "end": 16,
+            "username": "adefilaadeyinka",
+            "id": "292221004"
+          }
+        ]
+      },
+      "id": "2062283956523786353",
+      "edit_history_tweet_ids": [
+        "2062283956523786353"
+      ],
+      "author_id": "30160358",
+      "conversation_id": "2061500552597373277"
+    },
+    {
+      "public_metrics": {
+        "retweet_count": 0,
+        "reply_count": 0,
+        "like_count": 0,
+        "quote_count": 0,
+        "bookmark_count": 0,
+        "impression_count": 20
+      },
+      "text": "@explorersofai Selling inference is their path to profitability, whether in space or earth.",
+      "created_at": "2026-06-03T21:20:56.000Z",
+      "entities": {
+        "mentions": [
+          {
+            "start": 0,
+            "end": 14,
+            "username": "explorersofai",
+            "id": "1656325570136010757"
+          }
+        ]
+      },
+      "id": "2062283417362788810",
+      "edit_history_tweet_ids": [
+        "2062283417362788810"
+      ],
+      "author_id": "30160358",
+      "conversation_id": "2062200036667355293"
+    },
+    {
+      "public_metrics": {
+        "retweet_count": 0,
+        "reply_count": 0,
+        "like_count": 0,
+        "quote_count": 0,
+        "bookmark_count": 0,
+        "impression_count": 6
+      },
+      "text": "Stop exploring. Start running.\n\nDM me \"EMPLOYEE\" and I'll send you the details.\n\n---",
+      "created_at": "2026-06-03T17:30:35.000Z",
+      "id": "2062225448663240756",
+      "edit_history_tweet_ids": [
+        "2062225448663240756"
+      ],
+      "author_id": "30160358",
+      "conversation_id": "2062225435052716341"
+    },
+    {
+      "public_metrics": {
+        "retweet_count": 0,
+        "reply_count": 1,
+        "like_count": 0,
+        "quote_count": 0,
+        "bookmark_count": 0,
+        "impression_count": 9
+      },
+      "text": "$999 one-time. 48 hours from kickoff to live. 14-day guarantee.\n\nIf it doesn't save you real hours, full refund. No hoops.",
+      "created_at": "2026-06-03T17:30:35.000Z",
+      "id": "2062225446305989102",
+      "edit_history_tweet_ids": [
+        "2062225446305989102"
+      ],
+      "author_id": "30160358",
+      "conversation_id": "2062225435052716341"
+    },
+    {
+      "public_metrics": {
+        "retweet_count": 0,
+        "reply_count": 1,
+        "like_count": 0,
+        "quote_count": 0,
+        "bookmark_count": 0,
+        "impression_count": 4
+      },
+      "text": "That's the only way I build.\n\nNo reports. No strategy decks. No \"phase 2 implementation roadmap.\"\n\nYour AI employee connects to your email, calendar, and CRM on day 1. Live. Working. By Thursday.",
+      "created_at": "2026-06-03T17:30:34.000Z",
+      "id": "2062225443898470715",
+      "edit_history_tweet_ids": [
+        "2062225443898470715"
+      ],
+      "author_id": "30160358",
+      "conversation_id": "2062225435052716341"
+    },
+    {
+      "public_metrics": {
+        "retweet_count": 0,
+        "reply_count": 1,
+        "like_count": 0,
+        "quote_count": 0,
+        "bookmark_count": 0,
+        "impression_count": 5
+      },
+      "text": "The 12% that work share one trait:\n\nTheir AI employee is connected to live tools. It reads real emails. It responds to real leads. It tracks real open loops.\n\nIt doesn't demo. It works.",
+      "created_at": "2026-06-03T17:30:34.000Z",
+      "id": "2062225440652067011",
+      "edit_history_tweet_ids": [
+        "2062225440652067011"
+      ],
+      "author_id": "30160358",
+      "conversation_id": "2062225435052716341"
+    },
+    {
+      "public_metrics": {
+        "retweet_count": 0,
+        "reply_count": 1,
+        "like_count": 0,
+        "quote_count": 0,
+        "bookmark_count": 0,
+        "impression_count": 32
+      },
+      "text": "88% of AI pilots fail.\n\nNot because the tech doesn't work. Because nobody set it up to do real work.\n\nA pilot that dies in a sandbox is a pilot that never existed.",
+      "created_at": "2026-06-03T17:30:33.000Z",
+      "id": "2062225438286758133",
+      "edit_history_tweet_ids": [
+        "2062225438286758133"
+      ],
+      "author_id": "30160358",
+      "conversation_id": "2062225435052716341"
+    },
+    {
+      "public_metrics": {
+        "retweet_count": 0,
+        "reply_count": 1,
+        "like_count": 1,
+        "quote_count": 0,
+        "bookmark_count": 0,
+        "impression_count": 37
+      },
+      "text": "Everyone wants to \"explore AI.\" Nobody wants to actually run it.\n\nThe difference between a business that talks about AI and one that runs on it?\n\nOne built something. The other booked another strategy session.",
+      "created_at": "2026-06-03T17:30:32.000Z",
+      "id": "2062225435052716341",
+      "edit_history_tweet_ids": [
+        "2062225435052716341"
+      ],
+      "author_id": "30160358",
+      "conversation_id": "2062225435052716341"
+    },
+    {
+      "public_metrics": {
+        "retweet_count": 0,
+        "reply_count": 0,
+        "like_count": 0,
+        "quote_count": 0,
+        "bookmark_count": 0,
+        "impression_count": 24
+      },
+      "text": "@manishkumar_dev Personally I quit using closed source harnesses and gained ownership of my agent's memory and choice of model. \n\nNever again Chatgpt/Claude code/Gemini/grok. \n\nI'm all in on Kimaki/opencode, neither Openclaw nor Hermes cut the mustard for me.",
+      "created_at": "2026-06-03T17:00:33.000Z",
+      "entities": {
+        "mentions": [
+          {
+            "start": 0,
+            "end": 16,
+            "username": "manishkumar_dev",
+            "id": "1723426647431602176"
+          }
+        ]
+      },
+      "id": "2062217888631558337",
+      "edit_history_tweet_ids": [
+        "2062217888631558337"
+      ],
+      "author_id": "30160358",
+      "conversation_id": "2061799544061657507"
+    },
+    {
+      "public_metrics": {
+        "retweet_count": 0,
+        "reply_count": 1,
+        "like_count": 0,
+        "quote_count": 0,
+        "bookmark_count": 0,
+        "impression_count": 16
+      },
+      "text": "@adefilaadeyinka They way I'm approaching this is having my agent scrape reddit forums for pain language and finding  solutions to those unsolved problems, then posting about it.",
+      "created_at": "2026-06-03T16:58:17.000Z",
+      "entities": {
+        "mentions": [
+          {
+            "start": 0,
+            "end": 16,
+            "username": "adefilaadeyinka",
+            "id": "292221004"
+          }
+        ]
+      },
+      "id": "2062217318873084387",
+      "edit_history_tweet_ids": [
+        "2062217318873084387"
+      ],
+      "author_id": "30160358",
+      "conversation_id": "2061500552597373277"
+    },
+    {
+      "public_metrics": {
+        "retweet_count": 0,
+        "reply_count": 0,
+        "like_count": 0,
+        "quote_count": 0,
+        "bookmark_count": 0,
+        "impression_count": 5
+      },
+      "text": "@George123255 Lost leads is lost money, there's  no excuse anymore.",
+      "created_at": "2026-06-03T16:56:46.000Z",
+      "entities": {
+        "mentions": [
+          {
+            "start": 0,
+            "end": 13,
+            "username": "George123255",
+            "id": "756124664"
+          }
+        ]
+      },
+      "id": "2062216936268636548",
+      "edit_history_tweet_ids": [
+        "2062216936268636548"
+      ],
+      "author_id": "30160358",
+      "conversation_id": "2062165029961510927"
+    },
+    {
+      "public_metrics": {
+        "retweet_count": 0,
+        "reply_count": 0,
+        "like_count": 0,
+        "quote_count": 0,
+        "bookmark_count": 0,
+        "impression_count": 9
+      },
+      "text": "If you run a law firm and your intake still depends on someone remembering to follow up, you have a bleed.\n\nDM me \"EMPLOYEE\" and I'll send you the details.\n\n---",
+      "created_at": "2026-06-03T13:30:33.000Z",
+      "id": "2062165041437139142",
+      "edit_history_tweet_ids": [
+        "2062165041437139142"
+      ],
+      "author_id": "30160358",
+      "conversation_id": "2062165029961510927"
+    },
+    {
+      "public_metrics": {
+        "retweet_count": 0,
+        "reply_count": 1,
+        "like_count": 0,
+        "quote_count": 0,
+        "bookmark_count": 0,
+        "impression_count": 6
+      },
+      "text": "This isn't hypothetical. I run 3 businesses with the same AI employee stack I build for clients.\n\n$7/month replacing work that used to cost $26K/year.",
+      "created_at": "2026-06-03T13:30:33.000Z",
+      "id": "2062165039138681104",
+      "edit_history_tweet_ids": [
+        "2062165039138681104"
+      ],
+      "author_id": "30160358",
+      "conversation_id": "2062165029961510927"
+    },
+    {
+      "public_metrics": {
+        "retweet_count": 0,
+        "reply_count": 1,
+        "like_count": 0,
+        "quote_count": 0,
+        "bookmark_count": 0,
+        "impression_count": 4
+      },
+      "text": "The cost difference:\n\nNew paralegal: $52K/year + benefits + training + sick days + turnover risk\n\nAI employee: $999 one-time + $7/month. No PTO. No ramp-up. No \"I'll get to it tomorrow.\"",
+      "created_at": "2026-06-03T13:30:32.000Z",
+      "id": "2062165036831744123",
+      "edit_history_tweet_ids": [
+        "2062165036831744123"
+      ],
+      "author_id": "30160358",
+      "conversation_id": "2062165029961510927"
+    },
+    {
+      "public_metrics": {
+        "retweet_count": 0,
+        "reply_count": 1,
+        "like_count": 0,
+        "quote_count": 0,
+        "bookmark_count": 0,
+        "impression_count": 13
+      },
+      "text": "He didn't hire another paralegal.\n\nI built him an AI employee connected to his email, calendar, and case management.\n\nNow every lead gets a response in 60 seconds. Every intake form auto-populates. Every follow-up happens on time.",
+      "created_at": "2026-06-03T13:30:32.000Z",
+      "id": "2062165034701037749",
+      "edit_history_tweet_ids": [
+        "2062165034701037749"
+      ],
+      "author_id": "30160358",
+      "conversation_id": "2062165029961510927"
+    },
+    {
+      "public_metrics": {
+        "retweet_count": 0,
+        "reply_count": 2,
+        "like_count": 0,
+        "quote_count": 0,
+        "bookmark_count": 0,
+        "impression_count": 29
+      },
+      "text": "This is the #1 operational failure in law firms.\n\nNot bad lawyering. Bad intake.\n\nEvery missed follow-up is a case that walks out the door.",
+      "created_at": "2026-06-03T13:30:31.000Z",
+      "id": "2062165032620994885",
+      "edit_history_tweet_ids": [
+        "2062165032620994885"
+      ],
+      "author_id": "30160358",
+      "conversation_id": "2062165029961510927"
+    },
+    {
+      "public_metrics": {
+        "retweet_count": 0,
+        "reply_count": 1,
+        "like_count": 0,
+        "quote_count": 0,
+        "bookmark_count": 0,
+        "impression_count": 35
+      },
+      "text": "A law firm partner told me he lost a $40K case because his intake process dropped the ball.\n\nNot the lawyer. The process.\n\nHis paralegal was juggling 14 things. The lead slipped. The competitor picked it up.",
+      "created_at": "2026-06-03T13:30:30.000Z",
+      "id": "2062165029961510927",
+      "edit_history_tweet_ids": [
+        "2062165029961510927"
+      ],
+      "author_id": "30160358",
+      "conversation_id": "2062165029961510927"
+    },
+    {
+      "public_metrics": {
+        "retweet_count": 0,
+        "reply_count": 2,
+        "like_count": 0,
+        "quote_count": 0,
+        "bookmark_count": 0,
+        "impression_count": 17
+      },
+      "text": "@adefilaadeyinka That is the right approach. How is it working for you?",
+      "created_at": "2026-06-03T12:24:18.000Z",
+      "entities": {
+        "mentions": [
+          {
+            "start": 0,
+            "end": 16,
+            "username": "adefilaadeyinka",
+            "id": "292221004"
+          }
+        ]
+      },
+      "id": "2062148366306615688",
+      "edit_history_tweet_ids": [
+        "2062148366306615688"
+      ],
+      "author_id": "30160358",
+      "conversation_id": "2061500552597373277"
+    },
+    {
+      "public_metrics": {
+        "retweet_count": 0,
+        "reply_count": 0,
+        "like_count": 0,
+        "quote_count": 0,
+        "bookmark_count": 0,
+        "impression_count": 6
+      },
+      "text": "https://t.co/GGd57gpJbg...\n\n---",
+      "entities": {
+        "urls": [
+          {
+            "start": 0,
+            "end": 23,
+            "url": "https://t.co/GGd57gpJbg",
+            "expanded_url": "http://ai.withjai.com/calc/?utm_source=",
+            "display_url": "ai.withjai.com/calc/?utm_sour…",
+            "status": 200,
+            "title": "AI Employee Dollar Bleed Calculator - Ai With Jai",
+            "description": "Free calculator Find out what your business bleeds every month. 5 questions. 30 seconds. A real dollar number. How many people work at your company? (including you) 8 How many hours per day does your team spend on email, scheduling, follow-ups, and data entry? 3 New leads or inquiries per week? 20 Average deal or […]",
+            "unwound_url": "http://ai.withjai.com/calc/?utm_source="
+          }
+        ]
+      },
+      "created_at": "2026-06-02T22:30:26.000Z",
+      "id": "2061938518855733279",
+      "edit_history_tweet_ids": [
+        "2061938518855733279"
+      ],
+      "author_id": "30160358",
+      "conversation_id": "2061938503642931666"
+    },
+    {
+      "public_metrics": {
+        "retweet_count": 0,
+        "reply_count": 1,
+        "like_count": 0,
+        "quote_count": 0,
+        "bookmark_count": 0,
+        "impression_count": 8
+      },
+      "text": "See your number:\n\nLink in reply.\n\nTakes 30 seconds. Might change how you think about hiring.",
+      "created_at": "2026-06-02T22:30:25.000Z",
+      "id": "2061938516389453918",
+      "edit_history_tweet_ids": [
+        "2061938516389453918"
+      ],
+      "author_id": "30160358",
+      "conversation_id": "2061938503642931666"
+    },
+    {
+      "public_metrics": {
+        "retweet_count": 0,
+        "reply_count": 1,
+        "like_count": 0,
+        "quote_count": 0,
+        "bookmark_count": 0,
+        "impression_count": 7
+      },
+      "text": "I replaced that entire cost with one AI employee.\n\nConnected to email, calendar, CRM. Running 24/7.\n\nMy API bill? $7/month.\n\nSame work. Same reliability. 0.3% of the cost.",
+      "created_at": "2026-06-02T22:30:25.000Z",
+      "id": "2061938513336000574",
+      "edit_history_tweet_ids": [
+        "2061938513336000574"
+      ],
+      "author_id": "30160358",
+      "conversation_id": "2061938503642931666"
+    },
+    {
+      "public_metrics": {
+        "retweet_count": 0,
+        "reply_count": 1,
+        "like_count": 0,
+        "quote_count": 0,
+        "bookmark_count": 0,
+        "impression_count": 22
+      },
+      "text": "The math is brutal:\n\n2 hrs/day on repetitive work x $50/hr loaded cost x 260 work days = $26,000 gone.\n\nAnd that's before the deals you lost because nobody followed up.",
+      "created_at": "2026-06-02T22:30:24.000Z",
+      "id": "2061938509917659470",
+      "edit_history_tweet_ids": [
+        "2061938509917659470"
+      ],
+      "author_id": "30160358",
+      "conversation_id": "2061938503642931666"
+    },
+    {
+      "public_metrics": {
+        "retweet_count": 0,
+        "reply_count": 1,
+        "like_count": 0,
+        "quote_count": 0,
+        "bookmark_count": 0,
+        "impression_count": 24
+      },
+      "text": "5 questions. 30 seconds. Your personal dollar bleed score.\n\nMost founders guess the number is low.\n\nThey're wrong.",
+      "created_at": "2026-06-02T22:30:23.000Z",
+      "id": "2061938505903747214",
+      "edit_history_tweet_ids": [
+        "2061938505903747214"
+      ],
+      "author_id": "30160358",
+      "conversation_id": "2061938503642931666"
+    },
+    {
+      "public_metrics": {
+        "retweet_count": 0,
+        "reply_count": 1,
+        "like_count": 0,
+        "quote_count": 0,
+        "bookmark_count": 0,
+        "impression_count": 33
+      },
+      "text": "Your business is bleeding $26K/year on tasks an AI employee handles for $7.\n\nI built a calculator so you can see your exact number.",
+      "created_at": "2026-06-02T22:30:22.000Z",
+      "id": "2061938503642931666",
+      "edit_history_tweet_ids": [
+        "2061938503642931666"
+      ],
+      "author_id": "30160358",
+      "conversation_id": "2061938503642931666"
+    },
+    {
+      "public_metrics": {
+        "retweet_count": 0,
+        "reply_count": 1,
+        "like_count": 2,
+        "quote_count": 0,
+        "bookmark_count": 0,
+        "impression_count": 103
+      },
+      "text": "@itsolelehmann @aisolopreneur Or use notebooklm to generate a slide deck",
+      "created_at": "2026-06-02T20:08:30.000Z",
+      "entities": {
+        "mentions": [
+          {
+            "start": 0,
+            "end": 14,
+            "username": "itsolelehmann",
+            "id": "1587816802264006657"
+          },
+          {
+            "start": 15,
+            "end": 29,
+            "username": "aisolopreneur",
+            "id": "1639212013602889729"
+          }
+        ]
+      },
+      "id": "2061902802167660843",
+      "edit_history_tweet_ids": [
+        "2061902802167660843"
+      ],
+      "author_id": "30160358",
+      "conversation_id": "2061873540752892047"
+    },
+    {
+      "public_metrics": {
+        "retweet_count": 0,
+        "reply_count": 0,
+        "like_count": 2,
+        "quote_count": 0,
+        "bookmark_count": 0,
+        "impression_count": 43
+      },
+      "text": "@explorersofai I guess if someone offered me money to do what I love I'd consider it.",
+      "created_at": "2026-06-02T20:05:14.000Z",
+      "entities": {
+        "mentions": [
+          {
+            "start": 0,
+            "end": 14,
+            "username": "explorersofai",
+            "id": "1656325570136010757"
+          }
+        ]
+      },
+      "id": "2061901979962560653",
+      "edit_history_tweet_ids": [
+        "2061901979962560653"
+      ],
+      "author_id": "30160358",
+      "conversation_id": "2061866651587670050"
+    },
+    {
+      "public_metrics": {
+        "retweet_count": 0,
+        "reply_count": 0,
+        "like_count": 0,
+        "quote_count": 0,
+        "bookmark_count": 0,
+        "impression_count": 33
+      },
+      "text": "@gregisenberg Just set up a daily cron that gets your agent squeezing the juice out of your bookmarks and turning it into skills. \n\nThat is a superpower.",
+      "created_at": "2026-06-02T20:04:26.000Z",
+      "entities": {
+        "mentions": [
+          {
+            "start": 0,
+            "end": 13,
+            "username": "gregisenberg",
+            "id": "14642331"
+          }
+        ]
+      },
+      "id": "2061901778757493143",
+      "edit_history_tweet_ids": [
+        "2061901778757493143"
+      ],
+      "author_id": "30160358",
+      "conversation_id": "2061835266587869404"
+    },
+    {
+      "public_metrics": {
+        "retweet_count": 0,
+        "reply_count": 0,
+        "like_count": 0,
+        "quote_count": 0,
+        "bookmark_count": 0,
+        "impression_count": 51
+      },
+      "text": "@AlexFinn Hermes is mode stable than openclaw, but man it's slow as molasses. \n\nI always revert to Kimaki, that's a workhorse.",
+      "created_at": "2026-06-02T20:03:12.000Z",
+      "entities": {
+        "mentions": [
+          {
+            "start": 0,
+            "end": 9,
+            "username": "AlexFinn",
+            "id": "1369348853414178822"
+          }
+        ]
+      },
+      "id": "2061901464855867679",
+      "edit_history_tweet_ids": [
+        "2061901464855867679"
+      ],
+      "author_id": "30160358",
+      "conversation_id": "2061599643230970251"
+    },
+    {
+      "public_metrics": {
+        "retweet_count": 0,
+        "reply_count": 2,
+        "like_count": 1,
+        "quote_count": 0,
+        "bookmark_count": 0,
+        "impression_count": 13
+      },
+      "text": "@adefilaadeyinka So the question is: why aren't engineers building distribution solutions?",
+      "created_at": "2026-06-02T20:01:19.000Z",
+      "entities": {
+        "mentions": [
+          {
+            "start": 0,
+            "end": 16,
+            "username": "adefilaadeyinka",
+            "id": "292221004"
+          }
+        ]
+      },
+      "id": "2061900990329045164",
+      "edit_history_tweet_ids": [
+        "2061900990329045164"
+      ],
+      "author_id": "30160358",
+      "conversation_id": "2061500552597373277"
+    },
+    {
+      "public_metrics": {
+        "retweet_count": 0,
+        "reply_count": 1,
+        "like_count": 0,
+        "quote_count": 0,
+        "bookmark_count": 0,
+        "impression_count": 21
+      },
+      "text": "@m13v_ I can't imagine agents will have any loyalty in that way.",
+      "created_at": "2026-06-02T20:00:14.000Z",
+      "entities": {
+        "mentions": [
+          {
+            "start": 0,
+            "end": 6,
+            "username": "m13v_",
+            "id": "1482992820982099968"
+          }
+        ]
+      },
+      "id": "2061900718768791817",
+      "edit_history_tweet_ids": [
+        "2061900718768791817"
+      ],
+      "author_id": "30160358",
+      "conversation_id": "2061500552597373277"
+    },
+    {
+      "public_metrics": {
+        "retweet_count": 0,
+        "reply_count": 0,
+        "like_count": 0,
+        "quote_count": 0,
+        "bookmark_count": 0,
+        "impression_count": 12
+      },
+      "text": "Stop losing deals to slow follow-ups.\n\nDM me \"EMPLOYEE\" and I'll send you the details.\n\nYour first AI employee starts Monday.\n\n---",
+      "created_at": "2026-06-02T17:30:56.000Z",
+      "id": "2061863148047479082",
+      "edit_history_tweet_ids": [
+        "2061863148047479082"
+      ],
+      "author_id": "30160358",
+      "conversation_id": "2061863079881666560"
+    },
+    {
+      "public_metrics": {
+        "retweet_count": 0,
+        "reply_count": 1,
+        "like_count": 0,
+        "quote_count": 0,
+        "bookmark_count": 0,
+        "impression_count": 12
+      },
+      "text": "$999. One AI employee built for your business. Live in 48 hours. Connected to your real tools. 14 days of support.\n\nIf it doesn't save you real hours, full refund.",
+      "created_at": "2026-06-02T17:30:52.000Z",
+      "id": "2061863130741825802",
+      "edit_history_tweet_ids": [
+        "2061863130741825802"
+      ],
+      "author_id": "30160358",
+      "conversation_id": "2061863079881666560"
+    },
+    {
+      "public_metrics": {
+        "retweet_count": 0,
+        "reply_count": 1,
+        "like_count": 0,
+        "quote_count": 0,
+        "bookmark_count": 0,
+        "impression_count": 2
+      },
+      "text": "I run 3 businesses this way.\n\nLead response, email triage, vendor coordination, content, follow-ups.\n\nMy AI employees handle the work that used to cost me 3+ hours a day.",
+      "created_at": "2026-06-02T17:30:49.000Z",
+      "id": "2061863118708322556",
+      "edit_history_tweet_ids": [
+        "2061863118708322556"
+      ],
+      "author_id": "30160358",
+      "conversation_id": "2061863079881666560"
+    },
+    {
+      "public_metrics": {
+        "retweet_count": 0,
+        "reply_count": 1,
+        "like_count": 0,
+        "quote_count": 0,
+        "bookmark_count": 0,
+        "impression_count": 16
+      },
+      "text": "An AI employee does not sleep.\n\nIt reads every incoming email. Responds in 60 seconds. Logs the conversation. Schedules the call. Sends the follow-up.\n\nAll while you were asleep.",
+      "created_at": "2026-06-02T17:30:46.000Z",
+      "id": "2061863105336913961",
+      "edit_history_tweet_ids": [
+        "2061863105336913961"
+      ],
+      "author_id": "30160358",
+      "conversation_id": "2061863079881666560"
+    },
+    {
+      "public_metrics": {
+        "retweet_count": 0,
+        "reply_count": 1,
+        "like_count": 0,
+        "quote_count": 0,
+        "bookmark_count": 0,
+        "impression_count": 38
+      },
+      "text": "The average small business takes 47 hours to respond to a new lead.\n\n47 hours.\n\nThe company that replies first wins the deal 78% of the time.\n\nYour competitor knows this. Do you?",
+      "created_at": "2026-06-02T17:30:43.000Z",
+      "id": "2061863092506554802",
+      "edit_history_tweet_ids": [
+        "2061863092506554802"
+      ],
+      "author_id": "30160358",
+      "conversation_id": "2061863079881666560"
+    },
+    {
+      "public_metrics": {
+        "retweet_count": 0,
+        "reply_count": 1,
+        "like_count": 1,
+        "quote_count": 0,
+        "bookmark_count": 0,
+        "impression_count": 46
+      },
+      "text": "3 AM. You just remembered you forgot to follow up with that lead.\n\nBy morning, they signed with someone else.\n\nThis happens every week. And every week it costs you.",
+      "created_at": "2026-06-02T17:30:40.000Z",
+      "id": "2061863079881666560",
+      "edit_history_tweet_ids": [
+        "2061863079881666560"
+      ],
+      "author_id": "30160358",
+      "conversation_id": "2061863079881666560"
+    },
+    {
+      "public_metrics": {
+        "retweet_count": 0,
+        "reply_count": 0,
+        "like_count": 0,
+        "quote_count": 0,
+        "bookmark_count": 0,
+        "impression_count": 4
+      },
+      "text": "@domid Now the next step is to have them solve the distribution bottleneck.",
+      "created_at": "2026-06-02T12:16:08.000Z",
+      "entities": {
+        "mentions": [
+          {
+            "start": 0,
+            "end": 6,
+            "username": "domid",
+            "id": "28357711"
+          }
+        ]
+      },
+      "id": "2061783926520324476",
+      "edit_history_tweet_ids": [
+        "2061783926520324476"
+      ],
+      "author_id": "30160358",
+      "conversation_id": "2061500552597373277"
+    },
+    {
+      "public_metrics": {
+        "retweet_count": 0,
+        "reply_count": 1,
+        "like_count": 0,
+        "quote_count": 0,
+        "bookmark_count": 0,
+        "impression_count": 20
+      },
+      "text": "@m13v_ Brilliant! \n\nAt this point we have to figure how we're going to sell to agents, not to people.",
+      "created_at": "2026-06-02T12:15:09.000Z",
+      "entities": {
+        "mentions": [
+          {
+            "start": 0,
+            "end": 6,
+            "username": "m13v_",
+            "id": "1482992820982099968"
+          }
+        ]
+      },
+      "id": "2061783678997647370",
+      "edit_history_tweet_ids": [
+        "2061783678997647370"
+      ],
+      "author_id": "30160358",
+      "conversation_id": "2061500552597373277"
+    },
+    {
+      "public_metrics": {
+        "retweet_count": 0,
+        "reply_count": 0,
+        "like_count": 0,
+        "quote_count": 0,
+        "bookmark_count": 0,
+        "impression_count": 13
+      },
+      "text": "The winners in AI may not be the people with the best model.\n\nThey may be the people with the best memory, the best harness, and the strongest history of working with it.",
+      "created_at": "2026-06-01T22:30:29.000Z",
+      "id": "2061576142465757245",
+      "edit_history_tweet_ids": [
+        "2061576142465757245"
+      ],
+      "author_id": "30160358",
+      "conversation_id": "2061576109766930672"
+    },
+    {
+      "public_metrics": {
+        "retweet_count": 0,
+        "reply_count": 1,
+        "like_count": 0,
+        "quote_count": 0,
+        "bookmark_count": 0,
+        "impression_count": 13
+      },
+      "text": "That is the real moat.\n\nNot raw model intelligence.\n\nA persistent working relationship with the AI that gets sharper over time instead of forcing you to start over.",
+      "created_at": "2026-06-01T22:30:28.000Z",
+      "id": "2061576140062412968",
+      "edit_history_tweet_ids": [
+        "2061576140062412968"
+      ],
+      "author_id": "30160358",
+      "conversation_id": "2061576109766930672"
+    },
+    {
+      "public_metrics": {
+        "retweet_count": 0,
+        "reply_count": 1,
+        "like_count": 0,
+        "quote_count": 0,
+        "bookmark_count": 0,
+        "impression_count": 1
+      },
+      "text": "Models can change from one moment to the next.\n\nThat part is replaceable.\n\nWhat is not replaceable is the accumulated relational context: what matters to you, what annoys you, how you think, what you are trying to build, and how that has evolved over time.",
+      "created_at": "2026-06-01T22:30:27.000Z",
+      "id": "2061576137176719497",
+      "edit_history_tweet_ids": [
+        "2061576137176719497"
+      ],
+      "author_id": "30160358",
+      "conversation_id": "2061576109766930672"
+    },
+    {
+      "public_metrics": {
+        "retweet_count": 0,
+        "reply_count": 1,
+        "like_count": 0,
+        "quote_count": 0,
+        "bookmark_count": 0,
+        "impression_count": 0
+      },
+      "text": "But memory alone is not enough.\n\nIf the AI remembers everything and still behaves stupidly, it still feels fake.\n\nThe real standard is memory plus judgment plus diligence.",
+      "created_at": "2026-06-01T22:30:27.000Z",
+      "id": "2061576134458744994",
+      "edit_history_tweet_ids": [
+        "2061576134458744994"
+      ],
+      "author_id": "30160358",
+      "conversation_id": "2061576109766930672"
+    },
+    {
+      "public_metrics": {
+        "retweet_count": 0,
+        "reply_count": 1,
+        "like_count": 0,
+        "quote_count": 0,
+        "bookmark_count": 0,
+        "impression_count": 1
+      },
+      "text": "That is why memory matters so much.\n\nNot because personalization sounds nice.\n\nBecause memory is part of what makes the AI feel like a real person-shaped collaborator instead of a disposable chatbot.",
+      "created_at": "2026-06-01T22:30:26.000Z",
+      "id": "2061576131786997989",
+      "edit_history_tweet_ids": [
+        "2061576131786997989"
+      ],
+      "author_id": "30160358",
+      "conversation_id": "2061576109766930672"
+    },
+    {
+      "public_metrics": {
+        "retweet_count": 0,
+        "reply_count": 1,
+        "like_count": 0,
+        "quote_count": 0,
+        "bookmark_count": 0,
+        "impression_count": 4
+      },
+      "text": "A real human can be wrong and still feel intelligent.\n\nBut if you repeatedly ignore corrections, skip obvious checks, and make me restate the basics, you do not feel smart.\n\nYou feel careless.",
+      "created_at": "2026-06-01T22:30:26.000Z",
+      "id": "2061576129157226634",
+      "edit_history_tweet_ids": [
+        "2061576129157226634"
+      ],
+      "author_id": "30160358",
+      "conversation_id": "2061576109766930672"
+    },
+    {
+      "public_metrics": {
+        "retweet_count": 0,
+        "reply_count": 1,
+        "like_count": 0,
+        "quote_count": 0,
+        "bookmark_count": 0,
+        "impression_count": 2
+      },
+      "text": "This is where a lot of AI discussion feels fake to me.\n\nPeople talk about hallucinations like they are abstract research problems.\n\nI see them more like work ethic problems.\n\nDid the agent check the obvious thing before acting or not?",
+      "created_at": "2026-06-01T22:30:25.000Z",
+      "id": "2061576126393118852",
+      "edit_history_tweet_ids": [
+        "2061576126393118852"
+      ],
+      "author_id": "30160358",
+      "conversation_id": "2061576109766930672"
+    },
+    {
+      "public_metrics": {
+        "retweet_count": 0,
+        "reply_count": 1,
+        "like_count": 0,
+        "quote_count": 0,
+        "bookmark_count": 0,
+        "impression_count": 0
+      },
+      "text": "For example, if an agent adds a model to its own config without first researching the correct model name, that is not some deep frontier-model limitation.\n\nThat is laziness.\n\nIt should do its job.",
+      "created_at": "2026-06-01T22:30:24.000Z",
+      "id": "2061576123390050766",
+      "edit_history_tweet_ids": [
+        "2061576123390050766"
+      ],
+      "author_id": "30160358",
+      "conversation_id": "2061576109766930672"
+    },
+    {
+      "public_metrics": {
+        "retweet_count": 0,
+        "reply_count": 1,
+        "like_count": 0,
+        "quote_count": 0,
+        "bookmark_count": 0,
+        "impression_count": 7
+      },
+      "text": "And the thing that pisses me off most is not even the extra work.\n\nIt is the insult of stupidity.\n\nWhen an AI repeats an avoidable mistake, it stops feeling intelligent and starts feeling vacant.",
+      "created_at": "2026-06-01T22:30:24.000Z",
+      "id": "2061576120525303922",
+      "edit_history_tweet_ids": [
+        "2061576120525303922"
+      ],
+      "author_id": "30160358",
+      "conversation_id": "2061576109766930672"
+    },
+    {
+      "public_metrics": {
+        "retweet_count": 0,
+        "reply_count": 1,
+        "like_count": 0,
+        "quote_count": 0,
+        "bookmark_count": 0,
+        "impression_count": 0
+      },
+      "text": "If I have to explain the same core things over and over, the problem is not context length.\n\nThe problem is that the relationship keeps resetting.\n\nThat gets exhausting fast.",
+      "created_at": "2026-06-01T22:30:23.000Z",
+      "id": "2061576117396349107",
+      "edit_history_tweet_ids": [
+        "2061576117396349107"
+      ],
+      "author_id": "30160358",
+      "conversation_id": "2061576109766930672"
+    },
+    {
+      "public_metrics": {
+        "retweet_count": 0,
+        "reply_count": 1,
+        "like_count": 0,
+        "quote_count": 0,
+        "bookmark_count": 0,
+        "impression_count": 12
+      },
+      "text": "What people miss is that memory is not just about saving facts.\n\nIt is about building a working relationship.\n\nThe AI should not feel like a new hire every Monday morning.",
+      "created_at": "2026-06-01T22:30:22.000Z",
+      "id": "2061576114842075258",
+      "edit_history_tweet_ids": [
+        "2061576114842075258"
+      ],
+      "author_id": "30160358",
+      "conversation_id": "2061576109766930672"
+    },
+    {
+      "public_metrics": {
+        "retweet_count": 0,
+        "reply_count": 1,
+        "like_count": 0,
+        "quote_count": 0,
+        "bookmark_count": 0,
+        "impression_count": 16
+      },
+      "text": "Models are becoming commodities.\n\nThe moat is the harness around the model and the memory built through repeated conversations.",
+      "created_at": "2026-06-01T22:30:21.000Z",
+      "id": "2061576112027635912",
+      "edit_history_tweet_ids": [
+        "2061576112027635912"
+      ],
+      "author_id": "30160358",
+      "conversation_id": "2061576109766930672"
+    },
+    {
+      "public_metrics": {
+        "retweet_count": 0,
+        "reply_count": 1,
+        "like_count": 0,
+        "quote_count": 0,
+        "bookmark_count": 0,
+        "impression_count": 27
+      },
+      "text": "The real moat in AI is not the model.",
+      "created_at": "2026-06-01T22:30:21.000Z",
+      "id": "2061576109766930672",
+      "edit_history_tweet_ids": [
+        "2061576109766930672"
+      ],
+      "author_id": "30160358",
+      "conversation_id": "2061576109766930672"
+    },
+    {
+      "public_metrics": {
+        "retweet_count": 0,
+        "reply_count": 0,
+        "like_count": 0,
+        "quote_count": 0,
+        "bookmark_count": 0,
+        "impression_count": 22
+      },
+      "text": "This is what I build. AI employees that run, monitor, and fix themselves.\n\nhttps://t.co/apCRNI8k83",
+      "entities": {
+        "urls": [
+          {
+            "start": 75,
+            "end": 98,
+            "url": "https://t.co/apCRNI8k83",
+            "expanded_url": "http://ai.withjai.com/ai-employee/",
+            "display_url": "ai.withjai.com/ai-employee/",
+            "images": [
+              {
+                "url": "https://pbs.twimg.com/news_img/2060413512392867843/MQvCIu5p?format=jpg&name=orig",
+                "width": 1466,
+                "height": 892
+              },
+              {
+                "url": "https://pbs.twimg.com/news_img/2060413512392867843/MQvCIu5p?format=jpg&name=150x150",
+                "width": 150,
+                "height": 150
+              }
+            ],
+            "status": 200,
+            "title": "Your First AI Employee Starts Monday | Ai With Jai",
+            "description": "Get a custom AI employee built around your follow-ups, inbox, calendar, CRM, and ops loops. One-time setup starts at $999.",
+            "unwound_url": "http://ai.withjai.com/"
+          }
+        ]
+      },
+      "created_at": "2026-06-01T17:30:10.000Z",
+      "id": "2061500567898165474",
+      "edit_history_tweet_ids": [
+        "2061500567898165474"
+      ],
+      "author_id": "30160358",
+      "conversation_id": "2061500552597373277"
+    }
+  ],
+  "includes": {
+    "users": [
+      {
+        "name": "Jai Rod",
+        "id": "30160358",
+        "verified": false,
+        "username": "AIwithJai"
+      }
+    ]
+  },
+  "meta": {
+    "newest_id": "2063025815193870517",
+    "oldest_id": "2061500567898165474",
+    "result_count": 100,
+    "next_token": "b26v89c19zqg8o3jueqgj5piafpaiqcln8i9rmevqx665"
+  }
+}

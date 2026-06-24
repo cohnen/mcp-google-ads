@@ -1,0 +1,56 @@
+{
+  "name": "aiwithjai-premade-starter-agents",
+  "version": "0.1.0",
+  "positioning": "Premade AI employees customers can install and run in Discord using Kimaki remote gateway and Inkstone memory.",
+  "runtime": {
+    "orchestrator": "Kimaki",
+    "gateway": "Kimaki remote Discord gateway",
+    "memory": "Inkstone",
+    "interface": "Discord channels + slash commands"
+  },
+  "agents": [
+    {
+      "id": "sales-followup",
+      "name": "Sales Follow-Up Employee",
+      "channel": "ai-sales-followup",
+      "default_model": "z-ai/glm-5.1",
+      "primary_job": "Prevent leads from dying after first contact."
+    },
+    {
+      "id": "inbox-triage",
+      "name": "Inbox Triage Employee",
+      "channel": "ai-inbox-triage",
+      "default_model": "z-ai/glm-5.1",
+      "primary_job": "Sort inbound messages, surface revenue-critical items, and draft replies."
+    },
+    {
+      "id": "research-brief",
+      "name": "Research Brief Employee",
+      "channel": "ai-research-briefs",
+      "default_model": "z-ai/glm-5.1",
+      "primary_job": "Turn messy questions into sourced decision briefs."
+    },
+    {
+      "id": "content-repurpose",
+      "name": "Content Repurposing Employee",
+      "channel": "ai-content-repurpose",
+      "default_model": "z-ai/glm-5.1",
+      "primary_job": "Turn raw notes, calls, and proof into publishable content drafts."
+    },
+    {
+      "id": "ops-coordinator",
+      "name": "Ops Coordinator Employee",
+      "channel": "ai-ops-coordinator",
+      "default_model": "z-ai/glm-5.1",
+      "primary_job": "Keep recurring tasks, handoffs, and checklists from falling through cracks."
+    }
+  ],
+  "install_steps": [
+    "Install Kimaki via npm or existing Kimaki binary.",
+    "Run Kimaki gateway onboarding with --gateway so the customer does not create a Discord bot.",
+    "Create or select a Discord category for the AI employees.",
+    "Run scripts/install.sh to copy bootstrap files into a project workspace.",
+    "Seed Inkstone memory with inkstone/seed-memory.jsonl.",
+    "Use /agent in each channel to select the matching employee definition."
+  ]
+}

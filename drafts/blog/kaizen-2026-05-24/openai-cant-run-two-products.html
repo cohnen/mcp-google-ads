@@ -1,0 +1,60 @@
+---
+title: OpenAI can't run two products at once. So they're betting $852 billion on one.
+author: Jai Rod
+date: 2026-05-24
+category: AI Agents
+tags: ai-agents, openai, chatgpt, codex, ipo, cursor
+status: draft
+kaizen-report: 2026-05-19
+---
+
+I run agents on OpenAI, Anthropic, and local models simultaneously. Multi-provider is the only sane architecture. So when I read that OpenAI is merging ChatGPT, Codex, and its API into a single product because they <em>ran out of GPUs to run two things at once</em>, I had questions.
+
+<p>Greg Brockman sent an internal memo on May 17: <strong>"invest in a single agentic platform and to merge ChatGPT and Codex into one unified agentic experience for all."</strong> Every side project at OpenAI is dead. Sora. Shelved. Adult mode. Gone. OpenAI for Science. Halted. Kevin Weil and Bill Peebles, who led Sora, both departed.</p>
+
+<p>These are what OpenAI internally calls "side quests." The main quest is building one agentic super app ahead of a Q4 2026 IPO at roughly $852 billion.</p>
+
+<h2>The compute admission</h2>
+
+<p>Here's the part that stopped me. Brockman said on a podcast that OpenAI's compute is <strong>"not enough for even a personal assistant and the Codex line."</strong></p>
+
+<p>A company spending billions on GPU clusters cannot run a chatbot and a coding tool at the same time. That's not a strategic choice. That's a constraint driving strategy.</p>
+
+<p>I've seen this pattern in my own stack. When I run five agents in parallel across three businesses, I hit rate limits and memory walls constantly. The solution isn't to consolidate everything into one agent. The solution is better routing: use the cheapest model that can do the job, spread load across providers, cache aggressively. But OpenAI doesn't have that option. They are the provider. When they hit a wall, there's nowhere to route to.</p>
+
+<h2>The Cursor problem nobody talks about</h2>
+
+<p>Cursor hit $2 billion in annualized revenue. A code editor. Doing one thing well. Raising at a $50 billion valuation.</p>
+
+<p>Meanwhile, ChatGPT's web traffic share dropped from 86.7% to 64.5% in one year. Google Gemini grew from 5.7% to 21.5% in the same window. Anthropic's Claude Code keeps gaining ground with enterprise developers.</p>
+
+<p>The agentic coding market is the fastest-growing category in developer tools right now, and OpenAI is losing share to a startup that ships faster. That's the real pressure behind the consolidation. Not vision. Survival.</p>
+
+<h2>What this means for anyone building on OpenAI</h2>
+
+<p>If you're on OpenAI's API, your endpoints are about to consolidate. Simpler integration, probably. But also less flexibility, fewer options, and pricing that reflects monopoly positioning.</p>
+
+<p>For my stack, this validates what I've been doing: routing tasks across OpenAI, Anthropic, and local models via OpenRouter. When one provider hits a constraint, I shift load to another. When one jacks up pricing, I benchmark alternatives.</p>
+
+<p>The agents I run for my businesses don't care who provides the model. They care about cost per successful task. OpenAI merging products doesn't change that math. It just confirms that single-vendor dependency is a risk, not a strategy.</p>
+
+<h2>The IPO shape</h2>
+
+<p>One subscription tier. One developer platform. One enterprise offering. All on the same infrastructure. That's a clean story for Wall Street.</p>
+
+<p>Three product lines fighting for the same compute and the same engineers is a messy story. The merger is as much about the Q4 2026 IPO narrative as it is about product strategy. Maybe more.</p>
+
+<p>The question I keep coming back to: if OpenAI can't run two products simultaneously, what happens when 900 million weekly users start hitting the unified platform for multi-step tasks? The compute problem doesn't go away when you merge org charts. It just shows up somewhere else.</p>
+
+<h2>FAQ</h2>
+
+<p><strong>What actually got killed?</strong><br>
+Sora (video generation), adult mode for ChatGPT, OpenAI for Science. Internally called "side quests." The compute budget that went to these is being redirected to the unified platform.</p>
+
+<p><strong>When does the merged platform launch?</strong><br>
+No date announced. Codex expands first to cover productivity tasks beyond coding. Then ChatGPT and Atlas fold in. Gradual rollout.</p>
+
+<p><strong>Should I move off OpenAI's API?</strong><br>
+Don't go single-provider with anyone. Route across providers. Use OpenRouter. Keep local models for non-critical tasks. The consolidation confirms that betting on one company's compute budget is a liability.</p>
+
+<p><strong>Source:</strong> <a href="https://thenextweb.com/news/openai-brockman-chatgpt-codex-unified-agentic-platform">The Next Web</a></p>

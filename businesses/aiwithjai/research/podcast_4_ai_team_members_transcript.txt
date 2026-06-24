@@ -1,0 +1,495 @@
+[00:00] Today on the AI Daily Brief, four AI employees that you should set up right now.
+[00:06] The AI Daily Brief is a daily podcast and video about the most important news and discussions
+[00:11] in AI.
+[00:15] Alright friends, happy Memorial Day for U.S. listeners and happy operators bonus episode
+[00:28] for everyone else.
+[00:29] I am once again joined on this episode by Newfark Gaspar.
+[00:33] You probably seen her on the show before.
+[00:35] She's back currently with a new AI executive catch-up program that week is a four-week
+[00:39] sprint to get up to speed and to get current with AI.
+[00:43] And today she's walking through some specific recommendations about where she thinks leaders
+[00:47] specifically should start.
+[00:49] Alright, Newfark, welcome back to another AI operators bonus episode of the AI Daily Brief.
+[00:55] How you doing?
+[00:56] I'm good.
+[00:57] How are you?
+[00:58] I think we don't set these up as meant to be in some sort of sequence or continuous with
+[01:03] one another, but they do end up having the effect of sort of mirroring the pattern that
+[01:09] we're going through as we learn more about what the market needs relative to education
+[01:14] and upskilling.
+[01:15] This episode specifically I think comes out of both an experience that you and I have
+[01:20] had both separately and together an observation as well as sort of some things that have fallen
+[01:24] from it.
+[01:25] We've been running these agent operating system builder programs called Enterprise Claw,
+[01:31] moving maybe to a name agent boss.
+[01:33] And as everyone across the enterprise has started to recognize the need to move into
+[01:38] this agentic way of working, getting people who are ready for it into agentic system
+[01:44] building.
+[01:45] There are a lot of people who are just racing to catch up and are just a few steps behind
+[01:49] that which led to the creation of the executive catch-up program that we're now offering and
+[01:54] also just this framework that you're going to share with us today.
+[01:56] So I'd love to hear a little bit more about the context for this and your experience that
+[01:59] led you to it.
+[02:00] And then I'm going to turn it over and let you teach us some interesting ways of looking
+[02:03] at the world.
+[02:04] Right.
+[02:05] So yeah, I fully agree that there is a gap in the market like the most frontier firms and
+[02:10] visuals they talk about, agentic fleet and agent orchestration and I worried about token
+[02:15] maxing in many different things that get some other people's to feel left behind even
+[02:21] more so than before.
+[02:23] We often call that the capability overhang and I believe that there are so many things
+[02:27] that every executive needs to do even if they are quite advanced but let alone if they've
+[02:31] been kind of feeling that they need more time to catch up and today I'll try to frame
+[02:37] it in a way that is as too logonostic as possible and just give executive the core decisions
+[02:41] and things that they need to make in order to close some of the gap and be ready for orchestration
+[02:48] of agents and so on.
+[02:49] Awesome.
+[02:50] I can't wait to see what you got for us.
+[02:52] Sure.
+[02:53] Good.
+[02:54] All right.
+[02:55] Today, what I was thinking is to kind of share with you what I'm learning based on training
+[03:00] executives across like 30 different countries and I see very frequently three patterns that
+[03:05] come up again and again and I think that mostly there is are in at least one of them.
+[03:11] So one I'm calling it the podcast CTO someone that is deeply informed that knows every release,
+[03:17] every benchmark but in like many cases they haven't built a system for their own work
+[03:23] at all or not yet.
+[03:25] The second one I'm calling them the weekend tinker.
+[03:28] They are building staff.
+[03:30] They are impressive for their own private time and the only thing that they're building
+[03:35] but they don't really know yet how to bring it to the day to day because of various considerations
+[03:41] and then we have the manifesto writer.
+[03:43] Those are the ones that has the clear vision that already funded the transformation committee
+[03:48] but personally they have not yet feel that I can do the work at their level and while
+[03:55] all three of them are making progress, all three are leaving enormous value on the table
+[03:59] unless they are using the tools to the full advantage because I think the tools have crossed
+[04:05] a threshold in the last few months that makes partial engagement kind of a real missed
+[04:09] opportunity and to be even more bold than that.
+[04:12] I think that the leaders quality of AI usage is the single biggest predictor of how well
+[04:17] their teams adopt AI and when you see that the CEO is the best user, the organization
+[04:22] looks like the most forward AI company out there that I get to see and when leaders are
+[04:27] kind of the ones that hand off the decisions and just talk the talk, they go along in both
+[04:33] directions.
+[04:34] They are underestimating what the technology can do sometimes and sometimes they go to
+[04:38] the flip side.
+[04:39] They set unrealistic expectation for the team and I think that your AI usage while having
+[04:45] its own flavor, it's dealing with a different usage than your ICs or your employees because
+[04:52] for the most part leaders have a very high judgment, decisions, very complex stakeholder dynamics
+[04:58] and undocumented context that lives in their heads and not necessarily in any document.
+[05:04] They also deal in many cases with communications at scale and thereby a lot of the more generic
+[05:09] productivity tips, they just don't serve executives as well as they serve the individuals.
+[05:15] And thereby I want you to have a deliberate system built for how executives and specifically
+[05:19] you actually work.
+[05:21] So in today's episode, what I want to do is to start with what I believe are kind of
+[05:25] non-negotiables for any executives who use AI nowadays.
+[05:29] Those would be the operating principles that apply no matter what tool you use or what
+[05:33] you are building and then I'll walk you through the four eyes, I'm calling them digital
+[05:38] employees or I team member that you should hire, namely the AI data analyst, the strategic
+[05:43] thought partner, the communication expert and the operational powerhouse.
+[05:47] I'm going to be as always very concrete in the methodology.
+[05:51] I'll try to give you as many tips on screen and all the thinking behind each and every
+[05:56] one of these employees and why I'm saying to use them or prompt them the way I do.
+[06:01] So one thing before we dive in, everything that I'm about to cover works on any AI tool,
+[06:06] whether it's like a project in chat GPT, Gemini, the ClodJet, Copilot or similar, or if
+[06:12] you're already using the modern agentic tools like Core, Clod, Codex and others, they're
+[06:17] all applicable there.
+[06:19] The nuances is in the technique, not in the subject matter expertise, which will be where
+[06:24] we focus today.
+[06:25] So all will give you results as long as you work according to some of these principles.
+[06:30] In general, I say don't sweat the tool choice, pick one and stick with it at least for a
+[06:34] while, sweat what you're building and how you're building it.
+[06:38] And I want to go over these five operating principles that apply across everything that
+[06:42] we will do later on.
+[06:43] And these and non-negotiables from my perspective, they separate executives who get mediocre
+[06:49] output from those who get exceptional results.
+[06:52] So first thing that I wanted to say is it doesn't matter whether you use the full voice
+[06:56] mode or dictation tools like Whisperflow and I know that NLW often mentioned that, but
+[07:00] typing filters your thinking and when you speak, it lets your spiral, your intuitive
+[07:06] thinking those come through and with the newest tools and models, you can think about the
+[07:12] smartness one, whether they're opus models or the latest GPs or literally all of the latest
+[07:18] and greatest thinking models, they handle the unstructured and non-linear input extremely
+[07:23] well.
+[07:24] And as such, your message thinking becomes the most valuable input because AI needs everything
+[07:30] that resides within your head and speaking to AI lets you share as much as possible of
+[07:35] it that with the tool.
+[07:36] The second thing is I wanted you to do a lot of brain dumping and the reason why I'm saying
+[07:41] that is that executives carry enormous amounts of undocumented context.
+[07:46] A lot of the relationship dynamics, meeting undercarbons that only they could gouge, have
+[07:51] a formed intuitions, things that were said before recording started.
+[07:56] Maybe it was a look on somebody's face during the meeting, AI gives you media occurrences
+[08:01] unless it has this context.
+[08:03] So I want you to capture this context habitually, voice notes, meeting reflections, quick
+[08:08] brain dumps, even if you don't know what it is for yet, just start capturing that and
+[08:14] I know that some people really like to use tools like Obsidian for it, but no matter how
+[08:18] you do that, just make sure that you form the habit and reduce the friction of capturing
+[08:22] thoughts such that you will regularly do that.
+[08:25] Next I want you to have AI interview you because the more senior you are, the more unknown
+[08:30] unknowns you have as part of your interactions and before any complex task whether it's research
+[08:36] or decision or communication, let AI grill you first and context even created a command
+[08:41] for that.
+[08:42] What are the assumptions that you are making?
+[08:44] What haven't I considered?
+[08:46] What should I provide in forms of a context?
+[08:49] This will often surface a lot of the blind spots before you even get the results that
+[08:54] you are after.
+[08:55] As noted, some tools do that already structurally.
+[08:59] In other cases you can just ask AI interview me until you have everything that covers all
+[09:04] these blind spots.
+[09:06] The next thing that I wanted to say is the more critical the task, the more you need to
+[09:10] separate the planning from the execution.
+[09:13] So I don't want you to jump straight into the output when there is some thinking to be
+[09:17] done.
+[09:18] Have a conversation with AI to help you plan the approach.
+[09:20] What information do you need?
+[09:22] Is the order that you need to execute?
+[09:24] What the success looks like?
+[09:26] Only after you have a refined plan, then you execute often even in a separate conversation
+[09:30] or separate tool and even better you can always combine that with the AI interviewing
+[09:36] you as part of the process.
+[09:38] And the last non-negotiable that I wanted to mention is that I want you to be very intentional
+[09:43] about your intervention point because the more judgment heavy the work, the less likely
+[09:47] you should probably fully offload it to AI because you are no longer doing everything
+[09:52] manually.
+[09:53] I want you to hone the skill of knowing where in the world through your judgment adds
+[09:57] the most value in designing the systems such that AI handers everything else and you step
+[10:02] in only those strategic moments.
+[10:04] Typically for sure at the beginning and a few intervention points later on.
+[10:08] And critically, I wanted to make sure that as a leader, you make sure that primers or
+[10:14] initial thoughts are always captured because leaders almost never come to a task with a
+[10:18] blank slate.
+[10:19] So sure you have your existing assumptions, decisions, premises, maybe half-formed opinions
+[10:25] offload everything that you come to the table with the beginning.
+[10:29] Even if it's messy and unstructured, this is your advantage because this is where all
+[10:33] of your experiences bake and this is where you being very opinionated will really help
+[10:38] steer the AI towards the output that actually reflects your thinking rather than getting
+[10:42] generic results that you will reject annoyingly anyway.
+[10:46] Alright, so with these non-negotiables in mind, let's start talking about which AI digital
+[10:51] employees I want you to hire.
+[10:53] And it doesn't matter how good your human teams is odds are you have a very good team.
+[10:58] It might even be an exceptional one, but there are some things that you've always wanted
+[11:02] that no human team can realistically deliver.
+[11:05] It can be like a strategist that is available at 11 p.m. when you are processing a bold
+[11:09] conversation or a researcher who can run six parallel analysis before your morning coffee
+[11:15] or maybe you have in mind like a writer that internalized your 10 years of public speaking
+[11:21] and writing is able to truly express your own voice or maybe you need an operator who
+[11:27] monitors everything in your organization without getting fatigued or annoyed by your constant
+[11:32] request to get more and more information.
+[11:35] And if you have this well-structured digital workforce, this doesn't replace your human
+[11:40] workforce, but it gives you capabilities that you never had basically the bandwidths or
+[11:44] the headcount for and with the five principles that we mentioned before, the output won't
+[11:49] be generic.
+[11:50] It will be very much like yours.
+[11:52] So I want to go over these four digital team members that every leader should hire.
+[11:57] And for each one, I want to give you my top tips on how to get the best possible output,
+[12:02] the things that separate the mediocre results from genuinely useful ones.
+[12:07] So let's start with the first one and that will be hiring a research analyst.
+[12:11] The one that you always wanted but never had time to brief properly, it's now available
+[12:15] on demand.
+[12:16] And what I think is that most people type a question and accept whatever comes back.
+[12:21] And that's using AI like a search engine.
+[12:23] And as an executive, you always research with a decision in mind of for the most part.
+[12:27] And you come in with a lot of existing assumptions and knowledge and thoughts.
+[12:32] So I want you to stay that front and then instruct the AI on how to do the research.
+[12:38] You want to constrain many things, mainly maybe the time horizon, maybe you want to define
+[12:43] which sources matter in what order, what priority, maybe you want to tell it what to exclude.
+[12:49] For example, never use marketing materials as a primary source.
+[12:53] Maybe you want to specify what constitutes as a reliable data in your domain and you know
+[12:58] it probably much better than any AI tool.
+[13:00] And this applies equally to internal data, maybe your PNL or your T matrix or your customer
+[13:06] data.
+[13:07] Same principles of being opinionated about the scope and the output, you are briefing
+[13:11] the analyst.
+[13:12] You're not asking a Google question and that's the state of mind that you need to be in.
+[13:16] And the more opinionated you are about how the research should be conducted, the better
+[13:20] the results.
+[13:21] So here are two kind of expert craft specific techniques from working with hundreds of executives.
+[13:28] The tool get you from good to being exceptional in being able to get results with AI research.
+[13:34] So the first craft that I want to mention is wisdom of the craft.
+[13:38] I don't want you to ask one AI tool and then trust the results.
+[13:42] What I like to do is to send the exact same research across multiple models, sometimes
+[13:47] even the same model or the same tool in several different sessions.
+[13:52] Then after you had multiple threads researching the same question with the various tools or
+[13:57] the same tool in various instances, you aggregate and you aggregate on where they agree and
+[14:02] you investigate where they diverge.
+[14:05] Then what I would strongly recommend that you do is that you use a separate model or separate
+[14:09] thread to fact check the aggregated result because AI is much better at verifying than at
+[14:15] generating correct research from scratch.
+[14:17] So this is a word phenomena, but it works here as you aggregate the results.
+[14:21] And if there is a consensus across tools, it's likely factual.
+[14:25] For my experience, if you see 100% consensus, that's probably a true fact.
+[14:30] And if only one tool reports something, that's something that requires going deeper and researching
+[14:34] again.
+[14:35] So that's also a cheat sheet on how not to have to validate each and every data point from
+[14:40] AI by actually expanding the scope of the research and then narrow it down in an intelligent
+[14:45] way.
+[14:46] The second thing that works very well is that before you act on any research analysis output,
+[14:51] whether it's external market research work internal data analysis, run it through these
+[14:56] three questions.
+[14:57] The first one is grounded in real sources or is AI pattern matching?
+[15:02] The second one will be what's missing that I didn't think to ask.
+[15:05] And the last one, and that's the most important one, are you feeling comfortable putting your
+[15:09] name to it if someone was asking for that?
+[15:12] And if you, even without good justification intuitively, don't feel comfortable to put
+[15:16] your name to this, this means that you need to do some more work.
+[15:19] It takes about 30 seconds and it catches the majority of the AI research felt before
+[15:23] they became bad decisions or sloped that you share with others.
+[15:27] And if you really want to take it even further, like a pro tip will be that the output shouldn't
+[15:32] be fall to a wall of text or a boring ball chart.
+[15:35] You need to think with the model tools, what's the easiest way for me or the consumers of
+[15:39] this research to actually interact with the data, whether it's an interactive dashboard
+[15:44] and infographic, reactive page you can filter.
+[15:47] Maybe it's an audio summary that you listen on your commute.
+[15:50] You can build all of this with the same tools.
+[15:52] You just have to ask and be as creative as possible.
+[15:55] So that's your research analyst that you should hire.
+[15:58] The next employee that I want you to hire is the advisor that you couldn't hire at any
+[16:03] price.
+[16:04] The strategic one that is available 24-7 with no ego and infinite patience.
+[16:09] If you already have one, enjoy your human one, but for the most part we all need this
+[16:12] strategic advisor in a form of AI.
+[16:15] And another point is that the more seniorial, it's probably very lonely to be there up
+[16:20] there because decision making that you are making is for the most parties with yourself.
+[16:25] And even with the best mentors and a very strong leadership team, it's never enough for
+[16:29] the sheer volume of decisions.
+[16:31] And often also the sensitivity of the decisions that you need to make.
+[16:35] So things that you cannot run by a board or that you want to get ready for your board
+[16:40] or things that are too early to bring to the team, use AI, use it well.
+[16:43] And then that becomes the sounding board that always available for you.
+[16:47] And it's the one that gets you out of the biases that you often have that can also challenge
+[16:52] you out of your comfort zone and that can take you out of the isolation that sometimes
+[16:57] comes with being a senior leader.
+[16:59] But here's what makes it actually work.
+[17:02] And for the most part, it's one word that these listeners are probably very aware of regardless
+[17:07] and that is context.
+[17:08] The more AI knows about you, whether it's your role, your company, your ecosystem, your
+[17:13] competitive stance, your recent priorities, history of decisions and what made the decision
+[17:18] that you already had to work well or fail, the better it advises.
+[17:23] So without that context, you get generic strategy advice and with it, you get something that
+[17:28] feels like an advisor who've been working for you for years.
+[17:31] I strongly recommended you build a personal context system.
+[17:34] You can refer back to an LW great episode on building a personal context system.
+[17:40] It was a while back and it feeds into every strategic conversation.
+[17:45] And that's the foundation.
+[17:46] Everything else is build upon.
+[17:48] So how do you do it well?
+[17:50] One way that works very well for strategic discussions is to hire not just one strategic
+[17:57] advisor but a board of advisor.
+[17:59] You can think about all the mentors that you ever had or wish you had.
+[18:04] You should build them as personas.
+[18:05] You can give them a name.
+[18:07] You can even select to have as a mentor someone who is very famous and that you really like
+[18:12] their thought leadership.
+[18:14] You can give them an archetype or decision-making style.
+[18:17] You want to have them debate a decision between themselves before they present it to you.
+[18:23] Then you will get a very diverse perspective from all of them.
+[18:26] Not just one AI voice that is pretending to see multiple angles.
+[18:30] And what you definitely need to do here is to calibrate the pushback.
+[18:34] Don't just create a board of advisor that is a devil's advocate for sport but rather
+[18:39] create one that is not psychophantic.
+[18:42] So I want you to calibrate the pushback.
+[18:44] Not a devil's advocate for the sport and not a psychophantic agreement.
+[18:48] I want you to instruct the board of advisors to challenge and then converge.
+[18:52] And the goal is overall a better decision.
+[18:55] Not an endless debate or one that will just take the all the way out of your idea.
+[19:00] One thing that really moves the needle here is to be aware of your decision style because
+[19:05] every leader decides differently.
+[19:07] Some leaders need 10 inoperated options in order to choose from.
+[19:11] Others want just one bottom line after a long debate and some want AI to push very hard
+[19:17] back on them and then give them the space to sit with it.
+[19:20] So you know yourself and you know how best you make decisions.
+[19:24] You make sure that you instruct the AI to match your decision-making style that goes a long
+[19:29] way to feel like it's an employee working for you rather than you're working for it.
+[19:33] And then before any major decision ask AI to also surface the biases.
+[19:38] What biases might AI as a human have here?
+[19:42] What biases might you as the AI have here?
+[19:45] And what am I not seeing because of my position or my experience?
+[19:49] Because leaders are in many cases surrounded by agreement and AI should not be another
+[19:55] yes voice in your vicinity but rather it also needs to kind of challenge you only when
+[20:01] challenge is required.
+[20:02] I want you to calibrate it to be the advisor who makes you better not the one that exhausts
+[20:06] you.
+[20:07] And if you want a poor tip here after any decision run scenario simulation.
+[20:12] So something like given this decision what happens if the market shifts to X and if a competitor
+[20:18] does why what happens and if the team pushes back on Z.
+[20:22] So try to make sure that you stress test according multiple scenarios and then you can stand
+[20:27] behind the decision under multiple futures and not just the one that you're hoping that
+[20:31] will happen.
+[20:32] Okay let's talk about the next employee.
+[20:34] The next one that I want you to hire is the communication expert.
+[20:38] The one that writes in your voice for your audience and not kind of a generic executive
+[20:43] prose that sounds some out what is very annoying.
+[20:46] And I think the communication is the area with the widest gap between basic and advanced
+[20:50] AI usage because it's trivially easily now the easy that nowadays to generate text that
+[20:55] sounds like everyone and basically no one and generic pleasant forgettable AI is very
+[21:02] very common.
+[21:03] But if you want AI to actually sound like you and to differentiate between audiences and
+[21:08] platforms and goals.
+[21:10] This is a real skill that you need to adopt.
+[21:11] And it's also one of the first areas where people around you can tell whether you are
+[21:15] using AI lazily because most people can now identify AI created content quite easily versus
+[21:21] people who are using AI well or that are even writing for themselves.
+[21:25] So the distance between I can tell this is AI and this sounds exactly like hell is entirely
+[21:31] about how you steer it.
+[21:32] And here what I want you to do with this digital communication expert are to first of all
+[21:38] do some style profiling and here I want to offer two approaches that work together.
+[21:42] First I want you to collect all your best writing across document types.
+[21:47] Those can be board updates, team emails, link, the in strategies and so on.
+[21:51] Give them to the AI as examples and then ask the AI to analyze your writing style because
+[21:57] AI is very good at naming the patterns that you cannot articulate.
+[22:01] You just don't have the language yourself.
+[22:03] It will talk about your rhythm, your sentence structure, your rhetorical preferences.
+[22:08] Most of us are not linguists and thereby cannot call it out.
+[22:11] And if you are in a position where you want to even improve your writing style, combine
+[22:15] the examples that you created with the AI and narrated analysis to form a guide that
+[22:21] actually captures you but also supplement that with additional writing of people that you
+[22:27] truly appreciate how they write or things that you cannot exactly express why you like
+[22:31] it, but they resonate very well with you.
+[22:33] It's not copying.
+[22:34] It's just augmenting your style with some of the aspirations of perhaps how you want
+[22:39] to sound.
+[22:40] That will also help you to evolve your voice beyond just getting AI to sound exactly like
+[22:44] you if you think that there is room for improvement.
+[22:47] If no, just stay with your own profiling.
+[22:50] And then another thing that will truly unlock a lot of the goodness of AI as a writing guide
+[22:56] or writing companion is to create detailed personas of your actual readers, what they
+[23:01] care about, what drives them to action, what they're skeptical of and have these personas
+[23:05] a little bit similar to how I was talking about both of the advisors, have those personas
+[23:10] review the relevant draft.
+[23:12] So they should answer the question of is the message clear?
+[23:15] Would I take action?
+[23:17] What's missing and what would make me stop reading?
+[23:19] If they answer all of these questions in a way that resonate with your message by all
+[23:24] means do that, otherwise there is a lot of room for improvement.
+[23:27] And unlike human reviewers who get fatigue, AI gives you an unlimited iterations with
+[23:31] pointed feedback from the people who actually met all the person of the people who actually
+[23:36] met her.
+[23:37] Those are your readers.
+[23:38] So definitely take advantage of that.
+[23:40] And the last part here will be whenever you want to give an AI feedback, don't just give
+[23:45] it a generic feedback like I don't like this.
+[23:48] I want you to score on very clear dimensions.
+[23:52] You decide what's the dimension, but as an example, maybe you give it a nine out out of
+[23:56] ten for clarity, five out of ten for witness, conciseness gets seven out of ten and so on,
+[24:03] because AI tools are very gold driven, they are much better performing when they have clarity
+[24:09] of how far they are for where they want to be.
+[24:12] And also when you give it a feedback that is more qualitative, make it very, very concrete.
+[24:18] Not just this is overall bad, but say what exactly don't you like?
+[24:22] Is it the center structure?
+[24:23] Is it diffraising?
+[24:24] Is it the ideas?
+[24:25] No one.
+[24:26] That way you don't have to iterate endless times only to get frustrated and ending up writing
+[24:31] it yourself, but you will actually get to steer the tools in the right direction.
+[24:35] And then we have the very last employee that you need to hire.
+[24:39] And this one will be like the operational powerhouse that will help you in the day-to-day
+[24:43] stuff.
+[24:44] And that will give you the operational visibility and the support that you always wanted,
+[24:48] but never had typically the head count or bandwidths to build.
+[24:51] And I think that with the prevalence and the accessibility of the connectors within the
+[24:56] modern AI tools, it's now much, much easier and more reliable to gather and synthesize
+[25:01] across multiple systems in which your data likely resides in your organization no matter
+[25:06] how messy it is.
+[25:07] And for many leaders, the operational support that they rely on, whether it's meeting
+[25:11] prep, status report, briefing documents, this one is the work that their teams do probably
+[25:17] diligently, but often, truly reasons.
+[25:20] And also, this is probably one of the first things that your employees will likely automate
+[25:25] with the AI for themselves.
+[25:26] So leaders should probably do the same.
+[25:28] Of course, you can rely on your team, but I would advise that you go even further and
+[25:32] do it yourself because you know best or better than everybody else.
+[25:37] What are your needs in terms of the specific reports and the specific information that you're
+[25:42] looking to get, much better than everybody else who needs to brief you?
+[25:46] So one thing that you can do here to really nail this is to not just automate what you
+[25:51] already do, but rather think about any visibility and any operations that you always wanted,
+[25:56] but never had the bandwidth for.
+[25:58] So maybe you always demand to have a daily overview across all the departments in your organization
+[26:02] without burdening your reports.
+[26:05] Maybe you wanted to get like a deep PNL analysis every morning, or maybe you just should
+[26:10] or want to have always wanted to have a stakeholder relationship tracker that reminds you of the
+[26:15] specific context before every meeting or status synthesis across 10 channels you can physically
+[26:20] monitor.
+[26:21] And AI makes something like that is previously invisible operations to a very, very visible
+[26:27] thing.
+[26:28] And then the question is not what can I automate?
+[26:30] The question is what would I build if I had an unlimited amount of headcount in my company?
+[26:35] And those I think should be the first operational dashboards and ideas that you should build.
+[26:41] And another thing that makes the operational powerhouse digital employee or AI that helps
+[26:47] you become even better is to make sure that it's your own and not generic because a generic
+[26:53] meeting preparation like summarize last transcript and emails is for the most powerful little
+[26:58] not good enough because your own meeting prep has your own specifics.
+[27:03] Maybe you wanted to capture what was the undercurrent feel like in the previous meeting.
+[27:10] Maybe you have other sources that are very relevant for this specific audience and so
+[27:14] on.
+[27:15] This is something that you should definitely personalize.
+[27:18] And as mentioned at the beginning, the more you document the intangibles as part of the
+[27:24] overall usage of AI, the more your let's call it personal CRM, aka your traction of what
+[27:31] happened with this person previous time.
+[27:34] The more context you have about the stakeholders that might not be in any official CRM or other
+[27:39] systems, the better you will be ready for meetings and you can think about the analogy
+[27:43] and other things that you need to have prepared on a day-to-day basis.
+[27:47] If you want a poor tip, whenever you're contemplating building a dashboard or a meeting prep
+[27:53] automation or a morning brief or anything else that you have in mind to automate a spot
+[27:58] of your day-to-day activities, I want you to never automate before you've tested it manually
+[28:04] and repeatedly.
+[28:05] So maybe you created like a morning brief.
+[28:08] I want you to run the morning brief on every morning for maybe a week or two weeks before
+[28:14] you can do it manually before you commit to having it run automatically.
+[28:18] Because only after a week or two of seeing the data and seeing how you consume it, you
+[28:23] will be able to say, yes, that's a good use of this automation or something that I can
+[28:28] improve and then commit to that.
+[28:30] And that, by the way, is applicable to anything else that you, the rest of the use cases,
+[28:35] whether it's research or strategic thinking or anything that you're contemplating automating,
+[28:39] it's always better to first test it for a while, sometimes in a stealth mode, meaning
+[28:44] in a way that does not truly impact any systems or decisions and only then to automate.
+[28:50] So kind of to summarize, it doesn't matter where you started today.
+[28:54] Maybe you build a lot of the systems already.
+[28:58] Maybe you're quite a beginner, but if you build even one of these systems with the principles
+[29:02] that we covered, I believe that you will start closing the gap between knowing about AI
+[29:07] or using it in a certain way to actually having it work fully for you and feeling like
+[29:14] digital employee that you hire that drives value in the way that moves the needle in your
+[29:19] context.
+[29:20] You then become a much better AI user and then obviously you get better results, hopefully
+[29:26] a lot about why.
+[29:27] But also in the process, you become a better leader of adoption because you'll make much
+[29:32] more informed and inspire decisions about where and how your organization uses AI.
+[29:36] And that's why I want you to allow your snips and not rely on adults to do everything
+[29:40] for you.
+[29:41] And I think that the next steps once you have these four digital team members that are
+[29:45] working well for you or your version of the digital workforce that you should have,
+[29:51] the natural one is to start building a chief of staff that can orchestrate across all of
+[29:55] them, not just like a task, but a task assistant, which is where we focused a lot of the energy
+[30:00] today, but one that has a course view of your decisions and communication and priorities
+[30:04] and so on.
+[30:05] That's going to be like a capstone if you're more of a beginner, but you should earn it
+[30:09] first by getting a mileage with each individual employee that we just discussed.
+[30:14] I want you to spend your time building these digital team members based on the principles
+[30:19] not on the technicalities of one tool or the other, even though the technicalities of the
+[30:23] tools are very tempting and a lot of the training out there are focusing a lot on the tools.
+[30:28] I actually want you to focus more on the results and your personality and everything that
+[30:32] we discussed because I think that the methodology is a much better constant than a lot of the
+[30:39] specific features that are available today or tomorrow.
+[30:41] So kind of what to do next.
+[30:43] Pick at least one of these four team members, implement some of what you heard, even if
+[30:48] you already have processes in place, then refine them with these principles and with
+[30:53] actually usage.
+[30:54] How the time to do this work?
+[30:57] You cannot just do AI with 15 minutes a week, you need more time than that.
+[31:01] If you want to do that yourself by all means do that.
+[31:04] If you want to do that in a guided way and along other leaders that are undertaking the
+[31:09] same accelerated learning, I'll be very happy to have you with us in the executive
+[31:13] catch up.
+[31:14] But it doesn't matter what you choose, just kind of stop learning to swim from the shore
+[31:19] or just splashing around.
+[31:20] I want you to get in the water with intention and start swimming because that's the only
+[31:24] way to not only learn, but also be a much more informed change leader.
+[31:29] That's it.
+[31:30] All right.
+[31:31] Great.
+[31:32] I love this.
+[31:33] I think one of the things that's interesting to me is that these sort of interaction patterns,
+[31:38] although we're not yet talking about full-fledged agents in agentic systems, really will carry
+[31:45] people from a simpler use to a more advanced use over time.
+[31:51] These are sort of training a type of muscle when it comes to thinking about how you interact
+[31:55] with AI that I think is really important and really valuable.
+[31:58] So I'm excited to see if people take you up on this and where they dive in.
+[32:03] Same here.

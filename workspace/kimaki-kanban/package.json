@@ -1,0 +1,23 @@
+{
+  "name": "kimaki-kanban",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Kanban task board for Kimaki multi-agent orchestration. SQLite-backed with web dashboard.",
+  "bin": {
+    "kanban": "./src/cli.mjs"
+  },
+  "scripts": {
+    "kanban": "bun src/cli.mjs",
+    "dispatch": "bun src/dispatcher.mjs",
+    "dispatch:once": "bun src/dispatcher.mjs --once",
+    "dashboard": "bun src/server.mjs",
+    "dev": "bun src/server.mjs --dev",
+    "test": "bun test src/*.test.mjs"
+  },
+  "dependencies": {
+    "fastify": "^5.0.0",
+    "ws": "^8.18.0"
+  },
+  "keywords": ["kanban", "agents", "kimaki", "task-board", "orchestration"],
+  "license": "MIT"
+}

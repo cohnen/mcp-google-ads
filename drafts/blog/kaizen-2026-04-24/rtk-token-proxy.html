@@ -1,0 +1,95 @@
+---
+title: I cut our agent token bill 90% with a single binary
+author: Jai Rod
+date: 2026-04-24
+category: AI Agents
+tags: ai-agents, token-optimization, rtk, cost-savings
+status: draft
+kaizen-report: 2026-04-24
+---
+
+I was looking at our API bill last Friday and noticed something that bugged me. Our agents were burning $200+/month on tokens, and most of it was garbage. Progress bars from <code>npm install</code>. ANSI color codes from <code>git log</code>. Spinner animations piped into a context window that costs $3 per million tokens.
+
+<p>Here's what <code>npm install</code> looks like to your agent:</p>
+
+<pre><code>⠼ Installing dependencies...
+⠼ Installing dependencies...
+⠹ Installing dependencies...
+⠸ Installing dependencies...
+
+added 342 packages in 12s
+
+54 packages are looking for funding
+  run `npm fund` for details
+
+found 0 vulnerabilities</code></pre>
+
+<p>That's about 2,000 tokens. Useful information: maybe 30 tokens (342 packages, 0 vulnerabilities). The rest is noise your model pays for but gains nothing from.</p>
+
+<h2>The fix</h2>
+
+<p>I found <a href="https://github.com/rtk-ai/rtk">RTK</a> on GitHub trending. It's a Rust binary that sits between your agent and the shell, compressing output before it hits the LLM. You prefix any command with <code>rtk</code>:</p>
+
+<pre><code># Before: ~2000 tokens
+npm install
+
+# After: ~200 tokens
+rtk npm install</code></pre>
+
+<p>Same information delivered to the model. 90% fewer tokens. It strips progress bars, deduplicates repeated lines, summarizes verbose help text, trims stack traces to the relevant frames. All the stuff that's useful to a human watching a terminal but useless to an LLM parsing output.</p>
+
+<p>It hit 34K GitHub stars in April. Single binary, zero deps, MIT license. You install it and it just works.</p>
+
+<h2>Why I actually care</h2>
+
+<p>I run multiple agents across multiple businesses. A chief-of-staff agent that runs daily reviews. A content agent that publishes blog posts. A research agent that scrapes GitHub and HN every Friday. Each one shells out constantly. <code>git status</code>, <code>npm test</code>, <code>docker ps</code>, <code>cat</code> this, <code>ls</code> that.</p>
+
+<p>Individually, each wasted 2,000 tokens here and there doesn't feel like much. But across 5+ agents running daily, it adds up fast. We were spending more on shell output tokens than on actual reasoning tokens. That's the part that bugged me. The model was spending more budget reading <code>npm</code> progress bars than thinking about our codebase.</p>
+
+<h2>How I wired it in</h2>
+
+<p>You don't want to manually prefix every command. The trick is wrapping it at the tool layer so the agent doesn't even know RTK is there. Here's the plugin I built for our agent framework:</p>
+
+<pre><code>const RTK_COMMANDS = [
+  'git ', 'npm ', 'docker ', 'cargo ',
+  'pytest ', 'tsc ', 'eslint ',
+]
+
+function shouldWrap(command) {
+  if (command.startsWith('rtk ')) return false
+  if (command.length &lt; 10) return false
+  return RTK_COMMANDS.some(cmd =&gt; command.startsWith(cmd))
+}
+
+// In the tool interceptor:
+if (shouldWrap(command)) {
+  command = `rtk ${command}`
+}</code></pre>
+
+<p>Now every shell command our agents run gets compressed transparently. They don't know the difference. They just see cleaner output.</p>
+
+<h2>The actual numbers</h2>
+
+<p>50 shell commands per session. Without RTK: ~80,000 tokens of shell output. With RTK: ~15,000. At Sonnet pricing ($3/M input), that's $0.24 vs $0.045 per session.</p>
+
+<p>For one developer that's whatever. For 5 agents running daily across a month, you're saving real money. But the real win isn't the API bill. It's the context budget. Every token saved on progress bars is a token available for understanding your code. Your agent gets smarter when it's not wasting attention on noise.</p>
+
+<h2>Getting started</h2>
+
+<pre><code>brew install rtk-ai/tap/rtk
+rtk git log --oneline -20</code></pre>
+
+<p>That's it. Try it on whatever command wastes the most tokens in your workflow. The first time you see the compressed output, you'll realize how much you were paying for nothing.</p>
+
+<h2>FAQ</h2>
+
+<p><strong>Does it change the command output?</strong><br>
+It compresses it. Same information, less formatting noise. If something breaks, you can always run without <code>rtk</code> to see the raw output.</p>
+
+<p><strong>Does it add latency?</strong><br>
+It's Rust. The overhead is negligible. I measured zero perceptible difference.</p>
+
+<p><strong>What about interactive commands like vim?</strong><br>
+Don't wrap those. RTK is for commands that produce output your agent reads, not TUI tools.</p>
+
+<p><strong>Source:</strong> <a href="https://github.com/rtk-ai/rtk">github.com/rtk-ai/rtk</a> (34K+ stars)</p>

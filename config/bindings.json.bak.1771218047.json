@@ -1,0 +1,39 @@
+{
+  "bindings": [
+    {
+      "_comment": "Main WhatsApp DMs",
+      "agentId": "main",
+      "match": {
+        "provider": "whatsapp",
+        "type": "dm"
+      }
+    },
+    {
+      "_comment": "Nomadix HR Discord",
+      "agentId": "nomadix-hr",
+      "match": {
+        "provider": "discord",
+        "channelId": "1469003295736594582",
+        "guildId": "1109630805409529916"
+      }
+    },
+    {
+      "_comment": "Nomadix Thinker Discord",
+      "agentId": "nomadix-thinker",
+      "match": {
+        "provider": "discord",
+        "channelId": "1468996419380838451",
+        "guildId": "1109630805409529916"
+      }
+    },
+    {
+      "_comment": "Teyoapa Discord",
+      "agentId": "teyoapa-orchestrator",
+      "match": {
+        "provider": "discord",
+        "channelId": "1468810228324892824",
+        "guildId": "1109630805409529916"
+      }
+    }
+  ]
+}

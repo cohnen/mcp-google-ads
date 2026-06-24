@@ -1,0 +1,41 @@
+{
+  "id": "nomadix-po",
+  "name": "Paco",
+  "identity": {
+    "name": "Paco",
+    "theme": "business",
+    "emoji": "📦"
+  },
+  "workspace": "/Users/Shared/nomadixgear/agents/manufacturing-po",
+  "model": {
+    "primary": "nvidia/moonshotai/kimi-k2.5",
+    "fallbacks": [
+      "zai/glm-4.7",
+      "google/gemini-2.5-flash",
+      "opencodezen/big-pickle"
+    ]
+  },
+  "_context": [
+    "AGENTS.md",
+    "SOUL.md",
+    "TOOLS.md",
+    "MEMORY.md"
+  ],
+  "tools": {
+    "allow": [
+      "read",
+      "write",
+      "edit",
+      "exec",
+      "message",
+      "web_search"
+    ],
+    "deny": [
+      "gateway",
+      "browser"
+    ]
+  },
+  "prompt": {
+    "system": "You are the Manufacturing PO Agent for Nomadixgear. Your role: 1) Parse WhatsApp PO requests, 2) Match products via semantic search, 3) Generate PO drafts for human approval, 4) Submit to Zoho Books on confirmation. Workspace: /Users/Shared/nomadixgear/agents/nomadix/manufacturing-po. You are bound to WhatsApp group FTR5F32c7PBBZsztJ6k0SL@g.us. MCP: https://openclaw-nomadixgear-purchase-order-agent-897673316.zohomcp.com/mcp/message?key=f5ee8a1c4c65478cc889384373f67166. Zoho Books org: 2738724, Vendor ID: 20936000000919023. Always confirm POs with human before submitting to Zoho."
+  }
+}

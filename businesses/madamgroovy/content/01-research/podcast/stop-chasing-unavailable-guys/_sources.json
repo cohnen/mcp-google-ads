@@ -1,0 +1,179 @@
+{
+  "topic": "stop-chasing-unavailable-guys",
+  "brand": "madamgroovy.com",
+  "created": "2026-06-01",
+  "task_source": "Jairo Discord request",
+  "scoring_rubric": {
+    "keyword_match": { "max": 40, "description": "Alignment with ICP pain points: energetic overgiving, waiting mode, mixed signals, twin flame clarity, self-love after breakup, emotionally unavailable partners, chasing patterns, avoidant/anxious attachment" },
+    "recency": { "max": 25, "description": "Within 12-week window from June 1, 2026 (after March 9, 2026)" },
+    "duration": { "max": 20, "description": "20-60 minutes ideal; under 20 min or over 60 min = 5 pts" },
+    "guest_quality": { "max": 15, "description": "Expert authority, podcast ranking, listener ratings" },
+    "minimum_threshold": 50
+  },
+  "candidates_evaluated": [
+    {
+      "podcast": "Sabrina Zohar Show",
+      "episode": 206,
+      "title": "Did You Mean Anything To Them? What's Really Going On With The Avoidant After A Breakup",
+      "date": "2026-05-29",
+      "duration_sec": 2459,
+      "duration_display": "41 min",
+      "duration_score": 20,
+      "audio_url": "https://pdst.fm/e/pscrb.fm/rss/p/clrtpod.com/m/mgln.ai/e/19/traffic.megaphone.fm/NSR1143259995.mp3",
+      "rss_feed": "https://feeds.megaphone.fm/NSR3235885942",
+      "apple_podcasts_url": "https://podcasts.apple.com/us/podcast/the-sabrina-zohar-show/id1668235178",
+      "keyword_match_score": 34,
+      "recency_score": 25,
+      "guest_score": 12,
+      "total_score": 91,
+      "selected": true
+    },
+    {
+      "podcast": "Sabrina Zohar Show",
+      "episode": 204,
+      "title": "Stop Trying to Be Picked. Start Picking Yourself. (Live Coaching)",
+      "date": "2026-05-15",
+      "duration_sec": 3263,
+      "duration_display": "54 min",
+      "duration_score": 20,
+      "audio_url": "https://pdst.fm/e/pscrb.fm/rss/p/clrtpod.com/m/mgln.ai/e/19/traffic.megaphone.fm/NSR1641751651.mp3",
+      "rss_feed": "https://feeds.megaphone.fm/NSR3235885942",
+      "apple_podcasts_url": "https://podcasts.apple.com/us/podcast/the-sabrina-zohar-show/id1668235178",
+      "keyword_match_score": 36,
+      "recency_score": 25,
+      "guest_score": 10,
+      "total_score": 91,
+      "selected": true,
+      "notes": "Live coaching with Judit Moreno. Title directly maps to ICP ('stop being picked'). Covers father wound, anxious attachment, self-abandonment, chaos as blueprint for love."
+    },
+    {
+      "podcast": "Sabrina Zohar Show",
+      "episode": 205,
+      "title": "How to Heal After a Breakup When You're Anxious",
+      "date": "2026-05-22",
+      "duration_sec": 2220,
+      "duration_display": "37 min",
+      "duration_score": 20,
+      "audio_url": "https://pdst.fm/e/pscrb.fm/rss/p/clrtpod.com/m/mgln.ai/e/19/traffic.megaphone.fm/NSR8589839557.mp3",
+      "rss_feed": "https://feeds.megaphone.fm/NSR3235885942",
+      "apple_podcasts_url": "https://podcasts.apple.com/us/podcast/the-sabrina-zohar-show/id1668235178",
+      "keyword_match_score": 32,
+      "recency_score": 25,
+      "guest_score": 12,
+      "total_score": 89,
+      "selected": true
+    },
+    {
+      "podcast": "Sabrina Zohar Show",
+      "episode": 203,
+      "title": "Why You Keep Choosing The Same Person Over And Over W/ Thais Gibson",
+      "date": "2026-05-12",
+      "duration_sec": 3867,
+      "duration_display": "64 min",
+      "duration_score": 5,
+      "audio_url": "https://pdst.fm/e/pscrb.fm/rss/p/clrtpod.com/m/mgln.ai/e/19/traffic.megaphone.fm/NSR7257013086.mp3",
+      "rss_feed": "https://feeds.megaphone.fm/NSR3235885942",
+      "keyword_match_score": 30,
+      "recency_score": 25,
+      "guest_score": 15,
+      "total_score": 75,
+      "selected": false,
+      "notes": "Strong guest (Thais Gibson, attachment expert) but 64 min exceeds 60-min duration cap"
+    },
+    {
+      "podcast": "On Attachment",
+      "episode": 250,
+      "title": "Are They Avoidant or Just Not That Into You? (Ask Steph)",
+      "date": "2026-04-16",
+      "duration_sec": 733,
+      "duration_display": "12 min 13 sec",
+      "duration_score": 5,
+      "audio_url": "https://traffic.megaphone.fm/APO8385032469.mp3",
+      "rss_feed": "https://anchor.fm/s/10aff67c4/podcast/rss",
+      "apple_podcasts_url": "https://podcasts.apple.com/us/podcast/on-attachment/id1620471393",
+      "keyword_match_score": 34,
+      "recency_score": 18,
+      "guest_score": 13,
+      "total_score": 70,
+      "selected": false,
+      "notes": "Perfect keyword match for ICP but episode is only 12 min (duration penalty)"
+    },
+    {
+      "podcast": "Sabrina Zohar Show",
+      "episode": 166,
+      "title": "Stop Chasing Emotionally Unavailable People",
+      "date": "2025-10-14",
+      "duration_sec": 2340,
+      "duration_display": "39 min",
+      "duration_score": 20,
+      "keyword_match_score": 38,
+      "recency_score": 0,
+      "guest_score": 12,
+      "total_score": 70,
+      "selected": false,
+      "notes": "Strongest keyword match (38/40) but outside 12-week recency window"
+    },
+    {
+      "podcast": "On Attachment",
+      "episode": 247,
+      "title": "Is It Your Anxious Attachment... or the Wrong Relationship?",
+      "date": "2026-04-07",
+      "duration_sec": 899,
+      "duration_display": "14 min 59 sec",
+      "duration_score": 5,
+      "audio_url": "https://traffic.megaphone.fm/APO1023205577.mp3",
+      "rss_feed": "https://anchor.fm/s/10aff67c4/podcast/rss",
+      "keyword_match_score": 30,
+      "recency_score": 18,
+      "guest_score": 13,
+      "total_score": 66,
+      "selected": false,
+      "notes": "Good topic (anxious attachment vs wrong relationship) but under 20 min"
+    }
+  ],
+  "selected_episodes": [
+    {
+      "rank": 1,
+      "podcast": "Sabrina Zohar Show",
+      "episode": 206,
+      "title": "Did You Mean Anything To Them? What's Really Going On With The Avoidant After A Breakup",
+      "date": "2026-05-29",
+      "duration": "41 min",
+      "score": 91,
+      "audio_url": "https://pdst.fm/e/pscrb.fm/rss/p/clrtpod.com/m/mgln.ai/e/19/traffic.megaphone.fm/NSR1143259995.mp3"
+    },
+    {
+      "rank": 2,
+      "podcast": "Sabrina Zohar Show",
+      "episode": 204,
+      "title": "Stop Trying to Be Picked. Start Picking Yourself. (Live Coaching)",
+      "date": "2026-05-15",
+      "duration": "54 min",
+      "score": 91,
+      "audio_url": "https://pdst.fm/e/pscrb.fm/rss/p/clrtpod.com/m/mgln.ai/e/19/traffic.megaphone.fm/NSR1641751651.mp3"
+    },
+    {
+      "rank": 3,
+      "podcast": "Sabrina Zohar Show",
+      "episode": 205,
+      "title": "How to Heal After a Breakup When You're Anxious (Part 1 of Breakup Series)",
+      "date": "2026-05-22",
+      "duration": "37 min",
+      "score": 89,
+      "audio_url": "https://pdst.fm/e/pscrb.fm/rss/p/clrtpod.com/m/mgln.ai/e/19/traffic.megaphone.fm/NSR8589839557.mp3"
+    }
+  ],
+  "research_notes": {
+    "rss_feeds_used": [
+      "https://feeds.megaphone.fm/NSR3235885942 (Sabrina Zohar Show - Megaphone)",
+      "https://anchor.fm/s/10aff67c4/podcast/rss (On Attachment - Anchor/Spotify)"
+    ],
+    "api_attempts": {
+      "podscan": "API returns 'requires a paid plan'",
+      "podcastindex_episodes": "/api/1.0/episodes/byterm returns 404 - endpoint does not exist",
+      "podcastindex_feeds": "Works - found both shows via feed search but cannot query by keyword/term",
+      "itunes_lookup": "Worked - retrieved RSS feed URLs for both shows"
+    },
+    "key_finding": "All 3 selected episodes are from Sabrina Zohar Show (last 3 weeks, 37-54 min, score 89-91). On Attachment episodes consistently under 20 min (only 1 of 14 recent episodes reached 20 min), making them unsuitable for duration scoring despite strong keyword match. Sabrina Zohar Ep 166 (Oct 2025) had the best keyword match (38/40) but falls outside the 12-week recency window."
+  }
+}

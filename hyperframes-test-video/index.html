@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1920, height=1080" />
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.14.2/dist/gsap.min.js"></script>
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+      html,
+      body {
+        margin: 0;
+        width: 1920px;
+        height: 1080px;
+        overflow: hidden;
+        background: #0f172a;
+        font-family: system-ui, -apple-system, sans-serif;
+      }
+      .scene {
+        position: absolute;
+        inset: 0;
+        width: 1920px;
+        height: 1080px;
+        overflow: hidden;
+      }
+      #scene2 {
+        z-index: 2;
+        background: #1e293b;
+        opacity: 0; /* will crossfade */
+      }
+      .scene-content {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        width: 100%;
+        height: 100%;
+        padding: 120px 160px;
+        gap: 32px;
+        text-align: center;
+      }
+      .title {
+        font-size: 140px;
+        font-weight: 800;
+        color: #f8fafc;
+        letter-spacing: -2px;
+      }
+      .subtitle {
+        font-size: 56px;
+        color: #94a3b8;
+        font-weight: 500;
+      }
+      .highlight {
+        color: #38bdf8;
+      }
+    </style>
+  </head>
+  <body>
+    <div
+      id="root"
+      data-composition-id="main"
+      data-start="0"
+      data-duration="8"
+      data-width="1920"
+      data-height="1080"
+    >
+      <div id="scene1" class="scene clip" data-start="0" data-duration="8" data-track-index="1">
+        <div class="scene-content">
+          <div class="title s1-title">HyperFrames Installed.</div>
+          <div class="subtitle s1-subtitle">Your AI agent is now a <span class="highlight">Video Editor</span>.</div>
+        </div>
+      </div>
+
+      <div id="scene2" class="scene clip" data-start="3" data-duration="5" data-track-index="2">
+        <div class="scene-content">
+          <div class="title s2-title">Ready for Action</div>
+          <div class="subtitle s2-subtitle">HTML + GSAP = Endless Possibilities</div>
+        </div>
+      </div>
+    </div>
+
+    <script>
+      window.__timelines = window.__timelines || {};
+      const tl = gsap.timeline({ paused: true });
+
+      // Scene 1: Entrance
+      tl.from(".s1-title", { y: 60, opacity: 0, duration: 0.8, ease: "power3.out" }, 0.2);
+      tl.from(".s1-subtitle", { y: 40, opacity: 0, duration: 0.8, ease: "power3.out" }, 0.4);
+
+      // Transition (Crossfade with slight scale) at T=3.0
+      const T = 3.0;
+      tl.to("#scene1", { scale: 1.05, filter: "blur(10px)", opacity: 0, duration: 0.6, ease: "power2.inOut" }, T);
+      tl.fromTo("#scene2", 
+        { scale: 0.95, filter: "blur(10px)", opacity: 0 },
+        { scale: 1, filter: "blur(0px)", opacity: 1, duration: 0.6, ease: "power2.inOut" }, T + 0.1);
+
+      // Scene 2: Entrance
+      tl.from(".s2-title", { x: -50, opacity: 0, duration: 0.7, ease: "expo.out" }, T + 0.3);
+      tl.from(".s2-subtitle", { x: -30, opacity: 0, duration: 0.6, ease: "expo.out" }, T + 0.5);
+
+      // Scene 2: Final Exit (Fade to black)
+      tl.to(".s2-title", { opacity: 0, y: -20, duration: 0.4, ease: "power2.in" }, 7.4);
+      tl.to(".s2-subtitle", { opacity: 0, y: -20, duration: 0.4, ease: "power2.in" }, 7.5);
+
+      window.__timelines["main"] = tl;
+    </script>
+  </body>
+</html>

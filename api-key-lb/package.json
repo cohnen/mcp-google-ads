@@ -1,0 +1,39 @@
+{
+  "name": "api-key-lb",
+  "version": "1.1.0",
+  "type": "module",
+  "description": "Transparent API key load balancer with session-aware sticky routing. Works with any OpenAI-compatible API provider.",
+  "main": "src/proxy.mjs",
+  "bin": {
+    "api-key-lb": "cli.js"
+  },
+  "files": [
+    "src/",
+    "cli.js",
+    "README.md"
+  ],
+  "scripts": {
+    "start": "node src/proxy.mjs",
+    "setup": "node src/cli.mjs setup",
+    "status": "node src/cli.mjs status"
+  },
+  "keywords": [
+    "proxy",
+    "load-balancer",
+    "api-keys",
+    "openai",
+    "openrouter",
+    "cache-affinity",
+    "rate-limit",
+    "sticky-routing"
+  ],
+  "author": "jairodri",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/jairodri/api-key-lb.git"
+  }
+}

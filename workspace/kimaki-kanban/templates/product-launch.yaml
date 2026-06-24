@@ -1,0 +1,80 @@
+name: Product Launch
+description: Multi-phase product launch pipeline from positioning to multi-platform distribution. Brand-agnostic — works for any product in any market.
+
+variables:
+  - name: product
+    required: true
+    description: Product name
+  - name: tenant
+    required: true
+    description: Brand/project tenant name
+  - name: vertical
+    default: tech
+    description: Industry vertical for targeting
+  - name: launch_date
+    required: false
+    description: Target launch date (YYYY-MM-DD)
+  - name: funnel_id
+    required: false
+    description: Funnel ID (A-M). If set, launch assets align to this funnel's conversion path.
+
+tasks:
+  - id: positioning
+    title: "Position: {{product}}"
+    assignee: strategist
+    skills: [positioning-angles, competitive-intel]
+    priority: 3
+    body: |
+      Research competitive landscape and find 3-5 positioning angles for "{{product}}"
+      in the {{vertical}} space. Identify gaps competitors miss.
+      Produce a positioning brief with recommended angle, key messages, and proof points.
+
+  - id: assets
+    title: "Create launch assets: {{product}}"
+    assignee: creative
+    skills: [copywriting, creative, image-gen]
+    parents: [positioning]
+    priority: 2
+    body: |
+      Create launch day assets for "{{product}}" using the chosen positioning angle.{{#funnel_id}}
+      FUNNEL: Assets serve funnel {{funnel_id}}. Read funnels/{{funnel_id}}-*.md for CTA and buyer stage.
+      All assets must include: funnel_id={{funnel_id}}, buyer_stage, cta, icp_segment.{{/funnel_id}}
+      Produce: landing page copy, 3 ad variants, social graphics, email announcement draft.
+      All assets must follow brand voice and visual identity.
+
+  - id: listing
+    title: "List {{product}} on directories"
+    assignee: launcher
+    skills: [startup-launcher]
+    parents: [assets]
+    priority: 1
+    body: |
+      Submit "{{product}}" to 30+ discovery platforms: Product Hunt, Hacker News,
+      relevant directories, and review sites. Use launch assets from parent task.
+      Track submission status in a launch tracker file.
+
+  - id: announce
+    title: "Announce {{product}}"
+    assignee: social
+    skills: [social-campaign, content-atomizer]
+    parents: [assets]
+    priority: 1
+    body: |
+      Create and schedule launch day social content across all brand channels.{{#funnel_id}}
+      FUNNEL: All social posts serve funnel {{funnel_id}}. Use the funnel's CTA in every post.{{/funnel_id}}
+      Use the launch assets from the parent task. Include product screenshots/graphics.
+      Schedule: launch day thread, follow-up posts for next 3 days.
+
+  # Tournament Mode (Quality Gate v2.0)
+  #
+  # For any task that produces high-impact short-form copy (headlines, subject lines,
+  # hooks, CTAs, social post first lines), run the copywriting tournament BEFORE
+  # standard quality-gate:
+  #
+  # 1. Generate 3-5 variants
+  # 2. Spawn 5 parallel judge subagents (skeptic, scanner, buyer, expert, outsider)
+  #    Each loads persona from: ~/.claude/skills/quality-gate/judge-personas/{name}.md
+  # 3. Aggregate scores, pick winner
+  # 4. Winner enters standard quality-gate (single reviewer, pass/fail)
+  #
+  # See: Skill quality-gate for full tournament prompt templates and integration patterns.

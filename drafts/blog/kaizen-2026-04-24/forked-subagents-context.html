@@ -1,0 +1,115 @@
+---
+title: I Used to Lose 80% of Context When Spawning a Sub-Agent. Not Anymore.
+author: Jai Rod
+date: 2026-04-24
+category: AI Agents
+tags: [sub-agents, context-inheritance, anthropic, prompt-cache, multi-agent]
+status: draft
+kaizen-report: 2026-04-24
+---
+
+<p>Last month I spawned a sub-agent to research supplier pricing while my main agent continued negotiating a contract. The sub-agent had no memory of the previous two hours of conversation. It asked me questions I'd already answered. It missed constraints we'd already established. I spent 20 minutes re-explaining context that should have carried over automatically.</p>
+
+<p>Anthropic just fixed this. Forked sub-agents now inherit the entire conversation history using the same prompt cache. The parent agent forks, the child gets everything, and you don't pay twice for the context you already sent.</p>
+
+<h2>Why This Matters More Than You Think</h2>
+
+<p>Context loss was the silent killer of multi-agent workflows. Every time you spawn a sub-agent, you're starting from scratch. Sure, you can stuff a summary into the sub-agent's system prompt. But summaries lose detail. Nuance disappears. Constraints that seemed obvious don't make the cut.</p>
+
+<p>I ran multi-agent workflows for a product launch last quarter. Three sub-agents: one for code review, one for documentation, one for testing. Each one needed the same context: project requirements, technical constraints, brand guidelines, API specs. I was sending the same 50K tokens three separate times. That's $1.50 per launch just in context duplication. Do that 10 times a day and you've got a $450/month "context tax" on top of actual work.</p>
+
+<p>Forked sub-agents with shared prompt cache eliminate that tax. The context is loaded once. Forks reference the same cache. You pay for the original context, not for each sub-agent's copy.</p>
+
+<h2>How It Actually Works</h2>
+
+<p>The mechanism is straightforward:</p>
+
+<pre><code># Conceptual flow
+main_agent = Agent(conversation_history=[...50K tokens...])
+
+# Before: Each sub-agent starts fresh
+sub_agent = Agent(system_prompt=summary_of_context)  # Lossy!
+
+# After: Fork inherits full history
+sub_agent = main_agent.fork()  # Full context, shared cache
+</code></pre>
+
+<p>The fork shares the same prompt cache as the parent. Anthropic's prompt caching system already stores the conversation history. The fork just points to the same cache instead of building a new one from scratch.</p>
+
+<p>This means:</p>
+<ul>
+<li>No token cost for context duplication</li>
+<li>No information loss from summarization</li>
+<li>No delay from re-processing context</li>
+<li>The sub-agent has access to every detail from the parent conversation</li>
+</ul>
+
+<h2>Three Patterns That Unlock Real Value</h2>
+
+<p><strong>Pattern 1: Parallel Design Variations</strong></p>
+
+<p>My main agent designs a landing page. I fork it three times: one continues with the original design, one tries a minimalist approach, one experiments with bold typography. Each fork knows the full brand guidelines, the target audience, and the conversion goals because it inherited everything from the parent.</p>
+
+<p>Before forked context, I'd have to include all that context in three separate prompts. Three copies of the same information. Now it's one context, three creative directions.</p>
+
+<p><strong>Pattern 2: Tangent Containment</strong></p>
+
+<p>During a coding session, I notice a potential security issue in an unrelated module. Instead of derailing the main conversation, I fork an agent to investigate the security issue. The fork has full context of the codebase discussion, so it understands the architecture. But the main agent keeps working on the original task.</p>
+
+<p>This is the "I need to go down this rabbit hole but I don't want to lose my place" pattern. Forked context makes it practical.</p>
+
+<p><strong>Pattern 3: Verification Forks</strong></p>
+
+<p>The main agent writes code. A fork reviews it. The reviewer has the full conversation context: what we were trying to do, what trade-offs we discussed, what constraints matter. It can verify the code against the actual intent, not just against generic best practices.</p>
+
+<p>This catches bugs that a standalone reviewer would miss. The reviewer knows we chose performance over readability in this specific function because we discussed it 20 minutes ago. A fresh reviewer would flag it as "bad practice" and waste time on a non-issue.</p>
+
+<h2>The Cost Savings Are Real</h2>
+
+<p>Let me put numbers on this. A typical multi-agent session in my workflow:</p>
+
+<pre><code># Before forked context
+Parent context: 80K tokens (cached)
+3 sub-agents, each with 40K summary: 120K tokens (new)
+Total: 200K tokens for context alone
+
+# After forked context
+Parent context: 80K tokens (cached)
+3 forks: 0 additional context tokens
+Total: 80K tokens for context
+
+# Savings: 120K tokens per session
+# At $3/M input tokens: $0.36 per session
+# 20 sessions/day: $7.20/day, ~$216/month
+</code></pre>
+
+<p>$216/month in savings from one feature. That's not revolutionary money, but it's real money. And the time savings from not re-explaining context? That's harder to quantify but probably worth more.</p>
+
+<h2>What This Enables That Wasn't Possible Before</h2>
+
+<p>The real unlock isn't cost savings. It's new workflows that were too expensive or too lossy to attempt.</p>
+
+<p>Adversarial review pipelines: Fork one agent to be the optimist, another to be the critic. Both have full context. The critic can argue against specific decisions with full knowledge of why they were made.</p>
+
+<p>Exploratory research: Fork agents to explore different solution approaches simultaneously. Each fork understands the full problem space. Compare their outputs and merge the best ideas.</p>
+
+<p>Progressive refinement: Fork an agent at each stage of a workflow. Keep the forks alive. If a later stage reveals a problem, you can rewind to any fork point with full context intact.</p>
+
+<h2>The Catch</h2>
+
+<p>Forked sub-agents aren't free. They consume concurrent capacity. If your API plan supports 5 concurrent requests, 3 forks plus the parent means 4 concurrent agents. Budget your capacity accordingly.</p>
+
+<p>Also, forks inherit the good and the bad. If your main agent has gone off track, the fork inherits the confused state too. Fork early, when the conversation is still focused.</p>
+
+<p>This is one of those features that seems small until you build with it. Then you wonder how you ever worked without it.</p>
+
+<h2>FAQ</h2>
+
+<p><strong>Does this work with other providers besides Anthropic?</strong></p>
+<p>As of April 2026, this is an Anthropic-specific feature tied to their prompt caching system. Other providers may implement similar patterns, but the shared cache mechanism is unique to how Anthropic built their infrastructure.</p>
+
+<p><strong>How does this differ from just sending the conversation history to a new agent?</strong></p>
+<p>Sending history means re-processing all those tokens (and paying for them). Forked sub-agents share the same cached prompt, so the context is available instantly with no additional token cost. Same information, radically different cost structure.</p>
+
+<p><strong>Can forks communicate back to the parent?</strong></p>
+<p>Not directly. Forks are independent agents. They can write to shared files, databases, or message queues that the parent monitors. But there's no built-in fork-to-parent communication channel. Design your handoff points explicitly.</p>

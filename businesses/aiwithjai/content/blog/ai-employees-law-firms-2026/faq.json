@@ -1,0 +1,38 @@
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "How much does an AI employee cost for a law firm?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "DIY automation tools run $20 to $600/month. Enterprise legal AI tools run $200 to $500 per seat per month. Custom setup services charge a one-time fee for configuration and integration."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can an AI employee handle legal research?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "AI employees can summarize research from your existing databases (Westlaw, LexisNexis) and draft memoranda. They don't replace specialized legal research tools. They make those tools more efficient by handling the tedious parts."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Is AI safe for law firm client data?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Any AI handling client data should use encrypted connections and zero-data-retention options where available. Check your state bar's ethics rules on AI use. The ABA's guidance on competence now covers technology."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What's the difference between an AI employee and a legal AI tool like Harvey?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Harvey focuses on contract review, legal reasoning, and research. An AI employee handles operational tasks (intake, documents, billing, communication) across your existing tools. They serve different purposes. Many firms use both."
+      }
+    }
+  ]
+}

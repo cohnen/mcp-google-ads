@@ -1,0 +1,46 @@
+{
+  "description": "AIwithJai tweet performance tracker. Muse reads before writing. Updated after every post goes live.",
+  "account": "@AIwithJai",
+  "last_updated": "2026-03-01T08:45:00-06:00",
+  "tweets": [
+    {
+      "tweet_id": "2027700676411765198",
+      "hook": "Most people are invisible to AI. Here's how to fix that.",
+      "topic": "AEO / Answer Engine Optimization",
+      "posted_at": "2026-02-28T05:00:00-06:00",
+      "metrics": {
+        "likes": null,
+        "retweets": null,
+        "replies": null,
+        "note": "metrics not yet pulled — fetch with bird CLI"
+      },
+      "tags": ["AEO", "SEO", "content-strategy"],
+      "thread": true,
+      "thread_tweets": 5
+    },
+    {
+      "tweet_id": "2027700941118476489",
+      "hook": "Citations = structure. AI cites structured content 200% more.",
+      "topic": "AEO / content structure",
+      "posted_at": "2026-02-28T05:01:00-06:00",
+      "metrics": {
+        "likes": null,
+        "retweets": null,
+        "replies": null
+      },
+      "tags": ["AEO", "content-structure"],
+      "thread": true,
+      "thread_parent": "2027700676411765198"
+    }
+  ],
+  "patterns": {
+    "top_topics": ["AEO", "AI agents", "OpenClaw", "automation"],
+    "top_hooks": [
+      "Most people [do X]. Here's how to fix that.",
+      "X is changing. Here's what nobody's talking about.",
+      "I [did something]. Here's what I learned."
+    ],
+    "best_posting_times": ["7-9 AM CST", "12-2 PM CST"],
+    "notes": "Small dataset — patterns will improve after 20+ tracked tweets"
+  }
+}

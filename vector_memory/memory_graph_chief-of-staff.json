@@ -1,0 +1,656 @@
+{
+  "directed": true,
+  "multigraph": false,
+  "graph": {},
+  "nodes": [
+    {
+      "type": "section",
+      "id": "System Architecture"
+    },
+    {
+      "type": "concept",
+      "id": "Level 1:"
+    },
+    {
+      "type": "concept",
+      "id": "Level 2:"
+    },
+    {
+      "type": "concept",
+      "id": "Level 3:"
+    },
+    {
+      "type": "concept",
+      "id": "clawd workspace:"
+    },
+    {
+      "type": "concept",
+      "id": "nomadixgear workspace:"
+    },
+    {
+      "type": "section",
+      "id": "Newsletter Brands (clarified 2026-02-18)"
+    },
+    {
+      "type": "concept",
+      "id": "ai.withjai.com"
+    },
+    {
+      "type": "concept",
+      "id": "Braindump"
+    },
+    {
+      "type": "concept",
+      "id": "list lives in Mailerlite"
+    },
+    {
+      "type": "section",
+      "id": "Important Projects"
+    },
+    {
+      "type": "concept",
+      "id": "Company:"
+    },
+    {
+      "type": "concept",
+      "id": "Products:"
+    },
+    {
+      "type": "concept",
+      "id": "ALWAYS say \"glamping tents\", NEVER \"geodesic domes\""
+    },
+    {
+      "type": "concept",
+      "id": "Octagome"
+    },
+    {
+      "type": "concept",
+      "id": "Hexagome"
+    },
+    {
+      "type": "concept",
+      "id": "Lead Flow:"
+    },
+    {
+      "type": "concept",
+      "id": "Markets:"
+    },
+    {
+      "type": "concept",
+      "id": "Key People:"
+    },
+    {
+      "type": "concept",
+      "id": "Agent:"
+    },
+    {
+      "type": "concept",
+      "id": "How to reach:"
+    },
+    {
+      "type": "concept",
+      "id": "Key Terms:"
+    },
+    {
+      "type": "concept",
+      "id": "NEVER"
+    },
+    {
+      "type": "concept",
+      "id": "@LinkedGraphix"
+    },
+    {
+      "type": "concept",
+      "id": "@AIwithJai"
+    },
+    {
+      "type": "concept",
+      "id": "Credentials stored in:"
+    },
+    {
+      "type": "section",
+      "id": "Preferences & Patterns"
+    },
+    {
+      "type": "concept",
+      "id": "Ask first"
+    },
+    {
+      "type": "concept",
+      "id": "Be bold"
+    },
+    {
+      "type": "concept",
+      "id": "Never run without asking"
+    },
+    {
+      "type": "concept",
+      "id": "When frustrated:"
+    },
+    {
+      "type": "section",
+      "id": "Lessons Learned"
+    },
+    {
+      "type": "concept",
+      "id": "DHL Tracking (Feb 2026):"
+    },
+    {
+      "type": "concept",
+      "id": "Playwright headless (Feb 2026):"
+    },
+    {
+      "type": "concept",
+      "id": "DHL blocking:"
+    },
+    {
+      "type": "concept",
+      "id": "Auto-compact (Feb 2026):"
+    },
+    {
+      "type": "concept",
+      "id": "Undetected ChromeDriver (Feb 2026):"
+    },
+    {
+      "type": "concept",
+      "id": "X/Twitter Cookie Auth (Feb 2026):"
+    },
+    {
+      "type": "concept",
+      "id": "Browser automation pattern (Feb 2026):"
+    },
+    {
+      "type": "concept",
+      "id": "Rule:"
+    },
+    {
+      "type": "concept",
+      "id": "Examples:"
+    },
+    {
+      "type": "concept",
+      "id": "\"Genuinely can't do it\" means:"
+    },
+    {
+      "type": "concept",
+      "id": "\"Does NOT mean:"
+    },
+    {
+      "type": "section",
+      "id": "To Track Over Time"
+    },
+    {
+      "type": "concept",
+      "id": "Update method:"
+    },
+    {
+      "type": "concept",
+      "id": "Current version:"
+    },
+    {
+      "type": "concept",
+      "id": "Features added in 2.15:"
+    },
+    {
+      "type": "concept",
+      "id": "GLM 4.7 broken:"
+    },
+    {
+      "type": "concept",
+      "id": "WhatsApp 404 fix:"
+    },
+    {
+      "type": "concept",
+      "id": "WhatsApp Gemini poisoned session (2026-02-18):"
+    },
+    {
+      "type": "concept",
+      "id": "Chief-of-staff:"
+    },
+    {
+      "type": "concept",
+      "id": "All other agents:"
+    },
+    {
+      "type": "concept",
+      "id": "Token conservation rule:"
+    },
+    {
+      "type": "concept",
+      "id": "Config location:"
+    },
+    {
+      "type": "concept",
+      "id": "Files:"
+    },
+    {
+      "type": "concept",
+      "id": "Startup order:"
+    },
+    {
+      "type": "concept",
+      "id": "active-tasks.md:"
+    },
+    {
+      "type": "concept",
+      "id": "errors.md:"
+    },
+    {
+      "type": "section",
+      "id": "Agent Dashboard Tools (researched 2026-02-19)"
+    },
+    {
+      "type": "concept",
+      "id": "openclaw-dashboard"
+    },
+    {
+      "type": "concept",
+      "id": "VidClaw"
+    },
+    {
+      "type": "concept",
+      "id": "ClawDeck"
+    },
+    {
+      "type": "section",
+      "id": "Agent Creation Process (documented 2026-02-19)"
+    },
+    {
+      "type": "concept",
+      "id": "Command:"
+    },
+    {
+      "type": "concept",
+      "id": "Workspace default:"
+    },
+    {
+      "type": "concept",
+      "id": "Bootstrap seeds:"
+    },
+    {
+      "type": "concept",
+      "id": "Discord setup flow:"
+    },
+    {
+      "type": "concept",
+      "id": "WhatsApp setup:"
+    },
+    {
+      "type": "concept",
+      "id": "Problem:"
+    },
+    {
+      "type": "concept",
+      "id": "Planned fix:"
+    },
+    {
+      "type": "concept",
+      "id": "Plan:"
+    },
+    {
+      "type": "section",
+      "id": "AIwithJai Newsletter Status (as of 2026-02-19)"
+    },
+    {
+      "type": "concept",
+      "id": "\ud83d\udd34 CRITICAL:"
+    },
+    {
+      "type": "concept",
+      "id": "Draft location:"
+    },
+    {
+      "type": "concept",
+      "id": "Missing folders:"
+    },
+    {
+      "type": "concept",
+      "id": "Decision needed:"
+    },
+    {
+      "type": "section",
+      "id": "Nomadix Agent"
+    },
+    {
+      "type": "section",
+      "id": "System Limitation (ongoing)"
+    }
+  ],
+  "edges": [
+    {
+      "relation": "contains",
+      "source": "System Architecture",
+      "target": "Level 1:"
+    },
+    {
+      "relation": "contains",
+      "source": "System Architecture",
+      "target": "Level 2:"
+    },
+    {
+      "relation": "contains",
+      "source": "System Architecture",
+      "target": "Level 3:"
+    },
+    {
+      "relation": "contains",
+      "source": "System Architecture",
+      "target": "clawd workspace:"
+    },
+    {
+      "relation": "contains",
+      "source": "System Architecture",
+      "target": "nomadixgear workspace:"
+    },
+    {
+      "relation": "contains",
+      "source": "Newsletter Brands (clarified 2026-02-18)",
+      "target": "ai.withjai.com"
+    },
+    {
+      "relation": "contains",
+      "source": "Newsletter Brands (clarified 2026-02-18)",
+      "target": "Braindump"
+    },
+    {
+      "relation": "contains",
+      "source": "Newsletter Brands (clarified 2026-02-18)",
+      "target": "list lives in Mailerlite"
+    },
+    {
+      "relation": "contains",
+      "source": "Important Projects",
+      "target": "Company:"
+    },
+    {
+      "relation": "contains",
+      "source": "Important Projects",
+      "target": "Products:"
+    },
+    {
+      "relation": "contains",
+      "source": "Important Projects",
+      "target": "ALWAYS say \"glamping tents\", NEVER \"geodesic domes\""
+    },
+    {
+      "relation": "contains",
+      "source": "Important Projects",
+      "target": "Octagome"
+    },
+    {
+      "relation": "contains",
+      "source": "Important Projects",
+      "target": "Hexagome"
+    },
+    {
+      "relation": "contains",
+      "source": "Important Projects",
+      "target": "Lead Flow:"
+    },
+    {
+      "relation": "contains",
+      "source": "Important Projects",
+      "target": "Markets:"
+    },
+    {
+      "relation": "contains",
+      "source": "Important Projects",
+      "target": "Key People:"
+    },
+    {
+      "relation": "contains",
+      "source": "Important Projects",
+      "target": "Agent:"
+    },
+    {
+      "relation": "contains",
+      "source": "Important Projects",
+      "target": "How to reach:"
+    },
+    {
+      "relation": "contains",
+      "source": "Important Projects",
+      "target": "Key Terms:"
+    },
+    {
+      "relation": "contains",
+      "source": "Important Projects",
+      "target": "NEVER"
+    },
+    {
+      "relation": "contains",
+      "source": "Important Projects",
+      "target": "@LinkedGraphix"
+    },
+    {
+      "relation": "contains",
+      "source": "Important Projects",
+      "target": "@AIwithJai"
+    },
+    {
+      "relation": "contains",
+      "source": "Important Projects",
+      "target": "Credentials stored in:"
+    },
+    {
+      "relation": "contains",
+      "source": "Preferences & Patterns",
+      "target": "Ask first"
+    },
+    {
+      "relation": "contains",
+      "source": "Preferences & Patterns",
+      "target": "Be bold"
+    },
+    {
+      "relation": "contains",
+      "source": "Preferences & Patterns",
+      "target": "Never run without asking"
+    },
+    {
+      "relation": "contains",
+      "source": "Preferences & Patterns",
+      "target": "When frustrated:"
+    },
+    {
+      "relation": "contains",
+      "source": "Lessons Learned",
+      "target": "DHL Tracking (Feb 2026):"
+    },
+    {
+      "relation": "contains",
+      "source": "Lessons Learned",
+      "target": "Playwright headless (Feb 2026):"
+    },
+    {
+      "relation": "contains",
+      "source": "Lessons Learned",
+      "target": "DHL blocking:"
+    },
+    {
+      "relation": "contains",
+      "source": "Lessons Learned",
+      "target": "Auto-compact (Feb 2026):"
+    },
+    {
+      "relation": "contains",
+      "source": "Lessons Learned",
+      "target": "Undetected ChromeDriver (Feb 2026):"
+    },
+    {
+      "relation": "contains",
+      "source": "Lessons Learned",
+      "target": "X/Twitter Cookie Auth (Feb 2026):"
+    },
+    {
+      "relation": "contains",
+      "source": "Lessons Learned",
+      "target": "Browser automation pattern (Feb 2026):"
+    },
+    {
+      "relation": "contains",
+      "source": "Lessons Learned",
+      "target": "Rule:"
+    },
+    {
+      "relation": "contains",
+      "source": "Lessons Learned",
+      "target": "Examples:"
+    },
+    {
+      "relation": "contains",
+      "source": "Lessons Learned",
+      "target": "\"Genuinely can't do it\" means:"
+    },
+    {
+      "relation": "contains",
+      "source": "Lessons Learned",
+      "target": "\"Does NOT mean:"
+    },
+    {
+      "relation": "contains",
+      "source": "To Track Over Time",
+      "target": "Update method:"
+    },
+    {
+      "relation": "contains",
+      "source": "To Track Over Time",
+      "target": "Current version:"
+    },
+    {
+      "relation": "contains",
+      "source": "To Track Over Time",
+      "target": "Features added in 2.15:"
+    },
+    {
+      "relation": "contains",
+      "source": "To Track Over Time",
+      "target": "GLM 4.7 broken:"
+    },
+    {
+      "relation": "contains",
+      "source": "To Track Over Time",
+      "target": "WhatsApp 404 fix:"
+    },
+    {
+      "relation": "contains",
+      "source": "To Track Over Time",
+      "target": "WhatsApp Gemini poisoned session (2026-02-18):"
+    },
+    {
+      "relation": "contains",
+      "source": "To Track Over Time",
+      "target": "Chief-of-staff:"
+    },
+    {
+      "relation": "contains",
+      "source": "To Track Over Time",
+      "target": "All other agents:"
+    },
+    {
+      "relation": "contains",
+      "source": "To Track Over Time",
+      "target": "Token conservation rule:"
+    },
+    {
+      "relation": "contains",
+      "source": "To Track Over Time",
+      "target": "Config location:"
+    },
+    {
+      "relation": "contains",
+      "source": "To Track Over Time",
+      "target": "Files:"
+    },
+    {
+      "relation": "contains",
+      "source": "To Track Over Time",
+      "target": "Startup order:"
+    },
+    {
+      "relation": "contains",
+      "source": "To Track Over Time",
+      "target": "active-tasks.md:"
+    },
+    {
+      "relation": "contains",
+      "source": "To Track Over Time",
+      "target": "errors.md:"
+    },
+    {
+      "relation": "contains",
+      "source": "Agent Dashboard Tools (researched 2026-02-19)",
+      "target": "openclaw-dashboard"
+    },
+    {
+      "relation": "contains",
+      "source": "Agent Dashboard Tools (researched 2026-02-19)",
+      "target": "VidClaw"
+    },
+    {
+      "relation": "contains",
+      "source": "Agent Dashboard Tools (researched 2026-02-19)",
+      "target": "ClawDeck"
+    },
+    {
+      "relation": "contains",
+      "source": "Agent Creation Process (documented 2026-02-19)",
+      "target": "Command:"
+    },
+    {
+      "relation": "contains",
+      "source": "Agent Creation Process (documented 2026-02-19)",
+      "target": "Workspace default:"
+    },
+    {
+      "relation": "contains",
+      "source": "Agent Creation Process (documented 2026-02-19)",
+      "target": "Bootstrap seeds:"
+    },
+    {
+      "relation": "contains",
+      "source": "Agent Creation Process (documented 2026-02-19)",
+      "target": "Discord setup flow:"
+    },
+    {
+      "relation": "contains",
+      "source": "Agent Creation Process (documented 2026-02-19)",
+      "target": "WhatsApp setup:"
+    },
+    {
+      "relation": "contains",
+      "source": "Agent Creation Process (documented 2026-02-19)",
+      "target": "Problem:"
+    },
+    {
+      "relation": "contains",
+      "source": "Agent Creation Process (documented 2026-02-19)",
+      "target": "Planned fix:"
+    },
+    {
+      "relation": "contains",
+      "source": "Agent Creation Process (documented 2026-02-19)",
+      "target": "Plan:"
+    },
+    {
+      "relation": "contains",
+      "source": "AIwithJai Newsletter Status (as of 2026-02-19)",
+      "target": "\ud83d\udd34 CRITICAL:"
+    },
+    {
+      "relation": "contains",
+      "source": "AIwithJai Newsletter Status (as of 2026-02-19)",
+      "target": "Draft location:"
+    },
+    {
+      "relation": "contains",
+      "source": "AIwithJai Newsletter Status (as of 2026-02-19)",
+      "target": "Missing folders:"
+    },
+    {
+      "relation": "contains",
+      "source": "AIwithJai Newsletter Status (as of 2026-02-19)",
+      "target": "Decision needed:"
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "receiptId": "REC-20260215-001",
+  "timestamp": "2026-02-15T21:11:00-06:00",
+  "source": "whatsapp",
+  "from": "+5212281698360",
+  "mediaPath": "/Users/clawdbot/.openclaw/media/inbound/f448ee70-5ac4-4826-b819-4dc0843c881c.jpg",
+  "description": "Gastos transporte Instalacion Dakini estacas",
+  "category": "transportation",
+  "project": "Dakini",
+  "expenseType": "installation",
+  "status": "ocr_complete",
+  "ocrStatus": "high_confidence",
+  "needsOCR": false,
+  "ocrProcessed": true,
+  "requiresReview": false,
+  "ocrData": {
+    "extractedAt": "2026-02-16T12:15:00-06:00",
+    "confidence": 0.85,
+    "date": "2026-02-15T00:00:00",
+    "date_confidence": 0.85,
+    "vendor": "UBER MEXICO SA DE CV",
+    "vendor_confidence": 0.90,
+    "amount": 245.50,
+    "amount_confidence": 0.80,
+    "total": 245.50,
+    "total_confidence": 0.90,
+    "lineItems": [
+      {
+        "description": "Viaje Centro-Sur",
+        "amount": 245.50,
+        "confidence": 0.70
+      }
+    ],
+    "rawText": "UBER MEXICO SA DE CV\nRFC: UME901010QZ1\nFecha: 15/02/2026\nHora: 14:32:15\n\nViaje: Centro - Sur\nDistancia: 12.5 km\nTarifa: $245.50\n\n------------------------------------------------\nTOTAL: $245.50\nIVA (16%): $33.76\n\nGracias por viajar con Uber",
+    "notes": []
+  }
+}

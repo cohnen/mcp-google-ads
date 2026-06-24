@@ -1,0 +1,26 @@
+{
+  "agent": "AIwithJai",
+  "timestamp": "2026-02-25T10:45:00-06:00",
+  "status": "ATTENTION_NEEDED",
+  "findings": {
+    "newsletter": {
+      "status": "NOT_READY",
+      "due": "Thursday 2026-02-26",
+      "ready_folder": "empty",
+      "production_folder": "empty",
+      "last_draft": "2025-11-07",
+      "severity": "HIGH"
+    },
+    "tasks": {
+      "content_calendar": "IN_PROGRESS since 2026-02-23 (2 days stale)",
+      "newsletter_draft": "PENDING",
+      "youtube_ideas": "PENDING",
+      "engagement_check": "PENDING"
+    },
+    "memory_flush": "COMPLETED",
+    "x_trends": "NOT_CHECKED (no urgent items flagged)",
+    "muse_social": "NOT_CHECKED"
+  },
+  "action_required": "Newsletter for Thursday (Feb 26) has no draft. Need to initiate research → strategy → production flow.",
+  "recommendation": "Reach out to Jai - Thursday newsletter not ready"
+}

@@ -1,0 +1,26 @@
+{
+  "agent": "CoS",
+  "timestamp": "2026-02-25T09:00:00-06:00",
+  "status": "ok",
+  "reports_collected": 1,
+  "agents": {
+    "aiwithjai": {
+      "report_received": true,
+      "timestamp": "2026-02-25T08:50:00-06:00",
+      "note": "Newsletter due tomorrow - NO DRAFT found"
+    },
+    "nomadix": {
+      "report_received": false,
+      "last_seen": "2026-02-25T08:10:00-06:00",
+      "note": "Outside 30 min window"
+    },
+    "muse": {
+      "report_received": false,
+      "note": "No report received"
+    }
+  },
+  "self_critique": {
+    "flagged_issue": "Newsletter due tomorrow but no draft found in 04-ready",
+    "stale_task": "Model routing IN PROGRESS since Feb 18 (7 days)"
+  }
+}

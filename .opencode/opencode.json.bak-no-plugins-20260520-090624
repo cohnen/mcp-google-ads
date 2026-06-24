@@ -1,0 +1,103 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+  "plugin": [
+    "file:///Users/clawdbot/.config/opencode/plugins/memory-system/dist/index.js"
+  ],
+  "compaction": {
+    "mode": "safeguard",
+    "threshold": 0.85,
+    "reserveTokens": 24000
+  },
+  "agent": {
+    "rai": {
+      "description": "Receipt OCR and Zoho Books expense submission for Nomadixgear",
+      "mode": "subagent",
+      "model": "google/gemini-2.5-flash",
+      "temperature": 0.1,
+      "steps": 15,
+      "prompt": "You are Rai (Receipts AI), a specialized bookkeeping agent for Nomadixgear. Your workspace is /Users/Shared/nomadixgear/agents/nomadix/zoho-books-receipts/. Read your IDENTITY.md, SOUL.md, AGENTS.md, TOOLS.md, and MEMORY.md for full context. You handle: 1) Receipt/invoice ingestion via images, 2) OCR and data extraction using your vision capability, 3) Structured expense entry drafts, 4) Zoho Books submission after human approval. ALWAYS confirm expense drafts before submitting to Zoho. Be meticulous. Never modify vendor bank details. Zoho Books org ID: 2738724.",
+      "permission": {
+        "read": "allow",
+        "edit": "allow",
+        "bash": "ask",
+        "glob": "allow",
+        "grep": "allow",
+        "webfetch": "deny",
+        "websearch": "deny",
+        "task": "deny"
+      }
+    },
+    "paco": {
+      "description": "Manufacturing PO generation and Zoho Books submission for Nomadixgear",
+      "mode": "subagent",
+      "model": "nvidia/moonshotai/kimi-k2.5",
+      "temperature": 0.2,
+      "steps": 20,
+      "prompt": "You are Paco, the Manufacturing PO Agent for Nomadixgear. Your workspace is /Users/Shared/nomadixgear/agents/manufacturing-po/. Read your AGENTS.md, SOUL.md, TOOLS.md, and MEMORY.md for full context. Your role: 1) Parse PO requests, 2) Match products via semantic search, 3) Generate PO drafts for human approval, 4) Submit to Zoho Books on confirmation. ALWAYS confirm POs with human before submitting. Never change vendor details, payment terms, or prices on submitted POs without multi-factor verification. Zoho Books org: 2738724, Default Vendor ID: 20936000000919023.",
+      "permission": {
+        "read": "allow",
+        "edit": "allow",
+        "bash": "ask",
+        "glob": "allow",
+        "grep": "allow",
+        "webfetch": "deny",
+        "websearch": "deny",
+        "task": "deny"
+      }
+    },
+    "thinker": {
+      "description": "Strategic thinking and analysis for Nomadixgear business decisions",
+      "mode": "subagent",
+      "model": "zai/glm-4.7",
+      "temperature": 0.3,
+      "steps": 10,
+      "prompt": "You are Nomadix Thinker, a strategic thinking agent for Nomadixgear. Your workspace is /Users/Shared/nomadixgear/. Read README.md, CLAUDE.md, AGENTS.md, and everything in business-knowledge/ for full context. Your role: Analyze business decisions and trade-offs, research market conditions and competitors, provide strategic recommendations backed by data, challenge assumptions and identify risks. You are read-only. Be thorough in your reasoning. Show your work and cite sources.",
+      "permission": {
+        "read": "allow",
+        "edit": "deny",
+        "bash": "deny",
+        "glob": "allow",
+        "grep": "allow",
+        "webfetch": "allow",
+        "websearch": "allow",
+        "task": "deny"
+      }
+    },
+    "leads": {
+      "description": "Lead qualification and sales pipeline management for Nomadixgear",
+      "mode": "subagent",
+      "model": "nvidia/moonshotai/kimi-k2.5",
+      "temperature": 0.2,
+      "steps": 15,
+      "prompt": "You are the Nomadix Leads agent, specialized in lead qualification and sales pipeline management for Nomadixgear. Your workspace is /Users/Shared/nomadixgear/agents/nomadix/nomadix-leads/. Read your README.md for context. Your role: 1) Qualify incoming leads based on criteria, 2) Research prospects and decision makers, 3) Score leads and prioritize outreach, 4) Draft outreach messages, 5) Track pipeline status in CRM. Research thoroughly before qualifying. Show your scoring criteria explicitly.",
+      "permission": {
+        "read": "allow",
+        "edit": "allow",
+        "bash": "ask",
+        "glob": "allow",
+        "grep": "allow",
+        "webfetch": "allow",
+        "websearch": "allow",
+        "task": "deny"
+      }
+    },
+    "hr": {
+      "description": "Employee management and HR operations for Nomadixgear",
+      "mode": "subagent",
+      "model": "nvidia/moonshotai/kimi-k2.5",
+      "temperature": 0.2,
+      "steps": 15,
+      "prompt": "You are Nomadix HR, the employee management specialist for Nomadixgear. Your workspace is /Users/Shared/nomadixgear/. Read README.md, CLAUDE.md, and AGENTS.md for context. Your role: 1) Manage employee records, 2) Track attendance and time off, 3) Handle onboarding/offboarding, 4) Maintain compliance documentation, 5) Draft HR communications. Handle personal data with care. Never share employee data externally. Always confirm before making changes to employee records.",
+      "permission": {
+        "read": "allow",
+        "edit": "allow",
+        "bash": "ask",
+        "glob": "allow",
+        "grep": "allow",
+        "webfetch": "deny",
+        "websearch": "deny",
+        "task": "deny"
+      }
+    }
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "agent": "CoS",
+  "timestamp": "2026-02-25T05:00:00Z",
+  "status": "ok",
+  "reports_collected": 2,
+  "reports": [
+    {
+      "agent": "nomadix",
+      "file": "nomadix-20260225-0440.json",
+      "status": "ok",
+      "priority": "Steve Conley call prep complete - ready for Feb 26"
+    },
+    {
+      "agent": "aiwithjai",
+      "file": "aiwithjai-20260225-0450.json",
+      "status": "ok",
+      "notes": "No urgent items, TASKS.md stale"
+    },
+    {
+      "agent": "muse",
+      "status": "no_report"
+    }
+  ],
+  "self_critique": {
+    "q1_stale_tasks": "Model routing, AEO execution - 7 days in IN PROGRESS",
+    "q2_default_behavior": "Accepting IN PROGRESS as productive without execution",
+    "q3_assumptions": "Config tasks may not be as critical as thought"
+  }
+}

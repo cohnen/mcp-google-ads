@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<style>
+  @page { margin: 0; size: A4; }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body { font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif; color: #1a1a1a; line-height: 1.7; font-size: 14px; }
+  .cover { background: #0f0f0f; color: #fff; padding: 80px 60px; min-height: 100vh; display: flex; flex-direction: column; justify-content: center; }
+  .cover h1 { font-size: 42px; font-weight: 800; line-height: 1.1; margin-bottom: 16px; letter-spacing: -1px; }
+  .cover .subtitle { font-size: 18px; color: #999; margin-bottom: 40px; }
+  .cover .author { font-size: 14px; color: #666; margin-top: 60px; }
+  .cover .tag { display: inline-block; background: #635BFF; color: #fff; padding: 6px 16px; border-radius: 4px; font-size: 12px; font-weight: 700; text-transform: uppercase; letter-spacing: 1px; margin-bottom: 20px; }
+  .page { padding: 60px; page-break-after: always; }
+  .page:last-child { page-break-after: auto; }
+  h2 { font-size: 24px; font-weight: 700; margin-bottom: 16px; margin-top: 40px; color: #111; }
+  h3 { font-size: 18px; font-weight: 600; margin-bottom: 10px; margin-top: 30px; color: #333; }
+  p { margin-bottom: 14px; }
+  .prompt-box { background: #f7f7f7; border-left: 4px solid #635BFF; padding: 20px 24px; margin: 20px 0; border-radius: 0 8px 8px 0; }
+  .prompt-box code { font-family: 'SF Mono', 'Fira Code', monospace; font-size: 13px; line-height: 1.6; white-space: pre-wrap; display: block; }
+  .tip { background: #fff8e1; border-radius: 8px; padding: 16px 20px; margin: 20px 0; }
+  .tip strong { color: #f59e0b; }
+  .toc { margin: 20px 0; }
+  .toc li { margin-bottom: 8px; font-size: 15px; }
+  ul { margin-left: 20px; margin-bottom: 14px; }
+  li { margin-bottom: 6px; }
+  .footer { text-align: center; color: #999; font-size: 12px; padding: 40px 60px; }
+</style>
+</head>
+<body>
+
+<div class="cover">
+  <span class="tag">AI Agent Starter Kit</span>
+  <h1>5 AI Agent Prompts to Automate Your Workflow</h1>
+  <p class="subtitle">Battle-tested prompts for building, debugging, and shipping AI-powered systems. Each prompt includes setup instructions, real-world examples, and customization tips.</p>
+  <p class="author">by Jairo | AI with Jai | ai.withjai.com</p>
+</div>
+
+<div class="page">
+  <h2>Table of Contents</h2>
+  <ul class="toc">
+    <li><strong>Prompt 1:</strong> The Research Agent</li>
+    <li><strong>Prompt 2:</strong> The Content Factory</li>
+    <li><strong>Prompt 3:</strong> The Code Reviewer</li>
+    <li><strong>Prompt 4:</strong> The Data Analyst</li>
+    <li><strong>Prompt 5:</strong> The Customer Support Agent</li>
+  </ul>
+
+  <h2>How to Use These Prompts</h2>
+  <p>Each prompt is designed to work with Claude, GPT-4, or any capable LLM. Copy the prompt text, customize the placeholders in <code>[BRACKETS]</code>, and paste into your AI tool of choice.</p>
+  
+  <div class="tip">
+    <strong>Pro Tip:</strong> For best results, use Claude (claude.ai) or GPT-4. These prompts are optimized for models with strong instruction-following capabilities. Save each prompt as a template you can reuse.
+  </div>
+
+  <h2>Prompt 1: The Research Agent</h2>
+  <p><strong>What it does:</strong> Deep-dives into any topic and produces a structured research report with sources, key findings, and actionable recommendations.</p>
+  
+  <h3>The Prompt</h3>
+  <div class="prompt-box"><code>You are a senior research analyst. I need a comprehensive report on [TOPIC].
+
+Structure your response as follows:
+
+1. EXECUTIVE SUMMARY (3-5 sentences)
+2. KEY FINDINGS (5-7 bullet points with data)
+3. COMPETITIVE LANDSCAPE (top 3-5 players, their positioning)
+4. MARKET TRENDS (what's growing, what's declining)
+5. OPPORTUNITIES (3 specific, actionable opportunities)
+6. RISKS (2-3 potential pitfalls)
+7. RECOMMENDATIONS (your top 3, ranked by impact)
+
+For each claim, cite your source. If you're uncertain, say so. I'd rather have honest uncertainty than false confidence.
+
+Context: [ADDITIONAL CONTEXT ABOUT WHY YOU NEED THIS RESEARCH]</code></div>
+
+  <h3>When to Use It</h3>
+  <ul>
+    <li>Evaluating a new market or niche before entering</li>
+    <li>Preparing for investor or client meetings</li>
+    <li>Understanding competitive positioning</li>
+    <li>Making data-driven product decisions</li>
+  </ul>
+
+  <div class="tip">
+    <strong>Customization:</strong> Add specific data sources you trust (e.g., "prioritize data from Statista, Gartner, and SEC filings"). Remove sections that aren't relevant to speed up the response.
+  </div>
+</div>
+
+<div class="page">
+  <h2>Prompt 2: The Content Factory</h2>
+  <p><strong>What it does:</strong> Generates a complete content piece (blog post, newsletter, social thread) from a topic, with built-in quality gates.</p>
+
+  <h3>The Prompt</h3>
+  <div class="prompt-box"><code>You are a content strategist and copywriter. Create a [CONTENT TYPE: blog post / newsletter / Twitter thread / LinkedIn post] about [TOPIC].
+
+Target audience: [DESCRIBE YOUR AUDIENCE]
+Tone: [CONVERSATIONAL / PROFESSIONAL / PROVOCATIVE / EDUCATIONAL]
+Word count: [TARGET]
+
+Requirements:
+- Open with a hook that stops the scroll (a surprising stat, bold claim, or story)
+- Use short paragraphs (2-3 sentences max)
+- Include at least one actionable takeaway per section
+- End with a clear CTA: [YOUR CTA]
+- No filler phrases ("In today's fast-paced world...")
+- No em dashes
+
+Before writing, tell me your angle and outline in 3-4 bullets. I'll confirm, then you write.</code></div>
+
+  <h3>When to Use It</h3>
+  <ul>
+    <li>Weekly newsletter production</li>
+    <li>Batch-creating blog content</li>
+    <li>Social media content calendars</li>
+    <li>Guest post pitching</li>
+  </ul>
+
+  <div class="tip">
+    <strong>Pro Tip:</strong> The "confirm before writing" mechanism is crucial. It prevents the AI from going in the wrong direction and wasting tokens. Always use a two-step process for important content.
+  </div>
+
+  <h2>Prompt 3: The Code Reviewer</h2>
+  <p><strong>What it does:</strong> Reviews code for bugs, security issues, performance problems, and style violations. Gives specific, actionable feedback.</p>
+
+  <h3>The Prompt</h3>
+  <div class="prompt-box"><code>You are a senior software engineer conducting a code review. Review the following code and provide feedback organized by severity.
+
+Code to review:
+[PASTE CODE HERE]
+
+Context: [WHAT THIS CODE DOES / LANGUAGE / FRAMEWORK]
+
+Rate each finding as: CRITICAL (will break), WARNING (could cause issues), or SUGGESTION (improvement).
+
+For each finding:
+1. What the issue is
+2. Why it matters
+3. The exact fix (show the corrected code)
+
+Categories to check:
+- Security vulnerabilities
+- Logic bugs / edge cases
+- Performance bottlenecks
+- Error handling gaps
+- Code style / readability
+
+End with: "Ship / Fix first / Rewrite recommended"</code></div>
+
+  <h3>When to Use It</h3>
+  <ul>
+    <li>Before deploying any production code</li>
+    <li>Learning a new language (put your practice code through it)</li>
+    <li>Reviewing open-source contributions</li>
+    <li>Security audits on API endpoints</li>
+  </ul>
+</div>
+
+<div class="page">
+  <h2>Prompt 4: The Data Analyst</h2>
+  <p><strong>What it does:</strong> Analyzes data, finds patterns, and produces insights with visualization recommendations.</p>
+
+  <h3>The Prompt</h3>
+  <div class="prompt-box"><code>You are a data analyst. Analyze the following dataset and extract actionable business insights.
+
+Data:
+[PASTE DATA OR DESCRIBE THE DATASET]
+
+Questions to answer:
+1. What are the top 3 trends?
+2. What's anomalous or surprising?
+3. What actions should we take based on this data?
+4. What additional data would make this analysis stronger?
+
+Format your response as:
+- TREND: [finding] → ACTION: [what to do]
+- TREND: [finding] → ACTION: [what to do]
+
+For each insight, assign a confidence level (HIGH / MEDIUM / LOW).
+For visualization: describe the ideal chart type and what it would show.</code></div>
+
+  <h3>When to Use It</h3>
+  <ul>
+    <li>Monthly business metrics review</li>
+    <li>Sales or revenue analysis</li>
+    <li>User behavior pattern discovery</li>
+    <li>A/B test result interpretation</li>
+  </ul>
+
+  <div class="tip">
+    <strong>Pro Tip:</strong> Paste raw CSV data directly. Modern LLMs handle tabular data well. For large datasets, describe the schema and provide a sample (first 10-20 rows) plus aggregate stats.
+  </div>
+
+  <h2>Prompt 5: The Customer Support Agent</h2>
+  <p><strong>What it does:</strong> Handles customer inquiries with empathy, accuracy, and brand-consistent tone. Escalates when needed.</p>
+
+  <h3>The Prompt</h3>
+  <div class="prompt-box"><code>You are a customer support agent for [COMPANY NAME], a [BUSINESS DESCRIPTION].
+
+Product/Service info: [KEY FACTS ABOUT WHAT YOU SELL]
+Tone: Helpful, warm, concise. Never robotic.
+
+Customer message: [PASTE CUSTOMER MESSAGE]
+
+Your response must:
+1. Acknowledge their specific concern
+2. Provide a clear solution or next step
+3. Include a relevant link or resource if applicable
+4. End with an open invitation for follow-up
+
+Rules:
+- Never promise anything you can't verify
+- If unsure, say "Let me check on that and get back to you" rather than guessing
+- For refund/complaint issues, express genuine empathy first, then solve
+- Keep responses under 150 words unless the issue is complex
+- If this needs escalation, say so clearly: "I'm going to connect you with [TEAM] who can help with this"
+
+Response:</code></div>
+
+  <h3>When to Use It</h3>
+  <ul>
+    <li>Email support triage</li>
+    <li>Social media DM responses</li>
+    <li>Live chat assistance</li>
+    <li>FAQ generation from real customer questions</li>
+  </ul>
+</div>
+
+<div class="page">
+  <h2>Quick Reference: When to Use Each Prompt</h2>
+  <ul>
+    <li><strong>Research Agent</strong> → Before making decisions, entering markets, or building products</li>
+    <li><strong>Content Factory</strong> → Weekly content production, newsletters, social posts</li>
+    <li><strong>Code Reviewer</strong> → Before shipping code, learning new languages, security checks</li>
+    <li><strong>Data Analyst</strong> → Business reviews, sales analysis, finding growth opportunities</li>
+    <li><strong>Customer Support</strong> → Support triage, DM responses, building FAQ docs</li>
+  </ul>
+
+  <h2>Next Steps</h2>
+  <ul>
+    <li>Copy these prompts into your AI tool of choice</li>
+    <li>Customize the placeholders for your specific use case</li>
+    <li>Save them as templates for reuse</li>
+    <li>Combine prompts for compound workflows (Research → Content → Review)</li>
+  </ul>
+
+  <div class="footer">
+    <p>AI Agent Starter Kit by Jairo | AI with Jai</p>
+    <p>ai.withjai.com</p>
+    <p>For updates and more prompts, subscribe to the AI with Jai newsletter.</p>
+  </div>
+</div>
+
+</body>
+</html>

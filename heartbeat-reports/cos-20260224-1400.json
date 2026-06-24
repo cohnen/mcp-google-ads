@@ -1,0 +1,24 @@
+{
+  "agent": "CoS",
+  "timestamp": "2026-02-24T14:00:00Z",
+  "status": "ok",
+  "reports_collected": 2,
+  "subagents": {
+    "nomadix": {
+      "status": "issues",
+      "priority": "Resolve Vision API block for OCR"
+    },
+    "aiwithjai": {
+      "status": "ok",
+      "active_tasks": 4,
+      "in_progress": 1
+    },
+    "muse": {
+      "status": "no_report"
+    }
+  },
+  "self_critique": {
+    "stalled_tasks": ["Model routing research (since Feb 18)", "AEO strategy execution (since Feb 18)"],
+    "findings": "Need to close loops on long-running tasks"
+  }
+}

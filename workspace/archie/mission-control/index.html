@@ -1,0 +1,775 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Archie Mission Control 🔧</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, sans-serif;
+            background: #0f172a;
+            color: #e2e8f0;
+            min-height: 100vh;
+        }
+
+        .container {
+            max-width: 1400px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+
+        header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 30px;
+            padding: 20px;
+            background: #1e293b;
+            border-radius: 12px;
+            border: 1px solid #334155;
+        }
+
+        .header-title {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+
+        .header-title h1 {
+            font-size: 1.8rem;
+            color: #22d3ee;
+        }
+
+        .header-title span {
+            font-size: 2rem;
+        }
+
+        .status-badge {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            padding: 8px 16px;
+            background: #0ea5e9;
+            border-radius: 20px;
+            font-size: 0.9rem;
+            font-weight: 600;
+        }
+
+        .status-dot {
+            width: 10px;
+            height: 10px;
+            background: #22c55e;
+            border-radius: 50%;
+            animation: pulse 2s infinite;
+        }
+
+        @keyframes pulse {
+            0%, 100% { opacity: 1; }
+            50% { opacity: 0.5; }
+        }
+
+        .tabs {
+            display: flex;
+            gap: 10px;
+            margin-bottom: 20px;
+            flex-wrap: wrap;
+        }
+
+        .tab {
+            padding: 12px 24px;
+            background: #1e293b;
+            border: 1px solid #334155;
+            border-radius: 8px;
+            color: #94a3b8;
+            cursor: pointer;
+            transition: all 0.2s;
+            font-weight: 500;
+        }
+
+        .tab:hover {
+            background: #334155;
+            color: #e2e8f0;
+        }
+
+        .tab.active {
+            background: #0ea5e9;
+            border-color: #0ea5e9;
+            color: white;
+        }
+
+        .panel {
+            display: none;
+            animation: fadeIn 0.3s ease;
+        }
+
+        .panel.active {
+            display: block;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(10px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        .agent-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(380px, 1fr));
+            gap: 20px;
+        }
+
+        .agent-card {
+            background: #1e293b;
+            border: 1px solid #334155;
+            border-radius: 12px;
+            padding: 20px;
+            cursor: pointer;
+            transition: all 0.2s;
+        }
+
+        .agent-card:hover {
+            border-color: #0ea5e9;
+            transform: translateY(-2px);
+            box-shadow: 0 8px 25px rgba(14, 165, 233, 0.15);
+        }
+
+        .agent-card.selected {
+            border-color: #0ea5e9;
+            background: #1a3a4a;
+        }
+
+        .agent-header {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            margin-bottom: 15px;
+        }
+
+        .agent-emoji {
+            font-size: 2rem;
+        }
+
+        .agent-info h3 {
+            font-size: 1.2rem;
+            color: #f8fafc;
+            margin-bottom: 4px;
+        }
+
+        .agent-info p {
+            font-size: 0.85rem;
+            color: #94a3b8;
+            font-family: monospace;
+        }
+
+        .agent-stats {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 10px;
+            font-size: 0.8rem;
+        }
+
+        .stat {
+            background: #0f172a;
+            padding: 8px 12px;
+            border-radius: 6px;
+        }
+
+        .stat-label {
+            color: #64748b;
+            margin-bottom: 2px;
+        }
+
+        .stat-value {
+            color: #e2e8f0;
+            font-weight: 500;
+            word-break: break-all;
+        }
+
+        .config-editor {
+            background: #1e293b;
+            border: 1px solid #334155;
+            border-radius: 12px;
+            padding: 25px;
+        }
+
+        .config-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 20px;
+            padding-bottom: 15px;
+            border-bottom: 1px solid #334155;
+        }
+
+        .config-header h2 {
+            font-size: 1.5rem;
+            color: #f8fafc;
+        }
+
+        .config-actions {
+            display: flex;
+            gap: 10px;
+        }
+
+        .btn {
+            padding: 10px 20px;
+            border: none;
+            border-radius: 8px;
+            cursor: pointer;
+            font-weight: 500;
+            transition: all 0.2s;
+            font-size: 0.9rem;
+        }
+
+        .btn-primary {
+            background: #0ea5e9;
+            color: white;
+        }
+
+        .btn-primary:hover {
+            background: #0284c7;
+        }
+
+        .btn-secondary {
+            background: #334155;
+            color: #e2e8f0;
+        }
+
+        .btn-secondary:hover {
+            background: #475569;
+        }
+
+        .btn-danger {
+            background: #ef4444;
+            color: white;
+        }
+
+        .btn-danger:hover {
+            background: #dc2626;
+        }
+
+        .form-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 20px;
+        }
+
+        .form-group {
+            margin-bottom: 20px;
+        }
+
+        .form-group.full-width {
+            grid-column: 1 / -1;
+        }
+
+        .form-group label {
+            display: block;
+            margin-bottom: 8px;
+            font-weight: 500;
+            color: #cbd5e1;
+            font-size: 0.9rem;
+        }
+
+        .form-group input,
+        .form-group select,
+        .form-group textarea {
+            width: 100%;
+            padding: 12px;
+            background: #0f172a;
+            border: 1px solid #334155;
+            border-radius: 8px;
+            color: #e2e8f0;
+            font-size: 0.95rem;
+            font-family: inherit;
+        }
+
+        .form-group input:focus,
+        .form-group select:focus,
+        .form-group textarea:focus {
+            outline: none;
+            border-color: #0ea5e9;
+            box-shadow: 0 0 0 3px rgba(14, 165, 233, 0.1);
+        }
+
+        .form-group textarea {
+            min-height: 150px;
+            font-family: 'Monaco', 'Menlo', monospace;
+            font-size: 0.85rem;
+            line-height: 1.6;
+            resize: vertical;
+        }
+
+        .form-section {
+            margin-bottom: 30px;
+            padding: 20px;
+            background: #0f172a;
+            border-radius: 8px;
+            border: 1px solid #1e293b;
+        }
+
+        .form-section h3 {
+            font-size: 1.1rem;
+            color: #22d3ee;
+            margin-bottom: 15px;
+            padding-bottom: 10px;
+            border-bottom: 1px solid #1e293b;
+        }
+
+        .file-tree {
+            background: #0f172a;
+            border: 1px solid #334155;
+            border-radius: 8px;
+            padding: 15px;
+            margin-bottom: 20px;
+        }
+
+        .file-item {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            padding: 10px 12px;
+            border-radius: 6px;
+            cursor: pointer;
+            transition: all 0.2s;
+        }
+
+        .file-item:hover {
+            background: #1e293b;
+        }
+
+        .file-item.active {
+            background: #0ea5e9;
+            color: white;
+        }
+
+        .file-icon {
+            font-size: 1.2rem;
+        }
+
+        .file-name {
+            flex: 1;
+        }
+
+        .file-type {
+            font-size: 0.75rem;
+            padding: 2px 8px;
+            background: #334155;
+            border-radius: 4px;
+            color: #94a3b8;
+        }
+
+        .file-editor {
+            background: #0f172a;
+            border: 1px solid #334155;
+            border-radius: 8px;
+            overflow: hidden;
+        }
+
+        .file-editor-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 12px 15px;
+            background: #1e293b;
+            border-bottom: 1px solid #334155;
+        }
+
+        .file-editor-header h4 {
+            color: #cbd5e1;
+            font-size: 0.95rem;
+        }
+
+        .file-editor textarea {
+            width: 100%;
+            min-height: 400px;
+            padding: 20px;
+            background: #0f172a;
+            border: none;
+            color: #e2e8f0;
+            font-family: 'Monaco', 'Menlo', 'Courier New', monospace;
+            font-size: 0.85rem;
+            line-height: 1.7;
+            resize: vertical;
+        }
+
+        .file-editor textarea:focus {
+            outline: none;
+        }
+
+        .toolbar {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 15px;
+            background: #1e293b;
+            border-top: 1px solid #334155;
+        }
+
+        .notification {
+            position: fixed;
+            top: 20px;
+            right: 20px;
+            padding: 15px 25px;
+            background: #22c55e;
+            color: white;
+            border-radius: 8px;
+            font-weight: 500;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+            transform: translateX(400px);
+            transition: transform 0.3s ease;
+            z-index: 1000;
+        }
+
+        .notification.show {
+            transform: translateX(0);
+        }
+
+        .notification.error {
+            background: #ef4444;
+        }
+
+        .loading {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 60px;
+            color: #94a3b8;
+        }
+
+        .loading-spinner {
+            width: 40px;
+            height: 40px;
+            border: 3px solid #334155;
+            border-top-color: #0ea5e9;
+            border-radius: 50%;
+            animation: spin 1s linear infinite;
+            margin-right: 15px;
+        }
+
+        @keyframes spin {
+            to { transform: rotate(360deg); }
+        }
+
+        .empty-state {
+            text-align: center;
+            padding: 60px;
+            color: #64748b;
+        }
+
+        .empty-state-icon {
+            font-size: 4rem;
+            margin-bottom: 20px;
+        }
+
+        .search-box {
+            width: 100%;
+            max-width: 400px;
+            padding: 12px 20px;
+            background: #0f172a;
+            border: 1px solid #334155;
+            border-radius: 8px;
+            color: #e2e8f0;
+            font-size: 0.95rem;
+            margin-bottom: 20px;
+        }
+
+        .search-box:focus {
+            outline: none;
+            border-color: #0ea5e9;
+        }
+
+        /* Task Progress Styles */
+        .task-card {
+            background: #1e293b;
+            border: 1px solid #334155;
+            border-radius: 12px;
+            padding: 20px;
+        }
+
+        .task-agent-header {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            margin-bottom: 14px;
+        }
+
+        .task-agent-header .agent-emoji {
+            font-size: 1.6rem;
+        }
+
+        .task-agent-header h3 {
+            font-size: 1.05rem;
+            color: #f8fafc;
+            flex: 1;
+        }
+
+        .task-count {
+            font-size: 0.8rem;
+            color: #94a3b8;
+        }
+
+        .progress-bar-wrap {
+            background: #0f172a;
+            border-radius: 999px;
+            height: 10px;
+            margin-bottom: 6px;
+            overflow: hidden;
+        }
+
+        .progress-bar-fill {
+            height: 100%;
+            border-radius: 999px;
+            background: linear-gradient(90deg, #22c55e, #0ea5e9);
+            transition: width 0.5s ease;
+        }
+
+        .progress-label {
+            font-size: 0.75rem;
+            color: #64748b;
+            margin-bottom: 14px;
+        }
+
+        .task-section {
+            margin-bottom: 10px;
+        }
+
+        .task-section-title {
+            font-size: 0.75rem;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 0.05em;
+            color: #64748b;
+            margin-bottom: 6px;
+        }
+
+        .task-item {
+            font-size: 0.8rem;
+            padding: 5px 8px;
+            border-radius: 5px;
+            margin-bottom: 3px;
+            display: flex;
+            align-items: flex-start;
+            gap: 7px;
+            line-height: 1.4;
+        }
+
+        .task-item.done {
+            color: #86efac;
+            background: rgba(34, 197, 94, 0.08);
+        }
+
+        .task-item.in-progress {
+            color: #93c5fd;
+            background: rgba(14, 165, 233, 0.08);
+        }
+
+        .task-item.blocked {
+            color: #fca5a5;
+            background: rgba(239, 68, 68, 0.08);
+        }
+
+        .task-icon {
+            flex-shrink: 0;
+            margin-top: 1px;
+        }
+
+        .no-tasks {
+            text-align: center;
+            color: #475569;
+            font-size: 0.85rem;
+            padding: 20px 0;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <div class="header-title">
+                <span>🔧</span>
+                <h1>Archie Mission Control</h1>
+            </div>
+            <div class="status-badge">
+                <div class="status-dot"></div>
+                <span id="gateway-status">Gateway Running</span>
+            </div>
+        </header>
+
+        <div class="tabs">
+            <div class="tab active" data-tab="agents">🤖 Agents</div>
+            <div class="tab" data-tab="tasks">✅ Tasks</div>
+            <div class="tab" data-tab="config">⚙️ Config</div>
+            <div class="tab" data-tab="bootstrap">📄 Bootstrap Files</div>
+            <div class="tab" data-tab="logs">📋 Logs</div>
+        </div>
+
+        <!-- Agents Panel -->
+        <div id="agents-panel" class="panel active">
+            <input type="text" class="search-box" id="agent-search" placeholder="Search agents...">
+            <div class="agent-grid" id="agent-grid">
+                <div class="loading">
+                    <div class="loading-spinner"></div>
+                    Loading agents...
+                </div>
+            </div>
+        </div>
+
+        <!-- Tasks Panel -->
+        <div id="tasks-panel" class="panel">
+            <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:20px;">
+                <h2 style="color:#f8fafc; font-size:1.4rem;">Task Progress — All Agents</h2>
+                <button class="btn btn-secondary" onclick="loadTasks()">↻ Refresh</button>
+            </div>
+            <div id="tasks-grid" class="agent-grid">
+                <div class="loading"><div class="loading-spinner"></div>Loading tasks...</div>
+            </div>
+        </div>
+
+        <!-- Config Panel -->
+        <div id="config-panel" class="panel">
+            <div class="empty-state" id="config-empty">
+                <div class="empty-state-icon">⚙️</div>
+                <h2>Select an agent to configure</h2>
+                <p>Click on an agent card from the Agents tab to edit their configuration</p>
+            </div>
+            <div class="config-editor" id="config-editor" style="display: none;">
+                <div class="config-header">
+                    <h2 id="config-agent-name">Agent Configuration</h2>
+                    <div class="config-actions">
+                        <button class="btn btn-secondary" onclick="resetConfig()">Reset</button>
+                        <button class="btn btn-primary" onclick="saveConfig()">Save Changes</button>
+                    </div>
+                </div>
+
+                <div class="form-section">
+                    <h3>🎯 Identity</h3>
+                    <div class="form-grid">
+                        <div class="form-group">
+                            <label>Agent Name</label>
+                            <input type="text" id="config-name" placeholder="e.g., Archie">
+                        </div>
+                        <div class="form-group">
+                            <label>Emoji</label>
+                            <input type="text" id="config-emoji" placeholder="e.g., 🔧" maxlength="2">
+                        </div>
+                        <div class="form-group">
+                            <label>Theme</label>
+                            <select id="config-theme">
+                                <option value="business">Business</option>
+                                <option value="personal">Personal</option>
+                                <option value="project">Project</option>
+                                <option value="system">System</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label>Agent ID</label>
+                            <input type="text" id="config-id" readonly>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="form-section">
+                    <h3>🧠 Model Configuration</h3>
+                    <div class="form-grid">
+                        <div class="form-group full-width">
+                            <label>Primary Model</label>
+                            <select id="config-model">
+                                <option value="">Select a model...</option>
+                            </select>
+                        </div>
+                        <div class="form-group full-width">
+                            <label>Fallback Models (comma-separated)</label>
+                            <input type="text" id="config-fallbacks" placeholder="model1, model2, model3">
+                        </div>
+                    </div>
+                </div>
+
+                <div class="form-section">
+                    <h3>🔧 Tools & Skills</h3>
+                    <div class="form-grid">
+                        <div class="form-group">
+                            <label>Tool Profile</label>
+                            <select id="config-tools-profile">
+                                <option value="full">Full Access</option>
+                                <option value="standard">Standard</option>
+                                <option value="restricted">Restricted</option>
+                                <option value="none">None</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label>Skills (comma-separated)</label>
+                            <input type="text" id="config-skills" placeholder="skill1, skill2, skill3">
+                        </div>
+                    </div>
+                </div>
+
+                <div class="form-section">
+                    <h3>📁 Workspace</h3>
+                    <div class="form-group full-width">
+                        <label>Workspace Path</label>
+                        <input type="text" id="config-workspace" placeholder="/path/to/workspace">
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Bootstrap Files Panel -->
+        <div id="bootstrap-panel" class="panel">
+            <div class="empty-state" id="bootstrap-empty">
+                <div class="empty-state-icon">📄</div>
+                <h2>Select an agent to manage bootstrap files</h2>
+                <p>Click on an agent card from the Agents tab to edit their SOUL.md, MEMORY.md, and other bootstrap files</p>
+            </div>
+            <div id="bootstrap-editor" style="display: none;">
+                <div class="config-editor">
+                    <div class="config-header">
+                        <h2 id="bootstrap-agent-name">Bootstrap Files</h2>
+                    </div>
+                    <div class="file-tree" id="file-tree">
+                        <!-- Files will be loaded here -->
+                    </div>
+                    <div class="file-editor">
+                        <div class="file-editor-header">
+                            <h4 id="current-file-name">No file selected</h4>
+                        </div>
+                        <textarea id="file-content" placeholder="Select a file to edit..." readonly></textarea>
+                        <div class="toolbar">
+                            <span id="file-status"></span>
+                            <div>
+                                <button class="btn btn-secondary" onclick="closeFile()">Close</button>
+                                <button class="btn btn-primary" onclick="saveFile()" id="save-file-btn" disabled>Save File</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Logs Panel -->
+        <div id="logs-panel" class="panel">
+            <div class="config-editor">
+                <div class="config-header">
+                    <h2>System Logs</h2>
+                    <div class="config-actions">
+                        <button class="btn btn-secondary" onclick="clearLogs()">Clear</button>
+                        <button class="btn btn-primary" onclick="refreshLogs()">Refresh</button>
+                    </div>
+                </div>
+                <div class="file-editor">
+                    <textarea id="logs-content" readonly>
+Loading logs...
+                    </textarea>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="notification" id="notification"></div>
+
+    <script src="app.js"></script>
+</body>
+</html>

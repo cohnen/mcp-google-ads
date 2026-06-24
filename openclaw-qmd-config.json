@@ -1,0 +1,285 @@
+{
+  "meta": {
+    "lastTouchedVersion": "2026.2.2",
+    "lastTouchedAt": "2026-02-04T16:22:00.000Z"
+  },
+  "memory": {
+    "backend": "qmd",
+    "citations": "auto",
+    "qmd": {
+      "includeDefaultMemory": true,
+      "update": {
+        "interval": "5m",
+        "debounceMs": 15000
+      },
+      "limits": {
+        "maxResults": 6,
+        "timeoutMs": 4000
+      },
+      "scope": {
+        "default": "deny",
+        "rules": [
+          {
+            "action": "allow",
+            "match": {
+              "chatType": "direct"
+            }
+          }
+        ]
+      }
+    }
+  },
+  "env": {
+    "vars": {
+      "MOONSHOT_API_KEY": "sk-M6ch24Vq6obkhOGpA3cv8HoI1ebiP6uBUrwFq3aO5nszTuYh",
+      "OPENROUTER_API_KEY": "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",
+      "NVDA_API_KEY": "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"
+    }
+  },
+  "wizard": {
+    "lastRunAt": "2026-02-02T03:23:09.560Z",
+    "lastRunVersion": "2026.1.30",
+    "lastRunCommand": "doctor",
+    "lastRunMode": "local"
+  },
+  "diagnostics": {
+    "enabled": true
+  },
+  "update": {
+    "checkOnStart": true
+  },
+  "browser": {
+    "enabled": true
+  },
+  "auth": {
+    "profiles": {
+      "anthropic:clawd": {
+        "provider": "anthropic",
+        "mode": "token"
+      },
+      "openai-codex:default": {
+        "provider": "openai-codex",
+        "mode": "oauth"
+      },
+      "zai:default": {
+        "provider": "zai",
+        "mode": "token"
+      },
+      "moonshot:default": {
+        "provider": "moonshot",
+        "mode": "token"
+      },
+      "google:default": {
+        "provider": "google",
+        "mode": "token"
+      },
+      "nvidia:default": {
+        "provider": "nvidia",
+        "mode": "token"
+      },
+      "openrouter:default": {
+        "provider": "openrouter",
+        "mode": "token"
+      },
+      "elevenlabs:default": {
+        "provider": "elevenlabs",
+        "mode": "token"
+      }
+    }
+  },
+  "agents": {
+    "defaults": {
+      "model": {
+        "primary": "moonshot/kimi-k2.5",
+        "fallbacks": [
+          "zai/glm-4.7",
+          "openrouter/anthropic/claude-3.5-sonnet",
+          "google/gemini-3-flash",
+          "openrouter/openai/gpt-4.1"
+        ]
+      },
+      "models": {
+        "zai/glm-4.7": {
+          "alias": "GLM"
+        },
+        "moonshot/kimi-k2.5": {
+          "alias": "Kimi"
+        },
+        "google/gemini-3-flash": {
+          "alias": "GeminiFlash"
+        },
+        "google/gemini-3-flash-preview": {
+          "alias": "gemini-flash"
+        },
+        "openrouter/auto": {
+          "alias": "auto"
+        },
+        "openrouter/anthropic/claude-3.5-sonnet": {
+          "alias": "sonnet"
+        },
+        "openrouter/openai/gpt-4.1": {
+          "alias": "gpt4"
+        },
+        "openrouter/anthropic/claude-3-haiku": {
+          "alias": "haiku"
+        }
+      },
+      "workspace": "/Users/clawdbot/clawd",
+      "maxConcurrent": 4,
+      "subagents": {
+        "maxConcurrent": 8
+      }
+    },
+    "list": [
+      {
+        "id": "main",
+        "identity": {
+          "name": "Clawver",
+          "theme": "goat",
+          "emoji": "🐏"
+        }
+      }
+    ]
+  },
+  "tools": {
+    "profile": "full",
+    "web": {
+      "search": {
+        "apiKey": "BSApFqfDAtkj8BVeTRAysXvHJtZn8lb"
+      }
+    }
+  },
+  "bindings": [
+    {
+      "agentId": "main",
+      "match": {
+        "channel": "whatsapp"
+      }
+    },
+    {
+      "agentId": "main",
+      "match": {
+        "channel": "telegram"
+      }
+    }
+  ],
+  "messages": {
+    "responsePrefix": "[clawdbot]",
+    "ackReactionScope": "group-mentions"
+  },
+  "commands": {
+    "native": "auto",
+    "nativeSkills": "auto",
+    "restart": true
+  },
+  "session": {
+    "dmScope": "per-channel-peer"
+  },
+  "hooks": {
+    "internal": {
+      "enabled": true,
+      "entries": {
+        "boot-md": {
+          "enabled": true
+        },
+        "command-logger": {
+          "enabled": true
+        },
+        "session-memory": {
+          "enabled": true
+        }
+      }
+    }
+  },
+  "channels": {
+    "whatsapp": {
+      "dmPolicy": "allowlist",
+      "selfChatMode": false,
+      "allowFrom": [
+        "+522281698360",
+        "+5212281698360"
+      ],
+      "groupPolicy": "open",
+      "mediaMaxMb": 50,
+      "groups": {
+        "*": {
+          "requireMention": false
+        }
+      },
+      "debounceMs": 0
+    },
+    "telegram": {
+      "enabled": true,
+      "dmPolicy": "allowlist",
+      "botToken": "7994689859:AAGXHpKKJEBCQ2o1DXeTWwVXQc1YzTUKEcs",
+      "replyToMode": "off",
+      "groups": {
+        "-1003772481672": {
+          "requireMention": false
+        },
+        "-1003723825672": {
+          "requireMention": false
+        },
+        "+_neQ_4ydJPgyNGJh": {
+          "requireMention": false
+        },
+        "c/3723825672": {
+          "requireMention": false
+        },
+        "_neQ_4ydJPgyNGJh": {
+          "requireMention": false
+        }
+      },
+      "allowFrom": [
+        "8042575657"
+      ],
+      "groupPolicy": "open",
+      "streamMode": "partial"
+    }
+  },
+  "talk": {
+    "apiKey": "sk_4fb2a976d489e5d7d655c4aa09842b6b650a9ec521da7760"
+  },
+  "gateway": {
+    "port": 18789,
+    "mode": "local",
+    "bind": "loopback",
+    "auth": {
+      "mode": "token",
+      "token": "cbf76f7b5be32f0e19b4079a7d888ea5ec077a4ce7c14f16"
+    },
+    "tailscale": {
+      "mode": "off",
+      "resetOnExit": false
+    }
+  },
+  "skills": {
+    "install": {
+      "nodeManager": "npm"
+    },
+    "entries": {
+      "nano-banana-pro": {
+        "apiKey": "AIzaSyD2GxFOTAB-FhMPDkFKyJkfxXqfsn9Thlw"
+      },
+      "openai-image-gen": {
+        "apiKey": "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"
+      },
+      "openai-whisper-api": {
+        "apiKey": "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"
+      },
+      "sag": {
+        "apiKey": "sk_4fb2a976d489e5d7d655c4aa09842b6b650a9ec521da7760"
+      }
+    }
+  },
+  "plugins": {
+    "entries": {
+      "whatsapp": {
+        "enabled": true
+      },
+      "telegram": {
+        "enabled": true
+      }
+    }
+  }
+}

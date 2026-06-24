@@ -1,0 +1,55 @@
+{
+  "agents": [
+    {
+      "name": "camera-pico-mvp",
+      "specialization": "iot-vision",
+      "workspace": "/Users/Shared/nomadixgear/agents/nomadix/camera-pico-mvp",
+      "thread_id": "1472656661050163382",
+      "parent": "nomadix",
+      "delay_minutes": 0
+    },
+    {
+      "name": "build-deep-research-skill",
+      "specialization": "research",
+      "workspace": "/Users/Shared/nomadixgear/agents/nomadix/build-deep-research-skill",
+      "thread_id": "1472777202746654761",
+      "parent": "nomadix",
+      "delay_minutes": 2
+    },
+    {
+      "name": "zoho-books-receipts",
+      "specialization": "crm",
+      "workspace": "/Users/Shared/nomadixgear/agents/nomadix/zoho-books-receipts",
+      "thread_id": "1472942128673063104",
+      "parent": "nomadix",
+      "delay_minutes": 4
+    },
+    {
+      "name": "andrew-kiefer-deep-research",
+      "specialization": "research",
+      "workspace": "/Users/Shared/nomadixgear/agents/nomadix/andrew-kiefer-deep-research",
+      "thread_id": "NEW",
+      "parent": "nomadix",
+      "delay_minutes": 6,
+      "needs_thread": true
+    },
+    {
+      "name": "lead-andrew-kiefer",
+      "specialization": "leads",
+      "workspace": "/Users/Shared/nomadixgear/agents/nomadix/lead-andrew-kiefer",
+      "thread_id": "NEW",
+      "parent": "nomadix",
+      "delay_minutes": 8,
+      "needs_thread": true
+    },
+    {
+      "name": "research-andrew-kiefer",
+      "specialization": "research",
+      "workspace": "/Users/Shared/nomadixgear/agents/nomadix/research-andrew-kiefer",
+      "thread_id": "NEW",
+      "parent": "nomadix",
+      "delay_minutes": 10,
+      "needs_thread": true
+    }
+  ]
+}

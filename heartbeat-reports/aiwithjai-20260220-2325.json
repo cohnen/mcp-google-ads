@@ -1,0 +1,80 @@
+{
+  "agent": "AIwithJai",
+  "status": "ATTENTION_NEEDED",
+  "timestamp": "2026-02-20T23:25:00-06:00",
+  "checks": {
+    "newsletter_status": {
+      "priority": "HIGH",
+      "issue": "Newsletter dated Feb 20, 2026 exists in 04-ready folder — publication status unclear",
+      "file": "/Users/clawdbot/aiwithjai/content/04-ready/2026-02-20-rise-of-orchestrator.md",
+      "word_count": 780,
+      "due_date": "2026-02-20T09:00:00-06:00",
+      "current_time": "2026-02-20T23:25:00-06:00",
+      "status": "OVERDUE",
+      "action_needed": "Verify if newsletter was published. If not, schedule for immediate send OR move to next Thursday",
+      "details": {
+        "title": "The AI Framework War Nobody Is Talking About",
+        "pillar": "AI Workflows for Creators (30%)",
+        "ready_since": "2026-02-18T18:38:00Z"
+      }
+    },
+    "content_drafts": {
+      "priority": "MEDIUM",
+      "status": "NO_DRAFTS_FOUND",
+      "checked_paths": [
+        "/Users/clawdbot/aiwithjai/memory/calendar.md",
+        "/Users/clawdbot/aiwithjai/memory/drafts.md",
+        "/Users/clawdbot/aiwithjai/content/drafts/"
+      ],
+      "recommendation": "Create content calendar for next week's X posts and Feb 27 newsletter"
+    },
+    "bookmarks": {
+      "priority": "LOW",
+      "status": "NO_BOOKMARKS_FILE",
+      "checked_path": "/Users/clawdbot/aiwithjai/memory/bookmarks.md",
+      "recommendation": "Create bookmarks.md to track X posts for reply/engagement opportunities"
+    },
+    "twitter_trends": {
+      "priority": "MEDIUM", 
+      "status": "NOT_CHECKED",
+      "note": "Would require X API credentials to fetch current trends",
+      "opportunities": [
+        "OpenClaw 100k stars milestone (mentioned in newsletter)",
+        "Local-first AI movement trending",
+        "AI orchestration/agent frameworks"
+      ]
+    },
+    "muse_social_activity": {
+      "priority": "MEDIUM",
+      "status": "NO_DATA",
+      "checked_path": "/Users/clawdbot/clawd/workspace/muse-smm/memory/calendar.md",
+      "note": "Muse workspace has no content calendar file",
+      "recommendation": "Sync with Muse agent on @AIwithJai posting schedule"
+    }
+  },
+  "recommendations": [
+    {
+      "priority": 1,
+      "action": "Confirm Feb 20 newsletter publication status",
+      "deadline": "2026-02-21T09:00:00Z",
+      "impact": "HIGH"
+    },
+    {
+      "priority": 2,
+      "action": "Schedule Feb 27 newsletter production (research phase)",
+      "deadline": "2026-02-24T00:00:00Z",
+      "impact": "HIGH"
+    },
+    {
+      "priority": 3,
+      "action": "Create content calendar for consistent X posting",
+      "deadline": "2026-02-22T00:00:00Z",
+      "impact": "MEDIUM"
+    }
+  ],
+  "last_report": {
+    "path": "/Users/clawdbot/clawd/heartbeat-reports/aiwithjai-20260220-1112.json",
+    "timestamp": "2026-02-20T11:12:00-06:00",
+    "status": "STABLE"
+  }
+}

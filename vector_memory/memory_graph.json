@@ -1,0 +1,933 @@
+{
+  "directed": true,
+  "multigraph": false,
+  "graph": {},
+  "nodes": [
+    {
+      "type": "section",
+      "id": "System Architecture"
+    },
+    {
+      "type": "concept",
+      "id": "Level 1:"
+    },
+    {
+      "type": "concept",
+      "id": "Level 2:"
+    },
+    {
+      "type": "concept",
+      "id": "Harper"
+    },
+    {
+      "type": "concept",
+      "id": "Nomadix/Atlas"
+    },
+    {
+      "type": "concept",
+      "id": "Level 3:"
+    },
+    {
+      "type": "concept",
+      "id": "clawd workspace:"
+    },
+    {
+      "type": "concept",
+      "id": "nomadixgear workspace:"
+    },
+    {
+      "type": "section",
+      "id": "Important Projects"
+    },
+    {
+      "type": "concept",
+      "id": "Goal:"
+    },
+    {
+      "type": "concept",
+      "id": "Company:"
+    },
+    {
+      "type": "concept",
+      "id": "Products:"
+    },
+    {
+      "type": "concept",
+      "id": "ALWAYS say \"glamping tents\", NEVER \"geodesic domes\""
+    },
+    {
+      "type": "concept",
+      "id": "Octagome"
+    },
+    {
+      "type": "concept",
+      "id": "Lead Flow:"
+    },
+    {
+      "type": "concept",
+      "id": "Markets:"
+    },
+    {
+      "type": "concept",
+      "id": "Key People:"
+    },
+    {
+      "type": "concept",
+      "id": "Agent:"
+    },
+    {
+      "type": "concept",
+      "id": "How to reach:"
+    },
+    {
+      "type": "concept",
+      "id": "Key Terms:"
+    },
+    {
+      "type": "concept",
+      "id": "NEVER"
+    },
+    {
+      "type": "concept",
+      "id": "SEO Strategy:"
+    },
+    {
+      "type": "concept",
+      "id": "@LinkedGraphix"
+    },
+    {
+      "type": "concept",
+      "id": "@AIwithJai"
+    },
+    {
+      "type": "concept",
+      "id": "Credentials stored in:"
+    },
+    {
+      "type": "concept",
+      "id": "Price:"
+    },
+    {
+      "type": "concept",
+      "id": "Format:"
+    },
+    {
+      "type": "concept",
+      "id": "Status:"
+    },
+    {
+      "type": "concept",
+      "id": "Blocker:"
+    },
+    {
+      "type": "concept",
+      "id": "Total Revenue: $0"
+    },
+    {
+      "type": "concept",
+      "id": "Weekly Run Rate: $0/week"
+    },
+    {
+      "type": "concept",
+      "id": "English-first market"
+    },
+    {
+      "type": "concept",
+      "id": "Zero-Key Strategy"
+    },
+    {
+      "type": "concept",
+      "id": "Ghost Landing Page"
+    },
+    {
+      "type": "concept",
+      "id": "Verticalized Agentic Accounting"
+    },
+    {
+      "type": "concept",
+      "id": "Root cause:"
+    },
+    {
+      "type": "concept",
+      "id": "Fix 1:"
+    },
+    {
+      "type": "concept",
+      "id": "Fix 2:"
+    },
+    {
+      "type": "concept",
+      "id": "Plugin note:"
+    },
+    {
+      "type": "concept",
+      "id": "Lesson:"
+    },
+    {
+      "type": "concept",
+      "id": "Problem:"
+    },
+    {
+      "type": "concept",
+      "id": "Fix applied:"
+    },
+    {
+      "type": "concept",
+      "id": "April 7 Update:"
+    },
+    {
+      "type": "concept",
+      "id": "Still needed:"
+    },
+    {
+      "type": "concept",
+      "id": "Idea:"
+    },
+    {
+      "type": "section",
+      "id": "Memory System (Audited April 2026)"
+    },
+    {
+      "type": "concept",
+      "id": "1. Hippocampus Plugin (Active)"
+    },
+    {
+      "type": "concept",
+      "id": "Graph:"
+    },
+    {
+      "type": "concept",
+      "id": "Dream Cycle:"
+    },
+    {
+      "type": "concept",
+      "id": "Proof:"
+    },
+    {
+      "type": "concept",
+      "id": "2. Karpathy Wiki (Active, Built 2026-04-14)"
+    },
+    {
+      "type": "concept",
+      "id": "3. Kimaki Memory Vault (Active, Auto-Syncing)"
+    },
+    {
+      "type": "concept",
+      "id": "4. MemPalace Directory (Skeleton Only)"
+    },
+    {
+      "type": "concept",
+      "id": "Old Python graph DB:"
+    },
+    {
+      "type": "concept",
+      "id": "Failsafe Layer beyond git push check:"
+    },
+    {
+      "type": "concept",
+      "id": "Rule added to AGENTS.md:"
+    },
+    {
+      "type": "concept",
+      "id": "This file now requires proof fields"
+    },
+    {
+      "type": "concept",
+      "id": "Source citation rule (April 2026):"
+    },
+    {
+      "type": "section",
+      "id": "Preferences & Patterns"
+    },
+    {
+      "type": "concept",
+      "id": "Ask first"
+    },
+    {
+      "type": "concept",
+      "id": "Be bold"
+    },
+    {
+      "type": "concept",
+      "id": "Never run without asking"
+    },
+    {
+      "type": "concept",
+      "id": "Research First:"
+    },
+    {
+      "type": "concept",
+      "id": "When frustrated:"
+    },
+    {
+      "type": "section",
+      "id": "Lessons Learned"
+    },
+    {
+      "type": "concept",
+      "id": "X/Twitter (Bird CLI):"
+    },
+    {
+      "type": "concept",
+      "id": "n8n v2.x on Mac Mini:"
+    },
+    {
+      "type": "concept",
+      "id": "n8n installed at:"
+    },
+    {
+      "type": "concept",
+      "id": "n8n webhook:"
+    },
+    {
+      "type": "concept",
+      "id": "n8n tunnel:"
+    },
+    {
+      "type": "concept",
+      "id": "Kimaki bug DiscordAPIError[160004]:"
+    },
+    {
+      "type": "concept",
+      "id": "Playwright Automation (playwriter):"
+    },
+    {
+      "type": "concept",
+      "id": "Auto-compact cron:"
+    },
+    {
+      "type": "concept",
+      "id": "Why:"
+    },
+    {
+      "type": "concept",
+      "id": "Kimaki advantages:"
+    },
+    {
+      "type": "concept",
+      "id": "Archie"
+    },
+    {
+      "type": "concept",
+      "id": "Evening Task Sweep:"
+    },
+    {
+      "type": "concept",
+      "id": "Kaizen Loop:"
+    },
+    {
+      "type": "concept",
+      "id": "OpenClaw Feature Check:"
+    },
+    {
+      "type": "concept",
+      "id": "Per-Person Commitment Tracking:"
+    },
+    {
+      "type": "concept",
+      "id": "Judgment vs Scripts:"
+    },
+    {
+      "type": "concept",
+      "id": "Silence Rule:"
+    },
+    {
+      "type": "concept",
+      "id": "Strategic Priorities:"
+    },
+    {
+      "type": "concept",
+      "id": "Write it down NOW:"
+    },
+    {
+      "type": "concept",
+      "id": "Sweep must reconcile:"
+    },
+    {
+      "type": "concept",
+      "id": "Stop nagging on accepted items:"
+    },
+    {
+      "type": "concept",
+      "id": "Weekly review decisions must be applied same day:"
+    },
+    {
+      "type": "concept",
+      "id": "Purpose of socials:"
+    },
+    {
+      "type": "concept",
+      "id": "Drop in Discord, not files:"
+    },
+    {
+      "type": "concept",
+      "id": "Character limits are critical:"
+    },
+    {
+      "type": "concept",
+      "id": "CTA goes in a reply tweet, NEVER in the main tweets."
+    },
+    {
+      "type": "concept",
+      "id": "X posts need variety:"
+    },
+    {
+      "type": "concept",
+      "id": "Two-phase content pipeline:"
+    },
+    {
+      "type": "concept",
+      "id": "Never reference specific model versions from NLM sources"
+    },
+    {
+      "type": "concept",
+      "id": "Infographic prompts = visual wireframe instructions, NOT article text."
+    },
+    {
+      "type": "section",
+      "id": "System Floors Audit (April 2026)"
+    },
+    {
+      "type": "concept",
+      "id": "Core finding:"
+    },
+    {
+      "type": "concept",
+      "id": "Reforms implemented this session:"
+    },
+    {
+      "type": "concept",
+      "id": "Heartbeats:"
+    },
+    {
+      "type": "concept",
+      "id": "Quality Gates:"
+    },
+    {
+      "type": "concept",
+      "id": "Active Tasks:"
+    },
+    {
+      "type": "concept",
+      "id": "MEMORY.md Source Citations:"
+    },
+    {
+      "type": "concept",
+      "id": "Forced-Write Hook:"
+    },
+    {
+      "type": "concept",
+      "id": "Memory plugin coverage (as of 2026-04-20):"
+    },
+    {
+      "type": "concept",
+      "id": "Still pending (medium priority):"
+    },
+    {
+      "type": "concept",
+      "id": "Old hooks status:"
+    }
+  ],
+  "edges": [
+    {
+      "relation": "contains",
+      "source": "System Architecture",
+      "target": "Level 1:"
+    },
+    {
+      "relation": "contains",
+      "source": "System Architecture",
+      "target": "Level 2:"
+    },
+    {
+      "relation": "contains",
+      "source": "System Architecture",
+      "target": "Harper"
+    },
+    {
+      "relation": "contains",
+      "source": "System Architecture",
+      "target": "Nomadix/Atlas"
+    },
+    {
+      "relation": "contains",
+      "source": "System Architecture",
+      "target": "Level 3:"
+    },
+    {
+      "relation": "contains",
+      "source": "System Architecture",
+      "target": "clawd workspace:"
+    },
+    {
+      "relation": "contains",
+      "source": "System Architecture",
+      "target": "nomadixgear workspace:"
+    },
+    {
+      "relation": "contains",
+      "source": "Important Projects",
+      "target": "Goal:"
+    },
+    {
+      "relation": "contains",
+      "source": "Important Projects",
+      "target": "Company:"
+    },
+    {
+      "relation": "contains",
+      "source": "Important Projects",
+      "target": "Products:"
+    },
+    {
+      "relation": "contains",
+      "source": "Important Projects",
+      "target": "ALWAYS say \"glamping tents\", NEVER \"geodesic domes\""
+    },
+    {
+      "relation": "contains",
+      "source": "Important Projects",
+      "target": "Octagome"
+    },
+    {
+      "relation": "contains",
+      "source": "Important Projects",
+      "target": "Lead Flow:"
+    },
+    {
+      "relation": "contains",
+      "source": "Important Projects",
+      "target": "Markets:"
+    },
+    {
+      "relation": "contains",
+      "source": "Important Projects",
+      "target": "Key People:"
+    },
+    {
+      "relation": "contains",
+      "source": "Important Projects",
+      "target": "Agent:"
+    },
+    {
+      "relation": "contains",
+      "source": "Important Projects",
+      "target": "How to reach:"
+    },
+    {
+      "relation": "contains",
+      "source": "Important Projects",
+      "target": "Key Terms:"
+    },
+    {
+      "relation": "contains",
+      "source": "Important Projects",
+      "target": "NEVER"
+    },
+    {
+      "relation": "contains",
+      "source": "Important Projects",
+      "target": "SEO Strategy:"
+    },
+    {
+      "relation": "contains",
+      "source": "Important Projects",
+      "target": "@LinkedGraphix"
+    },
+    {
+      "relation": "contains",
+      "source": "Important Projects",
+      "target": "@AIwithJai"
+    },
+    {
+      "relation": "contains",
+      "source": "Important Projects",
+      "target": "Credentials stored in:"
+    },
+    {
+      "relation": "contains",
+      "source": "Important Projects",
+      "target": "Price:"
+    },
+    {
+      "relation": "contains",
+      "source": "Important Projects",
+      "target": "Format:"
+    },
+    {
+      "relation": "contains",
+      "source": "Important Projects",
+      "target": "Status:"
+    },
+    {
+      "relation": "contains",
+      "source": "Important Projects",
+      "target": "Blocker:"
+    },
+    {
+      "relation": "contains",
+      "source": "Important Projects",
+      "target": "Total Revenue: $0"
+    },
+    {
+      "relation": "contains",
+      "source": "Important Projects",
+      "target": "Weekly Run Rate: $0/week"
+    },
+    {
+      "relation": "contains",
+      "source": "Important Projects",
+      "target": "English-first market"
+    },
+    {
+      "relation": "contains",
+      "source": "Important Projects",
+      "target": "Zero-Key Strategy"
+    },
+    {
+      "relation": "contains",
+      "source": "Important Projects",
+      "target": "Ghost Landing Page"
+    },
+    {
+      "relation": "contains",
+      "source": "Important Projects",
+      "target": "Verticalized Agentic Accounting"
+    },
+    {
+      "relation": "contains",
+      "source": "Important Projects",
+      "target": "Root cause:"
+    },
+    {
+      "relation": "contains",
+      "source": "Important Projects",
+      "target": "Fix 1:"
+    },
+    {
+      "relation": "contains",
+      "source": "Important Projects",
+      "target": "Fix 2:"
+    },
+    {
+      "relation": "contains",
+      "source": "Important Projects",
+      "target": "Plugin note:"
+    },
+    {
+      "relation": "contains",
+      "source": "Important Projects",
+      "target": "Lesson:"
+    },
+    {
+      "relation": "contains",
+      "source": "Important Projects",
+      "target": "Problem:"
+    },
+    {
+      "relation": "contains",
+      "source": "Important Projects",
+      "target": "Fix applied:"
+    },
+    {
+      "relation": "contains",
+      "source": "Important Projects",
+      "target": "April 7 Update:"
+    },
+    {
+      "relation": "contains",
+      "source": "Important Projects",
+      "target": "Still needed:"
+    },
+    {
+      "relation": "contains",
+      "source": "Important Projects",
+      "target": "Idea:"
+    },
+    {
+      "relation": "contains",
+      "source": "Memory System (Audited April 2026)",
+      "target": "1. Hippocampus Plugin (Active)"
+    },
+    {
+      "relation": "contains",
+      "source": "Memory System (Audited April 2026)",
+      "target": "Graph:"
+    },
+    {
+      "relation": "contains",
+      "source": "Memory System (Audited April 2026)",
+      "target": "Dream Cycle:"
+    },
+    {
+      "relation": "contains",
+      "source": "Memory System (Audited April 2026)",
+      "target": "Proof:"
+    },
+    {
+      "relation": "contains",
+      "source": "Memory System (Audited April 2026)",
+      "target": "2. Karpathy Wiki (Active, Built 2026-04-14)"
+    },
+    {
+      "relation": "contains",
+      "source": "Memory System (Audited April 2026)",
+      "target": "3. Kimaki Memory Vault (Active, Auto-Syncing)"
+    },
+    {
+      "relation": "contains",
+      "source": "Memory System (Audited April 2026)",
+      "target": "4. MemPalace Directory (Skeleton Only)"
+    },
+    {
+      "relation": "contains",
+      "source": "Memory System (Audited April 2026)",
+      "target": "Old Python graph DB:"
+    },
+    {
+      "relation": "contains",
+      "source": "Memory System (Audited April 2026)",
+      "target": "Failsafe Layer beyond git push check:"
+    },
+    {
+      "relation": "contains",
+      "source": "Memory System (Audited April 2026)",
+      "target": "Rule added to AGENTS.md:"
+    },
+    {
+      "relation": "contains",
+      "source": "Memory System (Audited April 2026)",
+      "target": "This file now requires proof fields"
+    },
+    {
+      "relation": "contains",
+      "source": "Memory System (Audited April 2026)",
+      "target": "Source citation rule (April 2026):"
+    },
+    {
+      "relation": "contains",
+      "source": "Preferences & Patterns",
+      "target": "Ask first"
+    },
+    {
+      "relation": "contains",
+      "source": "Preferences & Patterns",
+      "target": "Be bold"
+    },
+    {
+      "relation": "contains",
+      "source": "Preferences & Patterns",
+      "target": "Never run without asking"
+    },
+    {
+      "relation": "contains",
+      "source": "Preferences & Patterns",
+      "target": "Research First:"
+    },
+    {
+      "relation": "contains",
+      "source": "Preferences & Patterns",
+      "target": "When frustrated:"
+    },
+    {
+      "relation": "contains",
+      "source": "Lessons Learned",
+      "target": "X/Twitter (Bird CLI):"
+    },
+    {
+      "relation": "contains",
+      "source": "Lessons Learned",
+      "target": "n8n v2.x on Mac Mini:"
+    },
+    {
+      "relation": "contains",
+      "source": "Lessons Learned",
+      "target": "n8n installed at:"
+    },
+    {
+      "relation": "contains",
+      "source": "Lessons Learned",
+      "target": "n8n webhook:"
+    },
+    {
+      "relation": "contains",
+      "source": "Lessons Learned",
+      "target": "n8n tunnel:"
+    },
+    {
+      "relation": "contains",
+      "source": "Lessons Learned",
+      "target": "Kimaki bug DiscordAPIError[160004]:"
+    },
+    {
+      "relation": "contains",
+      "source": "Lessons Learned",
+      "target": "Playwright Automation (playwriter):"
+    },
+    {
+      "relation": "contains",
+      "source": "Lessons Learned",
+      "target": "Auto-compact cron:"
+    },
+    {
+      "relation": "contains",
+      "source": "Lessons Learned",
+      "target": "Why:"
+    },
+    {
+      "relation": "contains",
+      "source": "Lessons Learned",
+      "target": "Kimaki advantages:"
+    },
+    {
+      "relation": "contains",
+      "source": "Lessons Learned",
+      "target": "Archie"
+    },
+    {
+      "relation": "contains",
+      "source": "Lessons Learned",
+      "target": "Evening Task Sweep:"
+    },
+    {
+      "relation": "contains",
+      "source": "Lessons Learned",
+      "target": "Kaizen Loop:"
+    },
+    {
+      "relation": "contains",
+      "source": "Lessons Learned",
+      "target": "OpenClaw Feature Check:"
+    },
+    {
+      "relation": "contains",
+      "source": "Lessons Learned",
+      "target": "Per-Person Commitment Tracking:"
+    },
+    {
+      "relation": "contains",
+      "source": "Lessons Learned",
+      "target": "Judgment vs Scripts:"
+    },
+    {
+      "relation": "contains",
+      "source": "Lessons Learned",
+      "target": "Silence Rule:"
+    },
+    {
+      "relation": "contains",
+      "source": "Lessons Learned",
+      "target": "Strategic Priorities:"
+    },
+    {
+      "relation": "contains",
+      "source": "Lessons Learned",
+      "target": "Write it down NOW:"
+    },
+    {
+      "relation": "contains",
+      "source": "Lessons Learned",
+      "target": "Sweep must reconcile:"
+    },
+    {
+      "relation": "contains",
+      "source": "Lessons Learned",
+      "target": "Stop nagging on accepted items:"
+    },
+    {
+      "relation": "contains",
+      "source": "Lessons Learned",
+      "target": "Weekly review decisions must be applied same day:"
+    },
+    {
+      "relation": "contains",
+      "source": "Lessons Learned",
+      "target": "Purpose of socials:"
+    },
+    {
+      "relation": "contains",
+      "source": "Lessons Learned",
+      "target": "Drop in Discord, not files:"
+    },
+    {
+      "relation": "contains",
+      "source": "Lessons Learned",
+      "target": "Character limits are critical:"
+    },
+    {
+      "relation": "contains",
+      "source": "Lessons Learned",
+      "target": "CTA goes in a reply tweet, NEVER in the main tweets."
+    },
+    {
+      "relation": "contains",
+      "source": "Lessons Learned",
+      "target": "X posts need variety:"
+    },
+    {
+      "relation": "contains",
+      "source": "Lessons Learned",
+      "target": "Two-phase content pipeline:"
+    },
+    {
+      "relation": "contains",
+      "source": "Lessons Learned",
+      "target": "Never reference specific model versions from NLM sources"
+    },
+    {
+      "relation": "contains",
+      "source": "Lessons Learned",
+      "target": "Infographic prompts = visual wireframe instructions, NOT article text."
+    },
+    {
+      "relation": "contains",
+      "source": "System Floors Audit (April 2026)",
+      "target": "Core finding:"
+    },
+    {
+      "relation": "contains",
+      "source": "System Floors Audit (April 2026)",
+      "target": "Reforms implemented this session:"
+    },
+    {
+      "relation": "contains",
+      "source": "System Floors Audit (April 2026)",
+      "target": "Heartbeats:"
+    },
+    {
+      "relation": "contains",
+      "source": "System Floors Audit (April 2026)",
+      "target": "Quality Gates:"
+    },
+    {
+      "relation": "contains",
+      "source": "System Floors Audit (April 2026)",
+      "target": "Active Tasks:"
+    },
+    {
+      "relation": "contains",
+      "source": "System Floors Audit (April 2026)",
+      "target": "MEMORY.md Source Citations:"
+    },
+    {
+      "relation": "contains",
+      "source": "System Floors Audit (April 2026)",
+      "target": "Forced-Write Hook:"
+    },
+    {
+      "relation": "contains",
+      "source": "System Floors Audit (April 2026)",
+      "target": "Memory plugin coverage (as of 2026-04-20):"
+    },
+    {
+      "relation": "contains",
+      "source": "System Floors Audit (April 2026)",
+      "target": "Still pending (medium priority):"
+    },
+    {
+      "relation": "contains",
+      "source": "System Floors Audit (April 2026)",
+      "target": "Old hooks status:"
+    }
+  ]
+}

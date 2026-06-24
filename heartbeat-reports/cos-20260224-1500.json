@@ -1,0 +1,15 @@
+{
+  "agent": "CoS",
+  "timestamp": "2026-02-24T21:00:00Z",
+  "status": "ok",
+  "reports_collected": 1,
+  "findings": {
+    "memory_flush": "completed",
+    "vector_db": "11 chunks, 78 nodes, 67 edges",
+    "nomadix": "ok (file report 14:40)",
+    "aiwithjai": "timed out (240s, consecutiveErrors: 1)",
+    "muse": "no report (next run ~15:13)",
+    "stalled_tasks": ["model routing (6d)", "AEO execution (6d)", "email list (blocked)"],
+    "teyoapa_pregnancy_alerts": "failing - Invalid Recipient(s)"
+  }
+}

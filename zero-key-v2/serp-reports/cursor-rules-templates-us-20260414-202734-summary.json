@@ -1,0 +1,43 @@
+{
+  "seed_keyword": "cursor rules templates",
+  "geo": "us",
+  "location": null,
+  "timestamp": "20260414-202734",
+  "num_competitor_urls": 9,
+  "competitor_urls": [
+    "https://github.com/PatrickJS/awesome-cursorrules",
+    "https://cursor.com/docs/rules",
+    "https://cursor.directory/",
+    "https://cursorrules.org/en/",
+    "https://www.reddit.com/r/cursor/comments/1igj1h1/comprehensive_cursorrules_template/",
+    "https://medium.com/@aashari/getting-better-results-from-cursor-ai-with-simple-rules-cbc87346ad88",
+    "https://dotcursorrules.com/",
+    "https://www.youtube.com/watch?v=sxqq9Eql6Cc",
+    "https://www.sitepoint.com/cursor-rules-advanced-pattern-configuration-guide/"
+  ],
+  "people_also_ask": [],
+  "related_searches": [
+    "Free cursor rules templates",
+    "Cursor rules templates github",
+    "Cursor rules GitHub",
+    "Cursor rules templates download",
+    "Cursor rules best practices",
+    "Cursor User rules",
+    "Best rules for Cursor AI",
+    "Cursor rules generator"
+  ],
+  "trends_summary": null,
+  "files": {
+    "urls": "/Users/clawdbot/clawd/zero-key-v2/serp-reports/cursor-rules-templates-us-20260414-202734-urls.json",
+    "trends": null,
+    "summary": "/Users/clawdbot/clawd/zero-key-v2/serp-reports/cursor-rules-templates-us-20260414-202734-summary.json"
+  },
+  "nlm_notebook_name": "SEO Analysis: cursor rules templates",
+  "nlm_queries": [
+    "/Users/clawdbot/clawd/skills/google-trends/queries/01-competitor-baseline.md",
+    "/Users/clawdbot/clawd/skills/google-trends/queries/02-content-gaps.md",
+    "/Users/clawdbot/clawd/skills/google-trends/queries/03-serp-patterns.md",
+    "/Users/clawdbot/clawd/skills/google-trends/queries/04-article-blueprint.md",
+    "/Users/clawdbot/clawd/skills/google-trends/queries/05-aeo-optimization.md"
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "platform": "discord",
+  "version": "1.0.0",
+  "description": "Agent-to-channel routing for Discord. One channel per agent role.",
+  "guild_id": "YOUR_GUILD_ID",
+  "routing": [
+    {
+      "agent_id": "support-agent",
+      "channel_name": "ai-support",
+      "channel_id": "CHANNEL_ID_SUPPORT",
+      "permissions": ["read_messages", "send_messages", "embed_links", "attach_files"],
+      "thread_mode": true,
+      "description": "Customer support triage and resolution"
+    },
+    {
+      "agent_id": "lead-qualifier",
+      "channel_name": "ai-leads",
+      "channel_id": "CHANNEL_ID_LEADS",
+      "permissions": ["read_messages", "send_messages", "embed_links"],
+      "thread_mode": true,
+      "description": "Inbound lead scoring and enrichment"
+    },
+    {
+      "agent_id": "research-analyst",
+      "channel_name": "ai-research",
+      "channel_id": "CHANNEL_ID_RESEARCH",
+      "permissions": ["read_messages", "send_messages", "embed_links", "attach_files"],
+      "thread_mode": true,
+      "description": "Research briefs and decision support"
+    },
+    {
+      "agent_id": "data-entry",
+      "channel_name": "ai-data-entry",
+      "channel_id": "CHANNEL_ID_DATA_ENTRY",
+      "permissions": ["read_messages", "send_messages", "embed_links", "attach_files"],
+      "thread_mode": false,
+      "description": "Automated data extraction and loading"
+    }
+  ],
+  "shared_channels": [
+    {
+      "channel_name": "ai-ops",
+      "channel_id": "CHANNEL_ID_OPS",
+      "purpose": "System alerts, health checks, deployment notifications"
+    }
+  ],
+  "role_requirements": {
+    "bot_role": "Kimaki",
+    "user_permissions": ["Administrator", "Manage Server", "Kimaki role"]
+  }
+}

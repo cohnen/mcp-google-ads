@@ -1,0 +1,2916 @@
+{
+  "last_updated": "2026-04-24T06:59:22.611202",
+  "total_leads": 76,
+  "stats": {
+    "high_priority": 34,
+    "medium_priority": 32,
+    "low_priority": 10
+  },
+  "leads": [
+    {
+      "name": "David Soltwedel",
+      "email": "",
+      "company": "",
+      "bigin_contact_id": "",
+      "lead_quality_score": 80,
+      "priority_tier": "HIGH",
+      "budget_expectation": "$10k-$25k for a 1-2 tent starter project. This allows for the purchase of the tents and any necessary site prep or furnishing.",
+      "tent_recommendations": "1-2 starter tents. Recommend the Pentagome (10.7m\u00b2) for the lowest entry cost, or the Hexagome (16m\u00b2) / Makto (16m\u00b2) for a slightly larger, more premium guest experience.",
+      "next_steps": [
+        "Send a curated portfolio featuring small-scale operators.",
+        "Provide a simple ROI calculator to model potential nightly rates and payback period.",
+        "Schedule a brief call to discuss their property and vision."
+      ],
+      "status": "NEW",
+      "last_contact_date": null,
+      "notes": "",
+      "enriched": true,
+      "enrichment_sources": [
+        "https://www.instagram.com/p/DLXfhdLA9vM/",
+        "https://www.instagram.com/p/DSD2FZQgZ5r/",
+        "https://www.facebook.com/groups/343577827979/posts/10163669680817980/"
+      ],
+      "enrichment_timestamp": "2026-04-24",
+      "role": "",
+      "website": "https://www.instagram.com/p/DLXfhdLA9vM/",
+      "linkedin": "",
+      "signal_analysis": {
+        "budget_signal": 0,
+        "timeline_signal": 25,
+        "engagement_signal": 20,
+        "specificity_signal": 20,
+        "total_signal": 65,
+        "signal_indicators": [
+          "High engagement urgency",
+          "Specific model requirements",
+          "High quality score",
+          "Already enriched"
+        ],
+        "recommended_action": "Medium priority - targeted follow-up within week"
+      }
+    },
+    {
+      "name": "Aaron Chan",
+      "email": "",
+      "company": "",
+      "bigin_contact_id": "",
+      "lead_quality_score": 75,
+      "priority_tier": "HIGH",
+      "budget_expectation": "$80k-$120k for 4-6 large Megagome tents to expand resort capacity",
+      "tent_recommendations": "4-6 Megagome (70m\u00b2) tents for premium resort accommodations, $80k-$120k total investment",
+      "next_steps": [
+        "Send resort case studies",
+        "Provide ROI calculator",
+        "Schedule site assessment call"
+      ],
+      "status": "NEW",
+      "last_contact_date": null,
+      "notes": "",
+      "enriched": true,
+      "enrichment_sources": [
+        "https://www.instagram.com/p/DGZdWNeNpUD/",
+        "https://www.instagram.com/p/CZX1tLcMq8-/",
+        "https://ca.linkedin.com/in/aaron-chan-56005526b"
+      ],
+      "enrichment_timestamp": "2026-04-24",
+      "role": "",
+      "website": "https://www.instagram.com/p/DGZdWNeNpUD/",
+      "linkedin": "https://ca.linkedin.com/in/aaron-chan-56005526b",
+      "signal_analysis": {
+        "budget_signal": 0,
+        "timeline_signal": 15,
+        "engagement_signal": 15,
+        "specificity_signal": 10,
+        "total_signal": 40,
+        "signal_indicators": [
+          "Medium engagement urgency",
+          "Some model specificity",
+          "Good quality score",
+          "Already enriched"
+        ],
+        "recommended_action": "Low priority - nurture sequence"
+      }
+    },
+    {
+      "name": "Andrew Kiefer",
+      "email": "",
+      "company": "",
+      "bigin_contact_id": "",
+      "lead_quality_score": 75,
+      "priority_tier": "HIGH",
+      "budget_expectation": "$80k-$120k for 4-6 large Megagome tents to expand resort capacity",
+      "tent_recommendations": "4-6 Megagome (70m\u00b2) tents for premium resort accommodations, $80k-$120k total investment",
+      "next_steps": [
+        "Send resort case studies",
+        "Provide ROI calculator",
+        "Schedule site assessment call"
+      ],
+      "status": "NEW",
+      "last_contact_date": null,
+      "notes": "",
+      "enriched": true,
+      "enrichment_sources": [
+        "https://www.facebook.com/groups/monopolygocards/posts/1817377812322961/",
+        "https://www.facebook.com/groups/SapulpaOKBuySaleTradeGive/posts/34099526356357899/",
+        "https://booking.page/cn/search/?page=5599&service=833"
+      ],
+      "enrichment_timestamp": "2026-04-24",
+      "role": "",
+      "website": "https://www.facebook.com/groups/monopolygocards/posts/1817377812322961/",
+      "linkedin": "",
+      "signal_analysis": {
+        "budget_signal": 0,
+        "timeline_signal": 15,
+        "engagement_signal": 15,
+        "specificity_signal": 10,
+        "total_signal": 40,
+        "signal_indicators": [
+          "Medium engagement urgency",
+          "Some model specificity",
+          "Good quality score",
+          "Already enriched"
+        ],
+        "recommended_action": "Low priority - nurture sequence"
+      }
+    },
+    {
+      "name": "April Wilbur",
+      "email": "",
+      "company": "",
+      "bigin_contact_id": "",
+      "lead_quality_score": 75,
+      "priority_tier": "HIGH",
+      "budget_expectation": "$80k-$120k for 4-6 large Megagome tents to expand resort capacity",
+      "tent_recommendations": "4-6 Megagome (70m\u00b2) tents for premium resort accommodations, $80k-$120k total investment",
+      "next_steps": [
+        "Send resort case studies",
+        "Provide ROI calculator",
+        "Schedule site assessment call"
+      ],
+      "status": "NEW",
+      "last_contact_date": null,
+      "notes": "",
+      "enriched": true,
+      "enrichment_sources": [
+        "https://www.facebook.com/EveningExpressAberdeen/posts/meanwhile-a-supermarket-on-the-citys-king-street-is-poised-to-relocate-to-a-larg/918948090466183/",
+        "https://www.facebook.com/thecourieruk/posts/construction-of-the-supermarket-at-the-old-king-malcolm-hotel-is-set-to-begin-ne/1552901586845181/",
+        "https://www.facebook.com/groups/175488596713952/posts/1419841565611976/"
+      ],
+      "enrichment_timestamp": "2026-04-24",
+      "role": "",
+      "website": "https://www.facebook.com/EveningExpressAberdeen/posts/meanwhile-a-supermarket-on-the-citys-king-street-is-poised-to-relocate-to-a-larg/918948090466183/",
+      "linkedin": "",
+      "signal_analysis": {
+        "budget_signal": 0,
+        "timeline_signal": 15,
+        "engagement_signal": 15,
+        "specificity_signal": 10,
+        "total_signal": 40,
+        "signal_indicators": [
+          "Medium engagement urgency",
+          "Some model specificity",
+          "Good quality score",
+          "Already enriched"
+        ],
+        "recommended_action": "Low priority - nurture sequence"
+      }
+    },
+    {
+      "name": "Ashley Fredrickson",
+      "email": "",
+      "company": "",
+      "bigin_contact_id": "",
+      "lead_quality_score": 75,
+      "priority_tier": "HIGH",
+      "budget_expectation": "$80k-$120k for 4-6 large Megagome tents to expand resort capacity",
+      "tent_recommendations": "4-6 Megagome (70m\u00b2) tents for premium resort accommodations, $80k-$120k total investment",
+      "next_steps": [
+        "Send resort case studies",
+        "Provide ROI calculator",
+        "Schedule site assessment call"
+      ],
+      "status": "NEW",
+      "last_contact_date": null,
+      "notes": "",
+      "enriched": true,
+      "enrichment_sources": [
+        "https://www.linkedin.com/posts/hipcamp_hipcamp-hipcampteam-weloveglamping-activity-7379608716482064384-rhVB",
+        "https://www.linkedin.com/posts/pacific-yurts_we-will-be-at-the-glamping-show-americas-activity-7363280967202979842-7L5I",
+        "https://www.linkedin.com/posts/keva-niver-37bbb994_introducing-retrofolk-camps-an-all-inclusive-activity-7289072072171896832-KA-A"
+      ],
+      "enrichment_timestamp": "2026-04-24",
+      "role": "",
+      "website": "",
+      "linkedin": "https://www.linkedin.com/posts/hipcamp_hipcamp-hipcampteam-weloveglamping-activity-7379608716482064384-rhVB",
+      "signal_analysis": {
+        "budget_signal": 0,
+        "timeline_signal": 15,
+        "engagement_signal": 15,
+        "specificity_signal": 10,
+        "total_signal": 40,
+        "signal_indicators": [
+          "Medium engagement urgency",
+          "Some model specificity",
+          "Good quality score",
+          "Already enriched"
+        ],
+        "recommended_action": "Low priority - nurture sequence"
+      }
+    },
+    {
+      "name": "Barry Mantooth",
+      "email": "",
+      "company": "",
+      "bigin_contact_id": "",
+      "lead_quality_score": 75,
+      "priority_tier": "HIGH",
+      "budget_expectation": "$80k-$120k for 4-6 large Megagome tents to expand resort capacity",
+      "tent_recommendations": "4-6 Megagome (70m\u00b2) tents for premium resort accommodations, $80k-$120k total investment",
+      "next_steps": [
+        "Send resort case studies",
+        "Provide ROI calculator",
+        "Schedule site assessment call"
+      ],
+      "status": "NEW",
+      "last_contact_date": null,
+      "notes": "",
+      "enriched": true,
+      "enrichment_sources": [
+        "https://www.linkedin.com/in/barry-mantooth-1121b112",
+        "https://www.linkedin.com/in/barry-mantooth-1121b112"
+      ],
+      "enrichment_timestamp": "2026-04-24",
+      "role": "",
+      "website": "",
+      "linkedin": "https://www.linkedin.com/in/barry-mantooth-1121b112",
+      "signal_analysis": {
+        "budget_signal": 0,
+        "timeline_signal": 15,
+        "engagement_signal": 15,
+        "specificity_signal": 10,
+        "total_signal": 40,
+        "signal_indicators": [
+          "Medium engagement urgency",
+          "Some model specificity",
+          "Good quality score",
+          "Already enriched"
+        ],
+        "recommended_action": "Low priority - nurture sequence"
+      }
+    },
+    {
+      "name": "Ben Waymire",
+      "email": "",
+      "company": "",
+      "bigin_contact_id": "",
+      "lead_quality_score": 75,
+      "priority_tier": "HIGH",
+      "budget_expectation": "$80k-$120k for 4-6 large Megagome tents to expand resort capacity",
+      "tent_recommendations": "4-6 Megagome (70m\u00b2) tents for premium resort accommodations, $80k-$120k total investment",
+      "next_steps": [
+        "Send resort case studies",
+        "Provide ROI calculator",
+        "Schedule site assessment call"
+      ],
+      "status": "NEW",
+      "last_contact_date": null,
+      "notes": "",
+      "enriched": true,
+      "enrichment_sources": [
+        "https://www.linkedin.com/posts/benjaminwaymire_still-high-from-the-creativity-energy-and-activity-7379898157972967424-matN",
+        "https://www.linkedin.com/posts/stewartcr2003_i-am-so-grateful-to-have-met-a-group-of-welcoming-activity-7381076572197416961-7uOv",
+        "https://www.facebook.com/groups/esinfo/posts/1662724195165976/"
+      ],
+      "enrichment_timestamp": "2026-04-24",
+      "role": "",
+      "website": "https://www.facebook.com/groups/esinfo/posts/1662724195165976/",
+      "linkedin": "https://www.linkedin.com/posts/benjaminwaymire_still-high-from-the-creativity-energy-and-activity-7379898157972967424-matN",
+      "signal_analysis": {
+        "budget_signal": 0,
+        "timeline_signal": 15,
+        "engagement_signal": 15,
+        "specificity_signal": 10,
+        "total_signal": 40,
+        "signal_indicators": [
+          "Medium engagement urgency",
+          "Some model specificity",
+          "Good quality score",
+          "Already enriched"
+        ],
+        "recommended_action": "Low priority - nurture sequence"
+      }
+    },
+    {
+      "name": "Bill Martin",
+      "email": "",
+      "company": "",
+      "bigin_contact_id": "",
+      "lead_quality_score": 75,
+      "priority_tier": "HIGH",
+      "budget_expectation": "$80k-$120k for 4-6 large Megagome tents to expand resort capacity",
+      "tent_recommendations": "4-6 Megagome (70m\u00b2) tents for premium resort accommodations, $80k-$120k total investment",
+      "next_steps": [
+        "Send resort case studies",
+        "Provide ROI calculator",
+        "Schedule site assessment call"
+      ],
+      "status": "NEW",
+      "last_contact_date": null,
+      "notes": "",
+      "enriched": true,
+      "enrichment_sources": [
+        "https://no.pinterest.com/pin/189291991355035148/",
+        "https://www.instagram.com/p/DM9l3KluLqu/",
+        "https://m.facebook.com/61574900702303/photos/122132475134830023/"
+      ],
+      "enrichment_timestamp": "2026-04-24",
+      "role": "",
+      "website": "https://www.instagram.com/p/DM9l3KluLqu/",
+      "linkedin": "",
+      "signal_analysis": {
+        "budget_signal": 0,
+        "timeline_signal": 15,
+        "engagement_signal": 15,
+        "specificity_signal": 10,
+        "total_signal": 40,
+        "signal_indicators": [
+          "Medium engagement urgency",
+          "Some model specificity",
+          "Good quality score",
+          "Already enriched"
+        ],
+        "recommended_action": "Low priority - nurture sequence"
+      }
+    },
+    {
+      "name": "Camilo Giraldo",
+      "email": "",
+      "company": "",
+      "bigin_contact_id": "",
+      "lead_quality_score": 75,
+      "priority_tier": "HIGH",
+      "budget_expectation": "$80k-$120k for 4-6 large Megagome tents to expand resort capacity",
+      "tent_recommendations": "4-6 Megagome (70m\u00b2) tents for premium resort accommodations, $80k-$120k total investment",
+      "next_steps": [
+        "Send resort case studies",
+        "Provide ROI calculator",
+        "Schedule site assessment call"
+      ],
+      "status": "NEW",
+      "last_contact_date": null,
+      "notes": "",
+      "enriched": true,
+      "enrichment_sources": [
+        "https://www.facebook.com/groups/weloveworkamping/posts/24616555154666249/",
+        "https://www.facebook.com/lovefloridaforever/posts/this-luxe-glamping-getaway-in-florida-has-horseback-riding-and-rodeos-/1252586506981821/",
+        "https://www.instagram.com/coachcamifit_/"
+      ],
+      "enrichment_timestamp": "2026-04-24",
+      "role": "",
+      "website": "https://www.facebook.com/groups/weloveworkamping/posts/24616555154666249/",
+      "linkedin": "",
+      "signal_analysis": {
+        "budget_signal": 0,
+        "timeline_signal": 15,
+        "engagement_signal": 15,
+        "specificity_signal": 10,
+        "total_signal": 40,
+        "signal_indicators": [
+          "Medium engagement urgency",
+          "Some model specificity",
+          "Good quality score",
+          "Already enriched"
+        ],
+        "recommended_action": "Low priority - nurture sequence"
+      }
+    },
+    {
+      "name": "Cindy Heer",
+      "email": "",
+      "company": "",
+      "bigin_contact_id": "",
+      "lead_quality_score": 75,
+      "priority_tier": "HIGH",
+      "budget_expectation": "$80k-$120k for 4-6 large Megagome tents to expand resort capacity",
+      "tent_recommendations": "4-6 Megagome (70m\u00b2) tents for premium resort accommodations, $80k-$120k total investment",
+      "next_steps": [
+        "Send resort case studies",
+        "Provide ROI calculator",
+        "Schedule site assessment call"
+      ],
+      "status": "NEW",
+      "last_contact_date": null,
+      "notes": "",
+      "enriched": true,
+      "enrichment_sources": [
+        "https://www.facebook.com/groups/996850055183166/posts/1458389992362501/",
+        "https://www.facebook.com/groups/354663647475715/posts/699676332974443/",
+        "https://www.facebook.com/bayleysresort/posts/looking-for-the-perfect-place-to-host-your-next-event-look-no-further-bayleys-ca/1385219543636288/"
+      ],
+      "enrichment_timestamp": "2026-04-24",
+      "role": "",
+      "website": "https://www.facebook.com/groups/996850055183166/posts/1458389992362501/",
+      "linkedin": "",
+      "signal_analysis": {
+        "budget_signal": 0,
+        "timeline_signal": 15,
+        "engagement_signal": 15,
+        "specificity_signal": 10,
+        "total_signal": 40,
+        "signal_indicators": [
+          "Medium engagement urgency",
+          "Some model specificity",
+          "Good quality score",
+          "Already enriched"
+        ],
+        "recommended_action": "Low priority - nurture sequence"
+      }
+    },
+    {
+      "name": "DAVID DORN",
+      "email": "",
+      "company": "",
+      "bigin_contact_id": "",
+      "lead_quality_score": 75,
+      "priority_tier": "HIGH",
+      "budget_expectation": "$80k-$120k for 4-6 large Megagome tents to expand resort capacity",
+      "tent_recommendations": "4-6 Megagome (70m\u00b2) tents for premium resort accommodations, $80k-$120k total investment",
+      "next_steps": [
+        "Send resort case studies",
+        "Provide ROI calculator",
+        "Schedule site assessment call"
+      ],
+      "status": "NEW",
+      "last_contact_date": null,
+      "notes": "",
+      "enriched": true,
+      "enrichment_sources": [
+        "https://www.instagram.com/daviddorn13/reels/",
+        "https://www.phoenixmag.com/2021/05/01/13-southwest-escapes/",
+        "https://www.instagram.com/daviddorn13/?__d=1%E5%90%89%E6%9E%97%E8%BE%BD%E6%BA%90%E9%9D%9E%E5%B8%B8%E4%B8%8D%E9%94%99%E7%9A%84%E4%B8%89%E9%99%AA%E5%87%BA%E5%B7%AE%E9%99%AA%E6%B8%B8%3F%2B-%2B%E8%BE%BD%E6%BA%90%E4%B8%89%E9%99%AA.%E2%9C%94%EF%B8%8Fbaoyang.shop"
+      ],
+      "enrichment_timestamp": "2026-04-24",
+      "role": "",
+      "website": "https://www.instagram.com/daviddorn13/reels/",
+      "linkedin": "",
+      "signal_analysis": {
+        "budget_signal": 0,
+        "timeline_signal": 15,
+        "engagement_signal": 15,
+        "specificity_signal": 10,
+        "total_signal": 40,
+        "signal_indicators": [
+          "Medium engagement urgency",
+          "Some model specificity",
+          "Good quality score",
+          "Already enriched"
+        ],
+        "recommended_action": "Low priority - nurture sequence"
+      }
+    },
+    {
+      "name": "GILSON STOEBERL",
+      "email": "",
+      "company": "",
+      "bigin_contact_id": "",
+      "lead_quality_score": 75,
+      "priority_tier": "HIGH",
+      "budget_expectation": "$80k-$120k for 4-6 large Megagome tents to expand resort capacity",
+      "tent_recommendations": "4-6 Megagome (70m\u00b2) tents for premium resort accommodations, $80k-$120k total investment",
+      "next_steps": [
+        "Send resort case studies",
+        "Provide ROI calculator",
+        "Schedule site assessment call"
+      ],
+      "status": "NEW",
+      "last_contact_date": null,
+      "notes": "",
+      "enriched": true,
+      "enrichment_sources": [
+        "https://www.glampingbusinessconnections.com/rio-negrinho/general/gilson-stoeberl",
+        "https://www.glampingbusinessconnections.com/rio-negrinho/general/gilson-stoeberl/writeareview"
+      ],
+      "enrichment_timestamp": "2026-04-24",
+      "role": "",
+      "website": "",
+      "linkedin": "",
+      "signal_analysis": {
+        "budget_signal": 0,
+        "timeline_signal": 15,
+        "engagement_signal": 15,
+        "specificity_signal": 10,
+        "total_signal": 40,
+        "signal_indicators": [
+          "Medium engagement urgency",
+          "Some model specificity",
+          "Good quality score",
+          "Already enriched"
+        ],
+        "recommended_action": "Low priority - nurture sequence"
+      }
+    },
+    {
+      "name": "Hubert Burns",
+      "email": "",
+      "company": "",
+      "bigin_contact_id": "",
+      "lead_quality_score": 75,
+      "priority_tier": "HIGH",
+      "budget_expectation": "$80k-$120k for 4-6 large Megagome tents to expand resort capacity",
+      "tent_recommendations": "4-6 Megagome (70m\u00b2) tents for premium resort accommodations, $80k-$120k total investment",
+      "next_steps": [
+        "Send resort case studies",
+        "Provide ROI calculator",
+        "Schedule site assessment call"
+      ],
+      "status": "NEW",
+      "last_contact_date": null,
+      "notes": "",
+      "enriched": true,
+      "enrichment_sources": [
+        "https://www.facebook.com/61583837631742/videos/wednesday-nights-at-boogalouatl-been-popping-lately%EF%B8%8F-crab-legs-all-night-4pm-1am/954587700571034/",
+        "https://www.facebook.com/61583837631742/videos/saturday-brunch-hits-different-at-boogalouatl-brunch-day-party-1130am-5pm-brunch/1959740134965520/",
+        "https://www.facebook.com/61583837631742/videos/feb-6th-official-after-partyfor-112-total-case-%EF%B8%8F-boogalouatl-wtfridays-at-boogal/1673077840342627/"
+      ],
+      "enrichment_timestamp": "2026-04-24",
+      "role": "",
+      "website": "https://www.facebook.com/61583837631742/videos/wednesday-nights-at-boogalouatl-been-popping-lately%EF%B8%8F-crab-legs-all-night-4pm-1am/954587700571034/",
+      "linkedin": "",
+      "signal_analysis": {
+        "budget_signal": 0,
+        "timeline_signal": 15,
+        "engagement_signal": 15,
+        "specificity_signal": 10,
+        "total_signal": 40,
+        "signal_indicators": [
+          "Medium engagement urgency",
+          "Some model specificity",
+          "Good quality score",
+          "Already enriched"
+        ],
+        "recommended_action": "Low priority - nurture sequence"
+      }
+    },
+    {
+      "name": "James Ingalsbe",
+      "email": "",
+      "company": "",
+      "bigin_contact_id": "",
+      "lead_quality_score": 75,
+      "priority_tier": "HIGH",
+      "budget_expectation": "$80k-$120k for 4-6 large Megagome tents to expand resort capacity",
+      "tent_recommendations": "4-6 Megagome (70m\u00b2) tents for premium resort accommodations, $80k-$120k total investment",
+      "next_steps": [
+        "Send resort case studies",
+        "Provide ROI calculator",
+        "Schedule site assessment call"
+      ],
+      "status": "NEW",
+      "last_contact_date": null,
+      "notes": "",
+      "enriched": true,
+      "enrichment_sources": [
+        "https://gowildish.com/",
+        "https://gowildish.com/author/jingalsbe/",
+        "https://gowildish.com/our-offerings/"
+      ],
+      "enrichment_timestamp": "2026-04-24",
+      "role": "",
+      "website": "",
+      "linkedin": "",
+      "signal_analysis": {
+        "budget_signal": 0,
+        "timeline_signal": 15,
+        "engagement_signal": 15,
+        "specificity_signal": 10,
+        "total_signal": 40,
+        "signal_indicators": [
+          "Medium engagement urgency",
+          "Some model specificity",
+          "Good quality score",
+          "Already enriched"
+        ],
+        "recommended_action": "Low priority - nurture sequence"
+      }
+    },
+    {
+      "name": "Jeff Rabith",
+      "email": "",
+      "company": "",
+      "bigin_contact_id": "",
+      "lead_quality_score": 75,
+      "priority_tier": "HIGH",
+      "budget_expectation": "$80k-$120k for 4-6 large Megagome tents to expand resort capacity",
+      "tent_recommendations": "4-6 Megagome (70m\u00b2) tents for premium resort accommodations, $80k-$120k total investment",
+      "next_steps": [
+        "Send resort case studies",
+        "Provide ROI calculator",
+        "Schedule site assessment call"
+      ],
+      "status": "NEW",
+      "last_contact_date": null,
+      "notes": "",
+      "enriched": true,
+      "enrichment_sources": [
+        "https://www.linkedin.com/in/jeffrabith",
+        "https://www.linkedin.com/in/jeffrabith"
+      ],
+      "enrichment_timestamp": "2026-04-24",
+      "role": "",
+      "website": "",
+      "linkedin": "https://www.linkedin.com/in/jeffrabith",
+      "signal_analysis": {
+        "budget_signal": 0,
+        "timeline_signal": 15,
+        "engagement_signal": 15,
+        "specificity_signal": 10,
+        "total_signal": 40,
+        "signal_indicators": [
+          "Medium engagement urgency",
+          "Some model specificity",
+          "Good quality score",
+          "Already enriched"
+        ],
+        "recommended_action": "Low priority - nurture sequence"
+      }
+    },
+    {
+      "name": "Kimberley Watson",
+      "email": "",
+      "company": "",
+      "bigin_contact_id": "",
+      "lead_quality_score": 75,
+      "priority_tier": "HIGH",
+      "budget_expectation": "$80k-$120k for 4-6 large Megagome tents to expand resort capacity",
+      "tent_recommendations": "4-6 Megagome (70m\u00b2) tents for premium resort accommodations, $80k-$120k total investment",
+      "next_steps": [
+        "Send resort case studies",
+        "Provide ROI calculator",
+        "Schedule site assessment call"
+      ],
+      "status": "NEW",
+      "last_contact_date": null,
+      "notes": "",
+      "enriched": true,
+      "enrichment_sources": [
+        "https://www.facebook.com/groups/tentboxcommunity/posts/2236011063513850/",
+        "https://www.facebook.com/groups/2506058002780001/posts/24690758607216623/",
+        "https://www.facebook.com/theshoecloset.tt/posts/the-season-for-sparkles-arent-over-just-yet-starting-from-250-290-sizes-4-1011-a/617623017495637/"
+      ],
+      "enrichment_timestamp": "2026-04-24",
+      "role": "",
+      "website": "https://www.facebook.com/groups/tentboxcommunity/posts/2236011063513850/",
+      "linkedin": "",
+      "signal_analysis": {
+        "budget_signal": 0,
+        "timeline_signal": 15,
+        "engagement_signal": 15,
+        "specificity_signal": 10,
+        "total_signal": 40,
+        "signal_indicators": [
+          "Medium engagement urgency",
+          "Some model specificity",
+          "Good quality score",
+          "Already enriched"
+        ],
+        "recommended_action": "Low priority - nurture sequence"
+      }
+    },
+    {
+      "name": "Kristin Arrow",
+      "email": "",
+      "company": "",
+      "bigin_contact_id": "",
+      "lead_quality_score": 75,
+      "priority_tier": "HIGH",
+      "budget_expectation": "$80k-$120k for 4-6 large Megagome tents to expand resort capacity",
+      "tent_recommendations": "4-6 Megagome (70m\u00b2) tents for premium resort accommodations, $80k-$120k total investment",
+      "next_steps": [
+        "Send resort case studies",
+        "Provide ROI calculator",
+        "Schedule site assessment call"
+      ],
+      "status": "NEW",
+      "last_contact_date": null,
+      "notes": "",
+      "enriched": true,
+      "enrichment_sources": [
+        "https://www.imdb.com/title/tt2598580/fullcredits/",
+        "https://www.facebook.com/groups/1500586980230189/posts/4266297856992407/",
+        "https://www.facebook.com/ImaSurvivorSanctuary/posts/update-on-sadie-and-much-more/1011957724300584/"
+      ],
+      "enrichment_timestamp": "2026-04-24",
+      "role": "",
+      "website": "https://www.facebook.com/groups/1500586980230189/posts/4266297856992407/",
+      "linkedin": "",
+      "signal_analysis": {
+        "budget_signal": 0,
+        "timeline_signal": 15,
+        "engagement_signal": 15,
+        "specificity_signal": 10,
+        "total_signal": 40,
+        "signal_indicators": [
+          "Medium engagement urgency",
+          "Some model specificity",
+          "Good quality score",
+          "Already enriched"
+        ],
+        "recommended_action": "Low priority - nurture sequence"
+      }
+    },
+    {
+      "name": "Laura Sink",
+      "email": "",
+      "company": "",
+      "bigin_contact_id": "",
+      "lead_quality_score": 75,
+      "priority_tier": "HIGH",
+      "budget_expectation": "$80k-$120k for 4-6 large Megagome tents to expand resort capacity",
+      "tent_recommendations": "4-6 Megagome (70m\u00b2) tents for premium resort accommodations, $80k-$120k total investment",
+      "next_steps": [
+        "Send resort case studies",
+        "Provide ROI calculator",
+        "Schedule site assessment call"
+      ],
+      "status": "NEW",
+      "last_contact_date": null,
+      "notes": "",
+      "enriched": true,
+      "enrichment_sources": [
+        "https://www.gatherwild.com/about",
+        "https://www.instagram.com/laura_sink/",
+        "https://escapebrooklyn.com/gatherwild-ranch-germantown-ny/"
+      ],
+      "enrichment_timestamp": "2026-04-24",
+      "role": "",
+      "website": "https://www.instagram.com/laura_sink/",
+      "linkedin": "",
+      "signal_analysis": {
+        "budget_signal": 0,
+        "timeline_signal": 15,
+        "engagement_signal": 15,
+        "specificity_signal": 10,
+        "total_signal": 40,
+        "signal_indicators": [
+          "Medium engagement urgency",
+          "Some model specificity",
+          "Good quality score",
+          "Already enriched"
+        ],
+        "recommended_action": "Low priority - nurture sequence"
+      }
+    },
+    {
+      "name": "Luke Marran",
+      "email": "",
+      "company": "",
+      "bigin_contact_id": "",
+      "lead_quality_score": 75,
+      "priority_tier": "HIGH",
+      "budget_expectation": "$80k-$120k for 4-6 large Megagome tents to expand resort capacity",
+      "tent_recommendations": "4-6 Megagome (70m\u00b2) tents for premium resort accommodations, $80k-$120k total investment",
+      "next_steps": [
+        "Send resort case studies",
+        "Provide ROI calculator",
+        "Schedule site assessment call"
+      ],
+      "status": "NEW",
+      "last_contact_date": null,
+      "notes": "",
+      "enriched": true,
+      "enrichment_sources": [
+        "https://sageoutdooradvisory.com/our-team/"
+      ],
+      "enrichment_timestamp": "2026-04-24",
+      "role": "",
+      "website": "",
+      "linkedin": "",
+      "signal_analysis": {
+        "budget_signal": 0,
+        "timeline_signal": 15,
+        "engagement_signal": 15,
+        "specificity_signal": 10,
+        "total_signal": 40,
+        "signal_indicators": [
+          "Medium engagement urgency",
+          "Some model specificity",
+          "Good quality score",
+          "Already enriched"
+        ],
+        "recommended_action": "Low priority - nurture sequence"
+      }
+    },
+    {
+      "name": "Mackenzie McGrath",
+      "email": "",
+      "company": "",
+      "bigin_contact_id": "",
+      "lead_quality_score": 75,
+      "priority_tier": "HIGH",
+      "budget_expectation": "$80k-$120k for 4-6 large Megagome tents to expand resort capacity",
+      "tent_recommendations": "4-6 Megagome (70m\u00b2) tents for premium resort accommodations, $80k-$120k total investment",
+      "next_steps": [
+        "Send resort case studies",
+        "Provide ROI calculator",
+        "Schedule site assessment call"
+      ],
+      "status": "NEW",
+      "last_contact_date": null,
+      "notes": "",
+      "enriched": true,
+      "enrichment_sources": [
+        "https://www.instagram.com/p/DW5lcbWkXI1/",
+        "https://emformarvelous.com/the-meaning-of-susannas-name/",
+        "https://www.instagram.com/p/DKJRD0DP2Hl/"
+      ],
+      "enrichment_timestamp": "2026-04-24",
+      "role": "",
+      "website": "https://www.instagram.com/p/DW5lcbWkXI1/",
+      "linkedin": "",
+      "signal_analysis": {
+        "budget_signal": 0,
+        "timeline_signal": 15,
+        "engagement_signal": 15,
+        "specificity_signal": 10,
+        "total_signal": 40,
+        "signal_indicators": [
+          "Medium engagement urgency",
+          "Some model specificity",
+          "Good quality score",
+          "Already enriched"
+        ],
+        "recommended_action": "Low priority - nurture sequence"
+      }
+    },
+    {
+      "name": "Malia Schultheis",
+      "email": "",
+      "company": "",
+      "bigin_contact_id": "",
+      "lead_quality_score": 75,
+      "priority_tier": "HIGH",
+      "budget_expectation": "$80k-$120k for 4-6 large Megagome tents to expand resort capacity",
+      "tent_recommendations": "4-6 Megagome (70m\u00b2) tents for premium resort accommodations, $80k-$120k total investment",
+      "next_steps": [
+        "Send resort case studies",
+        "Provide ROI calculator",
+        "Schedule site assessment call"
+      ],
+      "status": "NEW",
+      "last_contact_date": null,
+      "notes": "",
+      "enriched": true,
+      "enrichment_sources": [
+        "https://www.facebook.com/groups/624471187708927/posts/2257715084384521/",
+        "https://www.tiktok.com/@truformtiny/photo/7629447641952275742",
+        "https://www.tiktok.com/@truformtiny/video/7368919617546472750"
+      ],
+      "enrichment_timestamp": "2026-04-24",
+      "role": "",
+      "website": "https://www.facebook.com/groups/624471187708927/posts/2257715084384521/",
+      "linkedin": "",
+      "signal_analysis": {
+        "budget_signal": 0,
+        "timeline_signal": 15,
+        "engagement_signal": 15,
+        "specificity_signal": 10,
+        "total_signal": 40,
+        "signal_indicators": [
+          "Medium engagement urgency",
+          "Some model specificity",
+          "Good quality score",
+          "Already enriched"
+        ],
+        "recommended_action": "Low priority - nurture sequence"
+      }
+    },
+    {
+      "name": "Matthew White",
+      "email": "",
+      "company": "",
+      "bigin_contact_id": "",
+      "lead_quality_score": 75,
+      "priority_tier": "HIGH",
+      "budget_expectation": "$80k-$120k for 4-6 large Megagome tents to expand resort capacity",
+      "tent_recommendations": "4-6 Megagome (70m\u00b2) tents for premium resort accommodations, $80k-$120k total investment",
+      "next_steps": [
+        "Send resort case studies",
+        "Provide ROI calculator",
+        "Schedule site assessment call"
+      ],
+      "status": "NEW",
+      "last_contact_date": null,
+      "notes": "",
+      "enriched": true,
+      "enrichment_sources": [
+        "https://www.facebook.com/groups/113056599400524/posts/1939406446765521/",
+        "https://se.pinterest.com/naomi08novali/glamping/",
+        "https://www.linkedin.com/in/matthew-white-17467061"
+      ],
+      "enrichment_timestamp": "2026-04-24",
+      "role": "",
+      "website": "https://www.facebook.com/groups/113056599400524/posts/1939406446765521/",
+      "linkedin": "https://www.linkedin.com/in/matthew-white-17467061",
+      "signal_analysis": {
+        "budget_signal": 0,
+        "timeline_signal": 15,
+        "engagement_signal": 15,
+        "specificity_signal": 10,
+        "total_signal": 40,
+        "signal_indicators": [
+          "Medium engagement urgency",
+          "Some model specificity",
+          "Good quality score",
+          "Already enriched"
+        ],
+        "recommended_action": "Low priority - nurture sequence"
+      }
+    },
+    {
+      "name": "Missy Fojtik",
+      "email": "",
+      "company": "",
+      "bigin_contact_id": "",
+      "lead_quality_score": 75,
+      "priority_tier": "HIGH",
+      "budget_expectation": "$80k-$120k for 4-6 large Megagome tents to expand resort capacity",
+      "tent_recommendations": "4-6 Megagome (70m\u00b2) tents for premium resort accommodations, $80k-$120k total investment",
+      "next_steps": [
+        "Send resort case studies",
+        "Provide ROI calculator",
+        "Schedule site assessment call"
+      ],
+      "status": "NEW",
+      "last_contact_date": null,
+      "notes": "",
+      "enriched": true,
+      "enrichment_sources": [
+        "https://voyagemichigan.com/interview/rising-stars-meet-missy-fojtik-of-south-haven/",
+        "https://www.daydreamerdomes.com/about?srsltid=AfmBOor6ngfRKQF5bBmBDAnDqP4Izl-zZ8g5NIMZ48Q48QsYewUJQR-o",
+        "https://www.cascotownshipnews.com/post/domes-founder-needs-to-define-the-dream"
+      ],
+      "enrichment_timestamp": "2026-04-24",
+      "role": "",
+      "website": "",
+      "linkedin": "",
+      "signal_analysis": {
+        "budget_signal": 0,
+        "timeline_signal": 15,
+        "engagement_signal": 15,
+        "specificity_signal": 10,
+        "total_signal": 40,
+        "signal_indicators": [
+          "Medium engagement urgency",
+          "Some model specificity",
+          "Good quality score",
+          "Already enriched"
+        ],
+        "recommended_action": "Low priority - nurture sequence"
+      }
+    },
+    {
+      "name": "Murphy Talmadge",
+      "email": "",
+      "company": "",
+      "bigin_contact_id": "",
+      "lead_quality_score": 75,
+      "priority_tier": "HIGH",
+      "budget_expectation": "$80k-$120k for 4-6 large Megagome tents to expand resort capacity",
+      "tent_recommendations": "4-6 Megagome (70m\u00b2) tents for premium resort accommodations, $80k-$120k total investment",
+      "next_steps": [
+        "Send resort case studies",
+        "Provide ROI calculator",
+        "Schedule site assessment call"
+      ],
+      "status": "NEW",
+      "last_contact_date": null,
+      "notes": "",
+      "enriched": true,
+      "enrichment_sources": [
+        "https://www.macon.com/news/local/article290153474.html",
+        "https://maconmelody.com/luxury-outdoors-investor-takes-first-steps-in-lake-tobesofkee-improvement-project/",
+        "https://www.13wmaz.com/article/news/local/lovejoy-capital-eyes-upgrades-for-lake-tobesofkee/93-311e1add-a323-4989-b142-b40964e59584"
+      ],
+      "enrichment_timestamp": "2026-04-24",
+      "role": "",
+      "website": "",
+      "linkedin": "",
+      "signal_analysis": {
+        "budget_signal": 0,
+        "timeline_signal": 15,
+        "engagement_signal": 15,
+        "specificity_signal": 10,
+        "total_signal": 40,
+        "signal_indicators": [
+          "Medium engagement urgency",
+          "Some model specificity",
+          "Good quality score",
+          "Already enriched"
+        ],
+        "recommended_action": "Low priority - nurture sequence"
+      }
+    },
+    {
+      "name": "Pamela McGlone",
+      "email": "",
+      "company": "",
+      "bigin_contact_id": "",
+      "lead_quality_score": 75,
+      "priority_tier": "HIGH",
+      "budget_expectation": "$80k-$120k for 4-6 large Megagome tents to expand resort capacity",
+      "tent_recommendations": "4-6 Megagome (70m\u00b2) tents for premium resort accommodations, $80k-$120k total investment",
+      "next_steps": [
+        "Send resort case studies",
+        "Provide ROI calculator",
+        "Schedule site assessment call"
+      ],
+      "status": "NEW",
+      "last_contact_date": null,
+      "notes": "",
+      "enriched": true,
+      "enrichment_sources": [
+        "https://www.facebook.com/VictoryCafeIsleofMan/posts/and-thats-a-wrap-another-week-down-time-is-flying-and-its-definitely-getting-eas/140145204858670/",
+        "https://www.facebook.com/allotmentonline/posts/last-chance-competition-ends-midnight-tonightenter-for-the-chance-to-win-a-potti/1613723300386181/",
+        "https://www.facebook.com/groups/28002031007/posts/10161831499956008/"
+      ],
+      "enrichment_timestamp": "2026-04-24",
+      "role": "",
+      "website": "https://www.facebook.com/VictoryCafeIsleofMan/posts/and-thats-a-wrap-another-week-down-time-is-flying-and-its-definitely-getting-eas/140145204858670/",
+      "linkedin": "",
+      "signal_analysis": {
+        "budget_signal": 0,
+        "timeline_signal": 15,
+        "engagement_signal": 15,
+        "specificity_signal": 10,
+        "total_signal": 40,
+        "signal_indicators": [
+          "Medium engagement urgency",
+          "Some model specificity",
+          "Good quality score",
+          "Already enriched"
+        ],
+        "recommended_action": "Low priority - nurture sequence"
+      }
+    },
+    {
+      "name": "Paul Tamburello",
+      "email": "",
+      "company": "",
+      "bigin_contact_id": "",
+      "lead_quality_score": 75,
+      "priority_tier": "HIGH",
+      "budget_expectation": "$80k-$120k for 4-6 large Megagome tents to expand resort capacity",
+      "tent_recommendations": "4-6 Megagome (70m\u00b2) tents for premium resort accommodations, $80k-$120k total investment",
+      "next_steps": [
+        "Send resort case studies",
+        "Provide ROI calculator",
+        "Schedule site assessment call"
+      ],
+      "status": "NEW",
+      "last_contact_date": null,
+      "notes": "",
+      "enriched": true,
+      "enrichment_sources": [
+        "https://5280.com/magazine/5280-home-june-july-2023/",
+        "https://gazette.com/2025/09/21/colorados-weirdest-roadside-attraction-is-getting-a-second-life/",
+        "https://www.pinterest.com/paultamburello/lyons-south/"
+      ],
+      "enrichment_timestamp": "2026-04-24",
+      "role": "",
+      "website": "",
+      "linkedin": "",
+      "signal_analysis": {
+        "budget_signal": 0,
+        "timeline_signal": 15,
+        "engagement_signal": 15,
+        "specificity_signal": 10,
+        "total_signal": 40,
+        "signal_indicators": [
+          "Medium engagement urgency",
+          "Some model specificity",
+          "Good quality score",
+          "Already enriched"
+        ],
+        "recommended_action": "Low priority - nurture sequence"
+      }
+    },
+    {
+      "name": "Renee Bevirt",
+      "email": "",
+      "company": "",
+      "bigin_contact_id": "",
+      "lead_quality_score": 75,
+      "priority_tier": "HIGH",
+      "budget_expectation": "$80k-$120k for 4-6 large Megagome tents to expand resort capacity",
+      "tent_recommendations": "4-6 Megagome (70m\u00b2) tents for premium resort accommodations, $80k-$120k total investment",
+      "next_steps": [
+        "Send resort case studies",
+        "Provide ROI calculator",
+        "Schedule site assessment call"
+      ],
+      "status": "NEW",
+      "last_contact_date": null,
+      "notes": "",
+      "enriched": true,
+      "enrichment_sources": [
+        "https://thornscapes.com/about-us/",
+        "https://www.linkedin.com/in/renee-bevirt",
+        "https://thornscapes.com/about-us/"
+      ],
+      "enrichment_timestamp": "2026-04-24",
+      "role": "",
+      "website": "",
+      "linkedin": "https://www.linkedin.com/in/renee-bevirt",
+      "signal_analysis": {
+        "budget_signal": 0,
+        "timeline_signal": 15,
+        "engagement_signal": 15,
+        "specificity_signal": 10,
+        "total_signal": 40,
+        "signal_indicators": [
+          "Medium engagement urgency",
+          "Some model specificity",
+          "Good quality score",
+          "Already enriched"
+        ],
+        "recommended_action": "Low priority - nurture sequence"
+      }
+    },
+    {
+      "name": "Robert Carter",
+      "email": "",
+      "company": "",
+      "bigin_contact_id": "",
+      "lead_quality_score": 75,
+      "priority_tier": "HIGH",
+      "budget_expectation": "$80k-$120k for 4-6 large Megagome tents to expand resort capacity",
+      "tent_recommendations": "4-6 Megagome (70m\u00b2) tents for premium resort accommodations, $80k-$120k total investment",
+      "next_steps": [
+        "Send resort case studies",
+        "Provide ROI calculator",
+        "Schedule site assessment call"
+      ],
+      "status": "NEW",
+      "last_contact_date": null,
+      "notes": "",
+      "enriched": true,
+      "enrichment_sources": [
+        "https://www.influenceoutdoorhospitality.com/about/",
+        "https://www.instagram.com/carter_cations/",
+        "https://www.facebook.com/groups/nwanetworkingalliance/posts/2293769204379878/"
+      ],
+      "enrichment_timestamp": "2026-04-24",
+      "role": "",
+      "website": "https://www.instagram.com/carter_cations/",
+      "linkedin": "",
+      "signal_analysis": {
+        "budget_signal": 0,
+        "timeline_signal": 15,
+        "engagement_signal": 15,
+        "specificity_signal": 10,
+        "total_signal": 40,
+        "signal_indicators": [
+          "Medium engagement urgency",
+          "Some model specificity",
+          "Good quality score",
+          "Already enriched"
+        ],
+        "recommended_action": "Low priority - nurture sequence"
+      }
+    },
+    {
+      "name": "Robert Han",
+      "email": "Robert.Han@rwhan.com.",
+      "company": "",
+      "bigin_contact_id": "",
+      "lead_quality_score": 75,
+      "priority_tier": "HIGH",
+      "budget_expectation": "$80k-$120k for 4-6 large Megagome tents to expand resort capacity",
+      "tent_recommendations": "4-6 Megagome (70m\u00b2) tents for premium resort accommodations, $80k-$120k total investment",
+      "next_steps": [
+        "Send resort case studies",
+        "Provide ROI calculator",
+        "Schedule site assessment call"
+      ],
+      "status": "NEW",
+      "last_contact_date": null,
+      "notes": "",
+      "enriched": true,
+      "enrichment_sources": [
+        "https://americanglampingassociation.net/aspiring-and-other-directory",
+        "https://www.linkedin.com/posts/electricoutdoors_exciting-news-electric-outdoors-has-partnered-activity-7337909008948785154-KLkD",
+        "https://www.troupcountyga.gov/Content/Documents/purchasing/bids/2024/June/1.%20LovejoyCapital_UnsolicitedProposal_PyneRoadPark.pdf"
+      ],
+      "enrichment_timestamp": "2026-04-24",
+      "role": "",
+      "website": "",
+      "linkedin": "https://www.linkedin.com/posts/electricoutdoors_exciting-news-electric-outdoors-has-partnered-activity-7337909008948785154-KLkD",
+      "signal_analysis": {
+        "budget_signal": 0,
+        "timeline_signal": 15,
+        "engagement_signal": 15,
+        "specificity_signal": 10,
+        "total_signal": 40,
+        "signal_indicators": [
+          "Medium engagement urgency",
+          "Some model specificity",
+          "Good quality score",
+          "Already enriched"
+        ],
+        "recommended_action": "Low priority - nurture sequence"
+      }
+    },
+    {
+      "name": "Ryan Brown",
+      "email": "",
+      "company": "",
+      "bigin_contact_id": "",
+      "lead_quality_score": 75,
+      "priority_tier": "HIGH",
+      "budget_expectation": "$80k-$120k for 4-6 large Megagome tents to expand resort capacity",
+      "tent_recommendations": "4-6 Megagome (70m\u00b2) tents for premium resort accommodations, $80k-$120k total investment",
+      "next_steps": [
+        "Send resort case studies",
+        "Provide ROI calculator",
+        "Schedule site assessment call"
+      ],
+      "status": "NEW",
+      "last_contact_date": null,
+      "notes": "",
+      "enriched": true,
+      "enrichment_sources": [
+        "https://www.instagram.com/ryan_j_bro/",
+        "https://www.zola.com/wedding/rushbrownwedding/faq",
+        "https://www.instagram.com/reel/DLYGcKEyblO/"
+      ],
+      "enrichment_timestamp": "2026-04-24",
+      "role": "",
+      "website": "https://www.instagram.com/ryan_j_bro/",
+      "linkedin": "",
+      "signal_analysis": {
+        "budget_signal": 0,
+        "timeline_signal": 15,
+        "engagement_signal": 15,
+        "specificity_signal": 10,
+        "total_signal": 40,
+        "signal_indicators": [
+          "Medium engagement urgency",
+          "Some model specificity",
+          "Good quality score",
+          "Already enriched"
+        ],
+        "recommended_action": "Low priority - nurture sequence"
+      }
+    },
+    {
+      "name": "Tara Ramsden-Wood",
+      "email": "",
+      "company": "",
+      "bigin_contact_id": "",
+      "lead_quality_score": 75,
+      "priority_tier": "HIGH",
+      "budget_expectation": "$80k-$120k for 4-6 large Megagome tents to expand resort capacity",
+      "tent_recommendations": "4-6 Megagome (70m\u00b2) tents for premium resort accommodations, $80k-$120k total investment",
+      "next_steps": [
+        "Send resort case studies",
+        "Provide ROI calculator",
+        "Schedule site assessment call"
+      ],
+      "status": "NEW",
+      "last_contact_date": null,
+      "notes": "",
+      "enriched": true,
+      "enrichment_sources": [
+        "https://10times.com/nl/e1rr-5xp2-p4k3",
+        "https://www.lee-associates.com/wp-content/uploads/2023/07/2023.Q2-North-America-Market-Report.pdf"
+      ],
+      "enrichment_timestamp": "2026-04-24",
+      "role": "",
+      "website": "",
+      "linkedin": "",
+      "signal_analysis": {
+        "budget_signal": 0,
+        "timeline_signal": 15,
+        "engagement_signal": 15,
+        "specificity_signal": 10,
+        "total_signal": 40,
+        "signal_indicators": [
+          "Medium engagement urgency",
+          "Some model specificity",
+          "Good quality score",
+          "Already enriched"
+        ],
+        "recommended_action": "Low priority - nurture sequence"
+      }
+    },
+    {
+      "name": "Tyler Coon",
+      "email": "tyler@savvy.realty",
+      "company": "",
+      "bigin_contact_id": "",
+      "lead_quality_score": 75,
+      "priority_tier": "HIGH",
+      "budget_expectation": "$80k-$120k for 4-6 large Megagome tents to expand resort capacity",
+      "tent_recommendations": "4-6 Megagome (70m\u00b2) tents for premium resort accommodations, $80k-$120k total investment",
+      "next_steps": [
+        "Send resort case studies",
+        "Provide ROI calculator",
+        "Schedule site assessment call"
+      ],
+      "status": "NEW",
+      "last_contact_date": null,
+      "notes": "",
+      "enriched": true,
+      "enrichment_sources": [
+        "https://www.instagram.com/reel/DWRia58DsIt/",
+        "https://www.facebook.com/savvystragents/posts/%F0%9D%97%9D%F0%9D%98%82%F0%9D%98%80%F0%9D%98%81-%F0%9D%97%9F%F0%9D%97%B6%F0%9D%98%80%F0%9D%98%81%F0%9D%97%B2%F0%9D%97%B1-%F0%9D%97%A7%F0%9D%97%B5%F0%9D%97%B2-%F0%9D%97%A0%F0%9D%97%B6%F0%9D%97%BF%F0%9D%97%BF%F0%9D%97%BC%F0%9D%97%BF-%F0%9D%97%9B%F0%9D%97%BC%F0%9D%98%81%F0%9D%97%B2%F0%9D%97%B9-a-one-of-a-kind-opportunity-to-own-a-high-performin/754312940794867/",
+        "https://www.youtube.com/watch?v=ZbViuue_Pdc"
+      ],
+      "enrichment_timestamp": "2026-04-24",
+      "role": "",
+      "website": "https://www.instagram.com/reel/DWRia58DsIt/",
+      "linkedin": "",
+      "signal_analysis": {
+        "budget_signal": 0,
+        "timeline_signal": 15,
+        "engagement_signal": 15,
+        "specificity_signal": 10,
+        "total_signal": 40,
+        "signal_indicators": [
+          "Medium engagement urgency",
+          "Some model specificity",
+          "Good quality score",
+          "Already enriched"
+        ],
+        "recommended_action": "Low priority - nurture sequence"
+      }
+    },
+    {
+      "name": "Van Ly",
+      "email": "",
+      "company": "",
+      "bigin_contact_id": "",
+      "lead_quality_score": 75,
+      "priority_tier": "HIGH",
+      "budget_expectation": "$80k-$120k for 4-6 large Megagome tents to expand resort capacity",
+      "tent_recommendations": "4-6 Megagome (70m\u00b2) tents for premium resort accommodations, $80k-$120k total investment",
+      "next_steps": [
+        "Send resort case studies",
+        "Provide ROI calculator",
+        "Schedule site assessment call"
+      ],
+      "status": "NEW",
+      "last_contact_date": null,
+      "notes": "",
+      "enriched": true,
+      "enrichment_sources": [
+        "https://vanly.app/listings/fViWs5u0QLVTU84tVDil",
+        "https://vanly.app/listings/ief6XhLJ9gMFkaJrBec7",
+        "https://vanly.app/blog/ultimate-guide-vanlife-upstate-ny"
+      ],
+      "enrichment_timestamp": "2026-04-24",
+      "role": "",
+      "website": "",
+      "linkedin": "",
+      "signal_analysis": {
+        "budget_signal": 0,
+        "timeline_signal": 15,
+        "engagement_signal": 15,
+        "specificity_signal": 10,
+        "total_signal": 40,
+        "signal_indicators": [
+          "Medium engagement urgency",
+          "Some model specificity",
+          "Good quality score",
+          "Already enriched"
+        ],
+        "recommended_action": "Low priority - nurture sequence"
+      }
+    },
+    {
+      "name": "Byron Fears",
+      "email": "",
+      "company": "",
+      "bigin_contact_id": "",
+      "lead_quality_score": 70,
+      "priority_tier": "HIGH",
+      "budget_expectation": "$10k-$30k for a starter set of 2-3 small to medium tents.",
+      "tent_recommendations": "2-3 tents from the Simetrix Collection to start a rental inventory. For example, 1x Pentagome (10.7m\u00b2) and 1x Hexagome (16m\u00b2) for couples/small families, and 1x Qualan (25m\u00b2) for a more spacious option.",
+      "next_steps": [
+        "Send a curated portfolio of our Simetrix Collection.",
+        "Offer a virtual tour of our manufacturing process to highlight quality.",
+        "Propose a call to discuss the glamping rental market and how our tents can be a profitable addition to his business."
+      ],
+      "status": "NEW",
+      "last_contact_date": null,
+      "notes": "",
+      "enriched": true,
+      "enrichment_sources": [
+        "https://www.linkedin.com/in/byronfears",
+        "https://www.facebook.com/RealEstate.Dot.Byron/",
+        "https://www.facebook.com/simblissitytinyhomes/photos/byron-fears-of-simblissity-tiny-homes-and-tiny-home-industry-association-had-the/1842170109241188/"
+      ],
+      "enrichment_timestamp": "2026-04-24",
+      "role": "",
+      "website": "https://www.facebook.com/RealEstate.Dot.Byron/",
+      "linkedin": "https://www.linkedin.com/in/byronfears",
+      "signal_analysis": {
+        "budget_signal": 0,
+        "timeline_signal": 15,
+        "engagement_signal": 15,
+        "specificity_signal": 20,
+        "total_signal": 50,
+        "signal_indicators": [
+          "Medium engagement urgency",
+          "Specific model requirements",
+          "Good quality score",
+          "Already enriched"
+        ],
+        "recommended_action": "Medium priority - targeted follow-up within week"
+      }
+    },
+    {
+      "name": "Mark Cline",
+      "email": "",
+      "company": "",
+      "bigin_contact_id": "",
+      "lead_quality_score": 45,
+      "priority_tier": "LOW",
+      "budget_expectation": "$25k-$40k for a starter set of 2-3 Mandala tents. This would allow him to test the concept and create a small, themed village as a new attraction.",
+      "tent_recommendations": "2-3 tents from the Mandala Collection to start. The unique, flowing designs of the 'Lasya' or 'Makto' models would likely appeal to his artistic sensibilities. Suggest '1x Lasya (25m\u00b2) and 2x Makto (16m\u00b2)' as a starter village.",
+      "next_steps": [
+        "Send a curated portfolio of the most visually unique tent models (Mandala Collection).",
+        "Offer to schedule a creative brainstorming call to discuss his vision.",
+        "Provide case studies of other unique/themed glamping projects."
+      ],
+      "status": "NEW",
+      "last_contact_date": null,
+      "notes": "",
+      "enriched": true,
+      "enrichment_sources": [
+        "https://nbc16.com/amazing-america/is-this-the-wildest-place-to-stay-in-america-zoo-abandoned-animals-catskills",
+        "https://www.stresslesscamping.com/our-journey/theres-a-new-gal-in-town-stella-atom",
+        "https://www.facebook.com/groups/2037126073214517/posts/4056928871234217/"
+      ],
+      "enrichment_timestamp": "2026-04-24",
+      "role": "",
+      "website": "https://www.facebook.com/groups/2037126073214517/posts/4056928871234217/",
+      "linkedin": "",
+      "signal_analysis": {
+        "budget_signal": 0,
+        "timeline_signal": 25,
+        "engagement_signal": 5,
+        "specificity_signal": 20,
+        "total_signal": 50,
+        "signal_indicators": [
+          "High engagement urgency",
+          "Specific model requirements",
+          "Already enriched"
+        ],
+        "recommended_action": "Medium priority - targeted follow-up within week"
+      }
+    },
+    {
+      "name": "Maggie Cline",
+      "email": "",
+      "company": "",
+      "bigin_contact_id": "",
+      "lead_quality_score": 40,
+      "priority_tier": "LOW",
+      "budget_expectation": "$24k-$50k for a starter set of 4-6 Mandala tents, or $15k-$45k for 2-3 Simetrix event tents.",
+      "tent_recommendations": "4-6x Mandala Collection tents (e.g., Makto, Maya) to offer a premium camping experience, or 2-3x Simetrix Collection tents (e.g., Hexagome, Octagome) for use as vendor booths or VIP lounges during the Covered Bridge Festival.",
+      "next_steps": [
+        "Send our catalog with a focus on the Mandala and Simetrix collections.",
+        "Offer to provide a free consultation to discuss how our tents can be integrated into the park or festival."
+      ],
+      "status": "NEW",
+      "last_contact_date": null,
+      "notes": "",
+      "enriched": true,
+      "enrichment_sources": [
+        "https://www.facebook.com/groups/234141997365352/posts/530022301110652/",
+        "https://www.facebook.com/groups/312609773088375/posts/1080424086306936/",
+        "https://www.facebook.com/jessepope11/posts/885-tonight-in-round-5-on-118-stevie-knicks-of-mazca-pro-rodeo-for-a-third-place/862865145840303/"
+      ],
+      "enrichment_timestamp": "2026-04-24",
+      "role": "",
+      "website": "https://www.facebook.com/groups/234141997365352/posts/530022301110652/",
+      "linkedin": "",
+      "signal_analysis": {
+        "budget_signal": 0,
+        "timeline_signal": 5,
+        "engagement_signal": 5,
+        "specificity_signal": 20,
+        "total_signal": 30,
+        "signal_indicators": [
+          "Some engagement indicators",
+          "Specific model requirements",
+          "Already enriched"
+        ],
+        "recommended_action": "Low priority - nurture sequence"
+      }
+    },
+    {
+      "name": "Harley Schild",
+      "email": "",
+      "company": "",
+      "bigin_contact_id": "",
+      "lead_quality_score": 20,
+      "priority_tier": "LOW",
+      "budget_expectation": "Unknown. No project has been identified.",
+      "tent_recommendations": "None at this time. The use case is unknown.",
+      "next_steps": [
+        "Send a very brief, exploratory email to gauge interest.",
+        "Do not invest significant time unless a clear project is identified."
+      ],
+      "status": "NEW",
+      "last_contact_date": null,
+      "notes": "",
+      "enriched": true,
+      "enrichment_sources": [
+        "https://www.facebook.com/groups/buysellrvparksoffmarketdealsinvestments/posts/1430836858137060/",
+        "https://www.facebook.com/groups/buysellrvparksoffmarketdealsinvestments/posts/1424172552136824/",
+        "https://www.facebook.com/groups/SomervilleTX/posts/3915778412060097/"
+      ],
+      "enrichment_timestamp": "2026-04-24",
+      "role": "",
+      "website": "https://www.facebook.com/groups/buysellrvparksoffmarketdealsinvestments/posts/1430836858137060/",
+      "linkedin": "",
+      "signal_analysis": {
+        "budget_signal": 0,
+        "timeline_signal": 0,
+        "engagement_signal": 5,
+        "specificity_signal": 0,
+        "total_signal": 5,
+        "signal_indicators": [
+          "Already enriched"
+        ],
+        "recommended_action": "Very low priority - quarterly check-in or disqualify consideration"
+      }
+    },
+    {
+      "name": "Veronica Rodriguez",
+      "email": "",
+      "company": "",
+      "bigin_contact_id": "",
+      "lead_quality_score": 20,
+      "priority_tier": "LOW",
+      "budget_expectation": "Unknown. Assume a starter project budget ($10k-$75k) at most, pending clarification.",
+      "tent_recommendations": "None at this stage. The primary goal is to identify if there is any glamping-related project.",
+      "next_steps": [
+        "Send a qualification email to understand their needs.",
+        "Based on response, either disqualify or proceed with a discovery call."
+      ],
+      "status": "NEW",
+      "last_contact_date": null,
+      "notes": "",
+      "enriched": true,
+      "enrichment_sources": [
+        "https://glampingshowus2025.smallworldlabs.com/?page_id=2424&boothId=boothId=1919967",
+        "https://www.facebook.com/sonsislandfun/posts/come-and-experience-what-it-is-that-makes-sons-rio-cibolo-so-great-we-only-have-/3354418208211020/",
+        "https://www.facebook.com/sonsislandfun/posts/49-glamping-cabins-this-friday-and-49-cabanas-all-weekend-this-weekendhot-sunny-/967269662328547/"
+      ],
+      "enrichment_timestamp": "2026-04-24",
+      "role": "",
+      "website": "https://www.facebook.com/sonsislandfun/posts/come-and-experience-what-it-is-that-makes-sons-rio-cibolo-so-great-we-only-have-/3354418208211020/",
+      "linkedin": "",
+      "signal_analysis": {
+        "budget_signal": 0,
+        "timeline_signal": 0,
+        "engagement_signal": 5,
+        "specificity_signal": 0,
+        "total_signal": 5,
+        "signal_indicators": [
+          "Already enriched"
+        ],
+        "recommended_action": "Very low priority - quarterly check-in or disqualify consideration"
+      }
+    },
+    {
+      "name": "Leah Dennison",
+      "email": "",
+      "company": "",
+      "bigin_contact_id": "",
+      "lead_quality_score": 10,
+      "priority_tier": "LOW",
+      "budget_expectation": "Cannot be estimated due to lack of information. Could range from a single small tent for personal use (~$3k) to a larger project.",
+      "tent_recommendations": "Cannot recommend specific tents without a clear use case. Start by asking about their project or interest in glamping tents.",
+      "next_steps": [
+        "Send a discovery email to understand their needs.",
+        "Based on their response, determine if they are a qualified lead."
+      ],
+      "status": "NEW",
+      "last_contact_date": null,
+      "notes": "",
+      "enriched": true,
+      "enrichment_sources": [
+        "https://www.facebook.com/100090903169837/posts/national-camping-month-means-more-than-tents-and-trailheads-its-a-chance-to-cele/668365432870223/",
+        "https://www.facebook.com/100041452428633/posts/our-designers-are-continuously-unleashing-their-creativity-to-develop-new-glampi/1329767395081662/",
+        "https://www.facebook.com/TrilliumDomes/posts/long-overdue-big-update-from-us-at-trillium-domes-ill-keep-it-as-short-as-i-can-/1043939654404234/"
+      ],
+      "enrichment_timestamp": "2026-04-24",
+      "role": "",
+      "website": "https://www.facebook.com/100090903169837/posts/national-camping-month-means-more-than-tents-and-trailheads-its-a-chance-to-cele/668365432870223/",
+      "linkedin": "",
+      "signal_analysis": {
+        "budget_signal": 0,
+        "timeline_signal": 0,
+        "engagement_signal": 5,
+        "specificity_signal": 0,
+        "total_signal": 5,
+        "signal_indicators": [
+          "Already enriched"
+        ],
+        "recommended_action": "Very low priority - quarterly check-in or disqualify consideration"
+      }
+    },
+    {
+      "name": "Amy Cooper",
+      "email": "",
+      "company": "",
+      "bigin_contact_id": "",
+      "lead_quality_score": 0,
+      "priority_tier": "LOW",
+      "budget_expectation": "",
+      "tent_recommendations": "",
+      "next_steps": [],
+      "status": "NEW",
+      "last_contact_date": null,
+      "notes": "",
+      "enriched": true,
+      "enrichment_sources": [
+        "https://investorfuel.com/real-estate-pros-show/how-i-bought-a-zoo-and-turned-it-into-a-profitable-rv-glamping-park/",
+        "https://www.youtube.com/watch?v=Qpat5v8Nb0E",
+        "https://www.buzzsprout.com/2432183/episodes/17871494-from-multifamily-to-glamping-how-amy-cooper-scaled-rv-parks-nationwide"
+      ],
+      "enrichment_timestamp": "2026-04-24",
+      "role": "",
+      "website": "",
+      "linkedin": "",
+      "signal_analysis": {
+        "budget_signal": 0,
+        "timeline_signal": 0,
+        "engagement_signal": 5,
+        "specificity_signal": 0,
+        "total_signal": 5,
+        "signal_indicators": [
+          "Already enriched"
+        ],
+        "recommended_action": "Very low priority - quarterly check-in or disqualify consideration"
+      }
+    },
+    {
+      "name": "Christina Sloan",
+      "email": "",
+      "company": "",
+      "bigin_contact_id": "",
+      "lead_quality_score": 0,
+      "priority_tier": "LOW",
+      "budget_expectation": "**Likely Investment Range**: $25k-$75k initial investment",
+      "tent_recommendations": "",
+      "next_steps": [
+        "**Personalized Follow-Up Email**",
+        "**Value-Aligned Proposal**",
+        "**Experience Opportunity**",
+        "**Long-Term Relationship Building**"
+      ],
+      "status": "NEW",
+      "last_contact_date": null,
+      "notes": "",
+      "enriched": true,
+      "enrichment_sources": [
+        "https://www.instagram.com/christinasloankc/",
+        "https://www.facebook.com/GoodinTentsCO/posts/our-mom-said-you-could-come-over-want-a-tour-we-met-the-fabulous-christinasloank/1121704353448668/",
+        "https://www.instagram.com/reel/DWhVuu3AWct/"
+      ],
+      "enrichment_timestamp": "2026-04-24",
+      "role": "",
+      "website": "https://www.instagram.com/christinasloankc/",
+      "linkedin": "",
+      "signal_analysis": {
+        "budget_signal": 0,
+        "timeline_signal": 0,
+        "engagement_signal": 5,
+        "specificity_signal": 0,
+        "total_signal": 5,
+        "signal_indicators": [
+          "Already enriched"
+        ],
+        "recommended_action": "Very low priority - quarterly check-in or disqualify consideration"
+      }
+    },
+    {
+      "name": "Kelly Nash",
+      "email": "",
+      "company": "",
+      "bigin_contact_id": "",
+      "lead_quality_score": 0,
+      "priority_tier": "LOW",
+      "budget_expectation": "",
+      "tent_recommendations": "",
+      "next_steps": [],
+      "status": "NEW",
+      "last_contact_date": null,
+      "notes": "",
+      "enriched": true,
+      "enrichment_sources": [],
+      "enrichment_timestamp": "2026-04-24",
+      "role": "",
+      "website": "",
+      "linkedin": "",
+      "signal_analysis": {
+        "budget_signal": 0,
+        "timeline_signal": 0,
+        "engagement_signal": 5,
+        "specificity_signal": 0,
+        "total_signal": 5,
+        "signal_indicators": [
+          "Already enriched"
+        ],
+        "recommended_action": "Very low priority - quarterly check-in or disqualify consideration"
+      }
+    },
+    {
+      "name": "Patrick Pollock",
+      "email": "",
+      "company": "",
+      "bigin_contact_id": "",
+      "lead_quality_score": 0,
+      "priority_tier": "LOW",
+      "budget_expectation": "",
+      "tent_recommendations": "",
+      "next_steps": [],
+      "status": "NEW",
+      "last_contact_date": null,
+      "notes": "",
+      "enriched": true,
+      "enrichment_sources": [],
+      "enrichment_timestamp": "2026-04-24",
+      "role": "",
+      "website": "",
+      "linkedin": "",
+      "signal_analysis": {
+        "budget_signal": 0,
+        "timeline_signal": 0,
+        "engagement_signal": 5,
+        "specificity_signal": 0,
+        "total_signal": 5,
+        "signal_indicators": [
+          "Already enriched"
+        ],
+        "recommended_action": "Very low priority - quarterly check-in or disqualify consideration"
+      }
+    },
+    {
+      "name": "Quentin Eggleston",
+      "email": "",
+      "company": "",
+      "bigin_contact_id": "",
+      "lead_quality_score": 0,
+      "priority_tier": "LOW",
+      "budget_expectation": "",
+      "tent_recommendations": "",
+      "next_steps": [],
+      "status": "NEW",
+      "last_contact_date": null,
+      "notes": "",
+      "enriched": true,
+      "enrichment_sources": [],
+      "enrichment_timestamp": "2026-04-24",
+      "role": "",
+      "website": "",
+      "linkedin": "",
+      "signal_analysis": {
+        "budget_signal": 0,
+        "timeline_signal": 0,
+        "engagement_signal": 5,
+        "specificity_signal": 0,
+        "total_signal": 5,
+        "signal_indicators": [
+          "Already enriched"
+        ],
+        "recommended_action": "Very low priority - quarterly check-in or disqualify consideration"
+      }
+    },
+    {
+      "name": "",
+      "email": "",
+      "company": "Glamping Promised",
+      "bigin_contact_id": "",
+      "lead_quality_score": 50,
+      "priority_tier": "MEDIUM",
+      "budget_expectation": "To be determined - needs enrichment",
+      "tent_recommendations": "To be determined after enrichment",
+      "next_steps": [
+        "Enrich lead with contact information and details",
+        "Verify glamping project legitimacy",
+        "Determine budget and timeline"
+      ],
+      "status": "NEW",
+      "last_contact_date": null,
+      "notes": "Discovered via signal monitor: Glamping is rolling out at Promised Land in 2026! Same ... - Facebook. Source: https://www.facebook.com/promisedlandSP/posts/glamping-is-rolling-out-at-promised-land-in-2026-same-gorgeous-trails-lakes-and-/1203261235168872/",
+      "enriched": false,
+      "enrichment_sources": [
+        "https://www.facebook.com/promisedlandSP/posts/glamping-is-rolling-out-at-promised-land-in-2026-same-gorgeous-trails-lakes-and-/1203261235168872/"
+      ],
+      "enrichment_timestamp": null,
+      "role": "",
+      "website": "",
+      "linkedin": "",
+      "signal_analysis": {
+        "budget_signal": 0,
+        "timeline_signal": 0,
+        "engagement_signal": 0,
+        "specificity_signal": 0,
+        "total_signal": 0,
+        "signal_indicators": [],
+        "recommended_action": "Very low priority - quarterly check-in or disqualify consideration"
+      }
+    },
+    {
+      "name": "",
+      "email": "",
+      "company": "The Zion Wildflower Resort",
+      "bigin_contact_id": "",
+      "lead_quality_score": 50,
+      "priority_tier": "MEDIUM",
+      "budget_expectation": "To be determined - needs enrichment",
+      "tent_recommendations": "To be determined after enrichment",
+      "next_steps": [
+        "Enrich lead with contact information and details",
+        "Verify glamping project legitimacy",
+        "Determine budget and timeline"
+      ],
+      "status": "NEW",
+      "last_contact_date": null,
+      "notes": "Discovered via signal monitor: BWH Hotels bets on billion-dollar glamping market with new luxury .... Source: https://www.hoteldive.com/news/bwh-hotels-launches-world-hotels-backdrop-glamping-outdoor-retreats/817540/",
+      "enriched": false,
+      "enrichment_sources": [
+        "https://www.hoteldive.com/news/bwh-hotels-launches-world-hotels-backdrop-glamping-outdoor-retreats/817540/"
+      ],
+      "enrichment_timestamp": null,
+      "role": "",
+      "website": "",
+      "linkedin": "",
+      "signal_analysis": {
+        "budget_signal": 0,
+        "timeline_signal": 0,
+        "engagement_signal": 0,
+        "specificity_signal": 0,
+        "total_signal": 0,
+        "signal_indicators": [],
+        "recommended_action": "Very low priority - quarterly check-in or disqualify consideration"
+      }
+    },
+    {
+      "name": "",
+      "email": "",
+      "company": "Yosemite Yosemite National Park",
+      "bigin_contact_id": "",
+      "lead_quality_score": 50,
+      "priority_tier": "MEDIUM",
+      "budget_expectation": "To be determined - needs enrichment",
+      "tent_recommendations": "To be determined after enrichment",
+      "next_steps": [
+        "Enrich lead with contact information and details",
+        "Verify glamping project legitimacy",
+        "Determine budget and timeline"
+      ],
+      "status": "NEW",
+      "last_contact_date": null,
+      "notes": "Discovered via signal monitor: Yosemite is getting a new glamping site with 71 safari-style tent-cabins. Source: https://www.msn.com/en-us/travel/tripideas/yosemite-is-getting-a-new-glamping-site-with-71-safari-style-tent-cabins/ar-AA211NjD",
+      "enriched": false,
+      "enrichment_sources": [
+        "https://www.msn.com/en-us/travel/tripideas/yosemite-is-getting-a-new-glamping-site-with-71-safari-style-tent-cabins/ar-AA211NjD"
+      ],
+      "enrichment_timestamp": null,
+      "role": "",
+      "website": "",
+      "linkedin": "",
+      "signal_analysis": {
+        "budget_signal": 0,
+        "timeline_signal": 0,
+        "engagement_signal": 0,
+        "specificity_signal": 0,
+        "total_signal": 0,
+        "signal_indicators": [],
+        "recommended_action": "Very low priority - quarterly check-in or disqualify consideration"
+      }
+    },
+    {
+      "name": "",
+      "email": "",
+      "company": "Glamping March",
+      "bigin_contact_id": "",
+      "lead_quality_score": 50,
+      "priority_tier": "MEDIUM",
+      "budget_expectation": "To be determined - needs enrichment",
+      "tent_recommendations": "To be determined after enrichment",
+      "next_steps": [
+        "Enrich lead with contact information and details",
+        "Verify glamping project legitimacy",
+        "Determine budget and timeline"
+      ],
+      "status": "NEW",
+      "last_contact_date": null,
+      "notes": "Discovered via signal monitor: Glamping is now open for the 2026 season! #boutiquehotel .... Source: https://www.instagram.com/reel/DWXb3wiDzUr/",
+      "enriched": false,
+      "enrichment_sources": [
+        "https://www.instagram.com/reel/DWXb3wiDzUr/"
+      ],
+      "enrichment_timestamp": null,
+      "role": "",
+      "website": "",
+      "linkedin": "",
+      "signal_analysis": {
+        "budget_signal": 0,
+        "timeline_signal": 0,
+        "engagement_signal": 0,
+        "specificity_signal": 0,
+        "total_signal": 0,
+        "signal_indicators": [],
+        "recommended_action": "Very low priority - quarterly check-in or disqualify consideration"
+      }
+    },
+    {
+      "name": "",
+      "email": "",
+      "company": "New Glamping",
+      "bigin_contact_id": "",
+      "lead_quality_score": 50,
+      "priority_tier": "MEDIUM",
+      "budget_expectation": "To be determined - needs enrichment",
+      "tent_recommendations": "To be determined after enrichment",
+      "next_steps": [
+        "Enrich lead with contact information and details",
+        "Verify glamping project legitimacy",
+        "Determine budget and timeline"
+      ],
+      "status": "NEW",
+      "last_contact_date": null,
+      "notes": "Discovered via signal monitor: New Glamping Sites Coming to Eight State Parks in 2026 if Budget .... Source: https://www.psats.org/new-glamping-sites-coming-to-eight-state-parks-in-2026-if-budget-in-place/",
+      "enriched": false,
+      "enrichment_sources": [
+        "https://www.psats.org/new-glamping-sites-coming-to-eight-state-parks-in-2026-if-budget-in-place/"
+      ],
+      "enrichment_timestamp": null,
+      "role": "",
+      "website": "",
+      "linkedin": "",
+      "signal_analysis": {
+        "budget_signal": 0,
+        "timeline_signal": 0,
+        "engagement_signal": 0,
+        "specificity_signal": 0,
+        "total_signal": 0,
+        "signal_indicators": [],
+        "recommended_action": "Very low priority - quarterly check-in or disqualify consideration"
+      }
+    },
+    {
+      "name": "",
+      "email": "",
+      "company": "Hills Creek State Park",
+      "bigin_contact_id": "",
+      "lead_quality_score": 50,
+      "priority_tier": "MEDIUM",
+      "budget_expectation": "To be determined - needs enrichment",
+      "tent_recommendations": "To be determined after enrichment",
+      "next_steps": [
+        "Enrich lead with contact information and details",
+        "Verify glamping project legitimacy",
+        "Determine budget and timeline"
+      ],
+      "status": "NEW",
+      "last_contact_date": null,
+      "notes": "Discovered via signal monitor: Hills Creek State Park gains new glamping accommodations .... Source: https://pawilds.com/hills-creek-state-park-glamping-2026/",
+      "enriched": false,
+      "enrichment_sources": [
+        "https://pawilds.com/hills-creek-state-park-glamping-2026/"
+      ],
+      "enrichment_timestamp": null,
+      "role": "",
+      "website": "",
+      "linkedin": "",
+      "signal_analysis": {
+        "budget_signal": 0,
+        "timeline_signal": 0,
+        "engagement_signal": 0,
+        "specificity_signal": 0,
+        "total_signal": 0,
+        "signal_indicators": [],
+        "recommended_action": "Very low priority - quarterly check-in or disqualify consideration"
+      }
+    },
+    {
+      "name": "",
+      "email": "",
+      "company": "Glamping Pennsylvania",
+      "bigin_contact_id": "",
+      "lead_quality_score": 50,
+      "priority_tier": "MEDIUM",
+      "budget_expectation": "To be determined - needs enrichment",
+      "tent_recommendations": "To be determined after enrichment",
+      "next_steps": [
+        "Enrich lead with contact information and details",
+        "Verify glamping project legitimacy",
+        "Determine budget and timeline"
+      ],
+      "status": "NEW",
+      "last_contact_date": null,
+      "notes": "Discovered via signal monitor: Glamping has officially arrived in Pennsylvania State Parks! In .... Source: https://www.facebook.com/PaDCNR/posts/glamping-has-officially-arrived-in-pennsylvania-state-parksin-partnership-with-t/1121133913524362/",
+      "enriched": false,
+      "enrichment_sources": [
+        "https://www.facebook.com/PaDCNR/posts/glamping-has-officially-arrived-in-pennsylvania-state-parksin-partnership-with-t/1121133913524362/"
+      ],
+      "enrichment_timestamp": null,
+      "role": "",
+      "website": "",
+      "linkedin": "",
+      "signal_analysis": {
+        "budget_signal": 0,
+        "timeline_signal": 0,
+        "engagement_signal": 0,
+        "specificity_signal": 0,
+        "total_signal": 0,
+        "signal_indicators": [],
+        "recommended_action": "Very low priority - quarterly check-in or disqualify consideration"
+      }
+    },
+    {
+      "name": "",
+      "email": "",
+      "company": "North Adams Glamping",
+      "bigin_contact_id": "",
+      "lead_quality_score": 50,
+      "priority_tier": "MEDIUM",
+      "budget_expectation": "To be determined - needs enrichment",
+      "tent_recommendations": "To be determined after enrichment",
+      "next_steps": [
+        "Enrich lead with contact information and details",
+        "Verify glamping project legitimacy",
+        "Determine budget and timeline"
+      ],
+      "status": "NEW",
+      "last_contact_date": null,
+      "notes": "Discovered via signal monitor: North Adams Glamping Project Teams With Luxury Resort for New .... Source: https://www.iberkshires.com/story/82372/North-Adams-Glamping-Project-Teams-With-Luxury-Resort-for-New-Approvals.html",
+      "enriched": false,
+      "enrichment_sources": [
+        "https://www.iberkshires.com/story/82372/North-Adams-Glamping-Project-Teams-With-Luxury-Resort-for-New-Approvals.html"
+      ],
+      "enrichment_timestamp": null,
+      "role": "",
+      "website": "",
+      "linkedin": "",
+      "signal_analysis": {
+        "budget_signal": 0,
+        "timeline_signal": 0,
+        "engagement_signal": 0,
+        "specificity_signal": 0,
+        "total_signal": 0,
+        "signal_indicators": [],
+        "recommended_action": "Very low priority - quarterly check-in or disqualify consideration"
+      }
+    },
+    {
+      "name": "",
+      "email": "",
+      "company": "News Pennsylvania Timberline Glamping",
+      "bigin_contact_id": "",
+      "lead_quality_score": 50,
+      "priority_tier": "MEDIUM",
+      "budget_expectation": "To be determined - needs enrichment",
+      "tent_recommendations": "To be determined after enrichment",
+      "next_steps": [
+        "Enrich lead with contact information and details",
+        "Verify glamping project legitimacy",
+        "Determine budget and timeline"
+      ],
+      "status": "NEW",
+      "last_contact_date": null,
+      "notes": "Discovered via signal monitor: Pennsylvania bringing glamping to 8 state parks in 2026 - CBS News. Source: https://www.cbsnews.com/pittsburgh/news/pennsylvania-state-parks-glamping/",
+      "enriched": false,
+      "enrichment_sources": [
+        "https://www.cbsnews.com/pittsburgh/news/pennsylvania-state-parks-glamping/"
+      ],
+      "enrichment_timestamp": null,
+      "role": "",
+      "website": "",
+      "linkedin": "",
+      "signal_analysis": {
+        "budget_signal": 0,
+        "timeline_signal": 0,
+        "engagement_signal": 0,
+        "specificity_signal": 0,
+        "total_signal": 0,
+        "signal_indicators": [],
+        "recommended_action": "Very low priority - quarterly check-in or disqualify consideration"
+      }
+    },
+    {
+      "name": "",
+      "email": "",
+      "company": "Up This Luxury Glamping",
+      "bigin_contact_id": "",
+      "lead_quality_score": 50,
+      "priority_tier": "MEDIUM",
+      "budget_expectation": "To be determined - needs enrichment",
+      "tent_recommendations": "To be determined after enrichment",
+      "next_steps": [
+        "Enrich lead with contact information and details",
+        "Verify glamping project legitimacy",
+        "Determine budget and timeline"
+      ],
+      "status": "NEW",
+      "last_contact_date": null,
+      "notes": "Discovered via signal monitor: How I Set Up This Luxury Glamping Tent in Under 25 Minutes (Step .... Source: https://www.youtube.com/watch?v=hNL7EDqk9vI",
+      "enriched": false,
+      "enrichment_sources": [
+        "https://www.youtube.com/watch?v=hNL7EDqk9vI"
+      ],
+      "enrichment_timestamp": null,
+      "role": "",
+      "website": "",
+      "linkedin": "",
+      "signal_analysis": {
+        "budget_signal": 0,
+        "timeline_signal": 0,
+        "engagement_signal": 0,
+        "specificity_signal": 0,
+        "total_signal": 0,
+        "signal_indicators": [],
+        "recommended_action": "Very low priority - quarterly check-in or disqualify consideration"
+      }
+    },
+    {
+      "name": "",
+      "email": "",
+      "company": "The Complete Guide Glamping",
+      "bigin_contact_id": "",
+      "lead_quality_score": 50,
+      "priority_tier": "MEDIUM",
+      "budget_expectation": "To be determined - needs enrichment",
+      "tent_recommendations": "To be determined after enrichment",
+      "next_steps": [
+        "Enrich lead with contact information and details",
+        "Verify glamping project legitimacy",
+        "Determine budget and timeline"
+      ],
+      "status": "NEW",
+      "last_contact_date": null,
+      "notes": "Discovered via signal monitor: The Complete Guide to Glamping Tents, Gear & Setup - Outdoorithm. Source: https://outdoorithm.com/blog/diy-glamping-guide",
+      "enriched": false,
+      "enrichment_sources": [
+        "https://outdoorithm.com/blog/diy-glamping-guide"
+      ],
+      "enrichment_timestamp": null,
+      "role": "",
+      "website": "",
+      "linkedin": "",
+      "signal_analysis": {
+        "budget_signal": 0,
+        "timeline_signal": 0,
+        "engagement_signal": 0,
+        "specificity_signal": 0,
+        "total_signal": 0,
+        "signal_indicators": [],
+        "recommended_action": "Very low priority - quarterly check-in or disqualify consideration"
+      }
+    },
+    {
+      "name": "",
+      "email": "",
+      "company": "Our Glamping",
+      "bigin_contact_id": "",
+      "lead_quality_score": 50,
+      "priority_tier": "MEDIUM",
+      "budget_expectation": "To be determined - needs enrichment",
+      "tent_recommendations": "To be determined after enrichment",
+      "next_steps": [
+        "Enrich lead with contact information and details",
+        "Verify glamping project legitimacy",
+        "Determine budget and timeline"
+      ],
+      "status": "NEW",
+      "last_contact_date": null,
+      "notes": "Discovered via signal monitor: Our Glamping Set Up in Our Core Cabin Tent 11 - YouTube. Source: https://www.youtube.com/watch?v=F9Lk3c0hnrg",
+      "enriched": false,
+      "enrichment_sources": [
+        "https://www.youtube.com/watch?v=F9Lk3c0hnrg"
+      ],
+      "enrichment_timestamp": null,
+      "role": "",
+      "website": "",
+      "linkedin": "",
+      "signal_analysis": {
+        "budget_signal": 0,
+        "timeline_signal": 0,
+        "engagement_signal": 0,
+        "specificity_signal": 0,
+        "total_signal": 0,
+        "signal_indicators": [],
+        "recommended_action": "Very low priority - quarterly check-in or disqualify consideration"
+      }
+    },
+    {
+      "name": "",
+      "email": "",
+      "company": "Glamping Tent",
+      "bigin_contact_id": "",
+      "lead_quality_score": 50,
+      "priority_tier": "MEDIUM",
+      "budget_expectation": "To be determined - needs enrichment",
+      "tent_recommendations": "To be determined after enrichment",
+      "next_steps": [
+        "Enrich lead with contact information and details",
+        "Verify glamping project legitimacy",
+        "Determine budget and timeline"
+      ],
+      "status": "NEW",
+      "last_contact_date": null,
+      "notes": "Discovered via signal monitor: Glamping Tent Setup Guide: Step-by-Step Instructions - Blog. Source: https://www.jieol.com/info/glamping-test-setup-guide-103062547.html",
+      "enriched": false,
+      "enrichment_sources": [
+        "https://www.jieol.com/info/glamping-test-setup-guide-103062547.html"
+      ],
+      "enrichment_timestamp": null,
+      "role": "",
+      "website": "",
+      "linkedin": "",
+      "signal_analysis": {
+        "budget_signal": 0,
+        "timeline_signal": 0,
+        "engagement_signal": 0,
+        "specificity_signal": 0,
+        "total_signal": 0,
+        "signal_indicators": [],
+        "recommended_action": "Very low priority - quarterly check-in or disqualify consideration"
+      }
+    },
+    {
+      "name": "",
+      "email": "",
+      "company": "Canvas Locations Luxury Glamping",
+      "bigin_contact_id": "",
+      "lead_quality_score": 50,
+      "priority_tier": "MEDIUM",
+      "budget_expectation": "To be determined - needs enrichment",
+      "tent_recommendations": "To be determined after enrichment",
+      "next_steps": [
+        "Enrich lead with contact information and details",
+        "Verify glamping project legitimacy",
+        "Determine budget and timeline"
+      ],
+      "status": "NEW",
+      "last_contact_date": null,
+      "notes": "Discovered via signal monitor: Under Canvas\u00ae Locations | Luxury Glamping Hotels. Source: https://www.undercanvas.com/camps/",
+      "enriched": false,
+      "enrichment_sources": [
+        "https://www.undercanvas.com/camps/"
+      ],
+      "enrichment_timestamp": null,
+      "role": "",
+      "website": "",
+      "linkedin": "",
+      "signal_analysis": {
+        "budget_signal": 0,
+        "timeline_signal": 0,
+        "engagement_signal": 0,
+        "specificity_signal": 0,
+        "total_signal": 0,
+        "signal_indicators": [],
+        "recommended_action": "Very low priority - quarterly check-in or disqualify consideration"
+      }
+    },
+    {
+      "name": "",
+      "email": "",
+      "company": "To Start A Glamping",
+      "bigin_contact_id": "",
+      "lead_quality_score": 50,
+      "priority_tier": "MEDIUM",
+      "budget_expectation": "To be determined - needs enrichment",
+      "tent_recommendations": "To be determined after enrichment",
+      "next_steps": [
+        "Enrich lead with contact information and details",
+        "Verify glamping project legitimacy",
+        "Determine budget and timeline"
+      ],
+      "status": "NEW",
+      "last_contact_date": null,
+      "notes": "Discovered via signal monitor: How To Start A Glamping Business For Beginners In 2024 - YouTube. Source: https://www.youtube.com/watch?v=Iwpzn6_UCYM",
+      "enriched": false,
+      "enrichment_sources": [
+        "https://www.youtube.com/watch?v=Iwpzn6_UCYM"
+      ],
+      "enrichment_timestamp": null,
+      "role": "",
+      "website": "",
+      "linkedin": "",
+      "signal_analysis": {
+        "budget_signal": 0,
+        "timeline_signal": 0,
+        "engagement_signal": 0,
+        "specificity_signal": 0,
+        "total_signal": 0,
+        "signal_indicators": [],
+        "recommended_action": "Very low priority - quarterly check-in or disqualify consideration"
+      }
+    },
+    {
+      "name": "",
+      "email": "",
+      "company": "Glamping Arkansas",
+      "bigin_contact_id": "",
+      "lead_quality_score": 50,
+      "priority_tier": "MEDIUM",
+      "budget_expectation": "To be determined - needs enrichment",
+      "tent_recommendations": "To be determined after enrichment",
+      "next_steps": [
+        "Enrich lead with contact information and details",
+        "Verify glamping project legitimacy",
+        "Determine budget and timeline"
+      ],
+      "status": "NEW",
+      "last_contact_date": null,
+      "notes": "Discovered via signal monitor: Glamping in Arkansas: Best Luxury Glamping Sites 2026 | Hipcamp. Source: https://www.hipcamp.com/en-US/d/united-states/arkansas/camping/glamping",
+      "enriched": false,
+      "enrichment_sources": [
+        "https://www.hipcamp.com/en-US/d/united-states/arkansas/camping/glamping"
+      ],
+      "enrichment_timestamp": null,
+      "role": "",
+      "website": "",
+      "linkedin": "",
+      "signal_analysis": {
+        "budget_signal": 0,
+        "timeline_signal": 0,
+        "engagement_signal": 0,
+        "specificity_signal": 0,
+        "total_signal": 0,
+        "signal_indicators": [],
+        "recommended_action": "Very low priority - quarterly check-in or disqualify consideration"
+      }
+    },
+    {
+      "name": "",
+      "email": "",
+      "company": "This Glamping",
+      "bigin_contact_id": "",
+      "lead_quality_score": 50,
+      "priority_tier": "MEDIUM",
+      "budget_expectation": "To be determined - needs enrichment",
+      "tent_recommendations": "To be determined after enrichment",
+      "next_steps": [
+        "Enrich lead with contact information and details",
+        "Verify glamping project legitimacy",
+        "Determine budget and timeline"
+      ],
+      "status": "NEW",
+      "last_contact_date": null,
+      "notes": "Discovered via signal monitor: This Glamping Resort Just Opened 10 Minutes From Yosemite .... Source: https://www.travelandleisure.com/under-canvas-yosemite-opens-today-11949856",
+      "enriched": false,
+      "enrichment_sources": [
+        "https://www.travelandleisure.com/under-canvas-yosemite-opens-today-11949856"
+      ],
+      "enrichment_timestamp": null,
+      "role": "",
+      "website": "",
+      "linkedin": "",
+      "signal_analysis": {
+        "budget_signal": 0,
+        "timeline_signal": 0,
+        "engagement_signal": 0,
+        "specificity_signal": 0,
+        "total_signal": 0,
+        "signal_indicators": [],
+        "recommended_action": "Very low priority - quarterly check-in or disqualify consideration"
+      }
+    },
+    {
+      "name": "",
+      "email": "",
+      "company": "Glamping In",
+      "bigin_contact_id": "",
+      "lead_quality_score": 50,
+      "priority_tier": "MEDIUM",
+      "budget_expectation": "To be determined - needs enrichment",
+      "tent_recommendations": "To be determined after enrichment",
+      "next_steps": [
+        "Enrich lead with contact information and details",
+        "Verify glamping project legitimacy",
+        "Determine budget and timeline"
+      ],
+      "status": "NEW",
+      "last_contact_date": null,
+      "notes": "Discovered via signal monitor: Glamping In North America - Luxury Camping Resorts. Source: https://www.glamping.com/destinations/north-america/",
+      "enriched": false,
+      "enrichment_sources": [
+        "https://www.glamping.com/destinations/north-america/"
+      ],
+      "enrichment_timestamp": null,
+      "role": "",
+      "website": "",
+      "linkedin": "",
+      "signal_analysis": {
+        "budget_signal": 0,
+        "timeline_signal": 0,
+        "engagement_signal": 0,
+        "specificity_signal": 0,
+        "total_signal": 0,
+        "signal_indicators": [],
+        "recommended_action": "Very low priority - quarterly check-in or disqualify consideration"
+      }
+    },
+    {
+      "name": "",
+      "email": "",
+      "company": "WorldHotels Launches New Glamping",
+      "bigin_contact_id": "",
+      "lead_quality_score": 50,
+      "priority_tier": "MEDIUM",
+      "budget_expectation": "To be determined - needs enrichment",
+      "tent_recommendations": "To be determined after enrichment",
+      "next_steps": [
+        "Enrich lead with contact information and details",
+        "Verify glamping project legitimacy",
+        "Determine budget and timeline"
+      ],
+      "status": "NEW",
+      "last_contact_date": null,
+      "notes": "Discovered via signal monitor: WorldHotels Launches New Glamping Brand - Travel Market Report. Source: https://www.travelmarketreport.com/hotels-resorts/articles/worldhotels-launches-new-glamping-brand",
+      "enriched": false,
+      "enrichment_sources": [
+        "https://www.travelmarketreport.com/hotels-resorts/articles/worldhotels-launches-new-glamping-brand"
+      ],
+      "enrichment_timestamp": null,
+      "role": "",
+      "website": "",
+      "linkedin": "",
+      "signal_analysis": {
+        "budget_signal": 0,
+        "timeline_signal": 0,
+        "engagement_signal": 0,
+        "specificity_signal": 0,
+        "total_signal": 0,
+        "signal_indicators": [],
+        "recommended_action": "Very low priority - quarterly check-in or disqualify consideration"
+      }
+    },
+    {
+      "name": "",
+      "email": "",
+      "company": "Joshua Tree National Park",
+      "bigin_contact_id": "",
+      "lead_quality_score": 50,
+      "priority_tier": "MEDIUM",
+      "budget_expectation": "To be determined - needs enrichment",
+      "tent_recommendations": "To be determined after enrichment",
+      "next_steps": [
+        "Enrich lead with contact information and details",
+        "Verify glamping project legitimacy",
+        "Determine budget and timeline"
+      ],
+      "status": "NEW",
+      "last_contact_date": null,
+      "notes": "Discovered via signal monitor: Locals sue over Vegas firm's plans for glamping resort near Joshua .... Source: https://www.latimes.com/environment/story/2025-08-22/glamping-resort-joshua-tree-national-park-lawsuit",
+      "enriched": false,
+      "enrichment_sources": [
+        "https://www.latimes.com/environment/story/2025-08-22/glamping-resort-joshua-tree-national-park-lawsuit"
+      ],
+      "enrichment_timestamp": null,
+      "role": "",
+      "website": "",
+      "linkedin": "",
+      "signal_analysis": {
+        "budget_signal": 0,
+        "timeline_signal": 0,
+        "engagement_signal": 0,
+        "specificity_signal": 0,
+        "total_signal": 0,
+        "signal_indicators": [],
+        "recommended_action": "Very low priority - quarterly check-in or disqualify consideration"
+      }
+    },
+    {
+      "name": "",
+      "email": "",
+      "company": "From Glamping",
+      "bigin_contact_id": "",
+      "lead_quality_score": 50,
+      "priority_tier": "MEDIUM",
+      "budget_expectation": "To be determined - needs enrichment",
+      "tent_recommendations": "To be determined after enrichment",
+      "next_steps": [
+        "Enrich lead with contact information and details",
+        "Verify glamping project legitimacy",
+        "Determine budget and timeline"
+      ],
+      "status": "NEW",
+      "last_contact_date": null,
+      "notes": "Discovered via signal monitor: From Glamping To Gaming, Hotels Lean Into Experiential Concepts. Source: https://www.bisnow.com/national/news/hotel/glamping-wellness-hotels-lean-into-experiences-new-concepts-134181",
+      "enriched": false,
+      "enrichment_sources": [
+        "https://www.bisnow.com/national/news/hotel/glamping-wellness-hotels-lean-into-experiences-new-concepts-134181"
+      ],
+      "enrichment_timestamp": null,
+      "role": "",
+      "website": "",
+      "linkedin": "",
+      "signal_analysis": {
+        "budget_signal": 0,
+        "timeline_signal": 0,
+        "engagement_signal": 0,
+        "specificity_signal": 0,
+        "total_signal": 0,
+        "signal_indicators": [],
+        "recommended_action": "Very low priority - quarterly check-in or disqualify consideration"
+      }
+    },
+    {
+      "name": "",
+      "email": "",
+      "company": "Glamping Industry",
+      "bigin_contact_id": "",
+      "lead_quality_score": 50,
+      "priority_tier": "MEDIUM",
+      "budget_expectation": "To be determined - needs enrichment",
+      "tent_recommendations": "To be determined after enrichment",
+      "next_steps": [
+        "Enrich lead with contact information and details",
+        "Verify glamping project legitimacy",
+        "Determine budget and timeline"
+      ],
+      "status": "NEW",
+      "last_contact_date": null,
+      "notes": "Discovered via signal monitor: Glamping Industry Trends 2024: Growth, Challenges & Future. Source: https://www.glampingshow.us/magazine/glamping-industry-trends/",
+      "enriched": false,
+      "enrichment_sources": [
+        "https://www.glampingshow.us/magazine/glamping-industry-trends/"
+      ],
+      "enrichment_timestamp": null,
+      "role": "",
+      "website": "",
+      "linkedin": "",
+      "signal_analysis": {
+        "budget_signal": 0,
+        "timeline_signal": 0,
+        "engagement_signal": 0,
+        "specificity_signal": 0,
+        "total_signal": 0,
+        "signal_indicators": [],
+        "recommended_action": "Very low priority - quarterly check-in or disqualify consideration"
+      }
+    },
+    {
+      "name": "",
+      "email": "",
+      "company": "How Fund Your Glamping",
+      "bigin_contact_id": "",
+      "lead_quality_score": 50,
+      "priority_tier": "MEDIUM",
+      "budget_expectation": "To be determined - needs enrichment",
+      "tent_recommendations": "To be determined after enrichment",
+      "next_steps": [
+        "Enrich lead with contact information and details",
+        "Verify glamping project legitimacy",
+        "Determine budget and timeline"
+      ],
+      "status": "NEW",
+      "last_contact_date": null,
+      "notes": "Discovered via signal monitor: How to Fund Your Glamping Expansion and Unlock Revenue - OHI. Source: https://ohi.org/ohi-blog/how-to-fund-your-glamping-expansion-and-unlock-revenue/",
+      "enriched": false,
+      "enrichment_sources": [
+        "https://ohi.org/ohi-blog/how-to-fund-your-glamping-expansion-and-unlock-revenue/"
+      ],
+      "enrichment_timestamp": null,
+      "role": "",
+      "website": "",
+      "linkedin": "",
+      "signal_analysis": {
+        "budget_signal": 0,
+        "timeline_signal": 0,
+        "engagement_signal": 0,
+        "specificity_signal": 0,
+        "total_signal": 0,
+        "signal_indicators": [],
+        "recommended_action": "Very low priority - quarterly check-in or disqualify consideration"
+      }
+    },
+    {
+      "name": "",
+      "email": "",
+      "company": "What In Store Glamping",
+      "bigin_contact_id": "",
+      "lead_quality_score": 50,
+      "priority_tier": "MEDIUM",
+      "budget_expectation": "To be determined - needs enrichment",
+      "tent_recommendations": "To be determined after enrichment",
+      "next_steps": [
+        "Enrich lead with contact information and details",
+        "Verify glamping project legitimacy",
+        "Determine budget and timeline"
+      ],
+      "status": "NEW",
+      "last_contact_date": null,
+      "notes": "Discovered via signal monitor: What's In Store for Glamping in 2026? - YouTube. Source: https://www.youtube.com/watch?v=0I4nP2428cE",
+      "enriched": false,
+      "enrichment_sources": [
+        "https://www.youtube.com/watch?v=0I4nP2428cE"
+      ],
+      "enrichment_timestamp": null,
+      "role": "",
+      "website": "",
+      "linkedin": "",
+      "signal_analysis": {
+        "budget_signal": 0,
+        "timeline_signal": 0,
+        "engagement_signal": 0,
+        "specificity_signal": 0,
+        "total_signal": 0,
+        "signal_indicators": [],
+        "recommended_action": "Very low priority - quarterly check-in or disqualify consideration"
+      }
+    },
+    {
+      "name": "",
+      "email": "",
+      "company": "Glamping Market",
+      "bigin_contact_id": "",
+      "lead_quality_score": 50,
+      "priority_tier": "MEDIUM",
+      "budget_expectation": "To be determined - needs enrichment",
+      "tent_recommendations": "To be determined after enrichment",
+      "next_steps": [
+        "Enrich lead with contact information and details",
+        "Verify glamping project legitimacy",
+        "Determine budget and timeline"
+      ],
+      "status": "NEW",
+      "last_contact_date": null,
+      "notes": "Discovered via signal monitor: Glamping Market To Reach $7.87 Billion By 2033 | CAGR: 9.5%. Source: https://www.grandviewresearch.com/press-release/global-glamping-market",
+      "enriched": false,
+      "enrichment_sources": [
+        "https://www.grandviewresearch.com/press-release/global-glamping-market"
+      ],
+      "enrichment_timestamp": null,
+      "role": "",
+      "website": "",
+      "linkedin": "",
+      "signal_analysis": {
+        "budget_signal": 0,
+        "timeline_signal": 0,
+        "engagement_signal": 0,
+        "specificity_signal": 0,
+        "total_signal": 0,
+        "signal_indicators": [],
+        "recommended_action": "Very low priority - quarterly check-in or disqualify consideration"
+      }
+    },
+    {
+      "name": "",
+      "email": "",
+      "company": "How Start Glamping",
+      "bigin_contact_id": "",
+      "lead_quality_score": 50,
+      "priority_tier": "MEDIUM",
+      "budget_expectation": "To be determined - needs enrichment",
+      "tent_recommendations": "To be determined after enrichment",
+      "next_steps": [
+        "Enrich lead with contact information and details",
+        "Verify glamping project legitimacy",
+        "Determine budget and timeline"
+      ],
+      "status": "NEW",
+      "last_contact_date": null,
+      "notes": "Discovered via signal monitor: How to Start a Glamping Business in 2026 - YouTube. Source: https://www.youtube.com/watch?v=To82YRCOte8",
+      "enriched": false,
+      "enrichment_sources": [
+        "https://www.youtube.com/watch?v=To82YRCOte8"
+      ],
+      "enrichment_timestamp": null,
+      "role": "",
+      "website": "",
+      "linkedin": "",
+      "signal_analysis": {
+        "budget_signal": 0,
+        "timeline_signal": 0,
+        "engagement_signal": 0,
+        "specificity_signal": 0,
+        "total_signal": 0,
+        "signal_indicators": [],
+        "recommended_action": "Very low priority - quarterly check-in or disqualify consideration"
+      }
+    },
+    {
+      "name": "",
+      "email": "",
+      "company": "The Glamping",
+      "bigin_contact_id": "",
+      "lead_quality_score": 50,
+      "priority_tier": "MEDIUM",
+      "budget_expectation": "To be determined - needs enrichment",
+      "tent_recommendations": "To be determined after enrichment",
+      "next_steps": [
+        "Enrich lead with contact information and details",
+        "Verify glamping project legitimacy",
+        "Determine budget and timeline"
+      ],
+      "status": "NEW",
+      "last_contact_date": null,
+      "notes": "Discovered via signal monitor: The Glamping Industry Is Evolving Faster Than Ever. Source: https://americanglampingassociation.net/news/e0ew1xioktgfjcxwim8qkx7ucit0oa",
+      "enriched": false,
+      "enrichment_sources": [
+        "https://americanglampingassociation.net/news/e0ew1xioktgfjcxwim8qkx7ucit0oa"
+      ],
+      "enrichment_timestamp": null,
+      "role": "",
+      "website": "",
+      "linkedin": "",
+      "signal_analysis": {
+        "budget_signal": 0,
+        "timeline_signal": 0,
+        "engagement_signal": 0,
+        "specificity_signal": 0,
+        "total_signal": 0,
+        "signal_indicators": [],
+        "recommended_action": "Very low priority - quarterly check-in or disqualify consideration"
+      }
+    },
+    {
+      "name": "",
+      "email": "",
+      "company": "Glamping Investment",
+      "bigin_contact_id": "",
+      "lead_quality_score": 50,
+      "priority_tier": "MEDIUM",
+      "budget_expectation": "To be determined - needs enrichment",
+      "tent_recommendations": "To be determined after enrichment",
+      "next_steps": [
+        "Enrich lead with contact information and details",
+        "Verify glamping project legitimacy",
+        "Determine budget and timeline"
+      ],
+      "status": "NEW",
+      "last_contact_date": null,
+      "notes": "Discovered via signal monitor: Glamping Investment 2026: Returns, Risks & How to Start. Source: https://binaryx.com/blog/glamping-investment-guide-europe-2026",
+      "enriched": false,
+      "enrichment_sources": [
+        "https://binaryx.com/blog/glamping-investment-guide-europe-2026"
+      ],
+      "enrichment_timestamp": null,
+      "role": "",
+      "website": "",
+      "linkedin": "",
+      "signal_analysis": {
+        "budget_signal": 0,
+        "timeline_signal": 0,
+        "engagement_signal": 0,
+        "specificity_signal": 0,
+        "total_signal": 0,
+        "signal_indicators": [],
+        "recommended_action": "Very low priority - quarterly check-in or disqualify consideration"
+      }
+    },
+    {
+      "name": "",
+      "email": "",
+      "company": "When Designing A Glamping",
+      "bigin_contact_id": "",
+      "lead_quality_score": 50,
+      "priority_tier": "MEDIUM",
+      "budget_expectation": "To be determined - needs enrichment",
+      "tent_recommendations": "To be determined after enrichment",
+      "next_steps": [
+        "Enrich lead with contact information and details",
+        "Verify glamping project legitimacy",
+        "Determine budget and timeline"
+      ],
+      "status": "NEW",
+      "last_contact_date": null,
+      "notes": "Discovered via signal monitor: Things To Consider When Designing A Glamping Site From Scratch. Source: https://www.tentickle-luxurytents.com/design-an-exceptional-glamping-site-key-considerations-for-success/",
+      "enriched": false,
+      "enrichment_sources": [
+        "https://www.tentickle-luxurytents.com/design-an-exceptional-glamping-site-key-considerations-for-success/"
+      ],
+      "enrichment_timestamp": null,
+      "role": "",
+      "website": "",
+      "linkedin": "",
+      "signal_analysis": {
+        "budget_signal": 0,
+        "timeline_signal": 0,
+        "engagement_signal": 0,
+        "specificity_signal": 0,
+        "total_signal": 0,
+        "signal_indicators": [],
+        "recommended_action": "Very low priority - quarterly check-in or disqualify consideration"
+      }
+    },
+    {
+      "name": "",
+      "email": "",
+      "company": "Set Build Profitable Glamping",
+      "bigin_contact_id": "",
+      "lead_quality_score": 50,
+      "priority_tier": "MEDIUM",
+      "budget_expectation": "To be determined - needs enrichment",
+      "tent_recommendations": "To be determined after enrichment",
+      "next_steps": [
+        "Enrich lead with contact information and details",
+        "Verify glamping project legitimacy",
+        "Determine budget and timeline"
+      ],
+      "status": "NEW",
+      "last_contact_date": null,
+      "notes": "Discovered via signal monitor: How to Start, Set up, and Build a Profitable Glamping Business?. Source: https://crossoverlodge.com/2025/04/07/how-to-start-set-up-a-glamping-business/",
+      "enriched": false,
+      "enrichment_sources": [
+        "https://crossoverlodge.com/2025/04/07/how-to-start-set-up-a-glamping-business/"
+      ],
+      "enrichment_timestamp": null,
+      "role": "",
+      "website": "",
+      "linkedin": "",
+      "signal_analysis": {
+        "budget_signal": 0,
+        "timeline_signal": 0,
+        "engagement_signal": 0,
+        "specificity_signal": 0,
+        "total_signal": 0,
+        "signal_indicators": [],
+        "recommended_action": "Very low priority - quarterly check-in or disqualify consideration"
+      }
+    },
+    {
+      "name": "",
+      "email": "",
+      "company": "How Set Up Glamping",
+      "bigin_contact_id": "",
+      "lead_quality_score": 50,
+      "priority_tier": "MEDIUM",
+      "budget_expectation": "To be determined - needs enrichment",
+      "tent_recommendations": "To be determined after enrichment",
+      "next_steps": [
+        "Enrich lead with contact information and details",
+        "Verify glamping project legitimacy",
+        "Determine budget and timeline"
+      ],
+      "status": "NEW",
+      "last_contact_date": null,
+      "notes": "Discovered via signal monitor: How to Set Up a Glamping Site: Complete Planning Guide. Source: https://wildernessresource.com/blogs/blog/how-to-set-up-glamping-site?srsltid=AfmBOoqDBeZZN9Xw2g34CnpwIyIaWvc8BXbiD7xaUqZutuTprJcX534D",
+      "enriched": false,
+      "enrichment_sources": [
+        "https://wildernessresource.com/blogs/blog/how-to-set-up-glamping-site?srsltid=AfmBOoqDBeZZN9Xw2g34CnpwIyIaWvc8BXbiD7xaUqZutuTprJcX534D"
+      ],
+      "enrichment_timestamp": null,
+      "role": "",
+      "website": "",
+      "linkedin": "",
+      "signal_analysis": {
+        "budget_signal": 0,
+        "timeline_signal": 0,
+        "engagement_signal": 0,
+        "specificity_signal": 0,
+        "total_signal": 0,
+        "signal_indicators": [],
+        "recommended_action": "Very low priority - quarterly check-in or disqualify consideration"
+      }
+    },
+    {
+      "name": "",
+      "email": "",
+      "company": "Don Setting Up Glamping",
+      "bigin_contact_id": "",
+      "lead_quality_score": 50,
+      "priority_tier": "MEDIUM",
+      "budget_expectation": "To be determined - needs enrichment",
+      "tent_recommendations": "To be determined after enrichment",
+      "next_steps": [
+        "Enrich lead with contact information and details",
+        "Verify glamping project legitimacy",
+        "Determine budget and timeline"
+      ],
+      "status": "NEW",
+      "last_contact_date": null,
+      "notes": "Discovered via signal monitor: The Dos and Don'ts of Setting Up a Glamping Business by ... - FDomes. Source: https://fdomes.com/the-dos-and-donts-of-setting-up-a-glamping-business/",
+      "enriched": false,
+      "enrichment_sources": [
+        "https://fdomes.com/the-dos-and-donts-of-setting-up-a-glamping-business/"
+      ],
+      "enrichment_timestamp": null,
+      "role": "",
+      "website": "",
+      "linkedin": "",
+      "signal_analysis": {
+        "budget_signal": 0,
+        "timeline_signal": 0,
+        "engagement_signal": 0,
+        "specificity_signal": 0,
+        "total_signal": 0,
+        "signal_indicators": [],
+        "recommended_action": "Very low priority - quarterly check-in or disqualify consideration"
+      }
+    }
+  ]
+}

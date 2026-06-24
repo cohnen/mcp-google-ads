@@ -1,0 +1,27 @@
+{
+  "updated": "2026-05-20",
+  "competitors": [
+    {
+      "name": "Isar Meitis",
+      "linkedin_url": "https://www.linkedin.com/in/isarmeitis/",
+      "niche": "AI automation, AI agents, business workflows",
+      "podcast": "Leveraging AI",
+      "company": "Multiplai.ai",
+      "notes": "Source of the LinkedIn Content Machine system. 147% impression growth after implementing his system."
+    },
+    {
+      "name": "Pietro Montaldo",
+      "linkedin_url": "https://www.linkedin.com/in/pietromontaldo/",
+      "niche": "AI workflows, Claude Cowork, automation",
+      "notes": "Profile audit pattern from Leveraging AI ep292"
+    },
+    {
+      "name": "Edwin Valdez",
+      "linkedin_url": "https://www.linkedin.com/in/edwinvaldez/",
+      "niche": "TBD - Jairo's buddy, track for inspiration",
+      "notes": "Jairo's contact. Track his LinkedIn activity for content inspiration and cross-pollination."
+    }
+  ],
+  "tracking_frequency": "daily_top5",
+  "analysis_frequency": "weekly_sunday"
+}

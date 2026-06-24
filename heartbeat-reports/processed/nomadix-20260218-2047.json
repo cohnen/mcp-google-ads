@@ -1,0 +1,10 @@
+{
+  "agent": "Nomadix",
+  "timestamp": "2026-02-18T20:47:00Z",
+  "leads": {
+    "new": 1,
+    "dormant": 50
+  },
+  "bookkeeping": "1 transaction on 2026-02-17 - ACEROS COATEPEC purchase $5,776 MXN (paid)",
+  "priority": "Follow up with Steve Conley (SylvanSport) - send response to OEM manufacturing inquiry submitted 2026-01-28"
+}

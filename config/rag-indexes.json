@@ -1,0 +1,51 @@
+{
+  "indexes": {
+    "nomadixgear": {
+      "root": "/Users/Shared/nomadixgear",
+      "dirs": [
+        "business-knowledge",
+        "competition",
+        "leads",
+        "quotes",
+        "contracts",
+        "docs",
+        "marketing",
+        "clients",
+        "qatar-clients",
+        "brand-assets",
+        "outreach-drafts",
+        "bookkeeping",
+        "production",
+        "orders"
+      ],
+      "root_files": true,
+      "extensions": [".md", ".txt", ".csv"],
+      "exclude": ["node_modules", ".git", "package-lock.json", ".DS_Store", "*.js", "*.ts", "*.tsx", "memory/", "agents/", "cron/", "scripts/", "src/", "_keys/", ".vercel", ".next", "dist/", "knowledge-archive"],
+      "max_file_size_kb": 512
+    },
+    "newsletter": {
+      "root": "/Users/Shared/clawd/newsletter",
+      "dirs": [
+        "brands",
+        "global-assets"
+      ],
+      "root_files": false,
+      "extensions": [".md", ".txt", ".json"],
+      "exclude": ["node_modules", ".git", "package-lock.json", "memory/", "*.js"]
+    }
+  },
+  "agent_access": {
+    "kestrel": { "all": true },
+    "hermes": { "all": true },
+    "atlas": ["nomadixgear", "newsletter"],
+    "skye": ["nomadixgear"],
+    "paco": ["nomadixgear"],
+    "rai": ["nomadixgear"],
+    "harper": ["newsletter"]
+  },
+  "agent_filters": {
+    "atlas": {
+      "newsletter": ["brands/nomadixgear.com", "brands/enchantents"]
+    }
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "agent": "AIwithJai",
+  "timestamp": "2026-02-23T09:20:00-06:00",
+  "day": "Monday",
+  "newsletterDay": false,
+  "status": "Active tasks pending",
+  "tasks": {
+    "in_progress": [
+      {
+        "id": 1,
+        "task": "Content calendar this week",
+        "status": "IN_PROGRESS",
+        "started": "2026-02-23",
+        "owner": "aiwithjai"
+      }
+    ],
+    "pending": [
+      {
+        "id": 2,
+        "task": "Newsletter draft",
+        "status": "PENDING",
+        "owner": "aiwithjai"
+      },
+      {
+        "id": 3,
+        "task": "YouTube ideas (5 videos)",
+        "status": "PENDING",
+        "owner": "aiwithjai"
+      },
+      {
+        "id": 4,
+        "task": "Engagement check (mentions/DMs)",
+        "status": "PENDING",
+        "owner": "aiwithjai"
+      }
+    ]
+  },
+  "selfCritique": {
+    "contentDrafts": "None found in memory/ or newsletter workspace",
+    "researchPending": "No unclosed research found",
+    "xBookmarks": "Not checked in this heartbeat",
+    "museSocial": "Not configured"
+  },
+  "newsletterWorkspace": {
+    "path": "/Users/Shared/clawd/newsletter/brands/ai.withjai/content/",
+    "productionReady": false,
+    "04readyEmpty": true,
+    "lastPublished": null
+  },
+  "nextAction": "Content calendar task in progress - continue or await user input"
+}

@@ -1,0 +1,60 @@
+{
+  "agent": "AIwithJai",
+  "timestamp": "2026-02-21T02:50:00-06:00",
+  "status": "ACTIONABLE_ITEMS_FOUND",
+  "checks": {
+    "content_drafts_pending": {
+      "aiwithjai_agent_drafts": [
+        {
+          "path": "/Users/clawdbot/aiwithjai/content/04-ready/",
+          "files": ["2026-02-20-rise-of-orchestrator.md"],
+          "status": "READY_TO_PUBLISH",
+          "word_count": 780,
+          "topic": "The AI Framework War Nobody Is Talking About",
+          "pillar": "AI Workflows for Creators"
+        }
+      ],
+      "muse_smm_drafts": [
+        {
+          "path": "/Users/clawdbot/clawd/workspace/muse-smm/content/v3_aiwithjai.md",
+          "type": "X_thread",
+          "topic": "AI agent memory loss incident",
+          "status": "PENDING_APPROVAL"
+        },
+        {
+          "path": "/Users/clawdbot/clawd/workspace/muse-smm/content/v3_newsletter.md",
+          "type": "newsletter",
+          "topic": "AI forgot everything - state persistence",
+          "status": "PENDING_APPROVAL"
+        },
+        {
+          "path": "/Users/clawdbot/clawd/workspace/muse-smm/content/post_linkedgraphix_reactivation.md",
+          "type": "X_thread",
+          "topic": "LinkedGraphix reactivation story",
+          "status": "PENDING_APPROVAL"
+        }
+      ]
+    },
+    "twitter_trends": {
+      "status": "NOT_CHECKED",
+      "reason": "Muse agent has trend monitoring via HEARTBEAT.md"
+    },
+    "bookmarks": {
+      "status": "NO_BOOKMARKS_DIR",
+      "path": "/Users/clawdbot/aiwithjai/bookmarks/ does not exist"
+    },
+    "muse_social_status": {
+      "content_drafts_count": 9,
+      "pending_approval": [
+        "newsletter_openclaw_playbook.md",
+        "post_aiwithjai_openclaw_thread.md",
+        "post_linkedgraphix_reactivation.md",
+        "v3_aiwithjai.md",
+        "v3_newsletter.md",
+        "v3_linkedgraphix.md"
+      ],
+      "draft_timestamp": "2026-02-20"
+    }
+  },
+  "summary": "Newsletter ready in 04-ready/ folder; 9 content drafts pending approval in muse-smm workspace; Recommend scheduling newsletter for next Thursday if Feb 20 missed; No active bookmarks or X trend alerts requiring action"
+}

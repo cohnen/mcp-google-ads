@@ -1,0 +1,6 @@
+{
+  "agent": "Nomadix",
+  "timestamp": "$(date -u +%Y-%m-%dT%H:%M:%SZ)",
+  "priority": "unblock Zoho MCP integration (OpenCode session killed, Paco waiting)",
+  "status": "issues"
+}

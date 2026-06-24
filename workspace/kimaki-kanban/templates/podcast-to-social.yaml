@@ -1,0 +1,147 @@
+name: Podcast to Social
+description: Transform a podcast or video episode into a full published article and multi-platform social content. Transcribes, generates hooks via v4.0 pipeline, writes article via article-generator, humanizes, atomizes into platform posts, and enqueues to in-house SQLite queues after Discord approval. Brand-agnostic.
+
+variables:
+  - name: episode_url
+    required: true
+    description: Spotify, YouTube, or podcast URL for the episode
+  - name: tenant
+    required: true
+    description: Brand/project tenant name (maps to a kimaki project)
+  - name: platforms
+    default: twitter,linkedin,medium,threads
+    description: Comma-separated list of target platforms for social distribution
+  - name: cta_url
+    default: ""
+    description: URL for CTA wiring (reply tweet, article links). Leave empty to use brand default from evergreen.md.
+  - name: publish_status
+    default: draft
+    description: WordPress publish status — draft or publish
+  - name: funnel_id
+    required: false
+    description: Funnel ID (A-M) from the brand's funnels/ directory. If set, all content must specify funnel_id, buyer_stage, cta, and icp_segment.
+
+tasks:
+  - id: ingest
+    title: "Transcribe + extract: {{episode_url}}"
+    assignee: researcher
+    priority: 3
+    body: |
+      Transcribe the episode and extract structured insights from "{{episode_url}}".
+      1. Get episode metadata via oembed:
+         curl -s "https://open.spotify.com/oembed?url={{episode_url}}"
+      2. Find YouTube version:
+         yt-dlp --flat-playlist --print "%(id)s | %(title)s | %(channel)s" "ytsearch5:<episode title>"
+         Pick the best match. If no match, ask user for YouTube URL.
+      3. Download audio:
+         yt-dlp -x --audio-format mp3 --audio-quality 5 --no-cache-dir -o "/tmp/podcast-transcribe/audio.%(ext)s" "<youtube_url>"
+      4. Transcribe with mlx-whisper (turbo model on Apple Silicon):
+         python3 -c "
+         import mlx_whisper
+         result = mlx_whisper.transcribe('/tmp/podcast-transcribe/audio.mp3', path_or_hf_repo='mlx-community/whisper-large-v3-turbo', language='en')
+         with open('/tmp/podcast-transcribe/transcript.txt', 'w') as f:
+             f.write(result['text'])
+         print('Done. Length:', len(result['text']))
+         "
+         Fallback: openai-whisper with turbo model.
+      5. Verify correct episode — check for expected keywords, guest name, topic alignment.
+      6. Extract structured insights from transcript:
+         - Core themes (5-7 max)
+         - Quotable lines (verbatim, under 200 chars)
+         - System/method architecture (step-by-step if applicable)
+         - Key numbers (views, prices, percentages)
+         - Differentiation from existing coverage
+      7. Identify 3 gap angles nobody is covering (underserved subtopics, contrarian takes, unmentioned applications).
+      Save transcript to /tmp/podcast-transcribe/transcript.txt.
+      Save research brief (insights + gap angles) to the brand's content directory.
+
+  - id: hooks
+    title: "Generate hooks: {{episode_url}}"
+    assignee: writer
+    skills: [hook-generator]
+    parents: [ingest]
+    priority: 2
+    body: |
+      Generate hooks using the hook-generator v4.0 pipeline — this is the critical quality gate.
+      **Tournament mode**: Generate 5+ hook variants, run through 5 parallel quality-gate judge personas
+      (skeptic, scanner, buyer, expert, outsider). Winner proceeds to standard quality-gate.
+      See: Skill quality-gate tournament mode.
+      Load hook-generator skill and follow its full workflow.
+      1. Load brand hook performance data (check brand-assets/ or analytics folder for the tenant).
+      2. Feed the research brief from the ingest task as source context.
+      3. Run Pre-Writing Analysis on the episode content.
+      4. Generate hooks across all 6 Sentence Strategies + 6 Formulas with Spice Mixing.
+      5. Include Contrarian Angles — challenge the episode's consensus where possible.
+      6. Platform-match hooks for {{platforms}}.
+      7. Ralph-score all options. Present top 3-5 to user in Discord ranked by score.
+      Do NOT proceed to writing until user picks a hook.
+      No em dashes. No colons in hooks. Under 15 words preferred.
+
+  - id: write
+    title: "Write + publish article: {{episode_url}}"
+    assignee: writer
+    skills: [article-generator, blog-publish-pipeline]
+    parents: [hooks]
+    priority: 2
+    body: |
+      Write a full article using the approved hook and episode research, then publish to WordPress.
+      Load the article-generator skill and follow its full pipeline.{{#funnel_id}}
+      FUNNEL: This article serves funnel {{funnel_id}}. Read funnels/{{funnel_id}}-*.md for CTA, buyer stage, and ICP segment.
+      Every output asset MUST include: funnel_id={{funnel_id}}, buyer_stage, cta, icp_segment.{{/funnel_id}}
+      1. Load the research brief from the ingest task (insights, quotes, gap angles).
+      2. Load the user-approved hook from the hooks task.
+      3. Load brand voice from brand/voice-profile.md and brand assets.
+      4. Use article-generator to write the full article — it routes to the right sub-skill automatically.
+         Likely Mode A (keyword→SEO article) since we have a topic from the episode.
+      5. Include: SEO-optimized H2/H3 structure, FAQ section (5 questions) with FAQPage schema,
+         internal links, named frameworks from the episode, specific data points and quotes.
+      6. Target 1500-2500 words. Brand voice match throughout.
+      7. After article is drafted, load blog-publish-pipeline skill and publish to WordPress
+         as {{publish_status}}.
+      8. Verify publication and record the post URL.
+      The article is the core asset — social content derives from it in the next step.
+
+  - id: humanize
+    title: "Humanize + atomize: {{episode_url}}"
+    assignee: writer
+    skills: [humanizer, content-atomizer]
+    parents: [write]
+    priority: 1
+    body: |
+      Humanize the article, then derive platform-native social posts from it.
+      1. Run full humanizer pass on the article — all 24 AI writing patterns:
+         - Content patterns: significance inflation, promotional language, superficial -ing, vague attributions, rule of three, generic conclusions
+         - Language patterns: AI vocabulary, copula avoidance, negative parallelisms, elegant variation, false ranges, passive voice
+         - Style patterns: em dashes (ZERO TOLERANCE), bold overuse, title case in headings, emojis as decoration
+         - Communication patterns: chatbot artifacts, sycophantic tone, filler phrases, excessive hedging
+         - Harper-specific: grep for em dashes (— –), curly quotes, "It's not X it's Y" constructs. Average sentence length under 10 words.
+      2. Load content-atomizer skill. Feed it the published article.
+      3. Generate platform-native posts for: {{platforms}}.
+         Each post must include:
+         - A compelling hook from the article's strongest insight
+         - A named framework or concept for shareability
+         - CTA with published article URL + UTM (?utm_source=<platform>&utm_campaign=<episode-slug>)
+         {{cta_url}} if provided, otherwise use brand default.
+      4. Present all platform drafts inline in Discord for approval.
+      Do NOT enqueue until user explicitly approves.
+
+  - id: enqueue
+    title: "Enqueue social posts: {{episode_url}}"
+    assignee: social
+    parents: [humanize]
+    priority: 1
+    body: |
+      Enqueue approved social posts to in-house SQLite queues.{{#funnel_id}}
+      FUNNEL: All posts serve funnel {{funnel_id}}. Use the funnel's CTA in every post.{{/funnel_id}}
+      Only run this task after user has approved the social drafts in Discord (from the humanize task).
+      For each platform the user approved:
+      - X / Twitter:
+        node businesses/{{tenant}}/smm-automation/x-posting-queue/enqueue-approved.mjs
+        Or manually add thread to: businesses/{{tenant}}/smm-automation/x-posting-queue/
+      - LinkedIn:
+        node businesses/{{tenant}}/smm-automation/linkedin-posting-queue/post-linkedin.mjs
+      - Medium:
+        node businesses/{{tenant}}/smm-automation/medium-posting-queue/process-queue.mjs
+      If a platform queue directory doesn't exist for this tenant, skip and note it in the summary.
+      NEVER use typefully, postiz, or any external scheduling tool. In-house queues only.
+      After enqueueing, confirm to user which platforms were queued and which were skipped.

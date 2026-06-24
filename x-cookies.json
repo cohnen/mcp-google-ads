@@ -1,0 +1,62 @@
+[
+  {
+    "domain": ".x.com",
+    "expirationDate": 1801683533.837827,
+    "hostOnly": false,
+    "httpOnly": true,
+    "name": "kdt",
+    "path": "/",
+    "sameSite": "unspecified",
+    "secure": true,
+    "session": false,
+    "value": "XXZZa242NZDrhDC1no80xdIEx4TAailyCH03KmYh"
+  },
+  {
+    "domain": ".x.com",
+    "expirationDate": 1805394815.811456,
+    "hostOnly": false,
+    "httpOnly": true,
+    "name": "auth_token",
+    "path": "/",
+    "sameSite": "no_restriction",
+    "secure": true,
+    "session": false,
+    "value": "16dfd5eaf636980f73c0dfd602df8fea26e63feb"
+  },
+  {
+    "domain": ".x.com",
+    "expirationDate": 1805394816.203554,
+    "hostOnly": false,
+    "httpOnly": false,
+    "name": "ct0",
+    "path": "/",
+    "sameSite": "lax",
+    "secure": true,
+    "session": false,
+    "value": "6374dc13b376574805595f62cc1c313d0db08e9c8853d065f3fc765c50040154c0dc5692fdf624adbd332419adf722d7cf1031afb885f1f0d29fad34956d0120c0718dd141fce1799a2ef3b1effa7a1b"
+  },
+  {
+    "domain": ".x.com",
+    "expirationDate": 1802488032.832901,
+    "hostOnly": false,
+    "httpOnly": false,
+    "name": "twid",
+    "path": "/",
+    "sameSite": "no_restriction",
+    "secure": true,
+    "session": false,
+    "value": "u%3D30160358"
+  },
+  {
+    "domain": ".x.com",
+    "expirationDate": 1805394816.203501,
+    "hostOnly": false,
+    "httpOnly": false,
+    "name": "guest_id",
+    "path": "/",
+    "sameSite": "no_restriction",
+    "secure": true,
+    "session": false,
+    "value": "v1%3A177083481616813886"
+  }
+]

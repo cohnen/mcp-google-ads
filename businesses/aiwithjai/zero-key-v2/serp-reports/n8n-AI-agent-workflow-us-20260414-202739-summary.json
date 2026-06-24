@@ -1,0 +1,44 @@
+{
+  "seed_keyword": "n8n AI agent workflow",
+  "geo": "us",
+  "location": null,
+  "timestamp": "20260414-202739",
+  "num_competitor_urls": 10,
+  "competitor_urls": [
+    "https://n8n.io/integrations/agent/",
+    "https://n8n.io/ai-agents/",
+    "https://n8n.io/workflows/categories/ai/",
+    "https://docs.n8n.io/advanced-ai/intro-tutorial/",
+    "https://www.youtube.com/watch?v=kEtYJOijCBM",
+    "https://www.reddit.com/r/n8n/comments/1fxj7gl/what_do_you_think_of_this_ai_agent_workflow/",
+    "https://blog.n8n.io/ai-agentic-workflows/",
+    "https://www.youtube.com/watch?v=a5sJNwfZ528",
+    "https://medium.com/data-science-collective/supply-chain-automation-with-ai-agents-using-n8n-90ca371f70d1",
+    "https://n8n.io/"
+  ],
+  "people_also_ask": [],
+  "related_searches": [
+    "N8n AI agent workflow Builder",
+    "N8n AI agent template",
+    "N8n AI agent example",
+    "N8n AI agent GitHub",
+    "N8n ai agent workflow tutorial",
+    "N8n AI agent tool",
+    "N8n AI agent tutorial",
+    "N8n AI Agent Tool node"
+  ],
+  "trends_summary": null,
+  "files": {
+    "urls": "/Users/clawdbot/clawd/zero-key-v2/serp-reports/n8n-AI-agent-workflow-us-20260414-202739-urls.json",
+    "trends": null,
+    "summary": "/Users/clawdbot/clawd/zero-key-v2/serp-reports/n8n-AI-agent-workflow-us-20260414-202739-summary.json"
+  },
+  "nlm_notebook_name": "SEO Analysis: n8n AI agent workflow",
+  "nlm_queries": [
+    "/Users/clawdbot/clawd/skills/google-trends/queries/01-competitor-baseline.md",
+    "/Users/clawdbot/clawd/skills/google-trends/queries/02-content-gaps.md",
+    "/Users/clawdbot/clawd/skills/google-trends/queries/03-serp-patterns.md",
+    "/Users/clawdbot/clawd/skills/google-trends/queries/04-article-blueprint.md",
+    "/Users/clawdbot/clawd/skills/google-trends/queries/05-aeo-optimization.md"
+  ]
+}

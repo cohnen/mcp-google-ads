@@ -1,0 +1,23 @@
+{
+  "support-agent": {
+    "default": "I'm having trouble processing your request right now. I've flagged this for immediate human review and someone will follow up within {escalation_slack_minutes} minutes. Your ticket ID is {ticket_id}.",
+    "rate_limited": "We're experiencing higher than normal volume. Your request has been queued and will be addressed within {sla_response_minutes} minutes. Thank you for your patience.",
+    "knowledge_base_miss": "I don't have a confirmed answer for this question yet. I've escalated it to our team — you'll hear back within {escalation_slack_minutes} minutes.",
+    "system_down": "Our support system is experiencing technical difficulties. I've logged your request and a human agent will follow up as soon as possible. If urgent, please contact {fallback_contact}."
+  },
+  "lead-qualifier": {
+    "default": "Lead processing encountered an error. The lead has been saved to the queue and will be reprocessed within {retry_interval_minutes} minutes. No lead data has been lost.",
+    "enrichment_failed": "Lead scored but enrichment incomplete. Lead saved with partial data. Enrichment will be retried in the next cycle. Reference: {lead_id}.",
+    "scoring_error": "Unable to score lead due to missing ICP criteria. Lead saved as 'unqualified' for manual review. Reference: {lead_id}."
+  },
+  "research-analyst": {
+    "default": "Research processing was interrupted. Partial findings have been saved. A full re-run will be attempted within {retry_interval_minutes} minutes. Reference ID: {research_id}.",
+    "source_unavailable": "Key source unavailable during research. Brief produced with available sources. Missing source noted for follow-up. Confidence level adjusted accordingly.",
+    "timeout": "Research exceeded time limit. Partial brief saved with findings so far. Extended research queued for the next cycle. Reference ID: {research_id}."
+  },
+  "data-entry": {
+    "default": "Data processing was interrupted at record {last_processed_record}. All records through that point have been committed. Processing will resume from the next record within {retry_interval_minutes} minutes.",
+    "schema_mismatch": "Record {record_id} does not match target schema. Record flagged for human review. Processing continued with remaining records.",
+    "duplicate_detected": "Duplicate record detected: {record_id}. Existing record preserved. Duplicate logged for review."
+  }
+}

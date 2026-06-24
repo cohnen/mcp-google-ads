@@ -1,0 +1,52 @@
+[
+  {
+    "client": "Juan Pablo Mondragon",
+    "template": "B",
+    "email": {
+      "subject": "Megagome for your property - Juan",
+      "body": "Hi Juan,\n\nKareen from Enchantents here. Looking at your property, our modular glamping tents could work well for your operation.\n\n**What makes Enchantents different:**\n- Solution-dyed acrylic, fade-proof 10+ years\n- Yacht-grade stitching, 360mm waterproofing\n- Modular design: connect, expand, relocate\n- 67% lower carbon vs traditional builds\n\n**For your property, we typically recommend:**\nMegagome units - Hexagome or Octagome styles\n\nWould you like detailed specs and pricing? Happy to chat.\n\nBest,\nKareen Kohn\nEnchantents\nKareen@enchantents.com",
+      "to": "jmondragon@originamx.com",
+      "template": "B"
+    }
+  },
+  {
+    "client": "Cindy Heer",
+    "template": "A",
+    "email": {
+      "subject": "Following up from our conversation - Cindy",
+      "body": "Hi Cindy,\n\nFollowing up from our conversation. Based on what you shared about your property, I'm thinking Megagome could work really well for your setup.\n\nWould you be open to a 15-20 minute call this week? I'd love to discuss:\n- Detailed specs and pricing\n- How the tents could fit your specific situation\n- Timeline and next steps\n\nLet me know what works for your schedule.\n\nBest,\nKareen Kohn\nEnchantents\nenchantents.com\n+1 (717) 330-2056\nKareen@enchantents.com",
+      "to": "info@everlightwny.com",
+      "template": "A"
+    }
+  },
+  {
+    "client": "David Soltwedel",
+    "template": "A",
+    "email": {
+      "subject": "Following up from our conversation - David",
+      "body": "Hi David,\n\nFollowing up from our conversation. Based on what you shared about your property, I'm thinking Octagome could work really well for your setup.\n\nWould you be open to a 15-20 minute call this week? I'd love to discuss:\n- Detailed specs and pricing\n- How the tents could fit your specific situation\n- Timeline and next steps\n\nLet me know what works for your schedule.\n\nBest,\nKareen Kohn\nEnchantents\nenchantents.com\n+1 (717) 330-2056\nKareen@enchantents.com",
+      "to": "kandd@stopnstayrentals.com",
+      "template": "A"
+    }
+  },
+  {
+    "client": "ReMembership",
+    "template": "C",
+    "email": {
+      "subject": "Glamping tents for your project - ReMembership",
+      "body": "Hi ReMembership,\n\nThanks for your interest in Enchantents. I wanted to share some ideas that might work well for your Octagome or Hexagome concept.\n\nThe glamping industry has been growing steadily\u2014$2.7B in 2022 to $3.2B in 2024. Well-positioned operations at 60% occupancy typically see payback in 2-4 years.\n\nFor new ventures like yours, I'd suggest Octagome or Hexagome units to start\u2014Hexagome or Octagome styles work great for first-time operators.\n\nWould you be open to a quick call to discuss?\n\nBest,\nKareen Kohn\nEnchantents\nKareen@enchantents.com",
+      "to": "",
+      "template": "C"
+    }
+  },
+  {
+    "client": "Andrew Kiefer",
+    "template": "A",
+    "email": {
+      "subject": "Following up from our conversation - Andrew",
+      "body": "Hi Andrew,\n\nFollowing up from our conversation. Based on what you shared about your property, I'm thinking Megagome could work really well for your setup.\n\nWould you be open to a 15-20 minute call this week? I'd love to discuss:\n- Detailed specs and pricing\n- How the tents could fit your specific situation\n- Timeline and next steps\n\nLet me know what works for your schedule.\n\nBest,\nKareen Kohn\nEnchantents\nenchantents.com\n+1 (717) 330-2056\nKareen@enchantents.com",
+      "to": "akiefer@akwinvest.com",
+      "template": "A"
+    }
+  }
+]

@@ -1,0 +1,93 @@
+{
+  "seed_keyword": "cursor rules templates",
+  "geo": "us",
+  "location": null,
+  "timestamp": "20260414-202734",
+  "urls": [
+    "https://github.com/PatrickJS/awesome-cursorrules",
+    "https://cursor.com/docs/rules",
+    "https://cursor.directory/",
+    "https://cursorrules.org/en/",
+    "https://www.reddit.com/r/cursor/comments/1igj1h1/comprehensive_cursorrules_template/",
+    "https://medium.com/@aashari/getting-better-results-from-cursor-ai-with-simple-rules-cbc87346ad88",
+    "https://dotcursorrules.com/",
+    "https://www.youtube.com/watch?v=sxqq9Eql6Cc",
+    "https://www.sitepoint.com/cursor-rules-advanced-pattern-configuration-guide/"
+  ],
+  "url_details": [
+    {
+      "position": 1,
+      "title": "GitHub - PatrickJS/awesome-cursorrules: Configuration files that ...",
+      "url": "https://github.com/PatrickJS/awesome-cursorrules",
+      "snippet": ".cursorrules files define custom rules for Cursor AI to follow when generating code, allowing you to tailor its behavior to your specific needs and preferences.",
+      "sitelinks": 0
+    },
+    {
+      "position": 2,
+      "title": "Rules | Cursor Docs",
+      "url": "https://cursor.com/docs/rules",
+      "snippet": "Configure persistent instructions with Project, Team, and User Rules, plus AGENTS.md. Learn best practices for effective coding guidelines.",
+      "sitelinks": 0
+    },
+    {
+      "position": 3,
+      "title": "Cursor Directory - Explore What the Community Is Building",
+      "url": "https://cursor.directory/",
+      "snippet": "Data Analyst rules and best practices for Cursor. 1 rule7.8k installs \u00b7 Java. Java rules and best practices for Cursor. 2 rules7.7k installs \u00b7 Supabase.",
+      "sitelinks": 0
+    },
+    {
+      "position": 4,
+      "title": "Cursor Rules",
+      "url": "https://cursorrules.org/en/",
+      "snippet": "Generate AI-powered .cursorrules and .mdc configuration files for multiple languages and frameworks. Free open-source templates to enhance code quality and ...",
+      "sitelinks": 0
+    },
+    {
+      "position": 5,
+      "title": "Comprehensive .cursorrules template : r/cursor - Reddit",
+      "url": "https://www.reddit.com/r/cursor/comments/1igj1h1/comprehensive_cursorrules_template/",
+      "snippet": "A template to use for writing your own .cursorrules. This current template is pretty long; Claude estimated it to be 3-4k tokens, which is way to large IMO.",
+      "sitelinks": 2
+    },
+    {
+      "position": 6,
+      "title": "Getting Better Results from Cursor AI with Simple Rules - Medium",
+      "url": "https://medium.com/@aashari/getting-better-results-from-cursor-ai-with-simple-rules-cbc87346ad88",
+      "snippet": "I put together a simple set of rules to make it better at fixing bugs and building new stuff. I thought I'd share them with you in case you want to try them ...",
+      "sitelinks": 0
+    },
+    {
+      "position": 7,
+      "title": ".CursorRules Rules - Mastering AI-Assisted Coding: Unlock the ...",
+      "url": "https://dotcursorrules.com/",
+      "snippet": "Cursor Rules to customize AI behavior, streamline the development and tailor code generation, suggestions and queries to your framework and language.",
+      "sitelinks": 0
+    },
+    {
+      "position": 8,
+      "title": "How To 10x Cursor with Rules That Take 1 Minute To Create",
+      "url": "https://www.youtube.com/watch?v=sxqq9Eql6Cc",
+      "snippet": "Upcoming Cursor course: https://dub.sh/rXuQYab Cursor Rules can help you speed up your development and make your Cursor Agent more ...",
+      "sitelinks": 0
+    },
+    {
+      "position": 9,
+      "title": "Cursor Rules Advanced Guide: Pattern Configuration & Templates",
+      "url": "https://www.sitepoint.com/cursor-rules-advanced-pattern-configuration-guide/",
+      "snippet": "Master Cursor's .cursorrules file to enforce coding standards, inject context, and teach the AI your project's unique patterns.",
+      "sitelinks": 0
+    }
+  ],
+  "people_also_ask": [],
+  "related_searches": [
+    "Free cursor rules templates",
+    "Cursor rules templates github",
+    "Cursor rules GitHub",
+    "Cursor rules templates download",
+    "Cursor rules best practices",
+    "Cursor User rules",
+    "Best rules for Cursor AI",
+    "Cursor rules generator"
+  ]
+}

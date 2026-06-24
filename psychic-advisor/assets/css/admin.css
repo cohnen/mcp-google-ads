@@ -1,0 +1,803 @@
+/* ============================================================
+   Harmony Advisor — Admin Panel Styles
+   ============================================================ */
+
+.pa-admin {
+    max-width: 760px;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+}
+
+.pa-admin h1 {
+    font-size: 1.5rem;
+    margin-bottom: 20px;
+}
+
+/* ------ Cards ------ */
+.pa-card {
+    background: #fff;
+    border: 1px solid #e0e0e0;
+    border-radius: 10px;
+    padding: 22px 26px;
+    margin-bottom: 20px;
+}
+
+.pa-card h2 {
+    margin: 0 0 6px;
+    font-size: 1.1rem;
+    color: #222;
+}
+
+.pa-card__step-label {
+    font-size: 0.72rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    color: #9b59b6;
+    margin-bottom: 4px;
+}
+
+.pa-card__intro {
+    font-size: 0.9rem;
+    color: #666;
+    margin: 0 0 20px;
+    line-height: 1.5;
+}
+
+/* ------ Status badge ------ */
+.pa-status-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 7px;
+    padding: 6px 14px;
+    border-radius: 100px;
+    font-size: 0.85rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+}
+
+.pa-status-badge--online { background: #e8f8f0; color: #1e8449; }
+.pa-status-badge--away   { background: #fef9ec; color: #b7770d; }
+
+.pa-status-dot {
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    background: #2ecc71;
+    display: inline-block;
+}
+
+.pa-status-badge--away .pa-status-dot { background: #f39c12; }
+
+/* ------ Availability controls ------ */
+.pa-availability {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    flex-wrap: wrap;
+}
+
+/* ------ Buttons ------ */
+.pa-btn-admin {
+    padding: 9px 20px;
+    border: none;
+    border-radius: 8px;
+    font-size: 0.9rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: opacity 0.15s;
+}
+
+.pa-btn-admin:hover    { opacity: 0.88; }
+.pa-btn-admin:disabled { opacity: 0.5; cursor: not-allowed; }
+
+.pa-btn--go-online { background: #2ecc71; color: #fff; }
+.pa-btn--go-away   { background: #e67e22; color: #fff; }
+
+.pa-btn--start    { background: #3498db; color: #fff; font-size: 0.8rem; padding: 6px 14px; }
+.pa-btn--end      { background: #e74c3c; color: #fff; font-size: 0.8rem; padding: 6px 14px; }
+.pa-btn--pay-link { background: #9b59b6; color: #fff; font-size: 0.8rem; padding: 6px 14px; }
+
+.pa-btn--save {
+    background: linear-gradient(135deg, #6c3fc5, #9b59b6);
+    color: #fff;
+    padding: 11px 28px;
+    font-size: 1rem;
+}
+
+/* ------ Active session timer ------ */
+.pa-active-timer {
+    font-size: 2.5rem;
+    font-weight: 800;
+    color: #6c3fc5;
+    font-variant-numeric: tabular-nums;
+    margin: 8px 0 4px;
+}
+
+.pa-active-timer--expired { color: #e74c3c; }
+
+/* ------ Tables ------ */
+.pa-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 0.9rem;
+}
+
+.pa-table th {
+    text-align: left;
+    padding: 10px 12px;
+    background: #f7f7f7;
+    border-bottom: 2px solid #eee;
+    color: #555;
+    font-weight: 600;
+    font-size: 0.82rem;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+}
+
+.pa-table td {
+    padding: 10px 12px;
+    border-bottom: 1px solid #f0f0f0;
+    vertical-align: middle;
+    color: #333;
+}
+
+.pa-table tr:last-child td { border-bottom: none; }
+.pa-table .pa-actions { display: flex; gap: 6px; flex-wrap: wrap; }
+
+/* ------ Status pills ------ */
+.pa-pill {
+    display: inline-block;
+    padding: 2px 10px;
+    border-radius: 100px;
+    font-size: 0.75rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+}
+
+.pa-pill--pending  { background: #fef9ec; color: #b7770d; }
+.pa-pill--active   { background: #e8f8f0; color: #1e8449; }
+.pa-pill--expired  { background: #fdecea; color: #c0392b; }
+.pa-pill--paid     { background: #e8f4fd; color: #1a5276; }
+.pa-pill--ended    { background: #f4f4f4; color: #777; }
+.pa-pill--chat     { background: #f0e8ff; color: #6c3fc5; }
+.pa-pill--whatsapp { background: #e8fff4; color: #128c7e; }
+.pa-pill--call     { background: #e8f4ff; color: #1a5276; }
+
+/* ------ Notice ------ */
+.pa-notice {
+    padding: 11px 16px;
+    border-radius: 8px;
+    font-size: 0.88rem;
+    margin-bottom: 16px;
+    display: none;
+}
+
+.pa-notice--success { background: #e8f8f0; color: #1e8449; border: 1px solid #a9dfbf; }
+.pa-notice--error   { background: #fdecea; color: #c0392b; border: 1px solid #f5c6c6; }
+.pa-notice.visible  { display: block; }
+
+/* ------ Empty state ------ */
+.pa-empty {
+    text-align: center;
+    padding: 30px 0;
+    color: #aaa;
+    font-size: 0.9rem;
+}
+
+/* ------ Spinner ------ */
+.pa-spinner {
+    display: inline-block;
+    width: 14px;
+    height: 14px;
+    border: 2px solid rgba(255,255,255,0.5);
+    border-top-color: #fff;
+    border-radius: 50%;
+    animation: pa-spin 0.7s linear infinite;
+    vertical-align: middle;
+}
+
+@keyframes pa-spin { to { transform: rotate(360deg); } }
+
+/* ============================================================
+   Settings form — clean single-column with inline help
+   ============================================================ */
+
+.pa-settings-form { max-width: 680px; }
+
+/* Individual field block */
+.pa-field {
+    margin-bottom: 22px;
+}
+
+.pa-field label {
+    display: block;
+    font-size: 0.92rem;
+    font-weight: 700;
+    color: #222;
+    margin-bottom: 5px;
+}
+
+.pa-required {
+    color: #c0392b;
+    font-weight: 700;
+}
+
+.pa-field input[type="text"],
+.pa-field input[type="url"],
+.pa-field input[type="tel"],
+.pa-field input[type="password"] {
+    display: block;
+    width: 100%;
+    padding: 10px 13px;
+    border: 1.5px solid #d0d0d0;
+    border-radius: 8px;
+    font-size: 0.95rem;
+    box-sizing: border-box;
+    background: #fff;
+    color: #222;
+    transition: border-color 0.15s, box-shadow 0.15s;
+    margin-bottom: 0;
+}
+
+.pa-field input:focus {
+    outline: none;
+    border-color: #9b59b6;
+    box-shadow: 0 0 0 3px rgba(155, 89, 182, 0.12);
+}
+
+/* Help text — always visible directly below the input */
+.pa-field__help {
+    margin: 7px 0 0;
+    font-size: 0.83rem;
+    color: #666;
+    line-height: 1.6;
+}
+
+.pa-field__help code {
+    font-size: 0.9em;
+    background: #f0ecff;
+    color: #6c3fc5;
+    padding: 1px 5px;
+    border-radius: 4px;
+}
+
+.pa-field__help a,
+.pa-field__ext-link {
+    color: #9b59b6;
+    font-weight: 600;
+    text-decoration: none;
+}
+
+.pa-field__help a:hover,
+.pa-field__ext-link:hover {
+    text-decoration: underline;
+}
+
+/* Info box (blue = neutral info, warning = amber) */
+.pa-info-box {
+    border-radius: 8px;
+    padding: 12px 16px;
+    font-size: 0.87rem;
+    line-height: 1.6;
+    margin: 0 0 20px;
+    border-left: 4px solid #3498db;
+    background: #eef4ff;
+    color: #1a3a5c;
+}
+
+.pa-info-box a { color: #1a5276; font-weight: 600; }
+
+.pa-info-box--warning {
+    border-color: #f39c12;
+    background: #fff8ec;
+    color: #7d4f00;
+}
+
+.pa-info-box--warning a { color: #7d4f00; }
+
+/* Payment provider row */
+.pa-payment-providers {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+.pa-provider-btn {
+    display: inline-block;
+    padding: 8px 14px;
+    border: 1.5px solid #d0c0f0;
+    border-radius: 8px;
+    font-size: 0.85rem;
+    color: #6c3fc5;
+    text-decoration: none;
+    background: #f9f5ff;
+    transition: background 0.12s, border-color 0.12s;
+    line-height: 1.4;
+}
+
+.pa-provider-btn:hover {
+    background: #efe6ff;
+    border-color: #9b59b6;
+    color: #6c3fc5;
+}
+
+/* Settings footer */
+.pa-settings-footer {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+    flex-wrap: wrap;
+    padding: 20px 0 4px;
+}
+
+.pa-settings-guide-link {
+    font-size: 0.88rem;
+    color: #9b59b6;
+    text-decoration: none;
+    font-weight: 500;
+}
+
+.pa-settings-guide-link:hover { text-decoration: underline; }
+
+/* Shortcode display on settings page */
+.pa-shortcode-display {
+    display: inline-block;
+    background: #f7f3ff;
+    border: 1.5px dashed #c8a8f0;
+    border-radius: 8px;
+    padding: 10px 20px;
+    margin-top: 8px;
+    user-select: all;
+}
+
+.pa-shortcode-display code {
+    font-size: 1.05rem;
+    color: #6c3fc5;
+    font-weight: 700;
+    background: none;
+}
+
+/* ============================================================
+   Setup Guide page
+   ============================================================ */
+
+.pa-guide {
+    max-width: 860px;
+}
+
+/* Hero banner */
+.pa-guide__hero {
+    background: linear-gradient(135deg, #6c3fc5 0%, #9b59b6 100%);
+    border-radius: 14px;
+    padding: 28px 30px 22px;
+    margin-bottom: 24px;
+    color: #fff;
+}
+
+.pa-guide__hero-inner {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    margin-bottom: 20px;
+    flex-wrap: wrap;
+}
+
+.pa-guide__hero-icon { font-size: 2.2rem; flex-shrink: 0; }
+
+.pa-guide__hero-title { margin: 0 0 4px; font-size: 1.4rem; color: #fff; }
+
+.pa-guide__hero-sub { margin: 0; opacity: 0.85; font-size: 0.95rem; }
+
+.pa-guide__hero-cta {
+    margin-left: auto;
+    background: rgba(255,255,255,0.2);
+    color: #fff;
+    padding: 9px 18px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: 700;
+    font-size: 0.9rem;
+    white-space: nowrap;
+    border: 1px solid rgba(255,255,255,0.35);
+    transition: background 0.15s;
+}
+
+.pa-guide__hero-cta:hover { background: rgba(255,255,255,0.32); color: #fff; }
+
+/* Checklist */
+.pa-guide__checklist {
+    background: rgba(255,255,255,0.12);
+    border-radius: 10px;
+    padding: 14px 18px;
+}
+
+.pa-guide__checklist-title { margin: 0 0 10px; font-weight: 700; font-size: 0.9rem; }
+
+.pa-guide__checklist-items {
+    list-style: none;
+    padding: 0;
+    margin: 0 0 12px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px 24px;
+}
+
+.pa-guide__checklist-items li { font-size: 0.88rem; opacity: 0.85; }
+.pa-guide__checklist-items li.done { opacity: 1; }
+
+.pa-guide__checklist-btn {
+    display: inline-block;
+    background: #fff;
+    color: #6c3fc5;
+    padding: 7px 16px;
+    border-radius: 7px;
+    text-decoration: none;
+    font-weight: 700;
+    font-size: 0.88rem;
+}
+
+.pa-guide__checklist-btn:hover { background: #f0e8ff; color: #6c3fc5; }
+
+/* Sticky nav */
+.pa-guide__nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+    margin-bottom: 24px;
+    background: #fff;
+    border: 1px solid #e0e0e0;
+    border-radius: 10px;
+    padding: 12px 16px;
+    position: sticky;
+    top: 32px;
+    z-index: 10;
+}
+
+.pa-guide__nav-item {
+    font-size: 0.83rem;
+    font-weight: 600;
+    color: #6c3fc5;
+    text-decoration: none;
+    padding: 4px 10px;
+    border-radius: 6px;
+    transition: background 0.12s;
+}
+
+.pa-guide__nav-item:hover { background: #f5f0ff; color: #6c3fc5; }
+
+/* Sections */
+.pa-guide__section {
+    background: #fff;
+    border: 1px solid #e0e0e0;
+    border-radius: 12px;
+    margin-bottom: 20px;
+    overflow: hidden;
+    scroll-margin-top: 80px;
+}
+
+.pa-guide__section-header {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    padding: 16px 24px;
+    background: #fafafa;
+    border-bottom: 1px solid #eee;
+}
+
+.pa-guide__section-header h2 { margin: 0; font-size: 1.05rem; color: #333; }
+
+.pa-guide__step-num {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 32px;
+    height: 32px;
+    border-radius: 50%;
+    background: linear-gradient(135deg, #6c3fc5, #9b59b6);
+    color: #fff;
+    font-weight: 800;
+    font-size: 0.95rem;
+    flex-shrink: 0;
+}
+
+.pa-guide__body {
+    padding: 20px 24px;
+    font-size: 0.93rem;
+    line-height: 1.65;
+    color: #333;
+}
+
+.pa-guide__body p { margin: 0 0 12px; }
+.pa-guide__body p:last-child { margin-bottom: 0; }
+
+.pa-guide__subsection { font-size: 0.95rem; font-weight: 700; margin: 22px 0 10px; color: #333; }
+
+/* Ordered steps */
+.pa-guide__steps { padding-left: 22px; margin: 8px 0 12px; }
+.pa-guide__steps li { margin-bottom: 7px; }
+
+/* Tip box */
+.pa-guide__tip {
+    display: flex;
+    gap: 10px;
+    background: #f0fdf4;
+    border: 1px solid #bbf7d0;
+    border-radius: 8px;
+    padding: 12px 14px;
+    font-size: 0.88rem;
+    color: #166534;
+    margin: 14px 0;
+}
+
+.pa-guide__tip-icon { font-size: 1.1rem; flex-shrink: 0; }
+
+/* Callout in guide */
+.pa-guide__callout {
+    border-radius: 8px;
+    padding: 12px 14px;
+    font-size: 0.88rem;
+    margin: 14px 0;
+    line-height: 1.55;
+}
+
+.pa-guide__callout--info  { background: #eef4ff; border-left: 3px solid #3498db; color: #1a5276; }
+.pa-guide__callout--away  { background: #fff8ec; border-left: 3px solid #f39c12; color: #7d4f00; }
+
+/* Screenshot hint */
+.pa-guide__screenshot-hint {
+    background: #f7f7f7;
+    border-radius: 7px;
+    padding: 10px 14px;
+    margin: 10px 0;
+    font-size: 0.85rem;
+    line-height: 1.6;
+}
+
+.pa-guide__screenshot-hint code { font-size: 0.9em; }
+
+/* Tables in guide */
+.pa-guide__table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 0.88rem;
+    margin: 10px 0;
+}
+
+.pa-guide__table th {
+    text-align: left;
+    padding: 8px 12px;
+    background: #f7f7f7;
+    border-bottom: 2px solid #eee;
+    color: #555;
+    font-weight: 700;
+    font-size: 0.8rem;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+}
+
+.pa-guide__table td { padding: 8px 12px; border-bottom: 1px solid #f0f0f0; }
+.pa-guide__table tr:last-child td { border-bottom: none; }
+
+/* Shortcode display in guide */
+.pa-guide__shortcode {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    background: #f7f3ff;
+    border: 1px solid #d8c8f0;
+    border-radius: 10px;
+    padding: 12px 16px;
+    margin: 14px 0;
+}
+
+.pa-guide__shortcode code {
+    background: none;
+    color: #6c3fc5;
+    font-size: 1.05rem;
+    font-weight: 700;
+    flex: 1;
+}
+
+.pa-guide__shortcode--sm { margin: 8px 0; }
+
+.pa-guide__copy-btn {
+    background: #9b59b6;
+    color: #fff;
+    border: none;
+    border-radius: 6px;
+    padding: 5px 12px;
+    font-size: 0.82rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background 0.15s;
+    flex-shrink: 0;
+}
+
+.pa-guide__copy-btn:hover  { background: #6c3fc5; }
+.pa-guide__copy-btn.copied { background: #2ecc71; }
+
+/* External links in guide */
+.pa-guide__ext-link { color: #9b59b6; font-weight: 600; text-decoration: none; }
+.pa-guide__ext-link:hover { text-decoration: underline; }
+
+/* Payment provider cards */
+.pa-guide__payment-options {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    gap: 12px;
+    margin: 14px 0;
+}
+
+.pa-guide__payment-card {
+    border: 1px solid #e0e0e0;
+    border-radius: 10px;
+    padding: 14px 16px;
+    font-size: 0.86rem;
+    line-height: 1.5;
+}
+
+.pa-guide__payment-logo {
+    font-size: 0.8rem;
+    font-weight: 800;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+    color: #6c3fc5;
+    margin-bottom: 6px;
+}
+
+.pa-guide__payment-card p { margin: 0 0 8px; }
+
+/* Day flow blocks */
+.pa-guide__day-flow { display: flex; flex-direction: column; gap: 14px; }
+
+.pa-guide__day-block {
+    border-radius: 10px;
+    padding: 16px 18px;
+    border-left: 4px solid;
+}
+
+.pa-guide__day-block--morning { background: #fff8ec; border-color: #f39c12; }
+.pa-guide__day-block--active  { background: #f0fff4; border-color: #2ecc71; }
+.pa-guide__day-block--evening { background: #f0f0ff; border-color: #9b59b6; }
+
+.pa-guide__day-title { font-weight: 700; font-size: 0.95rem; margin-bottom: 10px; }
+
+/* Contact method cards */
+.pa-guide__method-cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 14px;
+    margin-bottom: 16px;
+}
+
+.pa-guide__method-card { border: 1px solid #e0e0e0; border-radius: 12px; padding: 18px; }
+.pa-guide__method-card h3 { margin: 8px 0 10px; font-size: 1rem; }
+.pa-guide__method-icon { font-size: 1.8rem; }
+
+.pa-guide__method-card--chat     { border-top: 3px solid #9b59b6; }
+.pa-guide__method-card--whatsapp { border-top: 3px solid #25d366; }
+.pa-guide__method-card--call     { border-top: 3px solid #3498db; }
+
+.pa-guide__method-note {
+    margin-top: 12px;
+    background: #f7f7f7;
+    border-radius: 7px;
+    padding: 10px 12px;
+    font-size: 0.83rem;
+    line-height: 1.5;
+    color: #555;
+}
+
+/* Lead flow diagram */
+.pa-guide__flow-diagram {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 2px;
+    margin: 14px 0;
+}
+
+.pa-guide__flow-step {
+    background: #f7f3ff;
+    border: 1px solid #d8c8f0;
+    border-radius: 8px;
+    padding: 10px 16px;
+    font-size: 0.88rem;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+.pa-guide__flow-step--split {
+    display: flex;
+    gap: 16px;
+    flex-wrap: wrap;
+    background: #f0fff4;
+    border-color: #bbf7d0;
+}
+
+.pa-guide__flow-step--action {
+    background: #6c3fc5;
+    color: #fff;
+    border-color: #6c3fc5;
+    font-weight: 700;
+}
+
+.pa-guide__flow-arrow { font-size: 1.2rem; color: #bbb; padding: 0 16px; }
+
+/* SMS bubbles */
+.pa-guide__sms-examples { display: flex; gap: 14px; flex-wrap: wrap; margin: 14px 0; }
+
+.pa-guide__sms-bubble {
+    flex: 1;
+    min-width: 200px;
+    border-radius: 12px;
+    padding: 14px 16px;
+    font-size: 0.88rem;
+    line-height: 1.6;
+}
+
+.pa-guide__sms-bubble--to-you     { background: #f0e8ff; border: 1px solid #d8c8f0; }
+.pa-guide__sms-bubble--to-visitor { background: #f0fff4; border: 1px solid #bbf7d0; }
+
+.pa-guide__sms-label {
+    font-weight: 700;
+    font-size: 0.78rem;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    color: #888;
+    margin-bottom: 8px;
+}
+
+.pa-guide__sms-text { font-size: 0.9rem; color: #333; }
+
+/* FAQ accordion */
+.pa-guide__faq { display: flex; flex-direction: column; gap: 6px; }
+
+.pa-guide__faq-item { border: 1px solid #e8e8e8; border-radius: 8px; overflow: hidden; }
+
+.pa-guide__faq-item summary {
+    padding: 12px 16px;
+    cursor: pointer;
+    font-weight: 600;
+    font-size: 0.92rem;
+    list-style: none;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    user-select: none;
+}
+
+.pa-guide__faq-item summary::after { content: '+'; font-size: 1.2rem; color: #9b59b6; flex-shrink: 0; }
+.pa-guide__faq-item[open] summary::after { content: '−'; }
+.pa-guide__faq-item summary::-webkit-details-marker { display: none; }
+
+.pa-guide__faq-answer { padding: 0 16px 14px; font-size: 0.88rem; line-height: 1.6; color: #444; }
+.pa-guide__faq-answer ul { padding-left: 18px; margin: 4px 0 0; }
+.pa-guide__faq-answer li { margin-bottom: 5px; }
+
+/* Cheat sheet grid */
+.pa-guide__cheatsheet {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 14px;
+}
+
+.pa-guide__cheat-block { border: 1px solid #e8e8e8; border-radius: 10px; padding: 14px 16px; }
+
+.pa-guide__cheat-block h3 {
+    margin: 0 0 10px;
+    font-size: 0.88rem;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    color: #999;
+    font-weight: 700;
+}
+
+.pa-guide__cheat-block ul { padding-left: 16px; margin: 0; font-size: 0.88rem; }
+.pa-guide__cheat-block li { margin-bottom: 5px; }
+.pa-guide__cheat-block a { color: #9b59b6; }
+.pa-guide__cheat-block p { margin: 0; font-size: 0.88rem; line-height: 1.6; }
+.pa-guide__cheat-block small { color: #888; font-size: 0.8em; }

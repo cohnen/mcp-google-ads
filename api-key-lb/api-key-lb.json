@@ -1,0 +1,6 @@
+{
+  "target": "https://api.openai.com",
+  "port": 4577,
+  "cooldown_ms": 60000,
+  "session_ttl_ms": 3600000
+}
