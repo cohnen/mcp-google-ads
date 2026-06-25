@@ -1464,6 +1464,31 @@ app = FastAPI()
 def root():
     return {"status": "ok", "message": "MCP Google Ads API is running"}
 
+@app.get("/debug-auth")
+def debug_auth():
+    """Debug endpoint to test Google Ads API connectivity."""
+    try:
+        creds = get_credentials()
+        headers = get_headers(creds)
+        # Show what login customer ID is set (last 4 digits only)
+        login_id = os.environ.get("GOOGLE_ADS_LOGIN_CUSTOMER_ID", "")
+        login_suffix = login_id[-4:] if login_id else "not set"
+        
+        url = f"https://googleads.googleapis.com/{API_VERSION}/customers:listAccessibleCustomers"
+        resp = requests.get(url, headers=headers)
+        
+        return {
+            "auth_type": GOOGLE_ADS_AUTH_TYPE,
+            "login_customer_id_suffix": login_suffix,
+            "creds_path_set": bool(GOOGLE_ADS_CREDENTIALS_PATH),
+            "dev_token_set": bool(GOOGLE_ADS_DEVELOPER_TOKEN),
+            "google_status": resp.status_code,
+            "google_response": resp.text[:500],
+            "url": url
+        }
+    except Exception as e:
+        return {"error": str(e)[:300]}
+
 @app.get("/list-accounts", response_class=PlainTextResponse)
 async def list_accounts_endpoint():
     return await list_accounts()
