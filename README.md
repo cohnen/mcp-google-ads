@@ -6,6 +6,8 @@
 
 A tool that connects [Google Ads](https://ads.google.com/) with Claude AI, allowing you to analyze your advertising data through natural language conversations. This integration gives you access to campaign information, performance metrics, keyword analytics, and ad management—all through simple chat with Claude.
 
+> This fork is maintained by Víctor Guerrero ([@n3b0r](https://github.com/n3b0r)). It updates the original project to the MCP Python SDK 2.x and Google Ads API v26, and makes it run as a shared stdio server with a service account. See [Acknowledgements](#acknowledgements) for the original author.
+
 ---
 
 ## What Can This Tool Do For Advertising Professionals?
@@ -731,7 +733,7 @@ If all tests complete successfully, your setup is working correctly and ready to
 
 ## Contributing
 
-Found a bug or have an idea for improvement? We welcome your input! Open an issue or submit a pull request on GitHub, or contact Ernesto Cohnen directly at [ernesto@ixigo.com](mailto:ernesto@ixigo.com).
+Found a bug or have an idea for improvement? We welcome your input! Open an issue or submit a pull request on [this fork](https://github.com/n3b0r/mcp-google-ads).
 
 ---
 
@@ -748,3 +750,9 @@ ixigo is India's leading travel app, helping millions of travelers find the best
 <img src="ixigo-logo.png" alt="ixigo logo" width="200px" />
 
 ixigo is a technology company that builds products to help people find the best deals on flights, trains, buses, and hotels. We're a team of travel enthusiasts who are passionate about making travel more affordable and accessible to everyone.
+
+---
+
+## Acknowledgements
+
+Many thanks to [Ernesto Cohnen](https://github.com/cohnen) and the [ixigo](https://www.ixigo.com) team, who created the original [Google Ads MCP](https://github.com/cohnen/mcp-google-ads) this fork is based on, and to everyone who contributed to it.
