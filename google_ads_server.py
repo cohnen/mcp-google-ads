@@ -1,6 +1,7 @@
 from typing import Any, Dict, List, Optional, Union
 from pydantic import Field
 import os
+import sys
 import json
 import requests
 from datetime import datetime, timedelta
@@ -14,13 +15,14 @@ from google.auth.exceptions import RefreshError
 import logging
 
 # MCP
-from mcp.server.fastmcp import FastMCP
+from mcp.server.mcpserver import MCPServer
+from mcp.server.mcpserver.exceptions import ToolError
 
-# Configure logging
-logging.basicConfig(level=logging.INFO, format='%(asctime)s - %(name)s - %(levelname)s - %(message)s')
+# Configure logging (stderr: stdout is reserved for the MCP stdio protocol)
+logging.basicConfig(level=logging.INFO, stream=sys.stderr, format='%(asctime)s - %(name)s - %(levelname)s - %(message)s')
 logger = logging.getLogger('google_ads_server')
 
-mcp = FastMCP(
+mcp = MCPServer(
     "google-ads-server",
     dependencies=[
         "google-auth-oauthlib",
@@ -32,7 +34,8 @@ mcp = FastMCP(
 
 # Constants and configuration
 SCOPES = ['https://www.googleapis.com/auth/adwords']
-API_VERSION = "v23"  # Google Ads API version
+API_VERSION = "v26"  # Google Ads API version (v26 sunsets November 2027)
+REQUEST_TIMEOUT = 60  # seconds; a hung Google request must not block a worker forever
 
 # Load environment variables
 try:
@@ -88,7 +91,10 @@ def get_credentials():
             logger.error(f"Error with service account authentication: {str(e)}")
             raise
     
-    # OAuth 2.0 authentication (default)
+    # OAuth 2.0 authentication (default). Only an explicit "oauth" may reach the
+    # interactive browser flow; anything else (e.g. a typo) is an error.
+    if auth_type != "oauth":
+        raise ValueError(f"Unsupported GOOGLE_ADS_AUTH_TYPE '{auth_type}': use 'service_account' or 'oauth'")
     return get_oauth_credentials()
 
 def get_service_account_credentials():
@@ -243,7 +249,7 @@ def get_headers(creds):
     return headers
 
 @mcp.tool()
-async def list_accounts() -> str:
+def list_accounts() -> str:
     """
     Lists all accessible Google Ads accounts.
     
@@ -258,10 +264,10 @@ async def list_accounts() -> str:
         headers = get_headers(creds)
         
         url = f"https://googleads.googleapis.com/{API_VERSION}/customers:listAccessibleCustomers"
-        response = requests.get(url, headers=headers)
+        response = requests.get(url, headers=headers, timeout=REQUEST_TIMEOUT)
         
         if response.status_code != 200:
-            return f"Error accessing accounts: {response.text}"
+            raise ToolError(f"Error accessing accounts: {response.text}")
         
         customers = response.json()
         if not customers.get('resourceNames'):
@@ -278,11 +284,13 @@ async def list_accounts() -> str:
         
         return "\n".join(result_lines)
     
+    except ToolError:
+        raise
     except Exception as e:
-        return f"Error listing accounts: {str(e)}"
+        raise ToolError(f"Error listing accounts: {str(e)}")
 
 @mcp.tool()
-async def execute_gaql_query(
+def execute_gaql_query(
     customer_id: str = Field(description="Google Ads customer ID (10 digits, no dashes). Example: '9873186703'"),
     query: str = Field(description="Valid GAQL query string following Google Ads Query Language syntax")
 ) -> str:
@@ -310,10 +318,10 @@ async def execute_gaql_query(
         url = f"https://googleads.googleapis.com/{API_VERSION}/customers/{formatted_customer_id}/googleAds:search"
         
         payload = {"query": query}
-        response = requests.post(url, headers=headers, json=payload)
+        response = requests.post(url, headers=headers, json=payload, timeout=REQUEST_TIMEOUT)
         
         if response.status_code != 200:
-            return f"Error executing query: {response.text}"
+            raise ToolError(f"Error executing query: {response.text}")
         
         results = response.json()
         if not results.get('results'):
@@ -351,11 +359,13 @@ async def execute_gaql_query(
         
         return "\n".join(result_lines)
     
+    except ToolError:
+        raise
     except Exception as e:
-        return f"Error executing GAQL query: {str(e)}"
+        raise ToolError(f"Error executing GAQL query: {str(e)}")
 
 @mcp.tool()
-async def get_campaign_performance(
+def get_campaign_performance(
     customer_id: str = Field(description="Google Ads customer ID (10 digits, no dashes). Example: '9873186703'"),
     days: int = Field(default=30, description="Number of days to look back (7, 30, 90, etc.)")
 ) -> str:
@@ -398,10 +408,10 @@ async def get_campaign_performance(
         LIMIT 50
     """
     
-    return await execute_gaql_query(customer_id, query)
+    return execute_gaql_query(customer_id, query)
 
 @mcp.tool()
-async def get_ad_performance(
+def get_ad_performance(
     customer_id: str = Field(description="Google Ads customer ID (10 digits, no dashes). Example: '9873186703'"),
     days: int = Field(default=30, description="Number of days to look back (7, 30, 90, etc.)")
 ) -> str:
@@ -445,10 +455,10 @@ async def get_ad_performance(
         LIMIT 50
     """
     
-    return await execute_gaql_query(customer_id, query)
+    return execute_gaql_query(customer_id, query)
 
 @mcp.tool()
-async def run_gaql(
+def run_gaql(
     customer_id: str = Field(description="Google Ads customer ID (10 digits, no dashes). Example: '9873186703'"),
     query: str = Field(description="Valid GAQL query string following Google Ads Query Language syntax"),
     format: str = Field(default="table", description="Output format: 'table', 'json', or 'csv'")
@@ -488,8 +498,7 @@ async def run_gaql(
     
     3. Keyword analysis:
         SELECT 
-          keyword.text, 
-          metrics.average_position, 
+          ad_group_criterion.keyword.text, 
           metrics.ctr
         FROM keyword_view 
         ORDER BY metrics.impressions DESC
@@ -515,10 +524,10 @@ async def run_gaql(
         url = f"https://googleads.googleapis.com/{API_VERSION}/customers/{formatted_customer_id}/googleAds:search"
         
         payload = {"query": query}
-        response = requests.post(url, headers=headers, json=payload)
+        response = requests.post(url, headers=headers, json=payload, timeout=REQUEST_TIMEOUT)
         
         if response.status_code != 200:
-            return f"Error executing query: {response.text}"
+            raise ToolError(f"Error executing query: {response.text}")
         
         results = response.json()
         if not results.get('results'):
@@ -601,11 +610,13 @@ async def run_gaql(
             
             return "\n".join(result_lines)
     
+    except ToolError:
+        raise
     except Exception as e:
-        return f"Error executing GAQL query: {str(e)}"
+        raise ToolError(f"Error executing GAQL query: {str(e)}")
 
 @mcp.tool()
-async def get_ad_creatives(
+def get_ad_creatives(
     customer_id: str = Field(description="Google Ads customer ID (10 digits, no dashes). Example: '9873186703'")
 ) -> str:
     """
@@ -652,10 +663,10 @@ async def get_ad_creatives(
         url = f"https://googleads.googleapis.com/{API_VERSION}/customers/{formatted_customer_id}/googleAds:search"
         
         payload = {"query": query}
-        response = requests.post(url, headers=headers, json=payload)
+        response = requests.post(url, headers=headers, json=payload, timeout=REQUEST_TIMEOUT)
         
         if response.status_code != 200:
-            return f"Error retrieving ad creatives: {response.text}"
+            raise ToolError(f"Error retrieving ad creatives: {response.text}")
         
         results = response.json()
         if not results.get('results'):
@@ -699,11 +710,13 @@ async def get_ad_creatives(
         
         return "\n".join(output_lines)
     
+    except ToolError:
+        raise
     except Exception as e:
-        return f"Error retrieving ad creatives: {str(e)}"
+        raise ToolError(f"Error retrieving ad creatives: {str(e)}")
 
 @mcp.tool()
-async def get_account_currency(
+def get_account_currency(
     customer_id: str = Field(description="Google Ads customer ID (10 digits, no dashes). Example: '9873186703'")
 ) -> str:
     """
@@ -731,26 +744,17 @@ async def get_account_currency(
     
     try:
         creds = get_credentials()
-        
-        # Force refresh if needed
-        if not creds.valid:
-            logger.info("Credentials not valid, attempting refresh...")
-            if hasattr(creds, 'refresh_token') and creds.refresh_token:
-                creds.refresh(Request())
-                logger.info("Credentials refreshed successfully")
-            else:
-                raise ValueError("Invalid credentials and no refresh token available")
-        
+        # get_headers refreshes both OAuth and service account credentials
         headers = get_headers(creds)
         
         formatted_customer_id = format_customer_id(customer_id)
         url = f"https://googleads.googleapis.com/{API_VERSION}/customers/{formatted_customer_id}/googleAds:search"
         
         payload = {"query": query}
-        response = requests.post(url, headers=headers, json=payload)
+        response = requests.post(url, headers=headers, json=payload, timeout=REQUEST_TIMEOUT)
         
         if response.status_code != 200:
-            return f"Error retrieving account currency: {response.text}"
+            raise ToolError(f"Error retrieving account currency: {response.text}")
         
         results = response.json()
         if not results.get('results'):
@@ -762,9 +766,11 @@ async def get_account_currency(
         
         return f"Account {formatted_customer_id} uses currency: {currency_code}"
     
+    except ToolError:
+        raise
     except Exception as e:
         logger.error(f"Error retrieving account currency: {str(e)}")
-        return f"Error retrieving account currency: {str(e)}"
+        raise ToolError(f"Error retrieving account currency: {str(e)}")
 
 @mcp.resource("gaql://reference")
 def gaql_reference() -> str:
@@ -789,7 +795,7 @@ def gaql_reference() -> str:
     - campaign.id, campaign.name, campaign.status
     - ad_group.id, ad_group.name, ad_group.status
     - ad_group_ad.ad.id, ad_group_ad.ad.final_urls
-    - keyword.text, keyword.match_type
+    - ad_group_criterion.keyword.text, ad_group_criterion.keyword.match_type
     
     ### Metric Fields
     - metrics.impressions
@@ -877,8 +883,8 @@ def gaql_help() -> str:
     ## Get keyword performance
     ```
     SELECT
-      keyword.text,
-      keyword.match_type,
+      ad_group_criterion.keyword.text,
+      ad_group_criterion.keyword.match_type,
       metrics.impressions,
       metrics.clicks,
       metrics.cost_micros,
@@ -919,7 +925,7 @@ def gaql_help() -> str:
     """
 
 @mcp.tool()
-async def get_image_assets(
+def get_image_assets(
     customer_id: str = Field(description="Google Ads customer ID (10 digits, no dashes). Example: '9873186703'"),
     limit: int = Field(default=50, description="Maximum number of image assets to return")
 ) -> str:
@@ -968,10 +974,10 @@ async def get_image_assets(
         url = f"https://googleads.googleapis.com/{API_VERSION}/customers/{formatted_customer_id}/googleAds:search"
         
         payload = {"query": query}
-        response = requests.post(url, headers=headers, json=payload)
+        response = requests.post(url, headers=headers, json=payload, timeout=REQUEST_TIMEOUT)
         
         if response.status_code != 200:
-            return f"Error retrieving image assets: {response.text}"
+            raise ToolError(f"Error retrieving image assets: {response.text}")
         
         results = response.json()
         if not results.get('results'):
@@ -1003,11 +1009,13 @@ async def get_image_assets(
         
         return "\n".join(output_lines)
     
+    except ToolError:
+        raise
     except Exception as e:
-        return f"Error retrieving image assets: {str(e)}"
+        raise ToolError(f"Error retrieving image assets: {str(e)}")
 
 @mcp.tool()
-async def download_image_asset(
+def download_image_asset(
     customer_id: str = Field(description="Google Ads customer ID (10 digits, no dashes). Example: '9873186703'"),
     asset_id: str = Field(description="The ID of the image asset to download"),
     output_dir: str = Field(default="./ad_images", description="Directory to save the downloaded image")
@@ -1057,10 +1065,10 @@ async def download_image_asset(
         url = f"https://googleads.googleapis.com/{API_VERSION}/customers/{formatted_customer_id}/googleAds:search"
         
         payload = {"query": query}
-        response = requests.post(url, headers=headers, json=payload)
+        response = requests.post(url, headers=headers, json=payload, timeout=REQUEST_TIMEOUT)
         
         if response.status_code != 200:
-            return f"Error retrieving image asset: {response.text}"
+            raise ToolError(f"Error retrieving image asset: {response.text}")
         
         results = response.json()
         if not results.get('results'):
@@ -1094,12 +1102,12 @@ async def download_image_asset(
             resolved_output_dir.mkdir(parents=True, exist_ok=True)
             
         except Exception as e:
-            return f"Error creating output directory: {str(e)}"
+            raise ToolError(f"Error creating output directory: {str(e)}")
         
         # Download the image
-        image_response = requests.get(image_url)
+        image_response = requests.get(image_url, timeout=REQUEST_TIMEOUT)
         if image_response.status_code != 200:
-            return f"Failed to download image: HTTP {image_response.status_code}"
+            raise ToolError(f"Failed to download image: HTTP {image_response.status_code}")
         
         # Clean the filename to be safe for filesystem
         safe_name = ''.join(c for c in asset_name if c.isalnum() or c in ' ._-')
@@ -1112,11 +1120,13 @@ async def download_image_asset(
         
         return f"Successfully downloaded image asset {asset_id} to {file_path}"
     
+    except ToolError:
+        raise
     except Exception as e:
-        return f"Error downloading image asset: {str(e)}"
+        raise ToolError(f"Error downloading image asset: {str(e)}")
 
 @mcp.tool()
-async def get_asset_usage(
+def get_asset_usage(
     customer_id: str = Field(description="Google Ads customer ID (10 digits, no dashes). Example: '9873186703'"),
     asset_id: str = Field(default=None, description="Optional: specific asset ID to look up (leave empty to get all image assets)"),
     asset_type: str = Field(default="IMAGE", description="Asset type to search for ('IMAGE', 'TEXT', 'VIDEO', etc.)")
@@ -1203,10 +1213,10 @@ async def get_asset_usage(
         # First get the assets
         url = f"https://googleads.googleapis.com/{API_VERSION}/customers/{formatted_customer_id}/googleAds:search"
         payload = {"query": assets_query}
-        assets_response = requests.post(url, headers=headers, json=payload)
+        assets_response = requests.post(url, headers=headers, json=payload, timeout=REQUEST_TIMEOUT)
         
         if assets_response.status_code != 200:
-            return f"Error retrieving assets: {assets_response.text}"
+            raise ToolError(f"Error retrieving assets: {assets_response.text}")
         
         assets_results = assets_response.json()
         if not assets_results.get('results'):
@@ -1214,10 +1224,10 @@ async def get_asset_usage(
         
         # Now get the associations
         payload = {"query": associations_query}
-        assoc_response = requests.post(url, headers=headers, json=payload)
+        assoc_response = requests.post(url, headers=headers, json=payload, timeout=REQUEST_TIMEOUT)
         
         if assoc_response.status_code != 200:
-            return f"Error retrieving asset associations: {assoc_response.text}"
+            raise ToolError(f"Error retrieving asset associations: {assoc_response.text}")
         
         assoc_results = assoc_response.json()
         
@@ -1283,11 +1293,13 @@ async def get_asset_usage(
         
         return "\n".join(output_lines)
     
+    except ToolError:
+        raise
     except Exception as e:
-        return f"Error retrieving asset usage: {str(e)}"
+        raise ToolError(f"Error retrieving asset usage: {str(e)}")
 
 @mcp.tool()
-async def analyze_image_assets(
+def analyze_image_assets(
     customer_id: str = Field(description="Google Ads customer ID (10 digits, no dashes). Example: '9873186703'"),
     days: int = Field(default=30, description="Number of days to look back (7, 30, 90, etc.)")
 ) -> str:
@@ -1355,10 +1367,10 @@ async def analyze_image_assets(
         url = f"https://googleads.googleapis.com/{API_VERSION}/customers/{formatted_customer_id}/googleAds:search"
         
         payload = {"query": query}
-        response = requests.post(url, headers=headers, json=payload)
+        response = requests.post(url, headers=headers, json=payload, timeout=REQUEST_TIMEOUT)
         
         if response.status_code != 200:
-            return f"Error analyzing image assets: {response.text}"
+            raise ToolError(f"Error analyzing image assets: {response.text}")
         
         results = response.json()
         if not results.get('results'):
@@ -1437,11 +1449,13 @@ async def analyze_image_assets(
         
         return "\n".join(output_lines)
     
+    except ToolError:
+        raise
     except Exception as e:
-        return f"Error analyzing image assets: {str(e)}"
+        raise ToolError(f"Error analyzing image assets: {str(e)}")
 
 @mcp.tool()
-async def list_resources(
+def list_resources(
     customer_id: str = Field(description="Google Ads customer ID (10 digits, no dashes). Example: '9873186703'")
 ) -> str:
     """
@@ -1453,23 +1467,37 @@ async def list_resources(
     Returns:
         Formatted list of valid resources
     """
-    # Example query that lists some common resources
-    # This might need to be adjusted based on what's available in your API version
-    query = """
-        SELECT
-            google_ads_field.name,
-            google_ads_field.category,
-            google_ads_field.data_type
-        FROM
-            google_ads_field
-        WHERE
-            google_ads_field.category = 'RESOURCE'
-        ORDER BY
-            google_ads_field.name
-    """
-    
-    # Use your existing run_gaql function to execute this query
-    return await run_gaql(customer_id, query)
+    # google_ads_field is not queryable through googleAds:search: the catalog is
+    # served by GoogleAdsFieldService (POST /{version}/googleAdsFields:search).
+    query = "SELECT name, category, data_type WHERE category = 'RESOURCE'"
+
+    try:
+        creds = get_credentials()
+        headers = get_headers(creds)
+
+        url = f"https://googleads.googleapis.com/{API_VERSION}/googleAdsFields:search"
+        response = requests.post(url, headers=headers, json={"query": query}, timeout=REQUEST_TIMEOUT)
+
+        if response.status_code != 200:
+            raise ToolError(f"Error executing query: {response.text}")
+
+        fields = response.json().get('results', [])
+        if not fields:
+            return "No results found for the query."
+
+        result_lines = [f"Valid GAQL resources ({API_VERSION}):"]
+        result_lines.append("-" * 80)
+        result_lines.append("name | category | data_type")
+        result_lines.append("-" * 80)
+        for field in sorted(fields, key=lambda f: f.get('name', '')):
+            result_lines.append(f"{field.get('name', '')} | {field.get('category', '')} | {field.get('dataType', '')}")
+
+        return "\n".join(result_lines)
+
+    except ToolError:
+        raise
+    except Exception as e:
+        raise ToolError(f"Error executing GAQL query: {str(e)}")
 
 if __name__ == "__main__":
     # Start the MCP server on stdio transport

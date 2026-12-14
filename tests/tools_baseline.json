@@ -1,0 +1,227 @@
+{
+  "analyze_image_assets": {
+    "properties": {
+      "customer_id": {
+        "description": "Google Ads customer ID (10 digits, no dashes). Example: '9873186703'",
+        "title": "Customer Id",
+        "type": "string"
+      },
+      "days": {
+        "default": 30,
+        "description": "Number of days to look back (7, 30, 90, etc.)",
+        "title": "Days",
+        "type": "integer"
+      }
+    },
+    "required": [
+      "customer_id"
+    ],
+    "title": "analyze_image_assetsArguments",
+    "type": "object"
+  },
+  "download_image_asset": {
+    "properties": {
+      "asset_id": {
+        "description": "The ID of the image asset to download",
+        "title": "Asset Id",
+        "type": "string"
+      },
+      "customer_id": {
+        "description": "Google Ads customer ID (10 digits, no dashes). Example: '9873186703'",
+        "title": "Customer Id",
+        "type": "string"
+      },
+      "output_dir": {
+        "default": "./ad_images",
+        "description": "Directory to save the downloaded image",
+        "title": "Output Dir",
+        "type": "string"
+      }
+    },
+    "required": [
+      "customer_id",
+      "asset_id"
+    ],
+    "title": "download_image_assetArguments",
+    "type": "object"
+  },
+  "execute_gaql_query": {
+    "properties": {
+      "customer_id": {
+        "description": "Google Ads customer ID (10 digits, no dashes). Example: '9873186703'",
+        "title": "Customer Id",
+        "type": "string"
+      },
+      "query": {
+        "description": "Valid GAQL query string following Google Ads Query Language syntax",
+        "title": "Query",
+        "type": "string"
+      }
+    },
+    "required": [
+      "customer_id",
+      "query"
+    ],
+    "title": "execute_gaql_queryArguments",
+    "type": "object"
+  },
+  "get_account_currency": {
+    "properties": {
+      "customer_id": {
+        "description": "Google Ads customer ID (10 digits, no dashes). Example: '9873186703'",
+        "title": "Customer Id",
+        "type": "string"
+      }
+    },
+    "required": [
+      "customer_id"
+    ],
+    "title": "get_account_currencyArguments",
+    "type": "object"
+  },
+  "get_ad_creatives": {
+    "properties": {
+      "customer_id": {
+        "description": "Google Ads customer ID (10 digits, no dashes). Example: '9873186703'",
+        "title": "Customer Id",
+        "type": "string"
+      }
+    },
+    "required": [
+      "customer_id"
+    ],
+    "title": "get_ad_creativesArguments",
+    "type": "object"
+  },
+  "get_ad_performance": {
+    "properties": {
+      "customer_id": {
+        "description": "Google Ads customer ID (10 digits, no dashes). Example: '9873186703'",
+        "title": "Customer Id",
+        "type": "string"
+      },
+      "days": {
+        "default": 30,
+        "description": "Number of days to look back (7, 30, 90, etc.)",
+        "title": "Days",
+        "type": "integer"
+      }
+    },
+    "required": [
+      "customer_id"
+    ],
+    "title": "get_ad_performanceArguments",
+    "type": "object"
+  },
+  "get_asset_usage": {
+    "properties": {
+      "asset_id": {
+        "default": null,
+        "description": "Optional: specific asset ID to look up (leave empty to get all image assets)",
+        "title": "Asset Id",
+        "type": "string"
+      },
+      "asset_type": {
+        "default": "IMAGE",
+        "description": "Asset type to search for ('IMAGE', 'TEXT', 'VIDEO', etc.)",
+        "title": "Asset Type",
+        "type": "string"
+      },
+      "customer_id": {
+        "description": "Google Ads customer ID (10 digits, no dashes). Example: '9873186703'",
+        "title": "Customer Id",
+        "type": "string"
+      }
+    },
+    "required": [
+      "customer_id"
+    ],
+    "title": "get_asset_usageArguments",
+    "type": "object"
+  },
+  "get_campaign_performance": {
+    "properties": {
+      "customer_id": {
+        "description": "Google Ads customer ID (10 digits, no dashes). Example: '9873186703'",
+        "title": "Customer Id",
+        "type": "string"
+      },
+      "days": {
+        "default": 30,
+        "description": "Number of days to look back (7, 30, 90, etc.)",
+        "title": "Days",
+        "type": "integer"
+      }
+    },
+    "required": [
+      "customer_id"
+    ],
+    "title": "get_campaign_performanceArguments",
+    "type": "object"
+  },
+  "get_image_assets": {
+    "properties": {
+      "customer_id": {
+        "description": "Google Ads customer ID (10 digits, no dashes). Example: '9873186703'",
+        "title": "Customer Id",
+        "type": "string"
+      },
+      "limit": {
+        "default": 50,
+        "description": "Maximum number of image assets to return",
+        "title": "Limit",
+        "type": "integer"
+      }
+    },
+    "required": [
+      "customer_id"
+    ],
+    "title": "get_image_assetsArguments",
+    "type": "object"
+  },
+  "list_accounts": {
+    "properties": {},
+    "title": "list_accountsArguments",
+    "type": "object"
+  },
+  "list_resources": {
+    "properties": {
+      "customer_id": {
+        "description": "Google Ads customer ID (10 digits, no dashes). Example: '9873186703'",
+        "title": "Customer Id",
+        "type": "string"
+      }
+    },
+    "required": [
+      "customer_id"
+    ],
+    "title": "list_resourcesArguments",
+    "type": "object"
+  },
+  "run_gaql": {
+    "properties": {
+      "customer_id": {
+        "description": "Google Ads customer ID (10 digits, no dashes). Example: '9873186703'",
+        "title": "Customer Id",
+        "type": "string"
+      },
+      "format": {
+        "default": "table",
+        "description": "Output format: 'table', 'json', or 'csv'",
+        "title": "Format",
+        "type": "string"
+      },
+      "query": {
+        "description": "Valid GAQL query string following Google Ads Query Language syntax",
+        "title": "Query",
+        "type": "string"
+      }
+    },
+    "required": [
+      "customer_id",
+      "query"
+    ],
+    "title": "run_gaqlArguments",
+    "type": "object"
+  }
+}

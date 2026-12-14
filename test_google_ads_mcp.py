@@ -42,7 +42,7 @@ async def test_mcp_tools():
     """Test Google Ads MCP tools directly."""
     # Get a list of available customer IDs first
     print("=== Testing list_accounts ===")
-    accounts_result = await google_ads_server.list_accounts()
+    accounts_result = google_ads_server.list_accounts()
     print(accounts_result)
     
     # Parse the accounts to extract a customer ID for further tests
@@ -60,17 +60,17 @@ async def test_mcp_tools():
     
     # Test campaign performance
     print("\n=== Testing get_campaign_performance ===")
-    campaign_result = await google_ads_server.get_campaign_performance(customer_id, days=90)
+    campaign_result = google_ads_server.get_campaign_performance(customer_id, days=90)
     print(campaign_result)
     
     # Test ad performance
     print("\n=== Testing get_ad_performance ===")
-    ad_result = await google_ads_server.get_ad_performance(customer_id, days=90)
+    ad_result = google_ads_server.get_ad_performance(customer_id, days=90)
     print(ad_result)
     
     # Test ad creatives
     print("\n=== Testing get_ad_creatives ===")
-    creatives_result = await google_ads_server.get_ad_creatives(customer_id)
+    creatives_result = google_ads_server.get_ad_creatives(customer_id)
     print(creatives_result)
     
     # Test custom GAQL query
@@ -83,14 +83,14 @@ async def test_mcp_tools():
         FROM campaign 
         LIMIT 5
     """
-    gaql_result = await google_ads_server.run_gaql(customer_id, query, format="json")
+    gaql_result = google_ads_server.run_gaql(customer_id, query, format="json")
     print(gaql_result)
 
 async def test_asset_methods():
     """Test Asset-related MCP tools directly."""
     # Get a list of available customer IDs first
     print("=== Testing Asset Methods ===")
-    accounts_result = await google_ads_server.list_accounts()
+    accounts_result = google_ads_server.list_accounts()
     
     # Parse the accounts to extract a customer ID for further tests
     customer_id = None
@@ -107,7 +107,7 @@ async def test_asset_methods():
     
     # Test get_image_assets
     print("\n=== Testing get_image_assets ===")
-    image_assets_result = await google_ads_server.get_image_assets(customer_id, limit=10)
+    image_assets_result = google_ads_server.get_image_assets(customer_id, limit=10)
     print(image_assets_result)
     
     # Extract an asset ID for further testing if available
@@ -124,7 +124,7 @@ async def test_asset_methods():
     if asset_id:
         print(f"\n=== Testing get_asset_usage with asset ID: {asset_id} ===")
         try:
-            asset_usage_result = await google_ads_server.get_asset_usage(customer_id, asset_id=asset_id, asset_type="IMAGE")
+            asset_usage_result = google_ads_server.get_asset_usage(customer_id, asset_id=asset_id, asset_type="IMAGE")
             print(asset_usage_result)
         except Exception as e:
             print(f"Error in get_asset_usage: {str(e)}")
@@ -134,7 +134,7 @@ async def test_asset_methods():
     # Test analyze_image_assets with a valid date range
     print(f"\n=== Testing analyze_image_assets with {days_to_test} days ===")
     try:
-        analyze_result = await google_ads_server.analyze_image_assets(customer_id, days=days_to_test)
+        analyze_result = google_ads_server.analyze_image_assets(customer_id, days=days_to_test)
         print(analyze_result)
     except Exception as e:
         print(f"Error in analyze_image_assets: {str(e)}")

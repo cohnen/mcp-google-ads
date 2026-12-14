@@ -45,12 +45,12 @@ flowchart TB
     Cursor -->|Makes requests to| MCP
     
     subgraph "MCP Server"
-        FastMCP[FastMCP Server] 
+        MCPServer[MCPServer - MCP Python SDK 2.x]
         Tools[Available Tools]
         Auth[Authentication]
         
-        FastMCP -->|Exposes| Tools
-        FastMCP -->|Uses| Auth
+        MCPServer -->|Exposes| Tools
+        MCPServer -->|Uses| Auth
     end
     
     subgraph "Google Ads Tools"
@@ -118,7 +118,7 @@ SELECT
     metrics.clicks, 
     metrics.impressions 
 FROM campaign 
-WHERE segments.date DURING LAST_7DAYS
+WHERE segments.date DURING LAST_7_DAYS
 ```
 
 ### Example 2: Ad group performance
@@ -136,14 +136,42 @@ WHERE metrics.clicks > 100
 
 ```sql
 SELECT 
-    keyword.text, 
-    metrics.average_position, 
+    ad_group_criterion.keyword.text, 
     metrics.ctr 
 FROM keyword_view 
 ORDER BY metrics.impressions DESC
 ```
 
 *For a complete list of all available tools and their detailed descriptions, ask Claude to "list tools" after setup.*
+
+`DURING` only accepts Google's predefined ranges (`LAST_7_DAYS`, `LAST_14_DAYS`, `LAST_30_DAYS`, `LAST_MONTH`, ...). For other periods use `segments.date BETWEEN 'YYYY-MM-DD' AND 'YYYY-MM-DD'`.
+
+---
+
+## Versions
+
+- **MCP Python SDK 2.x** (`mcp>=2`). The server is built on `MCPServer` (`from mcp.server.mcpserver import MCPServer`), the 2.x replacement for `FastMCP`. MCP SDK 1.x is no longer supported.
+- **Google Ads API v26** (sunset November 2027, see [sunset dates](https://developers.google.com/google-ads/api/docs/sunset-dates)). To move to a newer version change `API_VERSION` in `google_ads_server.py` after checking the [release notes](https://developers.google.com/google-ads/api/docs/release-notes).
+- Failures (missing credentials, Google Ads API errors, network errors) are returned as MCP tool errors (`isError: true`); the message text is the same as before, prefixed by the SDK with `Error executing tool <name>: `. The server process keeps running.
+
+## Running as a stdio server with a service account
+
+This is the recommended setup for servers and containers (for example behind a proxy that exposes MCP over HTTP and launches this script as a stdio subprocess). The script never listens on the network: it only speaks MCP over stdin/stdout, and all logging goes to stderr.
+
+```bash
+export GOOGLE_ADS_AUTH_TYPE=service_account
+export GOOGLE_ADS_CREDENTIALS_PATH=/secrets/service-account.json   # service account key (JSON)
+export GOOGLE_ADS_DEVELOPER_TOKEN=your_developer_token
+export GOOGLE_ADS_LOGIN_CUSTOMER_ID=1234567890                     # manager (MCC) account, optional
+# export GOOGLE_ADS_IMPERSONATION_EMAIL=user@yourdomain.com        # optional, domain-wide delegation
+
+python google_ads_server.py
+```
+
+- With `GOOGLE_ADS_AUTH_TYPE=service_account` the interactive OAuth browser flow is never used: missing or invalid credentials are reported as a tool error.
+- Only `oauth` (the default) can open the browser flow, so do not use it in non-interactive environments. Any other value of `GOOGLE_ADS_AUTH_TYPE` is rejected.
+- The server keeps no per-user state between calls, so one long-running process can serve many clients. Every client sees the accounts the service account can access.
+- Tokens, credentials and the developer token are never written to the logs.
 
 ---
 
@@ -311,8 +339,9 @@ Open your computer's Terminal (Mac) or Command Prompt (Windows):
    # OR using standard pip:
    pip install -r requirements.txt
    
-   # If you encounter any issues with the MCP package, install it separately:
-   pip install mcp
+   # If you encounter any issues with the MCP package, install it separately
+   # (the server requires MCP Python SDK 2.x):
+   pip install "mcp>=2"
    ```
 
    **If you get "pip not found" error:**
@@ -686,6 +715,16 @@ To specifically test the authentication and token refresh mechanisms:
 
 The token refresh test can help confirm that both OAuth and service account credentials are properly configured before using the server with Claude or Cursor.
    
+#### Smoke Test (MCP over stdio)
+
+`tests/smoke_test.py` launches the server as a stdio subprocess with an MCP client. It checks that the tool names and parameters match `tests/tools_baseline.json`, and, if `GOOGLE_ADS_CREDENTIALS_PATH` and `GOOGLE_ADS_DEVELOPER_TOKEN` are set, it calls `list_accounts` and expects it to succeed:
+
+```bash
+python tests/smoke_test.py      # or: pytest tests/smoke_test.py
+```
+
+Without credentials it still validates startup, the tool list, and that `list_accounts` answers with a tool error instead of hanging.
+
 If all tests complete successfully, your setup is working correctly and ready to use with Claude or Cursor.
 
 ---
