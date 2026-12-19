@@ -1,6 +1,7 @@
 from typing import Any, Dict, List, Optional, Union
 from pydantic import Field
 import os
+import subprocess
 import json
 import requests
 from datetime import datetime, timedelta
@@ -46,7 +47,6 @@ API_VERSION = os.environ.get("GOOGLE_ADS_API_VERSION", "v23")
 
 # Get credentials from environment variables
 GOOGLE_ADS_CREDENTIALS_PATH = os.environ.get("GOOGLE_ADS_CREDENTIALS_PATH")
-GOOGLE_ADS_DEVELOPER_TOKEN = os.environ.get("GOOGLE_ADS_DEVELOPER_TOKEN")
 GOOGLE_ADS_LOGIN_CUSTOMER_ID = os.environ.get("GOOGLE_ADS_LOGIN_CUSTOMER_ID", "")
 GOOGLE_ADS_AUTH_TYPE = os.environ.get("GOOGLE_ADS_AUTH_TYPE", "oauth")  # oauth or service_account
 
@@ -202,10 +202,24 @@ def get_oauth_credentials():
     
     return creds
 
+def _developer_token() -> str:
+    """Read the synced token for operators that send a developer-token header."""
+    try:
+        token = subprocess.check_output(
+            [str(Path.home() / ".local/bin/icloud-keychain"), "get", "--sync", "--raw",
+             "google-ads", "developer-token"],
+            stdin=subprocess.DEVNULL, stderr=subprocess.DEVNULL, timeout=10,
+        ).decode("ascii")
+    except (OSError, subprocess.SubprocessError, UnicodeError):
+        raise RuntimeError("Google Ads developer token unavailable in iCloud Keychain") from None
+    if not token or not token.isprintable() or " " in token:
+        raise RuntimeError("Invalid Google Ads developer token")
+    return token
+
+
 def get_headers(creds):
     """Get headers for Google Ads API requests."""
-    if not GOOGLE_ADS_DEVELOPER_TOKEN:
-        raise ValueError("GOOGLE_ADS_DEVELOPER_TOKEN environment variable not set")
+    developer_token = _developer_token()
     
     # Handle different credential types
     if isinstance(creds, service_account.Credentials):
@@ -234,7 +248,7 @@ def get_headers(creds):
         
     headers = {
         'Authorization': f'Bearer {token}',
-        'developer-token': GOOGLE_ADS_DEVELOPER_TOKEN,
+        'developer-token': developer_token,
         'content-type': 'application/json'
     }
     

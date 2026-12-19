@@ -1,5 +1,7 @@
 [![MseeP.ai Security Assessment Badge](https://mseep.net/pr/cohnen-mcp-google-ads-badge.png)](https://mseep.ai/app/cohnen-mcp-google-ads)
 
+**Studio checkout** — This copy reads the developer token directly from iCloud Keychain (`google-ads` / `developer-token`). Omit `GOOGLE_ADS_DEVELOPER_TOKEN` from the upstream examples below. OAuth and service-account configuration are unchanged.
+
 # Google Ads MCP
 
 ![Google Ads MCP](bg.jpeg)
