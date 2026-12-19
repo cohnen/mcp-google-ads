@@ -43,7 +43,7 @@ except ImportError:
     logger.warning("python-dotenv not installed, skipping .env file loading")
 
 # Google Ads API version (allow override via env for future deprecations)
-API_VERSION = os.environ.get("GOOGLE_ADS_API_VERSION", "v23")
+API_VERSION = os.environ.get("GOOGLE_ADS_API_VERSION", "v26")
 
 # Get credentials from environment variables
 GOOGLE_ADS_CREDENTIALS_PATH = os.environ.get("GOOGLE_ADS_CREDENTIALS_PATH")
@@ -356,6 +356,31 @@ async def list_accounts() -> str:
     except Exception as e:
         return f"Error listing accounts: {str(e)}"
 
+def _search_all(url: str, headers: Dict[str, str], query: str) -> Dict[str, Any]:
+    """Return one complete search result or fail without exposing a partial report."""
+    payload = {"query": query}
+    combined: Dict[str, Any] = {"results": []}
+    seen = set()
+    while True:
+        response = requests.post(url, headers=headers, json=payload, timeout=60)
+        if response.status_code != 200:
+            raise RuntimeError(f"Google Ads search failed (HTTP {response.status_code})")
+        page = response.json()
+        if not isinstance(page, dict) or not isinstance(page.get("results", []), list):
+            raise ValueError("Invalid Google Ads search response")
+        combined["results"].extend(page.get("results", []))
+        for key, value in page.items():
+            if key not in ("results", "nextPageToken"):
+                combined.setdefault(key, value)
+        token = page.get("nextPageToken")
+        if token is None or token == "":
+            return combined
+        if not isinstance(token, str) or not token.strip() or token in seen:
+            raise ValueError("Invalid or repeated Google Ads page token")
+        seen.add(token)
+        payload = {"query": query, "pageToken": token}
+
+
 @mcp.tool()
 async def execute_gaql_query(
     customer_id: str = Field(description="Google Ads customer ID (10 digits, no dashes). Example: '9873186703'"),
@@ -384,13 +409,7 @@ async def execute_gaql_query(
         formatted_customer_id = format_customer_id(customer_id)
         url = f"https://googleads.googleapis.com/{API_VERSION}/customers/{formatted_customer_id}/googleAds:search"
         
-        payload = {"query": query}
-        response = requests.post(url, headers=headers, json=payload)
-        
-        if response.status_code != 200:
-            return f"Error executing query: {response.text}"
-        
-        results = response.json()
+        results = _search_all(url, headers, query)
         if not results.get('results'):
             return "No results found for the query."
         
@@ -593,13 +612,7 @@ async def run_gaql(
         formatted_customer_id = format_customer_id(customer_id)
         url = f"https://googleads.googleapis.com/{API_VERSION}/customers/{formatted_customer_id}/googleAds:search"
         
-        payload = {"query": query}
-        response = requests.post(url, headers=headers, json=payload)
-        
-        if response.status_code != 200:
-            return f"Error executing query: {response.text}"
-        
-        results = response.json()
+        results = _search_all(url, headers, query)
         if not results.get('results'):
             return "No results found for the query."
         
@@ -1066,13 +1079,7 @@ async def get_ad_creatives(
         formatted_customer_id = format_customer_id(customer_id)
         url = f"https://googleads.googleapis.com/{API_VERSION}/customers/{formatted_customer_id}/googleAds:search"
         
-        payload = {"query": query}
-        response = requests.post(url, headers=headers, json=payload)
-        
-        if response.status_code != 200:
-            return f"Error retrieving ad creatives: {response.text}"
-        
-        results = response.json()
+        results = _search_all(url, headers, query)
         if not results.get('results'):
             return "No ad creatives found for this customer ID."
         
@@ -1161,13 +1168,7 @@ async def get_account_currency(
         formatted_customer_id = format_customer_id(customer_id)
         url = f"https://googleads.googleapis.com/{API_VERSION}/customers/{formatted_customer_id}/googleAds:search"
         
-        payload = {"query": query}
-        response = requests.post(url, headers=headers, json=payload)
-        
-        if response.status_code != 200:
-            return f"Error retrieving account currency: {response.text}"
-        
-        results = response.json()
+        results = _search_all(url, headers, query)
         if not results.get('results'):
             return "No account information found for this customer ID."
         
@@ -1382,13 +1383,7 @@ async def get_image_assets(
         formatted_customer_id = format_customer_id(customer_id)
         url = f"https://googleads.googleapis.com/{API_VERSION}/customers/{formatted_customer_id}/googleAds:search"
         
-        payload = {"query": query}
-        response = requests.post(url, headers=headers, json=payload)
-        
-        if response.status_code != 200:
-            return f"Error retrieving image assets: {response.text}"
-        
-        results = response.json()
+        results = _search_all(url, headers, query)
         if not results.get('results'):
             return "No image assets found for this customer ID."
         
@@ -1471,13 +1466,7 @@ async def download_image_asset(
         formatted_customer_id = format_customer_id(customer_id)
         url = f"https://googleads.googleapis.com/{API_VERSION}/customers/{formatted_customer_id}/googleAds:search"
         
-        payload = {"query": query}
-        response = requests.post(url, headers=headers, json=payload)
-        
-        if response.status_code != 200:
-            return f"Error retrieving image asset: {response.text}"
-        
-        results = response.json()
+        results = _search_all(url, headers, query)
         if not results.get('results'):
             return f"No image asset found with ID {asset_id}"
         
@@ -1617,24 +1606,12 @@ async def get_asset_usage(
         
         # First get the assets
         url = f"https://googleads.googleapis.com/{API_VERSION}/customers/{formatted_customer_id}/googleAds:search"
-        payload = {"query": assets_query}
-        assets_response = requests.post(url, headers=headers, json=payload)
-        
-        if assets_response.status_code != 200:
-            return f"Error retrieving assets: {assets_response.text}"
-        
-        assets_results = assets_response.json()
+        assets_results = _search_all(url, headers, assets_query)
         if not assets_results.get('results'):
             return f"No {asset_type} assets found for this customer ID."
         
         # Now get the associations
-        payload = {"query": associations_query}
-        assoc_response = requests.post(url, headers=headers, json=payload)
-        
-        if assoc_response.status_code != 200:
-            return f"Error retrieving asset associations: {assoc_response.text}"
-        
-        assoc_results = assoc_response.json()
+        assoc_results = _search_all(url, headers, associations_query)
         
         # Format the results in a readable way
         output_lines = [f"Asset Usage for Customer ID {formatted_customer_id}:"]
@@ -1769,13 +1746,7 @@ async def analyze_image_assets(
         formatted_customer_id = format_customer_id(customer_id)
         url = f"https://googleads.googleapis.com/{API_VERSION}/customers/{formatted_customer_id}/googleAds:search"
         
-        payload = {"query": query}
-        response = requests.post(url, headers=headers, json=payload)
-        
-        if response.status_code != 200:
-            return f"Error analyzing image assets: {response.text}"
-        
-        results = response.json()
+        results = _search_all(url, headers, query)
         if not results.get('results'):
             return "No image asset performance data found for this customer ID and time period."
         

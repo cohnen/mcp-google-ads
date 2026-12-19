@@ -2,6 +2,15 @@
 
 **Studio checkout** — This copy reads the developer token directly from iCloud Keychain (`google-ads` / `developer-token`). Omit `GOOGLE_ADS_DEVELOPER_TOKEN` from the upstream examples below. OAuth and service-account configuration are unchanged.
 
+Search tools follow Google Ads continuation tokens and combine rows in order.
+An explicit GAQL `LIMIT` still applies. A failed page or repeated token fails
+the query. Use narrower date ranges when the full report is too large for
+a single MCP response. Write tools keep their existing defaults.
+
+The REST default is `v26`. An explicit `GOOGLE_ADS_API_VERSION` overrides it.
+For offline pagination tests, run `python -m unittest test_pagination`
+in an environment with the server dependencies installed.
+
 # Google Ads MCP
 
 ![Google Ads MCP](bg.jpeg)
@@ -384,8 +393,8 @@ The Google Ads MCP now supports environment file configuration for easier setup.
    # Your Google Ads Developer Token
    GOOGLE_ADS_DEVELOPER_TOKEN=your_developer_token_here
 
-   # Optional: Google Ads API version (defaults to v23)
-   GOOGLE_ADS_API_VERSION=v23
+   # Optional: Google Ads API version (defaults to v26)
+   GOOGLE_ADS_API_VERSION=v26
    
    # Optional: Manager Account ID (if applicable)
    GOOGLE_ADS_LOGIN_CUSTOMER_ID=your_manager_account_id
@@ -411,7 +420,7 @@ You can also set environment variables directly in your system or in the configu
         "GOOGLE_ADS_AUTH_TYPE": "oauth",
         "GOOGLE_ADS_CREDENTIALS_PATH": "/FULL/PATH/TO/mcp-google-ads-main/credentials.json",
         "GOOGLE_ADS_DEVELOPER_TOKEN": "YOUR_DEVELOPER_TOKEN_HERE",
-        "GOOGLE_ADS_API_VERSION": "v23",
+        "GOOGLE_ADS_API_VERSION": "v26",
         "GOOGLE_ADS_LOGIN_CUSTOMER_ID": "YOUR_MANAGER_ACCOUNT_ID_HERE"
       }
     }
@@ -431,7 +440,7 @@ You can also set environment variables directly in your system or in the configu
         "GOOGLE_ADS_AUTH_TYPE": "oauth",
         "GOOGLE_ADS_CREDENTIALS_PATH": "/FULL/PATH/TO/mcp-google-ads-main/credentials.json",
         "GOOGLE_ADS_DEVELOPER_TOKEN": "YOUR_DEVELOPER_TOKEN_HERE",
-        "GOOGLE_ADS_API_VERSION": "v23",
+        "GOOGLE_ADS_API_VERSION": "v26",
         "GOOGLE_ADS_LOGIN_CUSTOMER_ID": "YOUR_MANAGER_ACCOUNT_ID_HERE"
       }
     }
@@ -464,7 +473,7 @@ Add the following text (this tells Claude how to connect to Google Ads):
       "env": {
         "GOOGLE_ADS_CREDENTIALS_PATH": "/FULL/PATH/TO/mcp-google-ads-main/service_account_credentials.json",
         "GOOGLE_ADS_DEVELOPER_TOKEN": "YOUR_DEVELOPER_TOKEN_HERE",
-        "GOOGLE_ADS_API_VERSION": "v23",
+        "GOOGLE_ADS_API_VERSION": "v26",
         "GOOGLE_ADS_LOGIN_CUSTOMER_ID": "YOUR_MANAGER_ACCOUNT_ID_HERE"
       }
     }
@@ -524,7 +533,7 @@ Cursor is an AI-powered code editor that can be enhanced with MCP tools. You can
          "env": {
            "GOOGLE_ADS_CREDENTIALS_PATH": "/FULL/PATH/TO/mcp-google-ads-main/service_account_credentials.json",
            "GOOGLE_ADS_DEVELOPER_TOKEN": "YOUR_DEVELOPER_TOKEN_HERE",
-           "GOOGLE_ADS_API_VERSION": "v23",
+           "GOOGLE_ADS_API_VERSION": "v26",
            "GOOGLE_ADS_LOGIN_CUSTOMER_ID": "YOUR_MANAGER_ACCOUNT_ID_HERE"
          }
        }
