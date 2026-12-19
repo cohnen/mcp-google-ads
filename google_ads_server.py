@@ -1,6 +1,7 @@
 from typing import Any, Dict, List, Optional, Union
 from pydantic import Field
 import os
+import subprocess
 import json
 import requests
 from datetime import datetime, timedelta
@@ -32,8 +33,6 @@ mcp = FastMCP(
 
 # Constants and configuration
 SCOPES = ['https://www.googleapis.com/auth/adwords']
-API_VERSION = "v19"  # Google Ads API version
-
 # Load environment variables
 try:
     from dotenv import load_dotenv
@@ -43,9 +42,11 @@ try:
 except ImportError:
     logger.warning("python-dotenv not installed, skipping .env file loading")
 
+# Google Ads API version (allow override via env for future deprecations)
+API_VERSION = os.environ.get("GOOGLE_ADS_API_VERSION", "v26")
+
 # Get credentials from environment variables
 GOOGLE_ADS_CREDENTIALS_PATH = os.environ.get("GOOGLE_ADS_CREDENTIALS_PATH")
-GOOGLE_ADS_DEVELOPER_TOKEN = os.environ.get("GOOGLE_ADS_DEVELOPER_TOKEN")
 GOOGLE_ADS_LOGIN_CUSTOMER_ID = os.environ.get("GOOGLE_ADS_LOGIN_CUSTOMER_ID", "")
 GOOGLE_ADS_AUTH_TYPE = os.environ.get("GOOGLE_ADS_AUTH_TYPE", "oauth")  # oauth or service_account
 
@@ -201,10 +202,24 @@ def get_oauth_credentials():
     
     return creds
 
+def _developer_token() -> str:
+    """Read the synced token for operators that send a developer-token header."""
+    try:
+        token = subprocess.check_output(
+            [str(Path.home() / ".local/bin/icloud-keychain"), "get", "--sync", "--raw",
+             "google-ads", "developer-token"],
+            stdin=subprocess.DEVNULL, stderr=subprocess.DEVNULL, timeout=10,
+        ).decode("ascii")
+    except (OSError, subprocess.SubprocessError, UnicodeError):
+        raise RuntimeError("Google Ads developer token unavailable in iCloud Keychain") from None
+    if not token or not token.isprintable() or " " in token:
+        raise RuntimeError("Invalid Google Ads developer token")
+    return token
+
+
 def get_headers(creds):
     """Get headers for Google Ads API requests."""
-    if not GOOGLE_ADS_DEVELOPER_TOKEN:
-        raise ValueError("GOOGLE_ADS_DEVELOPER_TOKEN environment variable not set")
+    developer_token = _developer_token()
     
     # Handle different credential types
     if isinstance(creds, service_account.Credentials):
@@ -233,7 +248,7 @@ def get_headers(creds):
         
     headers = {
         'Authorization': f'Bearer {token}',
-        'developer-token': GOOGLE_ADS_DEVELOPER_TOKEN,
+        'developer-token': developer_token,
         'content-type': 'application/json'
     }
     
@@ -241,6 +256,66 @@ def get_headers(creds):
         headers['login-customer-id'] = format_customer_id(GOOGLE_ADS_LOGIN_CUSTOMER_ID)
     
     return headers
+
+def get_headers_with_login_customer_override(creds, login_customer_id: Optional[str] = None):
+    """
+    Build request headers with optional login-customer-id override.
+    Pass an empty string to explicitly remove the login-customer-id header.
+    """
+    headers = get_headers(creds).copy()
+
+    if login_customer_id is None:
+        return headers
+
+    headers.pop('login-customer-id', None)
+    normalized = str(login_customer_id).strip()
+    if normalized:
+        headers['login-customer-id'] = format_customer_id(normalized)
+
+    return headers
+
+def parse_json_string(value: str, field_name: str) -> Any:
+    """Parse JSON from a string field and raise a readable ValueError on failure."""
+    try:
+        return json.loads(value)
+    except json.JSONDecodeError as e:
+        raise ValueError(f"{field_name} must be valid JSON: {str(e)}")
+
+def normalize_enum(value: str, allowed: List[str], field_name: str) -> str:
+    """Normalize enum-like user input and validate against allowed values."""
+    normalized = str(value).strip().upper()
+    if normalized not in allowed:
+        raise ValueError(f"{field_name} must be one of: {', '.join(allowed)}")
+    return normalized
+
+def post_mutate_request(
+    customer_id: str,
+    mutate_operations: List[Dict[str, Any]],
+    validate_only: bool = False,
+    partial_failure: bool = False,
+    response_content_type: str = "MUTABLE_RESOURCE",
+    login_customer_id: Optional[str] = None
+) -> str:
+    """Execute a Google Ads mutate request and return formatted JSON or error string."""
+    creds = get_credentials()
+    headers = get_headers_with_login_customer_override(creds, login_customer_id)
+
+    formatted_customer_id = format_customer_id(customer_id)
+    url = f"https://googleads.googleapis.com/{API_VERSION}/customers/{formatted_customer_id}/googleAds:mutate"
+
+    payload = {
+        "mutateOperations": mutate_operations,
+        "partialFailure": partial_failure,
+        "validateOnly": validate_only,
+        "responseContentType": response_content_type
+    }
+
+    response = requests.post(url, headers=headers, json=payload)
+    if response.status_code != 200:
+        return f"Error executing mutate request: {response.text}"
+
+    result = response.json()
+    return json.dumps(result, indent=2)
 
 @mcp.tool()
 async def list_accounts() -> str:
@@ -281,6 +356,31 @@ async def list_accounts() -> str:
     except Exception as e:
         return f"Error listing accounts: {str(e)}"
 
+def _search_all(url: str, headers: Dict[str, str], query: str) -> Dict[str, Any]:
+    """Return one complete search result or fail without exposing a partial report."""
+    payload = {"query": query}
+    combined: Dict[str, Any] = {"results": []}
+    seen = set()
+    while True:
+        response = requests.post(url, headers=headers, json=payload, timeout=60)
+        if response.status_code != 200:
+            raise RuntimeError(f"Google Ads search failed (HTTP {response.status_code})")
+        page = response.json()
+        if not isinstance(page, dict) or not isinstance(page.get("results", []), list):
+            raise ValueError("Invalid Google Ads search response")
+        combined["results"].extend(page.get("results", []))
+        for key, value in page.items():
+            if key not in ("results", "nextPageToken"):
+                combined.setdefault(key, value)
+        token = page.get("nextPageToken")
+        if token is None or token == "":
+            return combined
+        if not isinstance(token, str) or not token.strip() or token in seen:
+            raise ValueError("Invalid or repeated Google Ads page token")
+        seen.add(token)
+        payload = {"query": query, "pageToken": token}
+
+
 @mcp.tool()
 async def execute_gaql_query(
     customer_id: str = Field(description="Google Ads customer ID (10 digits, no dashes). Example: '9873186703'"),
@@ -309,13 +409,7 @@ async def execute_gaql_query(
         formatted_customer_id = format_customer_id(customer_id)
         url = f"https://googleads.googleapis.com/{API_VERSION}/customers/{formatted_customer_id}/googleAds:search"
         
-        payload = {"query": query}
-        response = requests.post(url, headers=headers, json=payload)
-        
-        if response.status_code != 200:
-            return f"Error executing query: {response.text}"
-        
-        results = response.json()
+        results = _search_all(url, headers, query)
         if not results.get('results'):
             return "No results found for the query."
         
@@ -451,7 +545,11 @@ async def get_ad_performance(
 async def run_gaql(
     customer_id: str = Field(description="Google Ads customer ID (10 digits, no dashes). Example: '9873186703'"),
     query: str = Field(description="Valid GAQL query string following Google Ads Query Language syntax"),
-    format: str = Field(default="table", description="Output format: 'table', 'json', or 'csv'")
+    format: str = Field(default="table", description="Output format: 'table', 'json', or 'csv'"),
+    login_customer_id: Optional[str] = Field(
+        default=None,
+        description="Optional login customer ID override. Use empty string to disable the login-customer-id header."
+    )
 ) -> str:
     """
     Execute any arbitrary GAQL (Google Ads Query Language) query with custom formatting options.
@@ -509,18 +607,12 @@ async def run_gaql(
     """
     try:
         creds = get_credentials()
-        headers = get_headers(creds)
+        headers = get_headers_with_login_customer_override(creds, login_customer_id)
         
         formatted_customer_id = format_customer_id(customer_id)
         url = f"https://googleads.googleapis.com/{API_VERSION}/customers/{formatted_customer_id}/googleAds:search"
         
-        payload = {"query": query}
-        response = requests.post(url, headers=headers, json=payload)
-        
-        if response.status_code != 200:
-            return f"Error executing query: {response.text}"
-        
-        results = response.json()
+        results = _search_all(url, headers, query)
         if not results.get('results'):
             return "No results found for the query."
         
@@ -605,6 +697,342 @@ async def run_gaql(
         return f"Error executing GAQL query: {str(e)}"
 
 @mcp.tool()
+async def mutate_google_ads(
+    customer_id: str = Field(description="Google Ads customer ID (10 digits, no dashes). Example: '9873186703'"),
+    operations_json: str = Field(
+        description="JSON array of mutate operations, or object containing mutateOperations. Follows googleAds:mutate schema."
+    ),
+    validate_only: bool = Field(default=False, description="When true, validates operations without applying changes."),
+    partial_failure: bool = Field(default=False, description="When true, valid operations can succeed even if some fail."),
+    response_content_type: str = Field(
+        default="MUTABLE_RESOURCE",
+        description="Response content type: 'MUTABLE_RESOURCE' or 'RESOURCE_NAME_ONLY'."
+    ),
+    login_customer_id: Optional[str] = Field(
+        default=None,
+        description="Optional login customer ID override. Use empty string to disable the login-customer-id header."
+    )
+) -> str:
+    """
+    Execute arbitrary mutate operations using GoogleAdsService Mutate.
+
+    This is the primary write tool for full campaign management. It can create, update,
+    and remove many resource types by sending mutateOperations directly.
+    """
+    try:
+        parsed = parse_json_string(operations_json, "operations_json")
+
+        if isinstance(parsed, list):
+            mutate_operations = parsed
+        elif isinstance(parsed, dict):
+            mutate_operations = parsed.get("mutateOperations") or parsed.get("operations")
+        else:
+            mutate_operations = None
+
+        if not isinstance(mutate_operations, list) or not mutate_operations:
+            return "Error: operations_json must be a non-empty JSON array or object with 'mutateOperations'."
+
+        normalized_response_type = normalize_enum(
+            response_content_type,
+            ["MUTABLE_RESOURCE", "RESOURCE_NAME_ONLY"],
+            "response_content_type"
+        )
+
+        return post_mutate_request(
+            customer_id=customer_id,
+            mutate_operations=mutate_operations,
+            validate_only=validate_only,
+            partial_failure=partial_failure,
+            response_content_type=normalized_response_type,
+            login_customer_id=login_customer_id
+        )
+    except Exception as e:
+        return f"Error executing mutate_google_ads: {str(e)}"
+
+@mcp.tool()
+async def set_campaign_status(
+    customer_id: str = Field(description="Google Ads customer ID (10 digits, no dashes)."),
+    campaign_id: str = Field(description="Campaign ID."),
+    status: str = Field(description="Desired campaign status: ENABLED, PAUSED, or REMOVED."),
+    validate_only: bool = Field(default=False, description="When true, validates the update without applying it."),
+    login_customer_id: Optional[str] = Field(
+        default=None,
+        description="Optional login customer ID override. Use empty string to disable the login-customer-id header."
+    )
+) -> str:
+    """Update a campaign's serving status."""
+    try:
+        normalized_status = normalize_enum(status, ["ENABLED", "PAUSED", "REMOVED"], "status")
+        formatted_customer_id = format_customer_id(customer_id)
+        campaign_id_digits = ''.join(ch for ch in str(campaign_id) if ch.isdigit())
+        if not campaign_id_digits:
+            return "Error: campaign_id must contain digits."
+
+        operation = {
+            "campaignOperation": {
+                "update": {
+                    "resourceName": f"customers/{formatted_customer_id}/campaigns/{campaign_id_digits}",
+                    "status": normalized_status
+                },
+                "updateMask": "status"
+            }
+        }
+
+        return post_mutate_request(
+            customer_id=customer_id,
+            mutate_operations=[operation],
+            validate_only=validate_only,
+            partial_failure=False,
+            response_content_type="MUTABLE_RESOURCE",
+            login_customer_id=login_customer_id
+        )
+    except Exception as e:
+        return f"Error updating campaign status: {str(e)}"
+
+@mcp.tool()
+async def set_ad_group_status(
+    customer_id: str = Field(description="Google Ads customer ID (10 digits, no dashes)."),
+    ad_group_id: str = Field(description="Ad group ID."),
+    status: str = Field(description="Desired ad group status: ENABLED, PAUSED, or REMOVED."),
+    validate_only: bool = Field(default=False, description="When true, validates the update without applying it."),
+    login_customer_id: Optional[str] = Field(
+        default=None,
+        description="Optional login customer ID override. Use empty string to disable the login-customer-id header."
+    )
+) -> str:
+    """Update an ad group's serving status."""
+    try:
+        normalized_status = normalize_enum(status, ["ENABLED", "PAUSED", "REMOVED"], "status")
+        formatted_customer_id = format_customer_id(customer_id)
+        ad_group_id_digits = ''.join(ch for ch in str(ad_group_id) if ch.isdigit())
+        if not ad_group_id_digits:
+            return "Error: ad_group_id must contain digits."
+
+        operation = {
+            "adGroupOperation": {
+                "update": {
+                    "resourceName": f"customers/{formatted_customer_id}/adGroups/{ad_group_id_digits}",
+                    "status": normalized_status
+                },
+                "updateMask": "status"
+            }
+        }
+
+        return post_mutate_request(
+            customer_id=customer_id,
+            mutate_operations=[operation],
+            validate_only=validate_only,
+            partial_failure=False,
+            response_content_type="MUTABLE_RESOURCE",
+            login_customer_id=login_customer_id
+        )
+    except Exception as e:
+        return f"Error updating ad group status: {str(e)}"
+
+@mcp.tool()
+async def add_keywords(
+    customer_id: str = Field(description="Google Ads customer ID (10 digits, no dashes)."),
+    ad_group_id: str = Field(description="Target ad group ID."),
+    keywords: List[str] = Field(description="List of keyword texts to add."),
+    match_type: str = Field(default="BROAD", description="Keyword match type: BROAD, PHRASE, or EXACT."),
+    status: str = Field(default="ENABLED", description="Keyword criterion status: ENABLED or PAUSED."),
+    cpc_bid_micros: Optional[int] = Field(default=None, description="Optional CPC bid in micros for manual CPC setups."),
+    validate_only: bool = Field(default=False, description="When true, validates operations without applying changes."),
+    partial_failure: bool = Field(default=True, description="When true, valid operations can succeed even if some fail."),
+    login_customer_id: Optional[str] = Field(
+        default=None,
+        description="Optional login customer ID override. Use empty string to disable the login-customer-id header."
+    )
+) -> str:
+    """Add one or more positive keywords to an ad group."""
+    try:
+        if not keywords:
+            return "Error: keywords must contain at least one keyword."
+
+        normalized_match_type = normalize_enum(match_type, ["BROAD", "PHRASE", "EXACT"], "match_type")
+        normalized_status = normalize_enum(status, ["ENABLED", "PAUSED"], "status")
+        formatted_customer_id = format_customer_id(customer_id)
+        ad_group_id_digits = ''.join(ch for ch in str(ad_group_id) if ch.isdigit())
+        if not ad_group_id_digits:
+            return "Error: ad_group_id must contain digits."
+
+        ad_group_resource = f"customers/{formatted_customer_id}/adGroups/{ad_group_id_digits}"
+        operations = []
+
+        for keyword_text in keywords:
+            cleaned_text = str(keyword_text).strip()
+            if not cleaned_text:
+                continue
+
+            create_payload: Dict[str, Any] = {
+                "adGroup": ad_group_resource,
+                "status": normalized_status,
+                "keyword": {
+                    "text": cleaned_text,
+                    "matchType": normalized_match_type
+                }
+            }
+
+            if cpc_bid_micros is not None:
+                create_payload["cpcBidMicros"] = int(cpc_bid_micros)
+
+            operations.append({
+                "adGroupCriterionOperation": {
+                    "create": create_payload
+                }
+            })
+
+        if not operations:
+            return "Error: no non-empty keyword text values were provided."
+
+        return post_mutate_request(
+            customer_id=customer_id,
+            mutate_operations=operations,
+            validate_only=validate_only,
+            partial_failure=partial_failure,
+            response_content_type="MUTABLE_RESOURCE",
+            login_customer_id=login_customer_id
+        )
+    except Exception as e:
+        return f"Error adding keywords: {str(e)}"
+
+@mcp.tool()
+async def add_negative_keywords(
+    customer_id: str = Field(description="Google Ads customer ID (10 digits, no dashes)."),
+    keywords: List[str] = Field(description="List of negative keyword texts to add."),
+    match_type: str = Field(default="BROAD", description="Keyword match type: BROAD, PHRASE, or EXACT."),
+    campaign_id: Optional[str] = Field(default=None, description="Campaign ID for campaign-level negative keywords."),
+    ad_group_id: Optional[str] = Field(default=None, description="Ad group ID for ad-group-level negative keywords."),
+    validate_only: bool = Field(default=False, description="When true, validates operations without applying changes."),
+    partial_failure: bool = Field(default=True, description="When true, valid operations can succeed even if some fail."),
+    login_customer_id: Optional[str] = Field(
+        default=None,
+        description="Optional login customer ID override. Use empty string to disable the login-customer-id header."
+    )
+) -> str:
+    """
+    Add negative keywords at campaign or ad-group scope.
+
+    Exactly one of campaign_id or ad_group_id must be provided.
+    """
+    try:
+        if not keywords:
+            return "Error: keywords must contain at least one keyword."
+
+        if bool(campaign_id) == bool(ad_group_id):
+            return "Error: provide exactly one of campaign_id or ad_group_id."
+
+        normalized_match_type = normalize_enum(match_type, ["BROAD", "PHRASE", "EXACT"], "match_type")
+        formatted_customer_id = format_customer_id(customer_id)
+        operations = []
+
+        if campaign_id:
+            campaign_id_digits = ''.join(ch for ch in str(campaign_id) if ch.isdigit())
+            if not campaign_id_digits:
+                return "Error: campaign_id must contain digits."
+            campaign_resource = f"customers/{formatted_customer_id}/campaigns/{campaign_id_digits}"
+
+            for keyword_text in keywords:
+                cleaned_text = str(keyword_text).strip()
+                if not cleaned_text:
+                    continue
+                operations.append({
+                    "campaignCriterionOperation": {
+                        "create": {
+                            "campaign": campaign_resource,
+                            "negative": True,
+                            "keyword": {
+                                "text": cleaned_text,
+                                "matchType": normalized_match_type
+                            }
+                        }
+                    }
+                })
+        else:
+            ad_group_id_digits = ''.join(ch for ch in str(ad_group_id) if ch.isdigit())
+            if not ad_group_id_digits:
+                return "Error: ad_group_id must contain digits."
+            ad_group_resource = f"customers/{formatted_customer_id}/adGroups/{ad_group_id_digits}"
+
+            for keyword_text in keywords:
+                cleaned_text = str(keyword_text).strip()
+                if not cleaned_text:
+                    continue
+                operations.append({
+                    "adGroupCriterionOperation": {
+                        "create": {
+                            "adGroup": ad_group_resource,
+                            "negative": True,
+                            "keyword": {
+                                "text": cleaned_text,
+                                "matchType": normalized_match_type
+                            }
+                        }
+                    }
+                })
+
+        if not operations:
+            return "Error: no non-empty keyword text values were provided."
+
+        return post_mutate_request(
+            customer_id=customer_id,
+            mutate_operations=operations,
+            validate_only=validate_only,
+            partial_failure=partial_failure,
+            response_content_type="MUTABLE_RESOURCE",
+            login_customer_id=login_customer_id
+        )
+    except Exception as e:
+        return f"Error adding negative keywords: {str(e)}"
+
+@mcp.tool()
+async def remove_criteria(
+    customer_id: str = Field(description="Google Ads customer ID (10 digits, no dashes)."),
+    criterion_resource_names: List[str] = Field(
+        description="Resource names to remove, e.g. customers/{cid}/campaignCriteria/{campaign_id}~{criterion_id}"
+    ),
+    criterion_scope: str = Field(default="campaign", description="Criterion scope: 'campaign' or 'ad_group'."),
+    validate_only: bool = Field(default=False, description="When true, validates operations without applying changes."),
+    partial_failure: bool = Field(default=True, description="When true, valid operations can succeed even if some fail."),
+    login_customer_id: Optional[str] = Field(
+        default=None,
+        description="Optional login customer ID override. Use empty string to disable the login-customer-id header."
+    )
+) -> str:
+    """Remove campaign or ad-group criteria (including negative keyword criteria)."""
+    try:
+        if not criterion_resource_names:
+            return "Error: criterion_resource_names must contain at least one resource name."
+
+        normalized_scope = normalize_enum(criterion_scope, ["CAMPAIGN", "AD_GROUP"], "criterion_scope")
+        operation_key = "campaignCriterionOperation" if normalized_scope == "CAMPAIGN" else "adGroupCriterionOperation"
+
+        operations = []
+        for resource_name in criterion_resource_names:
+            cleaned_name = str(resource_name).strip()
+            if not cleaned_name:
+                continue
+            operations.append({
+                operation_key: {
+                    "remove": cleaned_name
+                }
+            })
+
+        if not operations:
+            return "Error: no valid criterion resource names were provided."
+
+        return post_mutate_request(
+            customer_id=customer_id,
+            mutate_operations=operations,
+            validate_only=validate_only,
+            partial_failure=partial_failure,
+            response_content_type="RESOURCE_NAME_ONLY",
+            login_customer_id=login_customer_id
+        )
+    except Exception as e:
+        return f"Error removing criteria: {str(e)}"
+
+@mcp.tool()
 async def get_ad_creatives(
     customer_id: str = Field(description="Google Ads customer ID (10 digits, no dashes). Example: '9873186703'")
 ) -> str:
@@ -651,13 +1079,7 @@ async def get_ad_creatives(
         formatted_customer_id = format_customer_id(customer_id)
         url = f"https://googleads.googleapis.com/{API_VERSION}/customers/{formatted_customer_id}/googleAds:search"
         
-        payload = {"query": query}
-        response = requests.post(url, headers=headers, json=payload)
-        
-        if response.status_code != 200:
-            return f"Error retrieving ad creatives: {response.text}"
-        
-        results = response.json()
+        results = _search_all(url, headers, query)
         if not results.get('results'):
             return "No ad creatives found for this customer ID."
         
@@ -746,13 +1168,7 @@ async def get_account_currency(
         formatted_customer_id = format_customer_id(customer_id)
         url = f"https://googleads.googleapis.com/{API_VERSION}/customers/{formatted_customer_id}/googleAds:search"
         
-        payload = {"query": query}
-        response = requests.post(url, headers=headers, json=payload)
-        
-        if response.status_code != 200:
-            return f"Error retrieving account currency: {response.text}"
-        
-        results = response.json()
+        results = _search_all(url, headers, query)
         if not results.get('results'):
             return "No account information found for this customer ID."
         
@@ -967,13 +1383,7 @@ async def get_image_assets(
         formatted_customer_id = format_customer_id(customer_id)
         url = f"https://googleads.googleapis.com/{API_VERSION}/customers/{formatted_customer_id}/googleAds:search"
         
-        payload = {"query": query}
-        response = requests.post(url, headers=headers, json=payload)
-        
-        if response.status_code != 200:
-            return f"Error retrieving image assets: {response.text}"
-        
-        results = response.json()
+        results = _search_all(url, headers, query)
         if not results.get('results'):
             return "No image assets found for this customer ID."
         
@@ -1056,13 +1466,7 @@ async def download_image_asset(
         formatted_customer_id = format_customer_id(customer_id)
         url = f"https://googleads.googleapis.com/{API_VERSION}/customers/{formatted_customer_id}/googleAds:search"
         
-        payload = {"query": query}
-        response = requests.post(url, headers=headers, json=payload)
-        
-        if response.status_code != 200:
-            return f"Error retrieving image asset: {response.text}"
-        
-        results = response.json()
+        results = _search_all(url, headers, query)
         if not results.get('results'):
             return f"No image asset found with ID {asset_id}"
         
@@ -1202,24 +1606,12 @@ async def get_asset_usage(
         
         # First get the assets
         url = f"https://googleads.googleapis.com/{API_VERSION}/customers/{formatted_customer_id}/googleAds:search"
-        payload = {"query": assets_query}
-        assets_response = requests.post(url, headers=headers, json=payload)
-        
-        if assets_response.status_code != 200:
-            return f"Error retrieving assets: {assets_response.text}"
-        
-        assets_results = assets_response.json()
+        assets_results = _search_all(url, headers, assets_query)
         if not assets_results.get('results'):
             return f"No {asset_type} assets found for this customer ID."
         
         # Now get the associations
-        payload = {"query": associations_query}
-        assoc_response = requests.post(url, headers=headers, json=payload)
-        
-        if assoc_response.status_code != 200:
-            return f"Error retrieving asset associations: {assoc_response.text}"
-        
-        assoc_results = assoc_response.json()
+        assoc_results = _search_all(url, headers, associations_query)
         
         # Format the results in a readable way
         output_lines = [f"Asset Usage for Customer ID {formatted_customer_id}:"]
@@ -1354,13 +1746,7 @@ async def analyze_image_assets(
         formatted_customer_id = format_customer_id(customer_id)
         url = f"https://googleads.googleapis.com/{API_VERSION}/customers/{formatted_customer_id}/googleAds:search"
         
-        payload = {"query": query}
-        response = requests.post(url, headers=headers, json=payload)
-        
-        if response.status_code != 200:
-            return f"Error analyzing image assets: {response.text}"
-        
-        results = response.json()
+        results = _search_all(url, headers, query)
         if not results.get('results'):
             return "No image asset performance data found for this customer ID and time period."
         

@@ -1,5 +1,16 @@
 [![MseeP.ai Security Assessment Badge](https://mseep.net/pr/cohnen-mcp-google-ads-badge.png)](https://mseep.ai/app/cohnen-mcp-google-ads)
 
+**Studio checkout** — This copy reads the developer token directly from iCloud Keychain (`google-ads` / `developer-token`). Omit `GOOGLE_ADS_DEVELOPER_TOKEN` from the upstream examples below. OAuth and service-account configuration are unchanged.
+
+Search tools follow Google Ads continuation tokens and combine rows in order.
+An explicit GAQL `LIMIT` still applies. A failed page or repeated token fails
+the query. Use narrower date ranges when the full report is too large for
+a single MCP response. Write tools keep their existing defaults.
+
+The REST default is `v26`. An explicit `GOOGLE_ADS_API_VERSION` overrides it.
+For offline pagination tests, run `python -m unittest test_pagination`
+in an environment with the server dependencies installed.
+
 # Google Ads MCP
 
 ![Google Ads MCP](bg.jpeg)
@@ -105,6 +116,12 @@ Here's what you can ask Claude to do once you've set up this integration:
 | `get_campaign_performance`      | Shows campaign metrics with performance data                | Your account ID and time period                                 |
 | `get_ad_performance`            | Detailed analysis of your ad creative performance           | Your account ID and time period                                 |
 | `run_gaql`                      | Runs any arbitrary GAQL query with formatting options       | Your account ID, query, and format (table, JSON, or CSV)        |
+| `mutate_google_ads`             | Executes arbitrary Google Ads mutate operations             | Your account ID + mutate operations JSON                         |
+| `set_campaign_status`           | Enables, pauses, or removes a campaign                      | Your account ID, campaign ID, and status                         |
+| `set_ad_group_status`           | Enables, pauses, or removes an ad group                     | Your account ID, ad group ID, and status                         |
+| `add_keywords`                  | Adds positive keywords to an ad group                       | Your account ID, ad group ID, keywords, and match type           |
+| `add_negative_keywords`         | Adds negative keywords at campaign or ad-group level        | Your account ID, target campaign/ad group, keywords, match type  |
+| `remove_criteria`               | Removes campaign/ad-group criteria (incl. negative keywords)| Your account ID, scope, and criterion resource names             |
 
 ### Using the Advanced Query Tools
 
@@ -144,6 +161,16 @@ ORDER BY metrics.impressions DESC
 ```
 
 *For a complete list of all available tools and their detailed descriptions, ask Claude to "list tools" after setup.*
+
+### Managing Campaigns (Write Operations)
+
+The server now supports write operations through `mutate_google_ads` and helper tools.
+
+Safety recommendations:
+
+1. Start with `validate_only=true` to verify operations.
+2. Use `partial_failure=true` for batch operations when appropriate.
+3. Use `run_gaql` to verify post-change state.
 
 ---
 
@@ -365,6 +392,9 @@ The Google Ads MCP now supports environment file configuration for easier setup.
    
    # Your Google Ads Developer Token
    GOOGLE_ADS_DEVELOPER_TOKEN=your_developer_token_here
+
+   # Optional: Google Ads API version (defaults to v26)
+   GOOGLE_ADS_API_VERSION=v26
    
    # Optional: Manager Account ID (if applicable)
    GOOGLE_ADS_LOGIN_CUSTOMER_ID=your_manager_account_id
@@ -390,6 +420,7 @@ You can also set environment variables directly in your system or in the configu
         "GOOGLE_ADS_AUTH_TYPE": "oauth",
         "GOOGLE_ADS_CREDENTIALS_PATH": "/FULL/PATH/TO/mcp-google-ads-main/credentials.json",
         "GOOGLE_ADS_DEVELOPER_TOKEN": "YOUR_DEVELOPER_TOKEN_HERE",
+        "GOOGLE_ADS_API_VERSION": "v26",
         "GOOGLE_ADS_LOGIN_CUSTOMER_ID": "YOUR_MANAGER_ACCOUNT_ID_HERE"
       }
     }
@@ -409,6 +440,7 @@ You can also set environment variables directly in your system or in the configu
         "GOOGLE_ADS_AUTH_TYPE": "oauth",
         "GOOGLE_ADS_CREDENTIALS_PATH": "/FULL/PATH/TO/mcp-google-ads-main/credentials.json",
         "GOOGLE_ADS_DEVELOPER_TOKEN": "YOUR_DEVELOPER_TOKEN_HERE",
+        "GOOGLE_ADS_API_VERSION": "v26",
         "GOOGLE_ADS_LOGIN_CUSTOMER_ID": "YOUR_MANAGER_ACCOUNT_ID_HERE"
       }
     }
@@ -441,6 +473,7 @@ Add the following text (this tells Claude how to connect to Google Ads):
       "env": {
         "GOOGLE_ADS_CREDENTIALS_PATH": "/FULL/PATH/TO/mcp-google-ads-main/service_account_credentials.json",
         "GOOGLE_ADS_DEVELOPER_TOKEN": "YOUR_DEVELOPER_TOKEN_HERE",
+        "GOOGLE_ADS_API_VERSION": "v26",
         "GOOGLE_ADS_LOGIN_CUSTOMER_ID": "YOUR_MANAGER_ACCOUNT_ID_HERE"
       }
     }
@@ -500,6 +533,7 @@ Cursor is an AI-powered code editor that can be enhanced with MCP tools. You can
          "env": {
            "GOOGLE_ADS_CREDENTIALS_PATH": "/FULL/PATH/TO/mcp-google-ads-main/service_account_credentials.json",
            "GOOGLE_ADS_DEVELOPER_TOKEN": "YOUR_DEVELOPER_TOKEN_HERE",
+           "GOOGLE_ADS_API_VERSION": "v26",
            "GOOGLE_ADS_LOGIN_CUSTOMER_ID": "YOUR_MANAGER_ACCOUNT_ID_HERE"
          }
        }
